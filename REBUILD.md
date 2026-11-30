@@ -105,9 +105,9 @@ This rebuild also uses these conventions **[new]**:
   - Commit it before the run.
   - Append the results and the verdict afterwards, without changing the criteria.
 - **`docs/ENVIRONMENT.md`:** hardware, OS, driver, Python and package versions, model revisions, dtype and device.
-- **`requirements.lock.txt`:** `pip freeze` of the working environment, committed. A CUDA build of PyTorch freezes
-  as `torch==X+cuNNN`, which PyPI does not have, so add the PyTorch index URL as an `--extra-index-url` line at the
-  top of the file and in `docs/ENVIRONMENT.md`.
+- **`requirements.lock.txt`:** `pip freeze --exclude-editable` of the working environment, committed. A CUDA build of
+  PyTorch freezes as `torch==X+cuNNN`, which PyPI does not have, so add the PyTorch index URL as an
+  `--extra-index-url` line at the top of the file (again after every re-freeze) and in `docs/ENVIRONMENT.md`.
 - **`data/raw/_provenance.tsv`:** one row per source: directory, URL, commit or version, licence, download date,
   notes.
   - **Exception for documents by private people** (IB, student writing): the committed file gets one row per
@@ -145,9 +145,10 @@ python3.12 -m venv .venv            # Windows: py -3.12 -m venv .venv
 # PyTorch: pick the command for this machine (CUDA build for an NVIDIA GPU) at https://pytorch.org/get-started/locally/
 .venv/bin/python -m pip install transformers scikit-learn lightgbm numpy scipy pandas huggingface_hub
 .venv/bin/python -m pip install pypdf python-docx uvicorn fastapi       # [new] .pdf/.docx input; the web UI
-.venv/bin/python -m pip install backports.zstd pyarrow openpyxl         # [new] lechmazur .zst, parquet scores, ASAP .xlsx
+.venv/bin/python -m pip install backports.zstd pyarrow openpyxl  # lechmazur .zst, parquet scores (both in the first
+                                                                  # build's env); openpyxl for ASAP .xlsx [new]
 .venv/bin/python -c "import torch; print(torch.__version__, torch.cuda.is_available())"
-.venv/bin/python -m pip freeze > requirements.lock.txt
+.venv/bin/python -m pip freeze --exclude-editable > requirements.lock.txt   # then re-add the --extra-index-url line
 ```
 
 **Call the interpreter by path in every command.** Each command Claude Code runs is a new process, so activating
@@ -155,11 +156,20 @@ the venv does not last. On native Windows the path is `.venv/Scripts/python.exe`
 `.venv\Scripts\python.exe` (PowerShell). Alternatively, quit Claude Code, activate the venv in the terminal and start
 `claude` again.
 
-**Make the package importable under `python -I`.** `CLAUDE.md` asks for `python -I` when reading downloaded data.
-`-I` puts neither the script's folder nor the current folder on `sys.path` and ignores `PYTHONPATH`, so
-`import detector` would fail. Install the package into the venv with a minimal `pyproject.toml` and
-`.venv/bin/python -m pip install -e .` **[new]**. The first build instead inserted the repository root into
-`sys.path` at the top of each script.
+**Make the package importable under `python -I` [new].** `CLAUDE.md` asks for `python -I` when reading downloaded
+data. `-I` puts neither the script's folder nor the current folder on `sys.path` and ignores `PYTHONPATH`, so
+`import detector` would fail.
+- Create `detector/__init__.py` (an empty stub at M0).
+- Write a `pyproject.toml` that names the package explicitly. Setuptools' automatic discovery refuses this layout,
+  because the root also holds `archive/` and later `data/`, `models/`, `results/` and `bundle/`. It needs
+  `[build-system]` (`requires = ["setuptools>=61"]`, `build-backend = "setuptools.build_meta"`), `[project]` with
+  `name` and `version`, and `[tool.setuptools.packages.find]` with `include = ["detector*"]`.
+- Run `.venv/bin/python -m pip install -e .`.
+- Under `-I` a script still cannot import a sibling script, so put every helper that more than one script uses
+  (shingles, the text hash, loaders, the corpus list) in the package.
+
+The first build instead inserted both the repository root and `scripts/` into `sys.path` at the top of each script,
+because its scripts imported each other (for example `from final_train import CORPORA`).
 
 The first build used Python 3.12, PyTorch 2.14 (CPU), transformers 5.x, scikit-learn and LightGBM **[FACTS §1.1]**.
 Which PDF/DOCX libraries and which web framework it used is not recorded. The server was an ASGI app that could run
@@ -206,13 +216,15 @@ Rewrite the package `detector/` and its tests. Each step lists the recorded sett
 **Reuse the code that survives verbatim** in `archive/recovered_code/detector/model.py.fragments.md`:
 - `threshold_at_fpr`
 - `pick_thresholds`
-- `Calibrated` (Platt scaling)
+- `Calibrated` (Platt scaling; correct its docstring, because calibration also sets the 50% line between
+  "inconclusive" and "likely human-written", §5.7)
 - `SCHEMA_VERSION`
 - `MODERN_SOURCES`
 - `thresholds_for`
 
-Other recoverable pieces are listed in `INDEX.md`: large parts of `train.py`, `eval_docs.py`, `bench_compare.py` and
-`exp_essay_weight.py`.
+Other recoverable pieces are listed in `INDEX.md`: almost all of `exp_essay_weight.py` (137 of 140 lines), most of
+`eval_docs.py` (187 of 302), about half of `bench_compare.py` (444 of 909), and 104 lines of `train.py` (a file of at
+least 372 lines).
 
 ### 5.1 Normalise
 
@@ -333,7 +345,9 @@ The first build had two test files:
   comparison helpers and joins, essay weighting, and profiles in the model, detector, server and CLI. Fragments are
   in `archive/recovered_code/tests/test_essays.py.fragments.md`.
 
-### Not recorded: decide on OOF data only and write it down
+### Not recorded: choose each before it is first needed and write it down
+
+Judge any later change on OOF data only. Held-out batches and the fold assignment never change after they are used.
 
 | item | suggested starting point [new] |
 |---|---|
@@ -345,6 +359,7 @@ The first build had two test files:
 | `balanced_weights` | equal total weight per class, and within a class equal weight per dataset family, capped so that no family dominates |
 | Sentence window model | not recorded; e.g. a logistic model on features of short sliding windows of sentences |
 | LLM-vocabulary lexicon lists, typography features | compile anew from training data only and document them |
+| `h`, build_corpus's text hash (also used for the essay chunk choice and placeholder filling); which value of `h(raw200) % 4` means test; ELLIPSE's hash rule; `gen_split`; `dedup_key` | e.g. `h(s) = zlib.crc32(s.encode())`, test when `h(text[:200]) % 4 == 0`, the same rule for ELLIPSE |
 | `MAX_TOKENS` / `MIN_WORDS` of the corpus builder | 256 tokens as at inference; minimum length equal to the 50-word abstention rule |
 | Held-out generation batches (`TEST_BATCHES`) | choose before generating (§6.4). The first build's test batches and their held-out flags are in `archive/results/by_test_set.csv`; the fullia batches, subjects, styles and models are in `archive/results/docs_fullia.csv` |
 
@@ -364,15 +379,17 @@ stub.
 - **Licences.** Check each one **[DATA_SOURCES §11]**, and never redistribute essays from these corpora.
 - **What git ignores.** `.gitignore` ignores `data/raw/*` (except `_provenance.tsv`, `claude_gen/` and
   `generated/`) and the `.jsonl` files in `data/processed/`. Write every processed corpus as `.jsonl`, and keep
-  feature files in `results/feats/`. For anything else large, extend `.gitignore` before creating it.
+  feature files in `results/feats/`. Everything else under `claude_gen/` and `generated/` is committed except
+  `*.log` files under `generated/`, so write rejected or private generations elsewhere under `data/raw/`. For
+  anything else large, extend `.gitignore` before creating it.
 - **Anonymity.** Anonymise documents written by private people (IB, student writing): "IB document 001", never an
   author or a repository name.
 
 ### 6.2 Public datasets (M2)
 
 **[DATA_SOURCES §2-§4]** lists 36 public datasets, 11 frontier sources and the evaluation-only sets. Each comes with
-a URL and today's HEAD where one is known. There is none for KarrAbstracts, AI-Humanizer-dataset or the ASAP-AES
-copy, and none by design for the generated and anonymised sets.
+a URL and today's HEAD where one is known. There is none for KarrAbstracts, AI-Humanizer-dataset, the ASAP-AES
+copy or the edition of the six famous texts (§6.4), and none by design for the generated and anonymised sets.
 - **Versions:** use the 5 recorded pinned commits (its §1) where they exist. Elsewhere, take today's HEAD and
   record it.
 - **Kaggle:** the Kaggle pages could not be checked from the cloud machine, but only ASAP-AES lacks a known copy.
@@ -440,6 +457,13 @@ output with `random.Random(1234)` and write it atomically.
 first build's 15-corpus order (`final_train.CORPORA`) is in **[FACTS §2.1]**. Fix the rebuild's order in one place,
 so that a rebuild is byte-identical.
 
+In the first build's order, generated corpora (corpus_v3 with generated text, corpus_r9, corpus_redteam,
+corpus_extra, ...) come before `corpus_essays`. Under §11 the rebuild makes `corpus_essays` in M2 and the generated
+corpora in M3, so list the public corpora first, then `corpus_essays`, then the generated corpora, each filtered only
+against the corpora before it **[new]**. Filter (c) then cannot see Claude's polished copies of human essays, so
+polish only test-split human rows that are in no frozen evaluation set **[new]**. In the first build, five ELLIPSE
+evaluation essays were the originals of polished mixed rows **[FACTS §2.8]**.
+
 ### 6.4 Text generated for the project (M3)
 
 The first build's Claude-written texts are lost and cannot be downloaded **[FACTS §2.2; DATA_SOURCES §8]**. They were
@@ -454,9 +478,13 @@ written by Claude Opus, Sonnet and Haiku 5.5 and Fable 5.1, in rounds r1-r14:
 **Writers.** Have subagents of different models write the documents.
 - Claude Code's Agent tool takes a `model` alias; the docs on 2026-11-30 listed `opus`, `sonnet`, `haiku` and
   `fable`. Check what this Claude Code version accepts.
-- An alias runs whichever version it currently points to, and settings can override it. Store the **exact model ID**
-  that wrote each document, not the alias.
-- To pin a version, define writer subagents in `.claude/agents/` with a full model ID in their `model` field.
+- An alias runs the version it points to, except that an alias of the parent conversation's own family runs the
+  parent's version (e.g. `opus` under an Opus session). `CLAUDE_CODE_SUBAGENT_MODEL_FORCE` and an
+  `availableModels` allowlist can override the choice. Store the **exact model ID** that wrote each document, not
+  the alias.
+- To pin a version, define writer subagents in `.claude/agents/` with a full model ID in their `model` field (the
+  Agent tool's per-call `model` parameter takes only an alias), and check that `CLAUDE_CODE_SUBAGENT_MODEL_FORCE` is
+  not set. `/tasks` names the model each running subagent uses: ask the person to check it on the first batch.
 
 **Prompts.** Vary them the way real users ask (a student's assignment brief, a rubric, a word limit), and record
 every prompt.
@@ -470,13 +498,19 @@ every prompt.
 - **Commit them:** generated text cannot be regenerated identically, so `.gitignore` re-includes this folder
   (`!data/raw/claude_gen/`).
 - **Do not commit** texts that contain or closely follow a human document: the Claude-polished mixed class, and any
-  generation rejected for copying its examples. Keep them in `data/raw/claude_gen_private/` (ignored) and back that
-  folder up outside the repository.
+  generation rejected for copying its examples. Keep them in `data/raw/private_gen/` (ignored) and back that folder
+  up outside the repository.
 - Never polish or imitate an IB or student-writing document for a committed batch.
 
 **Held-out batches.** **Before** generating, decide which whole batches are held out and write it to
-`data/raw/claude_gen/SPLITS.json`. The first build's pattern (per-model test batches in each round; the ASAP batches
-held out) is visible in `archive/results/by_test_set.csv`.
+`data/raw/claude_gen/SPLITS.json`. `archive/results/by_test_set.csv` lists the first build's Claude test batches and
+their held-out flags:
+- one or more test batches per model in rounds 10, 13 and 14 (the four round-14 ASAP batches held out);
+- one or two test batches in rounds 2, 5 and 11;
+- four whole batches without a round in their name (`opus_toklit`, `haiku_general`, `sonnet_psycharts`,
+  `fable_humanities`);
+- `r2_opus_paraphrase`, which counts as in-distribution because it was generated from training text
+  (`SEEDED_FROM_TRAIN`).
 
 **Evaluation-only sets:**
 - complete IB documents (39 in the first build, `fullia`; batches, subjects, styles and models in
@@ -506,8 +540,8 @@ There were 177 texts, in round r1 (80) and round r2 (97). The first build held o
 outline_expand in both rounds, plus 3 of r1's style_mimic texts: 54 held-out texts. The prompts are not recorded.
 
 Hold out whole strategies, and never train on a red-team text that imitates a test-split human document
-**[FACTS §2.2-§2.3]**. Store them as Claude batches, e.g. `data/raw/claude_gen/redteam_<round>_<strategy>/`; the first
-build kept them in `results/redteam/`.
+**[FACTS §2.2-§2.3]**. Store them as Claude batches **[new]** under the storage rules above, e.g.
+`data/raw/claude_gen/redteam_<round>_<strategy>/`; the first build kept them in `results/redteam/`.
 
 #### Own texts and famous texts (evaluation)
 
@@ -532,8 +566,9 @@ example essays were picked, the llama.cpp version and the SmolLM3 Docker tag are
 Training on these essays was tested and rejected, so they are an evaluation set.
 - **Where to store them:** under `data/raw/generated/fewshot/<model>/`, which is committed. The recovered scripts
   write to `data/raw/fewshot_gen/`, which `.gitignore` now ignores, so change that path when reusing them.
-- **What stays out of git:** the server logs, and the generations rejected for copying their examples (as in the
-  first build).
+- **What stays out of git** (as in the first build): the run and server logs, which `.gitignore` already ignores
+  (`data/raw/generated/**/*.log`), and the generations rejected for copying their examples. Write rejected ones to
+  `data/raw/private_gen/fewshot/<model>/` (ignored), and count them when deciding whether a model is finished.
 - **Other vendors' generations** go under `data/raw/generated/<model>/` too.
 
 ### 6.5 Human hard negatives, IB documents, textbook
@@ -544,10 +579,14 @@ Training on these essays was tested and rejected, so they are an evaluation set.
   **[FACTS §1.10, §2.2]**.
 - **Public IB IAs, EEs and TOK essays** are for evaluation only. The first build had 118 pre-ChatGPT and 32
   post-2022 documents. The post-2022 ones are of unknown authorship: reported, not used as ground truth.
-- **Search again for both.** The source lists are lost, but the method is recorded **[DATA_SOURCES §9]**: GitHub
-  repository search restricted with `pushed:<2022-11-30`, with queries like `"extended essay"`, `IB language:TeX IA`
-  and `"lab report" language:TeX`. Keep the git-date evidence for each document in `data/raw/_private_sources.tsv`
-  (§3), and anonymise.
+- **Search again for both.** The source lists are lost, but the method is partly recorded **[DATA_SOURCES §9]**:
+  GitHub repository search pages, used only to get repository names.
+  - IB queries looked like `"extended essay"` and `IB language:TeX IA`.
+  - Student-writing queries looked like `"lab report" language:TeX`.
+  - The `pushed:<2022-11-30` restriction is recorded for the student-writing search. The IB set also held 32
+    post-2022 documents, so not all of its search was date-limited.
+  - Use the restriction for pre-ChatGPT documents, keep the git-date evidence for each document in
+    `data/raw/_private_sources.tsv` (§3), and anonymise.
 - **OpenStax textbook sections from before 2022-11** (79 in the first build) are edited human prose, for evaluation
   only.
   - Their ids (`openstax:<book>:<module>`) and titles are in `archive/results/docs_textbook.csv`: 8 per book, 7 from
@@ -580,8 +619,9 @@ is lost and its construction is not recorded. Define it in a decision file and b
 
 **Freeze each set's ids** in `data/processed/eval_<set>_ids.json` the first time it is built, and commit the list,
 using anonymised ids for IB and student documents.
-- Public sets are frozen in M2.
-- fullia, fewshot, the own texts and the Claude side of asap are frozen in M3.
+- Public sets are frozen in M2. asap gets two lists so that no frozen list changes: its human side in M2
+  (`eval_asap_human_ids.json`), its Claude side in M3 (`eval_asap_claude_ids.json`) **[new]**.
+- fullia, fewshot, the own and famous texts and the Claude-polished mixed class are frozen in M3.
 
 **Overlap rules:**
 - **persuade / ellipse:** an essay is rejected if it shares 3 or more 8-word shingles with a row of the indexed
@@ -629,8 +669,9 @@ def threshold_at_fpr(human_scores, fpr):
     return float(s[min(max(k, 0), len(s) - 1)])   # a text is flagged when its score is > this (strict)
 ```
 
-  Add a guard **[new]**. Abstained documents have logit None, which becomes NaN, so pass finite scores only and
-  require `0 <= fpr < 1`:
+  Add a guard **[new]**. Abstained documents have logit None: passed as is, `np.sort` raises TypeError; converted to
+  float, None becomes NaN, which sorts last and still counts in n. Drop abstentions before the call, convert with
+  `s = np.sort(np.asarray(human_scores, dtype=float))`, and require finite scores and `0 <= fpr < 1`:
 
   `if len(s) == 0 or not np.isfinite(s).all() or not 0 <= fpr < 1: raise ValueError(...)`
 
@@ -685,14 +726,16 @@ training, which run becomes `bundle/` (e.g. run 1), and report both **[new]**.
      2026-11-30).
      - Model: DeBERTa-v3-large with attention-masked mean pooling and one linear unit. P(AI) = sigmoid on the first
        768 tokens; threshold 0.5.
-     - Its config names a custom class (`DesklibAIDetectionModel`), so a stock transformers class would leave the
-       weights unloaded and silently initialise at random.
+     - Its config names a custom class (`DesklibAIDetectionModel`), and its weights are stored under `model.` with a
+       one-unit `classifier`. A stock transformers class does not load them: the base class initialises every weight
+       at random with only a logged warning that is easy to miss, and the sequence-classification class fails to
+       load.
      - Define the class in our code as its model card does (DeBERTa-v2 `AutoModel.from_config` as `model`, mean
        pooling, `nn.Linear(1024, 1)` as `classifier`). Load `model.safetensors` strictly, and assert that no key is
        missing or unexpected **[new]**.
    - **OpenAI's RoBERTa GPT-2 output detector** (`openai-community/roberta-base-openai-detector`, revision
      `6cba99c003b7`): first 510 tokens, softmax index 0 ("Fake"), threshold 0.5. Load it with
-     `use_safetensors=True`.
+     `use_safetensors=True` **[new]**.
    - Never pass `trust_remote_code=True`. Baseline caches carry a sha of the scored text and a `complete` flag; label
      partial runs.
 7. **Small samples:** with 27-46 documents per model, a rate is uncertain by about ±10-15 points **[FACTS §6.3]**, and
@@ -705,7 +748,9 @@ training, which run becomes `bundle/` (e.g. run 1), and report both **[new]**.
 ## 9. What the first build achieved (targets)
 
 These are from the shipped model, fingerprint `c32bc1473da2a6ec` **[FACTS §3-§4]**. Sets built from public data
-(marked P) can be compared directly with the rebuild. Sets that depend on regenerated or re-collected texts (marked
+(marked P) can be compared directly with the rebuild, but their frozen id lists are lost: selections that depend on
+the corpus or on the copy used (Kaggle, PERSUADE and ELLIPSE humans, ASAP) are re-derived by their rules and may
+differ slightly. Sets that depend on regenerated or re-collected texts (marked
 R) cannot be compared exactly.
 
 | set | result of the first build |
@@ -745,8 +790,11 @@ never after. The rebuild reaches parity when **both** separately trained runs me
 4. 'Likely' detection on the bench2026 and Russell AI texts no more than 10 points below the first build (89.4%,
    73.3%).
 
-**Parity is a verdict, not a design input.** If it fails, record the failure. Choose any change in a new decision
-file whose criteria use OOF data only, and never re-tune on the report-only sets (§8.2) or the held-out rows.
+**Parity is a verdict, not a design input.** Write in `001-parity.md`, before training, what follows a failure (for
+example: record it and continue with §10 in its fixed order). Do not choose a change because of which report-only set
+failed. Any change gets a new decision file whose criteria use OOF data only, and is never re-tuned on the
+report-only sets (§8.2) or the held-out rows. If a report-only set is ever used to pick a change, say so in the
+decision file and stop calling that set report-only.
 
 ---
 
@@ -776,12 +824,17 @@ afterwards.
      whole models.
    - The first build's recorded step was to add training text for weak families: Gemini, DeepSeek, Kimi
      **[FACTS §8]**.
-   - It never tested the Claude share, because model A kept all 4,278 project Claude rows **[FACTS §6.3]**.
+   - A vs B could not test the Claude share, because model A kept all 4,278 project Claude rows **[FACTS §6.3]**.
+   - `archive/results/experiments.csv` records runs without any Claude training (`no_claude_training`: Claude test
+     TPR at the 1% threshold 4.55%, against 69.56% for `features=all` in the same table) and without one Claude model
+     at a time (`leave_out_claude-*`). They report detection of Claude-written test text only (their bench2026 and
+     frontier columns are empty), and which training configuration they used is not recorded. No test of a reduced
+     Claude share is recorded.
 4. **Bigger or better reader models on the GPU.**
    - Try a larger observer/performer pair that shares a tokenizer, judged on OOF criteria written in its decision
      file.
    - Base models are reachable now (e.g. Qwen3 `-Base` checkpoints). An alignment-imprint feature (aligned vs base
-     log-likelihood) could replace the assistant-context gain. The first build used the gain as a proxy because no
+     log-likelihood) could replace the assistant-context gain **[new]**. The first build used the gain as a proxy because no
      base model was reachable **[FACTS §1.6]**.
 5. **A fine-tuned encoder classifier as one more stack member** (DeBERTa-v3-style).
    - This was not a recommendation of the first build.
@@ -815,7 +868,7 @@ Push after every new script, data build, model report or evaluation result, and 
 | M0 | hardware check, environment, reader models, secrets deny rule (§3-4) | `docs/ENVIRONMENT.md`, `requirements.lock.txt`, `pyproject.toml`, `.claude/settings.json`, the model rows of `_provenance.tsv` |
 | M1 | `detector/` package and tests (§5) | code and passing tests |
 | M2 | public data, public corpora (splice before `corpus_essays`), audit, frozen ids of the public sets (§6.1-6.3, 6.5-6.7) | scripts, `_provenance.tsv`, id lists, data report |
-| M3 | generated text: Claude documents, red-team, own texts, few-shot set (§6.4); their extra chunks (§6.2); frozen ids of fullia, fewshot, own texts and the asap Claude side; the data audit re-run over all corpora | `data/raw/claude_gen/`, `data/raw/generated/`, `SPLITS.json`, id lists, updated data report |
+| M3 | generated text: Claude documents, red-team, own texts, few-shot set (§6.4); their extra chunks (§6.2); frozen ids of fullia, fewshot, own and famous texts, the mixed class and the asap Claude side; the data audit re-run over all corpora | `data/raw/claude_gen/`, `data/raw/generated/`, `SPLITS.json`, id lists, updated data report |
 | M4 | parity criteria, features, models A and B, calibration, thresholds, profiles (§7) | `docs/decisions/001-parity.md` (before training), reports; bundle regenerable by script |
 | M5 | evaluation on every set, comparison with other detectors, parity verdict (§8.1-8.7, §9) | `docs/RESULTS.md`, `docs/COMPARISON.md`, CSV/JSON |
 | M6 | audit with independent verification (§8.8) | `docs/AUDIT.md` |
@@ -857,7 +910,8 @@ Push after every new script, data build, model report or evaluation result, and 
 | code that survives (verbatim parts and fragments) | `archive/recovered_code/INDEX.md` |
 | data composition, splits, CV families, evaluation sets, exclusions | FACTS §2 |
 | final results, previous model | FACTS §3; `archive/results/headline.csv`, `by_test_set.csv`, `human_fpr.csv` |
-| same-item comparisons (Liang, ASAP, PERSUADE/ELLIPSE, Kaggle, few-shot, SlopBench, ELLIPSE nine detectors, GEDE, Russell, 2026 benchmark) | FACTS §4; `archive/docs/COMPARISON_final2.md`; `archive/results/comparison.csv`, `baselines.csv` |
+| single published zero-shot detectors (Binoculars, Fast-DetectGPT, Lastde, ...) run with the same reader models on the corpus test rows | FACTS §3.2; `archive/results/baselines.csv` |
+| same-item comparisons (Liang, ASAP, PERSUADE/ELLIPSE, Kaggle, few-shot, SlopBench, ELLIPSE nine detectors, GEDE, Russell, 2026 benchmark) | FACTS §4; `archive/docs/COMPARISON_final2.md`; `archive/results/comparison.csv`, `essay_sets.csv` (per-set rates, with Desklib and OpenAI RoBERTa columns), `kaggle_generators.csv` (per-generator AUROCs) |
 | experiments adopted and rejected, with numbers | FACTS §5; `archive/results/experiments.csv` |
 | overfitting / contamination audit, per-model tables | FACTS §6 |
 | operational lessons | FACTS §7 |

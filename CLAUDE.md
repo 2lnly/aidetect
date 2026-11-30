@@ -7,7 +7,9 @@ cloud machine and was never pushed. Start with `REBUILD.md`; the recovered mater
 - Commit and push to `origin` after every milestone (new script, finished data build, trained model report,
   evaluation results). Do not end a session with unpushed commits.
 - Large artefacts (raw datasets, feature files, model weights, trained bundles) do not go in git: keep them under
-  `data/`, `results/feats/`, `models/`, `bundle/` (ignored) and record how to regenerate each in a script.
+  `data/raw/` (except the committed `_provenance.tsv`, `claude_gen/` and `generated/`), as `.jsonl` in
+  `data/processed/`, or under `results/feats/`, `models/` or `bundle/` (all ignored), and record how to regenerate
+  each in a script. Anything else under `data/` is committed unless `.gitignore` is extended first.
   Small result files (reports as JSON/CSV, docs) are committed.
 
 ## Data safety
@@ -38,5 +40,5 @@ cloud machine and was never pushed. Start with `REBUILD.md`; the recovered mater
 - Do not edit a shell script while `sh` is running it.
 - Never put a `pkill`/`pgrep` pattern in the same command line as the text it matches; kill by PID.
 - Long jobs: make them resumable (append-only `.part` streams, atomic writes) and log progress.
-- Call the virtual environment's Python by path (`.venv/bin/python`); an activation does not persist between
-  commands.
+- Call the virtual environment's Python by path (`.venv/bin/python`; on native Windows `.venv/Scripts/python.exe`):
+  an activation inside a command does not persist to the next one.

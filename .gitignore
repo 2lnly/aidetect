@@ -4,6 +4,8 @@ data/raw/*
 # texts generated for this project (by Claude or other models) cannot be regenerated identically: keep them
 !data/raw/claude_gen/
 !data/raw/generated/
+# logs of generation runs are not committed
+data/raw/generated/**/*.log
 data/processed/*.jsonl
 models/
 results/feats/
