@@ -100,7 +100,8 @@ M0-M7 stages of this guide (§11) are larger, so push many times within each of 
 
 This rebuild also uses these conventions **[new]**:
 
-- **`docs/decisions/NNN-<name>.md`:** one file per design decision or experiment.
+- **`docs/decisions/NNN-<name>.md`:** one file per design decision or experiment, numbered in the order they are
+  written. `001-parity.md` is reserved for the parity criteria (§9), so start the others at 002.
   - Write the question, the data it may look at, and the adoption criteria **before** any result exists.
   - Commit it before the run.
   - Append the results and the verdict afterwards, without changing the criteria.
@@ -164,7 +165,8 @@ data. `-I` puts neither the script's folder nor the current folder on `sys.path`
   because the root also holds `archive/` and later `data/`, `models/`, `results/` and `bundle/`. It needs
   `[build-system]` (`requires = ["setuptools>=61"]`, `build-backend = "setuptools.build_meta"`), `[project]` with
   `name` and `version`, and `[tool.setuptools.packages.find]` with `include = ["detector*"]`.
-- Run `.venv/bin/python -m pip install -e .`.
+- Run `.venv/bin/python -m pip install -e .`. It writes `<name>.egg-info/` into the repository root, which
+  `.gitignore` already ignores (`*.egg-info/`).
 - Under `-I` a script still cannot import a sibling script, so put every helper that more than one script uses
   (shingles, the text hash, loaders, the corpus list) in the package.
 
@@ -347,7 +349,8 @@ The first build had two test files:
 
 ### Not recorded: choose each before it is first needed and write it down
 
-Judge any later change on OOF data only. Held-out batches and the fold assignment never change after they are used.
+Judge any later change on OOF data only. Held-out batches never change once written to `SPLITS.json` (before
+generating, §6.4), and the fold assignment never changes after the first training run.
 
 | item | suggested starting point [new] |
 |---|---|
@@ -457,12 +460,17 @@ output with `random.Random(1234)` and write it atomically.
 first build's 15-corpus order (`final_train.CORPORA`) is in **[FACTS §2.1]**. Fix the rebuild's order in one place,
 so that a rebuild is byte-identical.
 
-In the first build's order, generated corpora (corpus_v3 with generated text, corpus_r9, corpus_redteam,
-corpus_extra, ...) come before `corpus_essays`. Under §11 the rebuild makes `corpus_essays` in M2 and the generated
-corpora in M3, so list the public corpora first, then `corpus_essays`, then the generated corpora, each filtered only
-against the corpora before it **[new]**. Filter (c) then cannot see Claude's polished copies of human essays, so
-polish only test-split human rows that are in no frozen evaluation set **[new]**. In the first build, five ELLIPSE
-evaluation essays were the originals of polished mixed rows **[FACTS §2.8]**.
+In the first build's order, most generated corpora (corpus_v3 with generated text, corpus_r9, corpus_redteam,
+corpus_extra, ...) come before `corpus_essays`. corpus_r13 and corpus_extra_r13 (rounds 13-14, including the 24
+Claude-polished human essays) come after it **[FACTS §2.1-§2.2]**.
+
+Under §11 the rebuild makes `corpus_essays` in M2 and the generated corpora in M3. So list the public corpora first,
+then `corpus_essays`, then the generated corpora, each filtered only against the corpora before it **[new]**.
+
+As in the first build, the shared-text filter (filter (c) in **[FACTS §2.3]**) then cannot see Claude's polished
+copies of human essays. So polish only test-split human rows that are in no frozen evaluation set **[new]**. In the
+first build, five ELLIPSE evaluation essays were the originals of polished mixed rows in corpus_r13
+**[FACTS §2.2, §2.8]**.
 
 ### 6.4 Text generated for the project (M3)
 
@@ -482,9 +490,9 @@ written by Claude Opus, Sonnet and Haiku 5.5 and Fable 5.1, in rounds r1-r14:
   parent's version (e.g. `opus` under an Opus session). `CLAUDE_CODE_SUBAGENT_MODEL_FORCE` and an
   `availableModels` allowlist can override the choice. Store the **exact model ID** that wrote each document, not
   the alias.
-- To pin a version, define writer subagents in `.claude/agents/` with a full model ID in their `model` field (the
-  Agent tool's per-call `model` parameter takes only an alias), and check that `CLAUDE_CODE_SUBAGENT_MODEL_FORCE` is
-  not set. `/tasks` names the model each running subagent uses: ask the person to check it on the first batch.
+- To pin a version, define writer subagents in `.claude/agents/` with a full model ID in their `model` field, and
+  start them without the Agent tool's per-call `model` parameter: that parameter takes only an alias and overrides
+  the `model` field. Check that `CLAUDE_CODE_SUBAGENT_MODEL_FORCE` is not set. `/tasks` names the model each running subagent uses: ask the person to check it on the first batch.
 
 **Prompts.** Vary them the way real users ask (a student's assignment brief, a rubric, a word limit), and record
 every prompt.
@@ -505,7 +513,8 @@ every prompt.
 **Held-out batches.** **Before** generating, decide which whole batches are held out and write it to
 `data/raw/claude_gen/SPLITS.json`. `archive/results/by_test_set.csv` lists the first build's Claude test batches and
 their held-out flags:
-- one or more test batches per model in rounds 10, 13 and 14 (the four round-14 ASAP batches held out);
+- one or more test batches per model in rounds 10, 13 and 14 (round 14: the four ASAP batches); every batch listed
+  here is held out except `r2_opus_paraphrase` (below);
 - one or two test batches in rounds 2, 5 and 11;
 - four whole batches without a round in their name (`opus_toklit`, `haiku_general`, `sonnet_psycharts`,
   `fable_humanities`);
@@ -567,8 +576,10 @@ Training on these essays was tested and rejected, so they are an evaluation set.
 - **Where to store them:** under `data/raw/generated/fewshot/<model>/`, which is committed. The recovered scripts
   write to `data/raw/fewshot_gen/`, which `.gitignore` now ignores, so change that path when reusing them.
 - **What stays out of git** (as in the first build): the run and server logs, which `.gitignore` already ignores
-  (`data/raw/generated/**/*.log`), and the generations rejected for copying their examples. Write rejected ones to
-  `data/raw/private_gen/fewshot/<model>/` (ignored), and count them when deciding whether a model is finished.
+  (`data/raw/generated/**/*.log`), and the generations rejected for copying their examples. The first build left
+  those in the model folder with one `.gitignore` line each. Write them instead to
+  `data/raw/private_gen/fewshot/<model>/` (ignored) **[new]**, and count them when deciding whether a model is
+  finished (the recovered `resume_fewshot_gen.sh` counts only the `.json` files in the model folder).
 - **Other vendors' generations** go under `data/raw/generated/<model>/` too.
 
 ### 6.5 Human hard negatives, IB documents, textbook
@@ -660,13 +671,14 @@ data report (counts by split, family and generator; overlap scan). Push each as 
   - This time, abort on any missing row, or log every exclusion with its reason.
 - **Training:** fit with family CV and OOF meta scores (§5.6), then calibrate (§5.7).
 - **Thresholds:** compute them from OOF scores of training humans, the same rule as the first build **[FACTS §1.10]**.
-  The recovered `threshold_at_fpr` (§5) is:
+  The recovered `threshold_at_fpr` (§5) is below. A text is flagged when its score is strictly above the threshold
+  (`>`) **[FACTS §1.10]**.
 
 ```python
 def threshold_at_fpr(human_scores, fpr):
     s = np.sort(np.asarray(human_scores))
     k = int(np.ceil((1 - fpr) * len(s))) - 1
-    return float(s[min(max(k, 0), len(s) - 1)])   # a text is flagged when its score is > this (strict)
+    return float(s[min(max(k, 0), len(s) - 1)])
 ```
 
   Add a guard **[new]**. Abstained documents have logit None: passed as is, `np.sort` raises TypeError; converted to
@@ -696,7 +708,7 @@ it, for shipping **[FACTS §5]**.
 
 **Repeats:** repeat each training as a separate process, at least 2 runs. Five retrains of the first build's
 configuration spanned 66.2-72.2% 'likely' on held-out data **[FACTS §3.1]**. Decide in `001-parity.md`, before
-training, which run becomes `bundle/` (e.g. run 1), and report both **[new]**.
+training, which run becomes `bundle/` (e.g. run 1), and report every run **[new]**.
 
 **M4 deliverables:** `001-parity.md` (committed before training), extraction and training scripts, and the reports
 (JSON/CSV), pushed. The bundle and features stay out of git; the scripts regenerate them.
@@ -778,7 +790,8 @@ Where the first build fell short **[FACTS §4.11, §6.3]**:
 ### Proposed parity criteria [new]
 
 Copy these to `docs/decisions/001-parity.md`, adjust them and commit the file before the first training run of M4,
-never after. The rebuild reaches parity when **both** separately trained runs meet all four:
+never after. The rebuild reaches parity when **both** separately trained runs of model B (the first two runs, if
+more are made) meet all four:
 1. Held-out chunk AUROC ≥ 0.99.
 2. At the default thresholds, on every public human set in the table (ASAP, PERSUADE, ELLIPSE and Kaggle humans;
    Liang, SlopBench, Russell and bench2026 humans), no document is flagged 'likely' and at most 0.5% are flagged
@@ -791,8 +804,8 @@ never after. The rebuild reaches parity when **both** separately trained runs me
    73.3%).
 
 **Parity is a verdict, not a design input.** Write in `001-parity.md`, before training, what follows a failure (for
-example: record it and continue with §10 in its fixed order). Do not choose a change because of which report-only set
-failed. Any change gets a new decision file whose criteria use OOF data only, and is never re-tuned on the
+example: record it and continue with §10 in its fixed order). Do not choose a change because of which report-only or held-out
+set failed. Any change gets a new decision file whose criteria use OOF data only, and is never re-tuned on the
 report-only sets (§8.2) or the held-out rows. If a report-only set is ever used to pick a change, say so in the
 decision file and stop calling that set report-only.
 
