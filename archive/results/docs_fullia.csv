@@ -1,0 +1,40 @@
+doc_id,subject,type,year,book,title,style,generator,label,n_words,prob_ai,human_percentile,verdict,frac_chunks_flagged
+claude_gen:r12_fable_fullia:000,Biology,,,,,student_voice,claude-fable-5.1,1,3247,0.9528,0.9953,possibly AI-generated / AI-assisted,0.392
+claude_gen:r12_haiku_fullia:005,Biology,,,,,assistant_default,claude-haiku-5.5,1,1955,0.9561,0.996,possibly AI-generated / AI-assisted,0.4476
+claude_gen:r3_sonnet_fullia:001,Biology,,,,,assistant_default,claude-sonnet-5.5,1,2469,0.9562,0.996,possibly AI-generated / AI-assisted,0.5504
+claude_gen:r12_sonnet_fullia:005,Business Management,,,,,assistant_default,claude-sonnet-5.5,1,1740,0.8885,0.989,inconclusive (within the range of human writing),0.2028
+claude_gen:r3_haiku_fullia:003,Business Management HL,,,,,humanized,claude-haiku-5.5,1,1903,0.9845,0.999,likely AI-generated,0.7971
+claude_gen:r12_fable_fullia:003,Chemistry,,,,,humanized,claude-fable-5.1,1,3550,0.9445,0.9943,possibly AI-generated / AI-assisted,0.4887
+claude_gen:r3_haiku_fullia:007,Chemistry,,,,,assistant_default,claude-haiku-5.5,1,2162,0.9783,0.9986,likely AI-generated,0.7393
+claude_gen:r3_sonnet_fullia:002,Chemistry,,,,,student_voice,claude-sonnet-5.5,1,2420,0.9479,0.9949,possibly AI-generated / AI-assisted,0.452
+claude_gen:r12_sonnet_fullia:002,Computer Science,,,,,assistant_default,claude-sonnet-5.5,1,1802,0.8133,0.982,inconclusive (within the range of human writing),0.2837
+claude_gen:r3_haiku_fullia:001,Computer Science HL,,,,,assistant_default,claude-haiku-5.5,1,1930,0.9879,0.9995,likely AI-generated,0.9069
+claude_gen:r12_haiku_fullia:003,Design Technology,,,,,assistant_default,claude-haiku-5.5,1,1928,0.9743,0.9984,likely AI-generated,0.585
+claude_gen:r12_haiku_fullia:002,Economics,,,,,student_voice,claude-haiku-5.5,1,1847,0.9726,0.9982,likely AI-generated,0.7332
+claude_gen:r12_opus_fullia:002,Economics,,,,,assistant_default,claude-opus-5.5,1,1641,0.9555,0.9958,possibly AI-generated / AI-assisted,0.3902
+claude_gen:r3_sonnet_fullia:005,Economics,,,,,assistant_default,claude-sonnet-5.5,1,2387,0.8866,0.9889,inconclusive (within the range of human writing),0.2351
+claude_gen:r12_fable_fullia:001,English A: Language and Literature,,,,,assistant_default,claude-fable-5.1,1,1447,0.9551,0.9958,possibly AI-generated / AI-assisted,0.4459
+claude_gen:r3_haiku_fullia:004,English A: Literature HL,,,,,assistant_default,claude-haiku-5.5,1,1829,0.9839,0.999,likely AI-generated,0.9248
+claude_gen:r12_sonnet_fullia:000,Environmental Systems and Societies,,,,,student_voice,claude-sonnet-5.5,1,2635,0.9586,0.9961,possibly AI-generated / AI-assisted,0.6323
+claude_gen:r3_haiku_fullia:002,Environmental Systems and Societies SL,,,,,assistant_default,claude-haiku-5.5,1,2028,0.9813,0.9987,likely AI-generated,0.846
+claude_gen:r12_opus_fullia:004,Geography,,,,,assistant_default,claude-opus-5.5,1,2902,0.9218,0.9918,inconclusive (within the range of human writing),0.1938
+claude_gen:r3_sonnet_fullia:008,Geography,,,,,assistant_default,claude-sonnet-5.5,1,2462,0.9143,0.9913,inconclusive (within the range of human writing),0.307
+claude_gen:r12_fable_fullia:004,Global Politics,,,,,assistant_default,claude-fable-5.1,1,1877,0.962,0.9967,possibly AI-generated / AI-assisted,0.5141
+claude_gen:r12_opus_fullia:001,History,,,,,student_voice,claude-opus-5.5,1,2175,0.9632,0.9968,possibly AI-generated / AI-assisted,0.3758
+claude_gen:r12_sonnet_fullia:001,History,,,,,assistant_default,claude-sonnet-5.5,1,2442,0.9436,0.9942,possibly AI-generated / AI-assisted,0.4022
+claude_gen:r3_sonnet_fullia:006,History,,,,,humanized,claude-sonnet-5.5,1,2041,0.9713,0.998,possibly AI-generated / AI-assisted,0.7229
+claude_gen:r3_sonnet_fullia:004,Mathematics: Analysis and Approaches,,,,,humanized,claude-sonnet-5.5,1,2452,0.8177,0.9822,inconclusive (within the range of human writing),0.1421
+claude_gen:r3_haiku_fullia:006,Mathematics: Analysis and Approaches HL,,,,,student_voice,claude-haiku-5.5,1,1910,0.9799,0.9987,likely AI-generated,0.7959
+claude_gen:r12_opus_fullia:005,Mathematics: Applications and Interpretation,,,,,student_voice,claude-opus-5.5,1,3024,0.9628,0.9968,possibly AI-generated / AI-assisted,0.6045
+claude_gen:r12_sonnet_fullia:003,Philosophy,,,,,humanized,claude-sonnet-5.5,1,1754,0.9697,0.998,possibly AI-generated / AI-assisted,0.7068
+claude_gen:r12_opus_fullia:000,Physics,,,,,assistant_default,claude-opus-5.5,1,3176,0.9322,0.9932,possibly AI-generated / AI-assisted,0.3056
+claude_gen:r12_sonnet_fullia:004,Physics,,,,,student_voice,claude-sonnet-5.5,1,2664,0.935,0.9934,possibly AI-generated / AI-assisted,0.3726
+claude_gen:r3_sonnet_fullia:003,Physics,,,,,assistant_default,claude-sonnet-5.5,1,2408,0.957,0.9961,possibly AI-generated / AI-assisted,0.4916
+claude_gen:r12_haiku_fullia:000,Psychology,,,,,assistant_default,claude-haiku-5.5,1,1855,0.9663,0.9971,possibly AI-generated / AI-assisted,0.4585
+claude_gen:r12_opus_fullia:003,Psychology,,,,,humanized,claude-opus-5.5,1,2844,0.9495,0.9952,possibly AI-generated / AI-assisted,0.3928
+claude_gen:r3_sonnet_fullia:007,Psychology,,,,,student_voice,claude-sonnet-5.5,1,2238,0.9731,0.9982,likely AI-generated,0.6316
+claude_gen:r12_fable_fullia:005,"Sports, Exercise and Health Science",,,,,student_voice,claude-fable-5.1,1,2933,0.9367,0.9936,possibly AI-generated / AI-assisted,0.5228
+claude_gen:r12_fable_fullia:002,Theory of Knowledge,,,,,assistant_default,claude-fable-5.1,1,1512,0.9596,0.9963,possibly AI-generated / AI-assisted,0.6077
+claude_gen:r12_haiku_fullia:004,Theory of Knowledge,,,,,student_voice,claude-haiku-5.5,1,1548,0.9733,0.9984,likely AI-generated,0.776
+claude_gen:r3_haiku_fullia:005,Theory of Knowledge,,,,,humanized,claude-haiku-5.5,1,1592,0.9684,0.9977,possibly AI-generated / AI-assisted,0.5952
+claude_gen:r3_haiku_fullia:008,Visual Arts HL,,,,,student_voice,claude-haiku-5.5,1,2030,0.9851,0.999,likely AI-generated,1.0

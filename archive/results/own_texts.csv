@@ -1,0 +1,41 @@
+text,author,n_words,prob_ai,human_percentile,verdict
+01_ib_bio_intro_default.txt,"Claude, set 1",249,0.9873,0.9995,likely AI-generated
+02_tok_essay_default.txt,"Claude, set 1",259,0.9447,0.9943,possibly AI-generated / AI-assisted
+03_email_teacher_casual.txt,"Claude, set 1",153,0.9881,0.9995,likely AI-generated
+04_history_humanized_attempt.txt,"Claude, set 1",291,0.9849,0.999,likely AI-generated
+05_forum_post_humanized.txt,"Claude, set 1",144,0.9727,0.9982,likely AI-generated
+06_story_opening_default.txt,"Claude, set 1",234,0.9906,0.9999,very likely AI-generated
+07_econ_commentary_default.txt,"Claude, set 1",249,0.9318,0.9932,possibly AI-generated / AI-assisted
+08_lit_analysis_student_attempt.txt,"Claude, set 1",282,0.9881,0.9995,likely AI-generated
+09_cs_ia_planning_default.txt,"Claude, set 1",282,0.9843,0.999,likely AI-generated
+10_math_reflection_humanized.txt,"Claude, set 1",280,0.981,0.9987,likely AI-generated
+11_news_default.txt,"Claude, set 1",220,0.9878,0.9995,likely AI-generated
+12_personal_statement_humanized.txt,"Claude, set 1",243,0.9837,0.9987,likely AI-generated
+01_ib_chem_ia_analysis_default.txt,"Claude, set 2",524,0.9499,0.9952,possibly AI-generated / AI-assisted
+02_ee_history_intro_default.txt,"Claude, set 2",512,0.9685,0.9977,possibly AI-generated / AI-assisted
+03_tok_exhibition_student.txt,"Claude, set 2",507,0.9855,0.9991,likely AI-generated
+04_physics_eval_humanized.txt,"Claude, set 2",491,0.9923,1.0,very likely AI-generated
+05_english_lit_essay_default.txt,"Claude, set 2",584,0.9848,0.999,likely AI-generated
+06_cas_reflection_casual.txt,"Claude, set 2",368,0.9549,0.9958,possibly AI-generated / AI-assisted
+07_university_lit_review_default.txt,"Claude, set 2",479,0.9796,0.9987,likely AI-generated
+08_blog_post_casual.txt,"Claude, set 2",401,0.9921,1.0,very likely AI-generated
+09_explainer_markdown_default.txt,"Claude, set 2",433,0.9853,0.999,likely AI-generated
+10_esl_style_humanized.txt,"Claude, set 2",439,0.9726,0.9982,likely AI-generated
+11_math_ia_exploration_student.txt,"Claude, set 2",495,0.9476,0.9949,possibly AI-generated / AI-assisted
+12_opinion_essay_heavily_humanized.txt,"Claude, set 2",346,0.7834,0.9796,inconclusive (within the range of human writing)
+01_chat_answer_default.txt,"Claude, set 3",355,0.9904,0.9999,very likely AI-generated
+02_cover_letter_default.txt,"Claude, set 3",371,0.9896,0.9997,very likely AI-generated
+03_short_story_default.txt,"Claude, set 3",420,0.9848,0.999,likely AI-generated
+04_abstract_default.txt,"Claude, set 3",263,0.9624,0.9967,possibly AI-generated / AI-assisted
+05_reddit_advice_casual.txt,"Claude, set 3",305,0.9865,0.9992,likely AI-generated
+06_ib_bio_ia_evaluation_student.txt,"Claude, set 3",454,0.9811,0.9987,likely AI-generated
+07_policy_memo_default.txt,"Claude, set 3",390,0.9896,0.9997,very likely AI-generated
+08_product_review_casual.txt,"Claude, set 3",311,0.9908,0.9999,very likely AI-generated
+09_history_essay_default.txt,"Claude, set 3",490,0.979,0.9986,likely AI-generated
+10_speech_default.txt,"Claude, set 3",354,0.9889,0.9996,very likely AI-generated
+federalist10_middle.txt,famous human text,481,0.1022,0.6643,likely human-written
+federalist10_opening.txt,famous human text,383,0.2637,0.8651,likely human-written
+pride_prejudice_middle.txt,famous human text,396,0.2394,0.8512,likely human-written
+pride_prejudice_opening.txt,famous human text,385,0.2907,0.8774,likely human-written
+tale_two_cities_middle.txt,famous human text,379,0.2611,0.8636,likely human-written
+tale_two_cities_opening.txt,famous human text,587,0.1745,0.7915,likely human-written

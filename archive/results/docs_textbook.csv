@@ -1,0 +1,80 @@
+doc_id,subject,type,year,book,title,style,generator,label,n_words,prob_ai,human_percentile,verdict,frac_chunks_flagged
+openstax:biology-bundle:m45429,,,,biology-bundle,Comparing Prokaryotic and Eukaryotic Cells,,,0,648,0.2048,0.8251,likely human-written,0.0
+openstax:biology-bundle:m45513,,,,biology-bundle,Eukaryotic Origins,,,0,1045,0.2193,0.836,likely human-written,0.0
+openstax:biology-bundle:m45545,,,,biology-bundle,Disruptions in the Immune System,,,0,1084,0.137,0.7424,likely human-written,0.0
+openstax:biology-bundle:m62860,,,,biology-bundle,Applying Genomics,,,0,1096,0.1428,0.7528,likely human-written,0.0
+openstax:biology-bundle:m63030,,,,biology-bundle,Environmental Limits to Population Growth,,,0,1214,0.0984,0.6527,likely human-written,0.0
+openstax:biology-bundle:m66380,,,,biology-bundle,Response to the Signal,,,0,1370,0.1102,0.6853,likely human-written,0.0
+openstax:biology-bundle:m66630,,,,biology-bundle,Regulation of Hormone Production,,,0,459,0.2076,0.8285,likely human-written,0.0
+openstax:biology-bundle:m66668,,,,biology-bundle,Reproduction Methods,,,0,1264,0.1884,0.809,likely human-written,0.0
+openstax:chemistry-bundle:m68710,,,,chemistry-bundle,Classifying Chemical Reactions,,,0,1479,0.2872,0.8753,likely human-written,0.0
+openstax:chemistry-bundle:m68737,,,,chemistry-bundle,Ionic Bonding,,,0,1082,0.2401,0.8517,likely human-written,0.0
+openstax:chemistry-bundle:m68758,,,,chemistry-bundle,The Kinetic-Molecular Theory,,,0,695,0.2541,0.8603,likely human-written,0.0
+openstax:chemistry-bundle:m68764,,,,chemistry-bundle,Properties of Liquids,,,0,1419,0.1673,0.7839,likely human-written,0.0
+openstax:chemistry-bundle:m68827,,,,chemistry-bundle,Electrolysis,,,0,657,0.0924,0.6345,likely human-written,0.0
+openstax:chemistry-bundle:m68857,,,,chemistry-bundle,Uses of Radioisotopes,,,0,698,0.1788,0.7968,likely human-written,0.0
+openstax:chemistry-bundle:m71830,,,,chemistry-bundle,Strengths of Ionic and Covalent Bonds,,,0,1017,0.3799,0.9135,likely human-written,0.0
+openstax:chemistry-bundle:m71835,,,,chemistry-bundle,Shifting Equilibria: Le Châtelier’s Principle,,,0,1059,0.1216,0.7142,likely human-written,0.0
+openstax:college-physics-bundle:m42074,,,,college-physics-bundle,Newton’s Third Law of Motion: Symmetry in Forces,,,0,502,0.1795,0.798,likely human-written,0.0
+openstax:college-physics-bundle:m42215,,,,college-physics-bundle,Thermal Expansion of Solids and Liquids,,,0,802,0.1358,0.7408,likely human-written,0.0
+openstax:college-physics-bundle:m42219,,,,college-physics-bundle,"Humidity, Evaporation, and Boiling",,,0,496,0.1503,0.7641,likely human-written,0.0
+openstax:college-physics-bundle:m42223,,,,college-physics-bundle,Heat,,,0,543,0.163,0.7791,likely human-written,0.0
+openstax:college-physics-bundle:m42246,,,,college-physics-bundle,Damped Harmonic Motion,,,0,466,0.1565,0.7719,likely human-written,0.0
+openstax:college-physics-bundle:m42712,,,,college-physics-bundle,Doppler Effect and Sonic Booms,,,0,855,0.167,0.7837,likely human-written,0.0
+openstax:college-physics-bundle:m55270,,,,college-physics-bundle,Connection for AP® Courses,,,0,972,0.1429,0.7529,likely human-written,0.0
+openstax:college-physics-bundle:m55405,,,,college-physics-bundle,Connection for AP® Courses,,,0,414,0.085,0.6089,likely human-written,0.0
+openstax:introduction-philosophy:m00010,,,,introduction-philosophy,"Gathering Information, Evaluating Sources, and Understanding Evidence",,,0,1313,0.13,0.7309,likely human-written,0.0
+openstax:introduction-philosophy:m00012,,,,introduction-philosophy,Writing Philosophy Papers,,,0,1112,0.136,0.7412,likely human-written,0.0
+openstax:introduction-philosophy:m00027,,,,introduction-philosophy,Logical Statements,,,0,1184,0.0523,0.4153,likely human-written,0.0
+openstax:introduction-philosophy:m00028,,,,introduction-philosophy,Arguments,,,0,866,0.055,0.4357,likely human-written,0.0
+openstax:introduction-philosophy:m00046,,,,introduction-philosophy,Basic Questions about Values,,,0,1447,0.1799,0.7987,likely human-written,0.0
+openstax:introduction-philosophy:m00052,,,,introduction-philosophy,Requirements of a Normative Moral Theory ,,,0,743,0.21,0.8303,likely human-written,0.0
+openstax:introduction-philosophy:m00070,,,,introduction-philosophy,Enlightenment Social Theory,,,0,1282,0.274,0.87,likely human-written,0.0
+openstax:introduction-sociology:m90142,,,,introduction-sociology,What Is Sociology?,,,0,1057,0.1724,0.7896,likely human-written,0.0
+openstax:introduction-sociology:m90145,,,,introduction-sociology,Why Study Sociology?,,,0,798,0.3578,0.9061,likely human-written,0.0
+openstax:introduction-sociology:m90149,,,,introduction-sociology,Ethical Concerns,,,0,1138,0.3109,0.8868,likely human-written,0.0
+openstax:introduction-sociology:m90154,,,,introduction-sociology,Theoretical Perspectives on Culture,,,0,1261,0.1202,0.711,likely human-written,0.0
+openstax:introduction-sociology:m90161,,,,introduction-sociology,Why Socialization Matters,,,0,1055,0.0941,0.6383,likely human-written,0.0
+openstax:introduction-sociology:m90186,,,,introduction-sociology,Theoretical Perspectives on Social Stratification,,,0,1215,0.1553,0.7704,likely human-written,0.0
+openstax:introduction-sociology:m90190,,,,introduction-sociology,Theoretical Perspectives on Global Stratification,,,0,643,0.1174,0.7038,likely human-written,0.0
+openstax:introduction-sociology:m90222,,,,introduction-sociology,Theoretical Perspectives on Government and Power,,,0,1235,0.1181,0.7058,likely human-written,0.0
+openstax:microbiology:m58783,,,,microbiology,Types of Microorganisms,,,0,1459,0.2705,0.8677,likely human-written,0.0
+openstax:microbiology:m58803,,,,microbiology,Parasitic Helminths,,,0,940,0.3507,0.9031,likely human-written,0.0
+openstax:microbiology:m58817,,,,microbiology,Using Biochemistry to Identify Microorganisms,,,0,873,0.2502,0.858,likely human-written,0.0
+openstax:microbiology:m58842,,,,microbiology,RNA Transcription,,,0,1203,0.1466,0.7575,likely human-written,0.0
+openstax:microbiology:m58858,,,,microbiology,History of Chemotherapy and Antimicrobial Discovery,,,0,1100,0.2106,0.8306,likely human-written,0.0
+openstax:microbiology:m58904,,,,microbiology,Fluorescent Antibody Techniques,,,0,1355,0.0944,0.639,likely human-written,0.0
+openstax:microbiology:m58908,,,,microbiology,Viral Infections of the Skin and Eyes,,,0,1412,0.3782,0.913,likely human-written,0.0
+openstax:microbiology:m58912,,,,microbiology,Anatomy and Normal Microbiota of the Respiratory Tract,,,0,1329,0.3168,0.8886,likely human-written,0.0
+openstax:principles-economics-bundle:m63678,,,,principles-economics-bundle,Production in the Short Run,,,0,852,0.0441,0.3433,likely human-written,0.0
+openstax:principles-economics-bundle:m63689,,,,principles-economics-bundle,The Economics of Pollution,,,0,1270,0.1204,0.7113,likely human-written,0.0
+openstax:principles-economics-bundle:m63835,,,,principles-economics-bundle,The Tradeoffs of Trade Policy,,,0,1003,0.1034,0.6685,likely human-written,0.0
+openstax:principles-economics-bundle:m63892,,,,principles-economics-bundle,Behavioral Economics: An Alternative Framework for Consumer Choice,,,0,1086,0.2534,0.8599,likely human-written,0.0
+openstax:principles-economics-bundle:m63970,,,,principles-economics-bundle,Government Spending,,,0,1243,0.3124,0.8876,likely human-written,0.0
+openstax:principles-economics-bundle:m63976,,,,principles-economics-bundle,The Question of a Balanced Budget,,,0,612,0.1101,0.685,likely human-written,0.0
+openstax:principles-economics-bundle:m64135,,,,principles-economics-bundle,Causes of Unemployment around the World,,,0,927,0.1265,0.7247,likely human-written,0.0
+openstax:principles-economics-bundle:m64155,,,,principles-economics-bundle,Trade Balances and Flows of Financial Capital,,,0,1411,0.0814,0.593,likely human-written,0.0
+openstax:psychology:m82176,,,,psychology,The Endocrine System,,,0,551,0.5396,0.9454,inconclusive (within the range of human writing),0.0
+openstax:psychology:m82181,,,,psychology,Sleep and Why We Sleep,,,0,1143,0.107,0.6776,likely human-written,0.0
+openstax:psychology:m82188,,,,psychology,Other States of Consciousness,,,0,954,0.097,0.6479,likely human-written,0.0
+openstax:psychology:m82214,,,,psychology,Parts of the Brain Involved with Memory,,,0,1500,0.2056,0.8261,likely human-written,0.0
+openstax:psychology:m82216,,,,psychology,Ways to Enhance Memory,,,0,762,0.2618,0.8641,likely human-written,0.0
+openstax:psychology:m82222,,,,psychology,Death and Dying,,,0,909,0.2972,0.8799,likely human-written,0.0
+openstax:psychology:m82247,,,,psychology,Self-presentation,,,0,1463,0.152,0.7662,likely human-written,0.0
+openstax:psychology:m82285,,,,psychology,The Sociocultural Model and Therapy Utilization,,,0,1019,0.1154,0.6977,likely human-written,0.0
+openstax:us-history:m50000,,,,us-history,Colonial Rivalries: Dutch and French Colonial Ambitions,,,0,1192,0.1677,0.7847,likely human-written,0.0
+openstax:us-history:m50014,,,,us-history,The Glorious Revolution and the English Empire,,,0,1095,0.3245,0.8923,likely human-written,0.0
+openstax:us-history:m50047,,,,us-history,On the Move: The Transportation Revolution,,,0,1123,0.3021,0.8832,likely human-written,0.0
+openstax:us-history:m50054,,,,us-history,The Tyranny and Triumph of the Majority,,,0,838,0.2027,0.823,likely human-written,0.0
+openstax:us-history:m50074,,,,us-history,Reforms to Human Health,,,0,1487,0.3094,0.8861,likely human-written,0.0
+openstax:us-history:m50102,,,,us-history,The Impact of Expansion on Chinese Immigrants and Hispanic Citizens,,,0,1424,0.2591,0.8626,likely human-written,0.0
+openstax:us-history:m50126,,,,us-history,The Origins of the Progressive Spirit in America,,,0,921,0.3816,0.9138,likely human-written,0.0
+openstax:us-history:m50140,,,,us-history,Taft’s “Dollar Diplomacy”,,,0,758,0.2014,0.8217,likely human-written,0.0
+openstax:writing-guide:m00004,,,,writing-guide,"Glance at Genre: Genre, Audience, Purpose, Organization",,,0,979,0.1907,0.8112,likely human-written,0.0
+openstax:writing-guide:m00005,,,,writing-guide,Annotated Sample Reading: “Celebrating a Win-Win” by Alexandra Dapolito Dunn,,,0,1131,0.1568,0.7723,likely human-written,0.0
+openstax:writing-guide:m00030,,,,writing-guide,Literacy Narrative Trailblazer: Tara Westover,,,0,639,0.2132,0.8323,likely human-written,0.0
+openstax:writing-guide:m00040,,,,writing-guide,Memoir Trailblazer: Ta-Nehisi Coates,,,0,759,0.3783,0.913,likely human-written,0.0
+openstax:writing-guide:m00046,,,,writing-guide,Spotlight on … Multilingual Writers,,,0,592,0.2068,0.8278,likely human-written,0.0
+openstax:writing-guide:m00089,,,,writing-guide,Breaking the Whole into Its Parts,,,0,767,0.1614,0.7776,likely human-written,0.0
+openstax:writing-guide:m00144,,,,writing-guide,Spotlight on … Applied Linguistics,,,0,614,0.2584,0.8619,likely human-written,0.0
+openstax:writing-guide:m00173,,,,writing-guide,Spotlight on … Delivery/Public Speaking,,,0,1102,0.1581,0.7739,likely human-written,0.0

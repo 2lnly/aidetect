@@ -1,0 +1,16 @@
+# large or regenerable artefacts (see CLAUDE.md: record how to rebuild each)
+data/raw/*
+!data/raw/_provenance.tsv
+# texts generated for this project (by Claude or other models) cannot be regenerated identically: keep them
+!data/raw/claude_gen/
+!data/raw/generated/
+data/processed/*.jsonl
+models/
+results/feats/
+results/bundle_*/
+results/docs_eval/
+bundle/
+.venv/
+__pycache__/
+*.pyc
+*.part

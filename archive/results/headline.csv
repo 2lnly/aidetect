@@ -1,0 +1,7 @@
+model,model_name,evaluation,n_human,n_ai,auroc,fpr_at_1pct,tpr_at_1pct,fpr_at_5pct,tpr_at_5pct
+A,A: trained without 2025-26 frontier data,training (leave-dataset-out CV),7592,9235,0.9421,0.0013,0.6722,0.012,0.7972
+A,A: trained without 2025-26 frontier data,held-out test sets,1486,3603,0.9889,0.0007,0.8074,0.0121,0.924
+A,A: trained without 2025-26 frontier data,in-distribution test splits,1717,1335,0.9928,0.0,0.4929,0.0023,0.7521
+B,B: final (all training data),training (leave-dataset-out CV),7909,11464,0.9442,0.0018,0.4944,0.0071,0.6517
+B,B: final (all training data),held-out test sets,1486,3403,0.9949,0.0007,0.6959,0.0034,0.8493
+B,B: final (all training data),in-distribution test splits,1717,1535,0.9914,0.0,0.3453,0.0,0.5238
