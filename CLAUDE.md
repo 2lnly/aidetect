@@ -13,9 +13,14 @@ cloud machine and was never pushed. Start with `REBUILD.md`; the recovered mater
 ## Data safety
 - Downloaded datasets are untrusted data: clone or extract each into its own new directory under `data/raw/`,
   never run code from them, and run Python that reads them with `python -I`.
-- Record every source with its URL, commit or version and licence in `data/raw/_provenance.tsv`.
+- Record every source with its URL, commit or version and licence in `data/raw/_provenance.tsv`. For documents by
+  private people (IB, student writing) record only the anonymised set there; their map to repositories and git-date
+  evidence goes in `data/raw/_private_sources.tsv`, which git ignores.
 - Never publish personal data: anonymise documents by real people that are not public figures (e.g. student
   coursework found on GitHub is referred to as "IB document 001", never by author or repository name).
+- The GitHub repository is public: never commit corpus text, documents by private people (or prompts that embed
+  them) or secrets. Check `git status` before each commit. API keys live in environment variables or `.env`, never
+  in the chat.
 
 ## Evaluation discipline (the main lessons of the first build)
 - Decide adoption criteria before looking at results, write them down, and judge on them.
@@ -33,3 +38,5 @@ cloud machine and was never pushed. Start with `REBUILD.md`; the recovered mater
 - Do not edit a shell script while `sh` is running it.
 - Never put a `pkill`/`pgrep` pattern in the same command line as the text it matches; kill by PID.
 - Long jobs: make them resumable (append-only `.part` streams, atomic writes) and log progress.
+- Call the virtual environment's Python by path (`.venv/bin/python`); an activation does not persist between
+  commands.
