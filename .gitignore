@@ -14,3 +14,4 @@ bundle/
 __pycache__/
 *.pyc
 *.part
+.env
