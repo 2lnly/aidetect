@@ -350,7 +350,9 @@ The first build had two test files:
 ### Not recorded: choose each before it is first needed and write it down
 
 Judge any later change on OOF data only. Held-out batches never change once written to `SPLITS.json` (before
-generating, §6.4), and the fold assignment never changes after the first training run.
+generating, §6.4). Assign the folds once, before the first training run of M4, over every family that model A or
+model B trains on (A simply has no rows in the frontier families), and never move a family after that. A family
+added later (§10) goes to the fold with the fewest training rows at that point **[new]**.
 
 | item | suggested starting point [new] |
 |---|---|
