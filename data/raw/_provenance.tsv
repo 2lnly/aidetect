@@ -1,0 +1,3 @@
+directory	url	commit_or_version	licence	download_date	notes
+models/qwen3-0.6b	https://huggingface.co/Qwen/Qwen3-0.6B	c1899de289a04d12100db370d81485cdf75e47ca	Apache-2.0	2026-12-01	observer O; snapshot_download at the pinned revision (REBUILD.md 4.3); the first build used a Docker Hub ai/qwen3 copy of unknown tag
+models/qwen3-1.7b	https://huggingface.co/Qwen/Qwen3-1.7B	70d244cc86ccca08cf5af4e1e306ecf908b1ad5e	Apache-2.0	2026-12-01	performer P; snapshot_download at the pinned revision (REBUILD.md 4.3)

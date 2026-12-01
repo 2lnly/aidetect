@@ -19,3 +19,5 @@ __pycache__/
 *.part
 .env
 .env.*
+# job logs (local)
+logs/

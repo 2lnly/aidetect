@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aidetect"
+version = "0.1.0"
+description = "AI-text detector for school essays and current chat models (rebuild)"
+requires-python = ">=3.12"
+
+[tool.setuptools.packages.find]
+include = ["detector*"]
+
+[tool.setuptools.package-data]
+detector = ["static/*"]
