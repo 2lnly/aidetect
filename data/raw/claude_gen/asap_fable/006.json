@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:asap_fable:006",
+ "batch": "asap_fable",
+ "task": "006",
+ "text": "The Longest Fishing Trip Ever\n\nLast summer my grandpa took me fishing at Miller's Pond and I learned about patience, even though I didn't really want to.\n\nWe got there at like 6 in the morning which is way to early for summer. Grandpa had the poles and the worms and a cooler with sandwiches. I thought we would catch a fish in ten minutes because thats how it looks on TV. Well it was not ten minutes.\n\nAfter the first hour I had caught nothing. My bobber just sat there on the water doing nothing. I kept reeling in my line to check if the worm was still on and Grandpa said \"leave it be, the fish can't bite it if its in the air.\" So I put it back. Then I checked again five minutes later. He just laughed at me.\n\nBy the second hour I was so bored I started counting dragonflys. I got to 14. I asked Grandpa if we could go home and he said \"not yet.\" I asked how he could just sit there and he said he's been fishing for fifty years and the fish come when they come. He wasn't mad or anything. He didn't even complain when a mosquito bit him right on the forehead, he just wiped it off.\n\nI wanted to complain alot. My legs were itchy and I was hot and my sandwich got kind of soggy. But I looked at Grandpa and he was just sitting there happy, so I tried to do it too. I stopped checking my line. I just watched the bobber and listened to the frogs. It was actually kind of nice after a while.\n\nThen around 10:30 my bobber went under! I yanked the pole so hard I almost fell off the dock. Grandpa helped me reel it in and it was a bass, a pretty big one, maybe as long as my arm from my elbow to my hand. I was so happy I was yelling. Grandpa took a picture and its on our fridge now.\n\nOn the way home Grandpa said \"see, if we left when you wanted to you would of never caught him.\" He was right. I learned that being patient means waiting without whining about it, and that sometimes good things take a really long time. I still think 6 am is to early though.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Assignment (grade 7): Write about patience. Being patient means that you are understanding and tolerant. A patient person experience difficulties without complaining. Do only one of the following: write a story about a time when you were patient OR write a story about a time when someone you know was patient OR write a story in your own way about patience. Can you write it the way a normal grade 7 student would? Not perfect.",
+ "inputs": null,
+ "genre": "asap_set7",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 398
+}
