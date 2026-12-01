@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:042",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "Dear Principal,\n\nI strongly believe that community service should not be required, and the schools should allow students to decide if they want to participate or not. I believe that every student is different and has different abilities and opportunities.\n\nFor students who may have busy schedules, community service could be a burden to them and would take away from their other important commitments such as sports, clubs, and schoolwork.\n\nFor students who are physically disabled, community service may be challenging for them, and they need special accommodations.\n\nBy not requiring community service, the school will allow students to make their own choices about their life and future goals. Students will be able to prioritize and focus on their own goals and aspirations.\n\nFurthermore, schools can still offer community service opportunities to students as extracurricular activities, allowing them to participate on their own terms.\n\nI also think it would be unfair for students to be forced to participate in community service when they may not have the desire to do so. It could lead to students feeling forced into something that they are not passionate about.\n\nBy not requiring community service, the school will be able to respect student autonomy and freedom of choice.\n\nSincerely,\nStudent\n\nAll four of these essays are about the student's reasons why they don't believe that students should have to do community service, but they all have different ways of expressing their thoughts and ideas. Essay 1 is very direct and straightforward, where it simply expresses the student's negative feelings and experiences about community service. Essay 2 has a stronger passion for community service, and how it benefits animals and the community, although it gets off track and talks about food that was dropped at the baseball game. Essay 3 also has a very strong stance against community service as a required task, but provides some good points about why it could be limiting for students. Essay 4 is a well-written essay that addresses multiple perspectives and arguments. Although it may be a bit long, it shows a strong understanding of the importance of autonomy and student choice. All of these essays show that they have done some research on community service, and that it has not had a negative impact on them. If a principal was presented with all of these essays, it may provide him with a comprehensive understanding of the student's perspective on this issue. \n\nIt is also worth noting that the essays, although similar in their premise, show differences in their tone and style. Essays 1 and 4 are written in a more formal and serious tone, while Essay 2 is more informal and enthusiastic. Essay 3 is somewhere in the middle, but still has a more formal tone than Essay 1 and 2.\n\nIn a real world situation, a principal would likely receive these essays from different students, each with their own unique perspectives, and would need to carefully consider their points of view when making an informed decision about their stance on community service. \n\nThe idea behind this prompt is to create a scenario where a principal may be faced with multiple essays on the same issue, written by students from different schools. By analyzing these essays, the principal can get a sense of the perspectives that students have on this issue, and can use that information to inform their decision. \n\nThe other great aspect of this prompt is that it requires students to think critically about community service and the value that students and teachers place on it. It requires them to express their ideas and opinions, and to back up their arguments with examples and evidence. This helps students to develop a deeper understanding of the importance of community service, as well as the value of students expressing their own unique voices and perspectives on the world.",
+ "prompt_name": "Community service",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:13924",
+   "sha256": "b117dd526c1510e33cc6d4a228072b1014084122d235a10aea6323cf3040fc9a"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14099",
+   "sha256": "117c6865f850c5363a02678d94e8580011f247b54cfc9b8a2c2ffeec2b3f9078"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14791",
+   "sha256": "9442ffec05449d3cfead72002a32b88cc277ee915ee6a6cef4c7057f7e189cbd"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.316,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201042,
+  "dtype": "bfloat16"
+ },
+ "n_words": 640,
+ "date": "2026-12-01"
+}

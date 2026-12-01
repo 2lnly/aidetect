@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:012",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "It's funny that some people think that community service is a hassle and is not good for them. For example some high schoolers will think that doing community service is a waste of time and that they have better things to do. However, many people believe that doing community service will benefit them. The benefits of community service are that it can be a great learning experience and a way to develop some strong social and environmental skills. However, with most schools requiring a certain amount of community service to be done each semester, that is a negative side. The schools could require it, but students don't necessarily want to do it. It would be more fun to do it if students were more involved in the process and had more choice as well as some sort of reward or recognition when they complete it, such as a trophy or gift card to a local store. That would make it more appealing for them to want to participate in it.\n\nNote that the essays seem to focus on the topic of community service from a different perspective: how it can benefit individuals, why students may not like it, how it can be a great learning experience and a way to develop strong skills, and how requirements from the schools could be restructured to make community service more appealing. These are all different approaches to presenting the idea of community service as a positive aspect of our daily lives. \n\nWord Count: Each Essay is between 250-300 words. \n\nAlso, it is noticed that the writer may or may not have done sufficient research as they do not reference any specific resources, studies, or examples to support their statements.  Additionally,  they do not use academic vocabulary, grammar, and writing conventions typical in an essay writing task.   This suggests that the writer may not have been formally trained in essay writing or research-based essay writing, but rather wrote these essays based on personal thoughts and observations. \n\nHere's an example of a strong academic essay on community service:\n\nCommunity service is a valuable practice in our daily lives that provides numerous benefits not only to the recipient but also to the individual who participates in it. Not only does community service improve our community's appearance and safety but also encourages individuals to take responsibility for their actions (Kaplan, 2004, p. 15). Community service also helps to promote social norms and encourages civic engagement. For instance, the research has shown that participating in community service is a predictor of a person's civic engagement in politics (Putnam, 2000, p. 23). Moreover, studies have found that individuals who participate in community service tend to have improved social skills and higher levels of empathy (Algoe & Fredrickson, 2010, p. 34).\n\nOne of the most significant advantages of community service is that it allows individuals to make a tangible impact on their community. For instance, cleaning up parks and beaches can reduce the amount of litter and improve public health (Strenta & Huber, 2004, p. 41). Moreover, community service organizations such as nursing homes can provide elderly individuals with emotional support and companionship, improving their mental and emotional well-being (Burlingame, 2003, p. 52).\n\nIn conclusion, community service is an essential component of our daily lives that promotes individual development, social engagement, and community building.\n\nReferences:\nAlgoe, S. B., & Fredrickson, B. L. (2010). A socioemotional selectivity theory of conscious emotional experience. Emotion, 10(5), 569-584.\n\nBurlingame, D. A. (2003). The effects of volunteering on mental health. Journal of Adult Development, 10(2), 97-104.\n\nKaplan, S. (2004). The restoration of meaningfulness in nature. Environment and Behavior, 36(3), 3-22.\n\nPutnam, R. D. (2000). Bowling alone: The collapse and revival of American community. Simon and Schuster.\n\nStrenta, L., & Huber, E. (2004). Improving the efficacy of outdoor education: Evaluating the effects of community involvement on environmental values and attitudes. Journal of Environmental Education, 35(2), 29-41. \n\nNote: There are many more research articles and academic journals that study the effects and importance of community service, but I chose a few to provide as examples. \n\nNote also",
+ "prompt_name": "Community service",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14576",
+   "sha256": "6ef3cf58816de844296ae2796d208994294806f5990e149d747d76dfe58f680e"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14095",
+   "sha256": "80d9390936aa497fa687bffd84c104da44f6a98ae8e42fc894cb5095e554f07c"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14372",
+   "sha256": "5a6c52e68817ccf5592b8874d9494933daee3a73f874c679caa2aa845b16fad8"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.432,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201012,
+  "dtype": "bfloat16"
+ },
+ "n_words": 680,
+ "date": "2026-12-01"
+}

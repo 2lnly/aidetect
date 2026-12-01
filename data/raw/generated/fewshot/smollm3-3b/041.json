@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:041",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "Mr Young,\n\nIn my opinion, students should not have a cell phone during school because of so many reasons. First, cell phones in school could disturb other people’s studying. Since students need to focus on schoolwork, if someone is calling them or text them, that would definitely pull them from studying and schoolwork. Moreover, using phones during a school meeting might make the atmosphere colder. Therefore, a phone may hurt their grade too. Sometimes the teachers think that you have a cell phone when they are watching over you. Or they will misunderstand and think you don’t care about them because you have your phone, so if something is going wrong you won’t listen to them. Another point I want to say is the value of attention. If you have a phone in your pocket and you listen to people’s conversation all the time, how could you give your undivided attention? In other words, when a classmate says to you a joke, and you don't even have time to hear, you simply check the phone and feel proud because you know more jokes than your classmate. The worst thing is you’ll be blamed for not cooperating because you’ve failed to attend school on time or didn’t study hard during the class.\n\nAdditionally, in most of the schools, they have a special rule for cell phones during study hours, but why is that rule set? It could not have many good effects. First, these cell phones might lead to a new addiction in kids and teenagers, such as thinking of the phone in studying hours. Secondly, they may help to waste students’ time. Moreover, there is a large chance that the cell phones that are brought into the classroom may result in distraction for learning and they may cause learning failure. In fact, it is really easy for kids and teenagers to get caught playing games, calling others or texting their friends. So cell phone should be forbidden during study time, so as to lead the students to focus on learning rather than wasting time in cell phones.\nThey will then achieve better performance in the exam as well as completing more homework. As a result, teachers can be more confident to give them higher marks.\n\nTo sum up, it would not only help students to be a better person but it also helps to make students’ study progress. In the end, all schools need a healthy learning environment. We want students to be attentive to the class because school is a place for study, not to be playing or to call or text others.\nI hope you can take these points in consideration and please suggest me a better way to avoid school distraction caused by cell phones.\n\nWarm Regards.",
+ "prompt_name": "Cell phones at school",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21584",
+   "sha256": "b8d1b7c364c103e5be0a9b44b3737d191b0affabbff603724a7a5ba4e4735bb7"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21080",
+   "sha256": "a7249e06bd5de3e52ae87e36528b2aac4bd9ff00dde5656d79a8037ee5146dec"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:20819",
+   "sha256": "6b11a40970d5d4a3e12bca4813f538424b159eb43b220d4b64b2965b94e6edf8"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.431,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203041,
+  "dtype": "bfloat16"
+ },
+ "n_words": 460,
+ "date": "2026-12-01"
+}

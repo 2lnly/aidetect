@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:022",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "Dear Mrs. Miller,\n\nI don't think every student has to do community service. I do not think it is fair for every student to have to do it. They are children and should not have to do something that they don't want to do.\n\nFirst of all students might not have time to do community service because they might be playing a sport after school, or have a part time job. Some students have to help their parents with their jobs around the house. So it might be hard for them to get time to do community service. Second of all community service is something that you do on your own free will, not something that you have to do. Third of all they might want to do some other thing such as an extra curricular activity or something like that.\n\nSo I do not think you should require every student to do community service. It should be something that a student chooses to do. I think you should allow every student to do something for the community or help out a charity, but you should not make them do it.",
+ "prompt_name": "Community service",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14127",
+   "sha256": "dff6df77633adc75d3e975a45331ee90be90bf10674d8ce1ba9e2d864850a1a1"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14495",
+   "sha256": "7c9b78f51f2a0579dcd3ceb07eb4b46d10d5fa169e5908c1587e8def1f217db2"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14972",
+   "sha256": "020f4e86e54147c1d48808c443d28325e42f6a580bd8b2fa49d751480b224b1d"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.131,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202022,
+  "dtype": "bfloat16"
+ },
+ "n_words": 191,
+ "date": "2026-12-01"
+}

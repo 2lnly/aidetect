@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:qwen3.5-4b:001",
+ "model": "qwen3.5-4b",
+ "repo": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "text": "I am an 8th grader living in Austin, Texas. I will begin to talk about how I feel about this topic and my opinion on the cell phone policy. I will argue that you should allow cell phones for all students at school. Many teachers and student don't understand this policy, but believe that the phone policy will solve this problem. They do not realize that all of their phones are on set. If they turn off their vibrate mode. But students won't be listening to the vibrate mode, but also they wouldn't listen to a buzzer if they turn off their rings. Therefore, I believe that students and teachers have the right to talk and use phones as they would like. And then again students want their parents to make sure that they're taking care of. To just forbid students from using their cellphones is unfair and even worse is when you can be away from school. This makes it an issue in a way because there are many students, like myself, who do not have anywhere to go for free and, like themselves. I do not like having to go home at 3 o'clock because the phone system does not work as well at home as it does at school. But, again, I am the one who does not have access to a private car, and do not know what to do if I don't have a ride to a home. I think all students, teachers, and even the school itself have the right to their phone use.\n\nDear Principal,\n\nI would love to see the school adopt your cell phone policies because, in my opinion, the policy that will be the most beneficial for the students, parents and teachers. In my opinion, the most important reason for the phone policy to be allowed to take over at all hours. If a child's safety is threatened or is in danger at all hour, they do not need their phone for help and rescue.\n\nA major concern of mine is that students don't know how to use phones if the school allows students to take off the policy, or that they know the dangers of cell phones. Because, they only know how to use one in social situations. The only thing I see a reason why some students don't see anything good with not being able to use them for a class because the schools doesn't know what their purpose or job of being in school really.\n\nPolicy 1 and 2 are fine because, it is for the students and teachers for safety reasons. But for school officials to simply state, \"You cannot have any phone with you on you during school,\" it's unhelpful because some parents who don't live in close enough that they don't give to the child's parents to know their location or contact info.\n\nBut if students need to go somewhere specific at lunch or an important time for them, or in the after no time. Or the teacher was going through a test or maybe even a science experiment, they might not know when to ask or call their parents or if they went somewhere they will be stuck somewhere, like at home in the middle of the night. And it would be fine for them.\n\nWhich is why, I say that Policy 1 will be most beneficial. It is the only way students would be able to take action if they had to leave school or are stuck at school, or maybe they'll have to come into the office because of personal things, like a dentist, and that policy is allowed. I say that you should not prohibit, and it will just be bad because the policy does not allow them to be able to answer to their parents' questions.",
+ "prompt_name": "Cell phones at school",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21522",
+   "sha256": "e72f3d2bfa9588fe793ed1f2ba8aa17c7f36b542ce15e8bbb9e9d7c0bd6b8740"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21167",
+   "sha256": "332c9297ae4a56a81947c7cad9a6e9173383586ffb0e4e030cd314e1d5ea05ae"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21684",
+   "sha256": "a5b1cd4c35a838e35986cad3e60276255fe30daa03e9ed6e58e3f466dd3c2e66"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.509,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 204001,
+  "dtype": "bfloat16"
+ },
+ "n_words": 637,
+ "date": "2026-12-01"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:011",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "Dear Principal,\n\nI don't think allowing cell phones into school is a good idea. Students will use them for distractions and cheating. Students could be texting friends or playing games instead of paying attention to the lesson. Even if we were allowed to use it for taking pictures, we could be distracting others around us.\n\nFirst, students using their phones in class could lead to cheating. Students will have their phones out, and then some might use them to search for information on the Internet to complete homework and take tests. They will have everything they need, but the teacher might not catch them doing it.\n\nSecond, students might get distracted by the games they could be playing. I know students in my class that play games on their phones all day. This makes them distracted and unable to learn. The teachers might get upset with them for not paying attention. And if we aren't able to take our phones out of our backpacks, the kids will get angry and some will go to the principal about it.\n\nLastly, students that do not have phones will be left out of the conversation. This will make them feel like they aren't a part of the class. This is not fair. Everyone should be treated equally.\n\nI know this is a hard decision, but I think it would be better to not allow students to bring phones to school.\n\nSincerely,\nStudent",
+ "prompt_name": "Cell phones at school",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21832",
+   "sha256": "61f4ff9b889c35ec800a1ba990da33ebac26c1301250553874287d1f95732773"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:20948",
+   "sha256": "2961bfd1a76f8e27b470829adb5ace2612ccba4f5c60aa255fff6bf2e14d6e53"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21526",
+   "sha256": "e09b4722d8566169d5ae4d2fca523e84c9be55208ebdaf7fd74817edd8d34a96"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.067,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203011,
+  "dtype": "bfloat16"
+ },
+ "n_words": 239,
+ "date": "2026-12-01"
+}

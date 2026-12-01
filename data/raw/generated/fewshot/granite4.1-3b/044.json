@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:044",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "I am writng to tell you that\n\nthe electorial colledge should not be changed, and that the status-quo should be kept. This is because when the constitution was created, the founding fathers set a specific way that people vote. A popular vote is not good because this country was founded on democracy; voting should not be restricted to the wealthy who have time to go out and vote. In 1824, the popular vote was Andrew Jackson, who did not win, but John Quincy Adams did win. John Quincy was only known in Boston, while Andrew Jackson had much more of a following. The people that would control the vote had to choose John Quincy. Because of this, the electorial vote was set into place in order to protect the popular vote and protect against tyranny.\n\nAlso, the Electoral College provides for the inclusion of the states. If there was a popular vote, large cities such as New York or LA would dominate the voting. The people living in small towns might think they do not matter, and feel less included. The Electoral College ensures that smaller cities such as the ones I live in have some importance and power.\n\nIn conclusion, the electorial colledge is set in the constitution for a very good reason; to make the voting process more fair and equal. Making a popular vote would do away with some of the protections we have. Changing the electoral colledge would be doing away with a good system.\n\nI love democracy, and it is important we keep a system that ensures a popular vote with no limitations.",
+ "prompt_name": "Does the electoral college work?",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:20005",
+   "sha256": "4fa89cce83a53176f18d1e234cfbfe204f188b143a0a6fa6a6935cdd30799f6c"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:19570",
+   "sha256": "23180492b60a0af35cb3a5019027a95e7de88a6eba5fba2975c215a823a8c534"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:19760",
+   "sha256": "c4d44a8fee46d2db5454244021d35848d8cf999737b4841f36dccee88531ee54"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.382,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202044,
+  "dtype": "bfloat16"
+ },
+ "n_words": 268,
+ "date": "2026-12-01"
+}

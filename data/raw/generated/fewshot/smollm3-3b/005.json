@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:005",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "Dear: Mr. John\n\nI'm writing you today because I have heard that your going to change something and I don't agree with this decision that your making. First of all why are you not giving the kids a chance, or any fun, during school hours. I know you went to high school and maybe did all that work you did in high school and you did well, but remember you too had your own fun as well. See we also do, and kids do not need to stop their fun just because they may have gotten a C in school. Maybe if your not the one doing that work you could actually help these kids so they could understand what's going on in class or if it is actually that they just do not understand what their reading and you have to help them learn differently. If we are going to take away these things and get rid of fun activities why not make these activities better like extra help, maybe not even letting kids play sports if they are getting a C and below, that won't help these kids. Or maybe it will help them because they will have to learn, but seeing it as they're just having fun when they play a game like soccer.\n\nAnother reason we should not take away things that the kids do, like sports and play time, is that the kids need things to look forward to other than working. Because the more we work and do we have no time to take a breather and do what we love like play with our friends, or run around playing outside. Which in reality if we stop letting kids go outside it will cause them to have mental problems or something like that.\n\nIf we continue on taking away things we love then maybe kids won't want to go to school and learn, because they have nothing to look forward to other than working and school all the time. So I really do believe that the way the school is running should be changed. Instead of taking away their fun activities that is taking away all their joy.\n\nSincerely,\n\nA worried student",
+ "prompt_name": "Grades for extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:16355",
+   "sha256": "7e1503665d96722668490a27e689b6e11470a4a382eb0241f414e8fb1033e1da"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:16404",
+   "sha256": "70e8be62b5ac28c9c62ca28cd740f2b1a660d714ed5be9503dd3b494c9fd4aaf"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15149",
+   "sha256": "754297cb11bbd0bc4b467d1c249b8a465eb9a60c5b3a309403af55fa78e47083"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.346,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203005,
+  "dtype": "bfloat16"
+ },
+ "n_words": 368,
+ "date": "2026-12-01"
+}

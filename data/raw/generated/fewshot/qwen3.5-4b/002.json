@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:qwen3.5-4b:002",
+ "model": "qwen3.5-4b",
+ "repo": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "text": "Dear Mr. Principal,\n\nI am a student at this school and I'm writing this letter to let you know what I think about community service. I think we should not have to do community service as a requirement because we have a lot of things to do, and we are too busy.\n\nWe have lots of activities we have to do, and community service could get in the way. We have lots of after school activities we do. We have a lot of sports, and we can't do them all. But, we do football, basketball, baseball, and we even do track, cross country, volleyball, and tennis. We have to do a lot of homework and it takes up our time.\n\nBut there is something I do have to say. If we made it an option, it would be a great idea.\n\nSome students would not need community service. But if some students would need community service, it could be something to get a little extra credit for. If we are having trouble with our grades, we can get a little bit of extra credit on them by doing community service.\n\nThe other thing is, some students will not like doing community service. But, if we make it mandatory, they will hate it. But, if we make it optional, they would do it without complaining. They would get to choose if they wanted to do it, and they would enjoy it more.\n\nAlso, the school could start a club to help out in community service. Some students would just want to volunteer. They would love to help other people and make a difference in the world.\n\nSo, I think we should not require community service as a requirement.\n\nSincerely,\n\nA Student",
+ "prompt_name": "Community service",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:13596",
+   "sha256": "edaab8ab3ede09d5205dfa17e51ee81585842d3185a5659235d4f36f107b42fc"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:13620",
+   "sha256": "042ac8960acd75ce5250f939234e3ff954a592d29e6b56ea43ca0aff7ae1816e"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14527",
+   "sha256": "430b3ce90c95fc97abbc9ab70585118e95ac9eaa4d73a8e7671a1874d59cd938"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.022,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 204002,
+  "dtype": "bfloat16"
+ },
+ "n_words": 290,
+ "date": "2026-12-01"
+}

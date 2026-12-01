@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:008",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "When people in a group agree, everyone should try to be respectful  and consider the group’s perspective. Agree to differ should be a motto people follow. Many times, one’s views on certain topics is not well understood by others because of their different experiences. This lack of understanding can make for arguments. People argue a lot because they are unsure about the topic that their peers disagree with them about it. Maybe the individual does not understand fully why they disagree. However, when there is a misunderstanding, a group should resolve it because the resolution can often lead to finding solutions and reaching common grounds.\n\nWhen multiple people with different backgrounds discuss a topic, they can start out on opposite sides, but after going through the disagreement process of evaluating and reviewing their perspective, and getting further and more relevant facts they can come to agree to different extents. More times than not a resolution will arise from listening to what others have to say. Some individuals may only just touch the surface while others, might dive in so deep to such a specific matter that they miss out on how other peoples perspective may play on the topic, thus an unmetep being found. Once individuals change their perspective by gaining  access and consideration, to the many varying opinions of the people in their group then one persuaded decision may come out.\n\nThe resolution which occurs often causes people to begin seeing that certain perspective is better in various ways then previously seen. Everyone in the group at one point agreed to not necessarily be on the same page, yet after several group discussions it is evident to anyone who listens that all different sides had some element of truth or can see something other than what first brought on the conflict. One can see why it is crucial to all to learn from other peoples perspectives. It's more critical in these days, to hear another individual’s idea.",
+ "prompt_name": "Seeking multiple opinions",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:24606",
+   "sha256": "e997ab7c54a1af937721a1d16194f36baa61f6ab356cc482458cb76e9ad9acf8"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25883",
+   "sha256": "668df444d3fc06da3c7f0ca39e2e9c6ae5ea8220c51baccb6301720af5e5019d"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25531",
+   "sha256": "79cd49a6c23f1138c0abaf1a7a234c8f3fd3f3d57b90683a447d48fd6e96d3f5"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.598,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203008,
+  "dtype": "bfloat16"
+ },
+ "n_words": 328,
+ "date": "2026-12-01"
+}

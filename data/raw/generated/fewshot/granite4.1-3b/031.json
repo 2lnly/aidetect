@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:031",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "Dear Principal, I think that your students should be able to use their phones for personal reasons such as calling a parent or other relatives for emergency reasons or to contact others they don't see as often and at the same time they should have a good rule about using the phones for distracting and distracting other people in the class. I would say to keep the students' phones in their backpacks but when they are eating in the cafeteria they may be allowed to use them to call for help or emergency purposes. If students get their phones out in class it shouldn't be allowed during the time you need to study and pay attention in the lesson. The phones should be put up when you're not in the lunch breaks and when you're on your breaks you can have your phone but I think you should take them away when you're not doing anything, it should be for a phone time that you choose, so that you will make sure that everybody will get one turn of talking to someone because sometimes when you have people all using phones all at one time it just might not go as nice as you want. If someone is being loud on the phone or for distracting others you could give them one warning and then take their phone away.",
+ "prompt_name": "Cell phones at school",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21894",
+   "sha256": "18c41a5962dfff95c08a2b3f42277f61ecc2b01fcdcbeb381394bc03e7e6b1a6"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21477",
+   "sha256": "35ae9b29b60ae617a14871573aecad5c1f335cd02f9e77489419099ec53c46b2"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21167",
+   "sha256": "332c9297ae4a56a81947c7cad9a6e9173383586ffb0e4e030cd314e1d5ea05ae"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.363,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202031,
+  "dtype": "bfloat16"
+ },
+ "n_words": 229,
+ "date": "2026-12-01"
+}

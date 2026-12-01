@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:016",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "Dear Mrs. Ford,\n\nI am writing to respond to your essay titled Should All Students be Required to Participate in an Extracurricular activity? To begin with, I concur with the conclusion made in your essay. It is my opinion that each student is capable of deciding for themselves, given the necessary information, whether or not to participate in any extracurricular activity. I concur with your choice of a separate subject line. For example, as you state in the very first paragraph of your essay: \"Should or shouldn’t students participate in an extracurricular?\" Although it appears on the surface to be a simple decision, I believe the correct answer may, in fact, be as complex as a typical essay would suggest.\n\nIn your essay, you explore multiple factors that allude to the decision of participating in extracurricular activities. One issue you discussed is having \"something\" to do in one’s spare time, thereby preventing that individual from becoming bored during that time. This, of course, assumes that a given student needs to find something worthwhile to occupy his/her time. But in contrast to the popular idea, I contend that a person can often become more creative and motivated by learning to use spare time wisely (e.g., learning, reading, sleeping).\n\nI also concur that participating in some kind of extracurricular activity could help make school better for one’s peers. Having many engaged participants is a wonderful way to transform school into a supportive and constructive environment. That said, it seems that there must be a certain degree of voluntariness involved so as not to pressure any student into taking part in an extracurricular that he/she would not otherwise wish to take part.\n\nLastly, you touch on another important element in the matter. Students usually want to feel as though they are in charge of at least some of their daily choices. Students want to know that their parents and teachers trust them to make their own decisions, especially when those decisions affect other individuals, such as their peers. When students are required to participate in an extracurricular, this level of trust is often diluted. The ability to make a choice on one’s own (if available) makes all the difference to a growing student. This, too, is another reason that I find voluntary participation much preferable than compulsory participation in extracurriculars.\n\nIn conclusion, it seems to me that the ability of an individual student to determine his/her own course for a variety of aspects in life (such as his/her participation in extracurriculars) is both natural and crucial for personal growth. An ability to make an individual decision regarding participation in an activity will go a long way in helping a student make better and more educated decisions during all the other phases of life as well. This is an area of my life where I still need to continue to mature, but the current state of voluntary involvement is working very well, thanks.\n\nBest wishes,\n\nDavid\n\nLogan I appreciate the fact that you agree with the idea in your essay of that some students should and shouldn’t take part in an extracurricular activity. Although, you made it very clear that there’s no sure and exact answer of who should or shouldn’t join an extracurricular activity. It's also not always easy to make a decision because we all don’t have a personal preference of which activity that we enjoy and will excel at.\n\nAlso, your point of view that students could sometimes feel more motivated from a subject such as reading is pretty accurate because, sometimes we’ll read a great book with our friends but sometimes we’re just on our own for once.\n\nYou’re right about students not wanting to participate in extracurricular activities because they feel more in control with being involved in only their life choices not being pressured for some activities.\n\nFrom what I got of your essay I can conclude that your idea on trust is correct because students nowadays are easily controlled especially in their daily lives from things such as texting to doing assignments online.\n\nA huge idea you didn't touch upon is how the future might feel in the community if students that take part in extracurriculars will come up with new ideas to change the community or the world. Having extracurricular activities brings students together and they may inspire each other to think about joining extracurriculars, even more, and helping others at school to be the best in their class and will probably be involved in new clubs or groups",
+ "prompt_name": "Mandatory extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7600",
+   "sha256": "d952826669d2988f14c4587178c27f5cb40610cdc5e08505be8bf4994a9b2181"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7800",
+   "sha256": "ca85755c770ff7958e70dc7af377e8be26f3b7975598c1d079bf3a141ca01433"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:6385",
+   "sha256": "27b44f5a8d56dc586f4c6af5314e29dd2aecd35c7297bcb6d09799c15e27573c"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.534,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202016,
+  "dtype": "bfloat16"
+ },
+ "n_words": 753,
+ "date": "2026-12-01"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:032",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "Dear Dr. Nguyen,\n\nAs you may be aware, our school has the tendency to be quite messy sometimes. It has come to my attention that community service is quite underused on a daily basis. I think this is something that needs to be looked into, and I think I have come up with a solution.\n\nInstead of assigning students a certain number of hours per year that they have to work for charity, how about a reward system? Every hour that a student is willing to devote to charity, they receive one point. Once the students reach the number of hours needed for that charity, they would get to earn a reward, depending on what charity they have been working for. This could be a day off from homework for some charities, while it could be getting their own coffee or snack from the cafeteria for another.\n\nBy implementing this system, I think the kids would start to view volunteering as a way of earning reward rather than an obligation. This, in turn, may prompt many of them to be more willing to put forth time and effort. By then getting rewards for their hard work, the students may find that volunteering isn't as bad as they may think it is. They would find a sense of accomplishment that they were able to make the charity a little better off, even if they were only able to give an hour of their time each year.\n\nFurthermore, this will also create a great opportunity for social interaction between students who share common interests. For example, kids interested in gardening may be able to volunteer at a local gardening organization to gain reward points. Likewise, kids with strong interest in music may be able to perform music at nursing homes to gain the same reward. By assigning a variety of different charities, the school may be able to better encourage interaction between different cliques and groups of students.\n\nSo to recap, by giving a reward system with community service hours, I believe you may be able to get many of students more willing to volunteer. They can get things that they would want in return such as days off homework and free snacks. Furthermore, you may even be able to boost social interaction between students by assigning different charity options that appeal to different interests.\n\nSincerely,\nTyler W.",
+ "prompt_name": "Community service",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14972",
+   "sha256": "020f4e86e54147c1d48808c443d28325e42f6a580bd8b2fa49d751480b224b1d"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:13820",
+   "sha256": "b15aa6d9710ec7ad760b5748766b4a9c152e22e991a255e60fdfed4128bcfb2e"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:13761",
+   "sha256": "400531d6071a4cbeda9283773fa7582384c589df16c02900d26c3fff2fa61e9a"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.358,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203032,
+  "dtype": "bfloat16"
+ },
+ "n_words": 396,
+ "date": "2026-12-01"
+}

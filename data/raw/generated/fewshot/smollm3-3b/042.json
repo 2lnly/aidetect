@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:042",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "Dear Principal,\n\nI am writing to you today about the idea of mandatory community service. I am in favor of the idea that every student should be required to volunteer. By doing so, we will be helping those in need, as well as gaining valuable life experience. I also feel that it will help students understand that there are other things more important than video games and social media.\n\nIt is often the case that students have become desensitized to the needs of those around them. When students are not exposed to different communities and struggles that others face, they can become selfish and unempathetic. By requiring community service, we will encourage students to be more aware of these issues. Furthermore, it will give them the opportunity to make a tangible difference in the community.\n\nWe have plenty of opportunities available for students to get involved in their community. For example, the local food pantry needs volunteers to sort donations and distribute them to those in need. Another option would be helping to build homes with Habitat for Humanity. Not only will these activities help those in need, but they will also allow students to build skills such as communication, teamwork, and problem-solving.\n\nAdditionally, community service can also provide students with a chance to discover their passions. Perhaps they will find that they enjoy teaching children in the after school program, or helping out at an animal shelter. By allowing students to explore different activities, we can help them find their place in the world.\n\nIn conclusion, I firmly believe that every student should be required to do community service. It will provide them with the opportunity to gain valuable life experience, develop empathy and understanding, and discover their passions. Furthermore, it will allow them to make a tangible difference in the community, which will ultimately benefit all of us.\n\nSincerely,\nJordan Lee",
+ "prompt_name": "Community service",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14162",
+   "sha256": "5961378c79e979253ce668574cbe12f564d80e92e6d00c60c4d42c66d9d5c6cc"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:13820",
+   "sha256": "b15aa6d9710ec7ad760b5748766b4a9c152e22e991a255e60fdfed4128bcfb2e"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:13761",
+   "sha256": "400531d6071a4cbeda9283773fa7582384c589df16c02900d26c3fff2fa61e9a"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.013,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203042,
+  "dtype": "bfloat16"
+ },
+ "n_words": 313,
+ "date": "2026-12-01"
+}

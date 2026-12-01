@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:043",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "For as long as people have existed, education has been important. What does it mean to be educated? Most people would assume it means obtaining a degree. However, obtaining a degree does not equate to being truly educated. I have had firsthand experience with the benefits of face-to-face education. My last school was an online program and I experienced firsthand the negative effects it had on my education.\n\nFirstly, online schools do not promote interaction among peers and teachers. In face-to-face school, students can interact with peers during class time to discuss their problems, share new information, and prepare for upcoming events in their academic careers. Online classes restrict this interaction and limit a studentÃÂs ability to receive help or collaborate on projects. Another major concern with online classes is that it promotes a lack of social interaction between teachers and students, which leads to a feeling of detachment and disconnection. Students can turn off the computer or internet, and turn themselves away from the teacher.\n\nOnline schools also make it difficult for instructors to keep up with and assess student's progress. Instructors are not able to see a studentÃÂs facial expressions, tone of voice, posture, and body language. For these reasons, it is very difficult for an instructor to judge what their studentÃÂs level is, their overall interest, their level of participation, and their current knowledge on the subject. If students are having trouble in a particular class and cannot raise their hands to ask questions, they are likely to fall further and further behind and be even more frustrated than if they were in a traditional classroom where they could easily communicate with an instructor.\n\nFinally, one of the main drawbacks of online schooling is the lack of flexibility with respect to scheduling and class materials. Many students rely on a strict schedule for their class materials and for interacting with their instructors. When online school does not include a set schedule, students become frustrated when they have to manage their own time. Furthermore, the quality of the materials can also be lacking, which makes it difficult for students to focus on the material they need. There is also a problem with accessing the right materials because they are not always readily available when needed.\n\nIn conclusion, online schools have many negative effects on studentÃÂs education. They have very little interaction with peers and instructors, are more difficult to assess, and do not provide a flexible schedule. These problems, among others, make face-to-face schooling the clear best method for a student to receive a good education.",
+ "prompt_name": "Distance learning",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:22932",
+   "sha256": "817e5928d89a01d30571bc7a749261895ec28a2165f0483a271020492f80a237"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:23701",
+   "sha256": "7df37853c0157988c934a7ba95535d30531eb4bc204dcff4cee1c54ec447f03c"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:22780",
+   "sha256": "81d868fd36156a65a0d00f074ea767aa482e5fcb018442b062e282aa6f79dd8a"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.372,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203043,
+  "dtype": "bfloat16"
+ },
+ "n_words": 428,
+ "date": "2026-12-01"
+}

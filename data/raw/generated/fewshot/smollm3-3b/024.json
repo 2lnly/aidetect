@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:024",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "Dear Senator,\n\nAs an avid political contributor and watcher of political events around the world, I've become more concerned with the fairness of electors to choose the president of the united states. I think that there needs to be a significant reform to the elector process to ensure fair representation for the voters across all 50 states and territories. Currently, the electoral vote has become highly undemocratic as large states have an excessive say in presidential elections. The main goal of a fair vote should be to represent the voting populations fairly, not give a free ride to large population states. Currently, the electoral vote assigns 3 electoral votes per congressional district, which grants overpopulation states extreme power over elections. To fix this problem we could simply implement a state allocation system in which each state gets 2 electoral votes regardless of size (2 senators). To counteract that effect, we would need a change in how electoral votes are allocated (at least 20 votes to states smaller than 1 million population).",
+ "prompt_name": "Does the electoral college work?",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:18753",
+   "sha256": "4171989c9edf98489f635fb06f1a8ec1a6a95c6ff50ac998e0327a4e98976ebc"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:19231",
+   "sha256": "5ccd48795378dbf7c7c19d3509f147029d94f78cad6cc686e788e0ab5eca8f61"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:19564",
+   "sha256": "ec2488dc13e61473539af7751e3bbbc2ae6c2a334de97953717776410935a115"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.522,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203024,
+  "dtype": "bfloat16"
+ },
+ "n_words": 171,
+ "date": "2026-12-01"
+}

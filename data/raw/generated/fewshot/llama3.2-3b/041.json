@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:041",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "Dear Principal,\n\nI was thinking about the possibility of the new cell phone policy, and I would like to present a few arguments in favor of allowing students to use their phones during lunch and free periods, but not in class.\n\nFirst, many students use their phones to keep track of their schedules and assignments, so not being able to use them during lunch would cause students to miss class time to review their homework and upcoming assignments. This could lead to missed deadlines, poor grades, and a lack of motivation to complete their schoolwork.\n\nSecond, phones can be a valuable tool in terms of safety. Many students, especially younger ones, can text or call their parents or teachers in case of an emergency. If they don't have access to their phones during lunch or free periods, they may not be able to get help if they need it.\n\nFinally, it seems unfair that students who can't afford a phone during lunch or free periods would be left behind, as they would be unable to use their phone to communicate with their parents or teachers. This could lead to feelings of isolation and frustration.\n\nI believe that allowing students to use their phones during lunch and free periods, but not in class, would be a more balanced and reasonable approach to the cell phone policy. It would allow students to use their phones to their advantage, while still maintaining a safe and focused learning environment in class.\n\nSincerely,\nEmma Johnson\n\nIt's worth noting that while the students' opinions and perspectives are valuable, the teachers' and parents' views on cell phones in schools are equally important to consider. In most educational systems, the use of cell phones during school hours is heavily restricted, and teachers may have concerns about distractions, decreased productivity, and potential cyberbullying. The principal should weigh the pros and cons of the cell phone policy carefully and consider the needs and concerns of all stakeholders before making a decision.",
+ "prompt_name": "Cell phones at school",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21380",
+   "sha256": "ecd5432653b17ffc19f4b1980b955e5ba2ba21898a6b4a75b70a15cb2fda7f40"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21626",
+   "sha256": "21139b481be9fe6608bd76ef446624ec2ab2ffa89ba7bd9d9a6ae66ea94b25f5"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21194",
+   "sha256": "c88ca9f807c0e4be096f5ad94b9753e0209e1ef6912d5f38707015c6fde8dec1"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.042,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201041,
+  "dtype": "bfloat16"
+ },
+ "n_words": 331,
+ "date": "2026-12-01"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:044",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "One big problem with the Electoral College is that it can cause the popular vote winner to be the loser, also called the winner takes all of problem. For example in the presidential election of 2000 between George W. Bush and Al Gore where he has a higher popular vote and lost. Bush received 271 electoral votes and Gore 267, when he actually should have won by 500 thousand votes.\n\nAnother big problem in the electoral college is it causes political parties to cater to swing voters, instead of all voters, this leaves minority views unrepresented in some states. States such as Wyoming, has only one district and thus have more votes than every states combined like california and new york, giving them more power for the political parties to cater too. Giving the populous states more influence over the candidates for the upcoming election and leaving them voiceless on critical issues and such that don't effect the few wealthy people living in that area.\n\nFinally with regards to the 22nd amendment the Electoral college does have the same effects if this amendment wasn't around the electors might change there minds when the candidate is doing the job well, this causes even more confusion because in the end the candidates that win doesn't get support for there platform but actually does their platform instead of the canidate getting support for the winning.\n\nMy opinion is if the electors where responsible and follow their political party's orders to support there candidates then this wouldn't be an issue but if its left in the electors hands then what would come of this system. Either way with the popular vote everyone gets there voices but not everyone will have there issues heard.",
+ "prompt_name": "Does the electoral college work?",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:20311",
+   "sha256": "23123ea04dd009a6f23b993e26df5819b37850888d1ecb787332afe6e161c88e"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:19231",
+   "sha256": "5ccd48795378dbf7c7c19d3509f147029d94f78cad6cc686e788e0ab5eca8f61"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:19570",
+   "sha256": "23180492b60a0af35cb3a5019027a95e7de88a6eba5fba2975c215a823a8c534"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.569,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203044,
+  "dtype": "bfloat16"
+ },
+ "n_words": 289,
+ "date": "2026-12-01"
+}

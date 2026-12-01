@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:023",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "Despite the benefits of online learning, it also has some drawbacks that might discourage some students from attending online classes. However, with proper planning, technology, and communication, these challenges can be overcome. Firstly, students who do not have reliable access to the internet or a computer can struggle with online learning. Students who are physically disabled, students from low-income families, and students who are living in rural areas may also face difficulties in accessing the necessary equipment and technical support.\n\nOnline classes are not for everyone. As some students may struggle to access technology and internet which is necessary for online learning. Some of these students can include rural students, people who have disabilities, or families who can not afford the necessary technology to do so. Online classes can be hard and it is not for everyone. To overcome some of these challenges students could need support from family and friends to make it easier. They can also use alternative methods of communication like email or messaging apps. By doing this they can get back in touch with their teacher and classmates to get help when they need it. With the use of technology and access to technical support, some of the challenges can be overcome. This is the only way to make online classes more accessible and beneficial to students.",
+ "prompt_name": "Distance learning",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:24106",
+   "sha256": "6c20bf3490cd1d66711756cb6646a13a2d121fda0eb31f2bdedabc2411916594"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:22798",
+   "sha256": "723a489799598070f2bfddfb3b1675e2ae24a165fc65794f634cd6fab5709a67"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:23811",
+   "sha256": "c74e9761dfe4ec255b557d0b76363b4379d63c211a8b7476fee082e046c7183b"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.224,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201023,
+  "dtype": "bfloat16"
+ },
+ "n_words": 221,
+ "date": "2026-12-01"
+}

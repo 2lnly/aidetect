@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:000",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "A few people may think that cars are a convenient way to travel but think about what is the real cost of that convenience. The environmental impact of cars is a major concern that needs to be addressed.\n\nIf we all stopped driving our cars, it would significantly reduce the number of emissions that cars produce. The environmental impact of driving a car is as simple as the pollution of our atmosphere and the pollution of our water. This pollution causes big problems for many living creatures and for the world as a whole.\n\nThe biggest problem with cars is that they are polluting. Gasoline-powered cars produce over 500 million tons of CO2 emissions per year. Not just CO2, cars also release a lot of other chemicals like nitrogen oxides, which contribute to acid rain, and particulate matter. This particulate matter is very bad for us, as well as the environment. If we do not stop the use of gasoline-powered cars, the damage will be catastrophic.\n\nIt would not just be a good idea, it would also be necessary. There are many reasons why people should consider using alternative modes of transportation. The number one reason is that we need to protect the environment from the damage that cars have caused. The air pollution from cars is one of the biggest threats to our environment, and if we stop using cars, we can start to reduce the damage.\n\nOne of the consequences of our actions is that the alternative transportation would need to be funded. Governments can create programs to promote the use of bicycles, buses and trains instead of cars. Governments can also charge a tax on cars, in order to make using them less desirable.\n\nThere are other examples of cities that have reduced the usage of cars and it is effective. Copenhagen in Denmark is an example of a city that has made significant strides in reducing car usage.\n\nIt is the responsibility of all of us to make a change to reduce the impact of cars on the environment. If we work together, I believe that we can make a real difference.\n\nEssays are very similar, with very minor variations, these similarities point out the fact that these essays are arguing the same point. These essays all argue that limiting the usage of cars, and finding other means of transportation, is a better idea, to protect the environment and save money. There are only three main differences. Essay 1 talks about what has been happening around the world and how people are starting to change their way of life. Essay 2 talks more about Europe where cars have a huge negative impact, and Essay 3 points out the advantages of choosing to walk or ride bikes instead of driving a car. Essay 4 goes further in depth about the environmental damage of cars and what needs to be done to protect our planet. They all aim to inform and persuade the reader to switch from using cars to using other means of transportation.\nReferences:\nNo References cited\nSources:\n(Source 1:  http://en.wikipedia.org/wiki/Lighting_the_way ) (Source 2: http://en.wikipedia.org/wiki/Carmel_by_the_sea) (Source 3: http://en.wikipedia.org/wiki/Greenhouse_gas) (Source 4:  http://en.wikipedia.org/wiki/Influences_on_climate_change )",
+ "prompt_name": "Car-free cities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:1996",
+   "sha256": "bad07d76a7912b653ecc024d087d3ab1b1bb55364ae6714a05d96b082cff9830"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:2561",
+   "sha256": "c94a2e0939e9af8cb9254e1fe8c7b66d9c090d81fc23433e90ff5c3eaf8bb7c3"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:1782",
+   "sha256": "f6e81871f158d340f40fcb5edf46bd1092d2b000084914b4cf4ebda23cf4da15"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.332,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201000,
+  "dtype": "bfloat16"
+ },
+ "n_words": 526,
+ "date": "2026-12-01"
+}

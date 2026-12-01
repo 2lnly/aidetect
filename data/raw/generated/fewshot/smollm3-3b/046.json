@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:046",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "In the beginning of the year, the principal has come up with an idea to have the student participate in at least one extra curricular activities. The reason behind the principal doing this is because extra curricular activities can help students develop social skills, increase their physical activity, and make students happier and less likely to get depressed. Another benefit to extra curricular activities is the school wants to see what students are passionate about outside the classroom. \n\nOne of the benefits to being in an extra curricular activity is developing social skills and communication. A student in an after school club learns how to communicate well and work together with their teammates and leaders. By getting a better idea of how to communicate, students are better equipped to communicate in the classroom setting. In a study done in 2019 it shows students that participate in clubs do better academically in the classroom. This is because students get better communication skills to ask for help, explain there ideas in class, and overall be more confident. The principal wants all students to be more confident in the classroom because that will improve their academic grades and performance.",
+ "prompt_name": "Mandatory extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:6662",
+   "sha256": "576ed21340ca1a9e3b5d2060c36202afc117b3a7e9e1efa41067e6d171fcd796"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7508",
+   "sha256": "cdb250e9f0bc5f18556be2b2fa22a6a80efba981f48723efd58d966eeaa41756"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7304",
+   "sha256": "65abd89beabc94ae5f18e2704490ef7bd99f31a452ec3f8a9ce5c3a15f68b765"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.255,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203046,
+  "dtype": "bfloat16"
+ },
+ "n_words": 196,
+ "date": "2026-12-01"
+}

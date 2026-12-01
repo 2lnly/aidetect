@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:025",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "Dear Principal,\n\nI think that the new school policy is fair for the students to follow.\n\nIt's a good way to improve and keep our school standards.\n\nHaving grades under an average of a \"B\" can make a difference.\n\nPeople might try a little harder to get that \"A\".\n\nOur grades are the representation of ourselves and how hard we work in school.\n\nThat's why it's important to try your very best every day.\n\nIt might seem like a hard task, but I believe it can be achieved.\n\nI have been struggling for the past months with my grades.\n\nBut now that I know I need a \"B\" or an \"A\" average, I try harder to be on top.\n\nSo, I think that having a \"B\" or an \"A\" average for students is a good policy.\n\nAnd that it will make us better in school.\n\nSincerely,\n\nMario Santos\n\n8th Grade",
+ "prompt_name": "Grades for extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:16255",
+   "sha256": "2ccdfe7da212c5ce5e51ce1c6b811e20c221c7da66de164f2fe48b8a1b5b5eeb"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:16055",
+   "sha256": "5c1e4b56647f56c2ff958fb6e8661da0026ec5fe192f6cf9016195a887467061"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:16659",
+   "sha256": "2010ab19aa10418b5e44dd5ea2f90e2268f61df9b912a0c48878fa703bc50946"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.161,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202025,
+  "dtype": "bfloat16"
+ },
+ "n_words": 150,
+ "date": "2026-12-01"
+}

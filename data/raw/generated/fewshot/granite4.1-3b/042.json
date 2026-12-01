@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:042",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "Dear principal, I believe that you should require students to do community service. We need to take advantage of this opportunity. We should take community service seriously because it will help our community and the people in it. We will make our community look nice, people will feel good walking around and there is less crime. We can also help out people that can't do things on their own. I think if we do community service it will help us in our future careers. We will see a lot of people and places. We can learn from people that have been there done that. They will tell us some things that you can't learn in a book. It will help us understand how to help people in our future. If you don't take this opportunity now it will be a waste, and you will regret it in the future.\n\nSincerely,\n\nThomas Coleman",
+ "prompt_name": "Community service",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14495",
+   "sha256": "7c9b78f51f2a0579dcd3ceb07eb4b46d10d5fa169e5908c1587e8def1f217db2"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14091",
+   "sha256": "76be503818dae8ee95e06fe254699afff0fcf2b6f44f553318df0bff4b8c29fb"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:13928",
+   "sha256": "fe6a62b3eb4d8fb87defeca080a2498e999f80a82745cd0266a8b9a5f0e2f0f5"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.037,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202042,
+  "dtype": "bfloat16"
+ },
+ "n_words": 152,
+ "date": "2026-12-01"
+}

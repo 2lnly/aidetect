@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:008",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "When we don't seek multiple opinions, we may not always get the most accurate or complete information about a topic or an issue. Seeking out more than one opinion allows us to gain different perspectives from which to view the information. By listening to multiple perspectives, we are better able to see all sides of an issue or a problem and can gain a clearer understanding of the situation at hand. As the saying goes, \"there is more than one way to skin a cat,\" this is true in many situations, including when we seek information. We can get a more complete understanding by asking more than one person about a subject and taking in all that they have to say. Another reason to seek multiple opinions is that they help us to feel better about ourselves because we have shared what is on our minds or on our hearts with other people who have insight and knowledge about the subject at hand and therefore are more helpful in guiding us. Seeking multiple opinions can lead to better decision-making because we have all the information at our disposal.",
+ "prompt_name": "Seeking multiple opinions",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:24816",
+   "sha256": "06dbca827f6321b6f9a646c0e7f9babdf12568638b1ac3dbdafecb0fd8aaddd0"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25168",
+   "sha256": "6a7d27de9d8ec967b2253c02bc3f3ddf403fb0bb3bd0d40f610f2f1a12cde1ec"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25368",
+   "sha256": "d528b6b4f6fe172c8fbdf1de727a82718d9d071ee0c4920c85c9425a12c9793d"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.093,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202008,
+  "dtype": "bfloat16"
+ },
+ "n_words": 188,
+ "date": "2026-12-01"
+}

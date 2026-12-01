@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:022",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "Dear Principle,\n\nAs a student I feel that we should be required to do community service. Community service is a great way to show us the value of life and what it means to help people that are in need.\n\nIt's great because we can show students what it really means to live in the world we live in today. Many students do not realize how lucky we are to have a good life compared to many others. Many students get spoiled with good food, warm beds to sleep in, and clothing, when there are so many people that do not have these necessities. They struggle every day just to find food to eat or a warm bed to sleep in. If we have the opportunity to make a difference in these people's lives, then we should.\n\nI think that doing community service will help students develop a better attitude about themselves. We are the ones that will grow up and make decisions to make this world better. We have to show the world that we care and that we are not selfish and don't only think of ourselves. We have to take the first step to show that we are not selfish. This world needs more people like us. People who will stand up and make a change and put themselves out there.\n\nI believe that by doing community service, we will become a better community. It will show people how we are willing to help, even if we don't want to. This shows that we are willing to put the needs of others first instead of ourselves. It will help people see the good in us. We will also start to be more responsible with what we do. If we have to do something, we should do our very best to do it right and not leave it to the last minute. We should take the time to think about how our actions will affect others and try to do it right.\n\nTo conclude, I think that we should be required to do community service. It will show us the true meaning of life and what it's all about. It will make us a better community by showing us how to help others and take the first step. We will show that we are willing to put the needs of others before ourselves. We will start to become a better person by doing good deeds for people in need.\n\nThank you for your time.",
+ "prompt_name": "Community service",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:13920",
+   "sha256": "4ad34a2c30f6cfcfd366a2e7aa23797fb38ae2eba198b6b043d4ef664f573eae"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:13724",
+   "sha256": "96151af974d609916ace82769f1494ff0a5fbb11c6a3693e31b55c1b3117e213"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:13820",
+   "sha256": "b15aa6d9710ec7ad760b5748766b4a9c152e22e991a255e60fdfed4128bcfb2e"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.028,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203022,
+  "dtype": "bfloat16"
+ },
+ "n_words": 416,
+ "date": "2026-12-01"
+}

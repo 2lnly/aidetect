@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:036",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "I totally agree with our school principal. Participating in at least one extracurricular activity should be mandatory at our school. There is a very good reason as to why these activities should be part of students' curriculum, the activities help students learn a wide variety of skills, enhance social abilities and become more productive.\n\nExtracurricular activities can greatly enrich students' lives as it offers the opportunity to practice other skills aside from what they learn in classrooms.\n\nThrough extracurricular activities, the skills learned such as teamwork, communication skills, and social abilities can greatly assist in students' future jobs and personal life in general. Moreover, the cooperation skills obtained from participating in sports can prepare a person to work in teams and would enhance leadership qualities; all those essential elements for any organization. Finally, extracurricular activities are a great way to increase the ability to meet new people, make friends and learn how to better get along with the people around you.\n\nParticipating in an extra curricular activity such as participating in sports not only contributes to a great physical health but mental health as well. Exercise produces endorphins and elevates mood; such positive effect helps improve focus in classes and contribute to more confident students.\n\nMore so, it has been found that students with involvement in extracurricular activities had better grades; students who engage themselves with extracurricular activities usually get higher grades that the rest as it not only gives them the opportunity to meet new people and expand social abilities but also keeps the students motivated.\n\nAll of the above factors contribute to make these activities mandatory in students' academic schedules. The extracurricular activities are essential parts for making the students well-rounded; they help students improve skills, make them more social, increase productivity and enhance grades. Thus it is clear that mandatory extracurricular activities would be a phenomenal addition to the requirements of our school.",
+ "prompt_name": "Mandatory extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7051",
+   "sha256": "a2bd74e397d1b190f38d3537bfcc2848b7ecbf8b4db232ed66c2c138765e5ae0"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7004",
+   "sha256": "bf9d80cfe34210edbb9ccf1121aa50941e24179739c4a6c41983bddfb60c616c"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:6562",
+   "sha256": "48461cbb16488ba9e53ea769f81b697c2680faa55862098c10663dd467dde6d7"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.524,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202036,
+  "dtype": "bfloat16"
+ },
+ "n_words": 316,
+ "date": "2026-12-01"
+}

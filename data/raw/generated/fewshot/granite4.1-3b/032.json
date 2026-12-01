@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:032",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "Dear Principal,\n\nStudents should do community service. Doing community service has a lot of advantages like helping people in need, meeting new people, and it helps to raise the students self esteem.\n\nFirst, community service helps to raise the student's self-esteem by making them feel valuable by helping people in need. Next, students that participate in community service raise their self-esteem because when they feel they accomplished a difficult task and it will show that they have some character. Also, it is not all about helping others because community service helps them make new friends and develop new friendship which is not that hard especially when you are willing to help someone who needs assistance.\n\nFinally, the biggest reason I feel that students should do community service is because they gain new experiences which would make them more knowledgeable and maybe open new doors to some of the students.\n\nThank you Principal for listening, I would be very pleased if community service was included in every students school days.\n\nSincerely,\n\nStudent",
+ "prompt_name": "Community service",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14172",
+   "sha256": "d984ee88175de31593ec600c09b5b48ae87c3c1fdf8083996792368f07d7c3e2"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:13824",
+   "sha256": "207f34a37ac7d7dbc286b67ffd78b229698e56cf24ac9619075daa23cfe62533"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:13696",
+   "sha256": "8f6b9dbcfea077cf46216406e9c078731a73827d03c612d114d442eca05ca61c"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.338,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202032,
+  "dtype": "bfloat16"
+ },
+ "n_words": 171,
+ "date": "2026-12-01"
+}

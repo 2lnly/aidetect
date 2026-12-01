@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:012",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "To the principal of my high school,\n\nI am writing to you today to express my view on the current policy that every student has to participate in a certain amount of community service for the school to get funding from the state. I am writing to say that I believe that the way that this is being implemented is unfair, and I believe that if a student is not able to participate, there should be a way of making up for it without being penalized.\n\nFirst of all, I believe that students with health problems should not be forced to participate in community service if it is not feasible for them to do so. It is not fair for these students to be punished if they are unable to participate in the program. Students should have the opportunity to make up for their lack of participation in other ways, such as by reading books that focus on the environment, or by writing an essay on the importance of community service.\n\nAnother issue that I have with the current policy is that some students may not have the time to participate. Students are already very busy with their schoolwork and extracurricular activities. It is unfair for them to have to participate in community service if they are unable to do so without sacrificing other important activities that they enjoy.\n\nLastly, I believe that the way that this policy is implemented is not very clear. Students may not understand the requirements or how to meet them, and this can lead to frustration and resentment. I believe that providing more guidance and support would help to alleviate these issues.\n\nIn conclusion, I believe that the policy of community service should be revised to be more inclusive and accommodating to all students. Students should have the opportunity to make up for their lack of participation in other ways, and they should be provided with more guidance and support.\n\nBest regards,\n\n[Student Name]",
+ "prompt_name": "Community service",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:13792",
+   "sha256": "c158ffa069b93bf1eaa3b5c7a1aad4bfc7b9e9c4fc6f4e78a071eba04d7a2348"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14299",
+   "sha256": "c72ddf1a175981ce803ab3128e004e599063ece87a3a129e21c98cb03fa93328"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:13686",
+   "sha256": "c5f813e19f42367f1f932900b941be6b12cf40e8618375e656466921d1fd8a5f"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.013,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203012,
+  "dtype": "bfloat16"
+ },
+ "n_words": 329,
+ "date": "2026-12-01"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:qwen3.5-4b:007",
+ "model": "qwen3.5-4b",
+ "repo": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "text": "Cell Phone Usage While Driving\n\nI am going to write about the dangers of cell phones while driving and why they should not be used on the road. The first reason for using cell phones while driving is unsafe for everyone. When you are driving, your full attention should be on the road, but when you are using a cell phone, your eyes are not on the road, it can lead to an accident. If an accident were to happen, you will get hurt and those around you will be hurt too.\nThe next reason is that driving while using a cell phone is dangerous for other people. Not only are you dangerous for you, it's also dangerous for your friends. If you are on your phone, you will get an accident, you may injure your friends or family, or you may just kill them. This can cause you to feel bad about what happened to your friends or family.\nThe second reason is because cell phones can cost you money. Cell phones can cost you a lot of money when you get in an accident because you have to pay for repairs. When you are not using a cell phone, you are paying for just gas, but when you get into an accident you are paying for a lot of other things.\nThe final reason is that people think that a lot of people use phones while driving. It is common knowledge that people use their cell phones while driving but some people do not care.",
+ "prompt_name": "Phones and driving",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:647",
+   "sha256": "d16a9c53940db7fc5562c423a34c269edcced3f59b681c3630b7bede43b2f24c"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:557",
+   "sha256": "7112b4a1551489b1cec8d31fe33b9c970f14389a3dfdbb6fae142f08054824a7"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:28",
+   "sha256": "ae4227d73e6cec2b0ab24a55b1c96c4ad64ad714e0e4aece921c1130aa02db0a"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.173,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 204007,
+  "dtype": "bfloat16"
+ },
+ "n_words": 257,
+ "date": "2026-12-01"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:048",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "Why would a person need more than one piece of advice when there is only one correct answer? Is there actually one correct answer? Can it be that all opinions can be correct?\n\nHave you ever been trying to make a decision and you’ve asked someone, \"Should I…?\" You have their response, but something inside of you tells you to go to someone else. And when you talk to them, you might agree with their input or you may not, but the choice is yours to make. The choice is yours to make.\n\nI know sometimes you feel so lost about something you’re trying to do that you just want to jump into a conclusion. But then you talk to someone else, and your choice becomes more clear. Some people, it feels, just know when something is the wrong path to take, and they may not be right all of the time, but when they do, they can provide you with that needed clarity for that particular choice. Letting more than one person give you advice makes you feel more supported. There will be some days where one piece of advice is not enough or might lead you on a wrong path. It’s important that you trust your instincts and your feelings. This is where talking to multiple people comes in handy.\n\nWhen you’re going through tough times, it’s comforting to know there are others there for you. This can help to lighten the burden and the weight that you’re feeling, especially if they’re offering a kind word and a shoulder to cry on. Talking to someone and having them tell you that everything will be okay can be incredibly powerful for some people. In certain situations, one person’s advice or support might not be enough for you. You may have to talk to a counselor or someone who could give you a second opinion.",
+ "prompt_name": "Seeking multiple opinions",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:24606",
+   "sha256": "e997ab7c54a1af937721a1d16194f36baa61f6ab356cc482458cb76e9ad9acf8"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25031",
+   "sha256": "5f6da3cb4cf91a5a6712491056eb2fc50a657eda95a76eb814471a7fb313543f"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:24447",
+   "sha256": "018362789a280a45fe3dd9c089449d6bad28d264f5f6bbd79280f2b5deeb4b43"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.304,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202048,
+  "dtype": "bfloat16"
+ },
+ "n_words": 315,
+ "date": "2026-12-01"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:027",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "Cell Phone Use while Driving\n\nPeople always get pulled over or fined because of their cellphones, and it's because they are using their cellphones while driving. It should not be a choice for anyone to use their cellphones while driving. If they are driving it's not the right time or place to use a cell phone for some reasons that will be covered in this paper. So, it would be a smart idea if people stopped using cell phones while driving because it is against the law.\n\nWhen you use your cell phone while driving you put yourself and others in danger by doing so. You may be putting a passenger on the road in danger or some people in your path. This includes animals, bicyclists, motorcycles, pedestrians, and most importantly any other person who is on the road. Although cell phone use in vehicles has become an issue, cell phone use is also increasing in all ages, especially people over the age of 25 and also teenagers. According to the website theconnectiveschool.org 54% of the teens surveyed say that they have texted behind the wheel and more than 35 percent said they have sent a text and driven.\n\nUsing your phone behind the wheel isn't a good thing, especially when you're just trying to have a text conversation. The phone is just as distracting and dangerous as taking a drink while driving. Imagine for a second how dangerous that can be. So, putting the cell phone down and putting your safety first and concentrating on driving could be the life saver that you or your loved one needed. It's just safer and more important to pull over to take those phone calls rather than taking the risk to drive with your cellphone. This isn't just for driving but also using it in other settings, like for example while you're walking down the street. Your phone can be very distracting and it will cause you to walk into things or bumps you into other people.\n\nCellular devices in your vehicle can also be very distracting, and people may want to know that they could lose their lives because of it. Not just for yourself but for the person that may be in the vehicle with you and may be in danger as well. It should not be allowed for anyone to use their phones while driving due to it being extremely dangerous and many lives are lost each year because of it. One out of every four car accidents are due to cell phone usage. If everyone put away their phones and focused on driving, it may just save one person's life or maybe your own.\n\nCellular phones have many useful functions that can be beneficial at times. However, there are some other more important and useful things to focus on while driving such as looking at your surroundings and keeping an eye on traffic or signs. Driving and cell phone use is a risky combination. If people used their cellphones less then the road would be safer and people could live longer and be safer as a consequence.\n\nLast Name 4",
+ "prompt_name": "Phones and driving",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:916",
+   "sha256": "6a9c435405302fd778bdbc0886c7ac3a032bf0c06f57e0b9e8911570f2b4f799"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:943",
+   "sha256": "b568e8d8f0ceb0d5722d2918778414d5d85847b326b0cd8f175f8f09d9cac09b"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:1086",
+   "sha256": "b33594a07203657912094cdc7d2659aa827f4d186a0ec2df78e41e5f1dc9b5e4"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.342,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202027,
+  "dtype": "bfloat16"
+ },
+ "n_words": 522,
+ "date": "2026-12-01"
+}

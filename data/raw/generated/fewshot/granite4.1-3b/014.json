@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:014",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "I'm writing to you to try to convince you that we should keep the Electoral College voting system, even though some people want to change it. I think it is because, the Electoral College voting system gives every state an equal amount of votes in presidential elections. This is important, because if a person wins all the popular votes in a state, they can still lose that state's Electoral votes if they did not win enough of the votes in that state.\n\nAlso, the Electoral College voting system encourages every presidential candidate to campaign in every state. This is important because it makes all states matter, instead of just the most populated states. And there are states in our country with less people than some cities! I mean if we eliminated the Electoral College voting system, there would only be a focus on the big cities. That's not fair! Because our country would just be run by the people who live in the big cities and forget about all the other states and the people who live in them.\n\nAlso, if the Electoral College was abolished, it would be very likely that we would see the election being decided on the House of Representatives. This is important because that would just make everything more difficult than it already is. Think about how confusing and long it is to vote in a presidential election. If it had to go to the House of Representatives, it would be even more difficult and confusing!\n\nI hope you will understand why I think we should keep the Electoral College voting system. Even though some people think it needs to be changed, it is still better to keep it the way it is.",
+ "prompt_name": "Does the electoral college work?",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:18957",
+   "sha256": "8b3caee69a12673f93c3fa08c121d502132de88e7840b80b914340073af32b7c"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:20311",
+   "sha256": "23123ea04dd009a6f23b993e26df5819b37850888d1ecb787332afe6e161c88e"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:19570",
+   "sha256": "23180492b60a0af35cb3a5019027a95e7de88a6eba5fba2975c215a823a8c534"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.049,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202014,
+  "dtype": "bfloat16"
+ },
+ "n_words": 288,
+ "date": "2026-12-01"
+}

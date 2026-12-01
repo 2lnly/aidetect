@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:031",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "Dear Principal,\n\nI believe that the idea of allowing students to bring and use their cell phones at school, particularly during free periods and lunch, is a positive move for many reasons. Firstly, it provides students with an opportunity to stay connected with their families and friends, which is particularly important during holidays and events such as sports events or music performances.\n\nAdditionally, it is common for many students to have their phones with them at school as they rely heavily on them for their academic work, such as taking notes, browsing the internet, and using apps to stay organized. However, in class, many students tend to find themselves bored and disengaged from the lesson because their phones are too distracting.\n\nBy allowing students to bring their phones during free periods and lunch, we can alleviate this boredom and disengagement, and allow students to stay engaged and focused on the lesson while still utilizing their phones in a constructive manner.\n\nMoreover, this policy allows for personal responsibility, as students must be mindful of when and where to use their phones, and learn to set boundaries and prioritize their studies and relationships. Furthermore, many students, like myself, rely on their phones to stay in touch with their sports teams and clubs, which are an essential part of our extracurricular activities.\n\nThis policy may require adjustments and supervision from the teachers, but it's clear that allowing students to bring and use their cell phones at school, particularly during free periods and lunch, can be beneficial for both students and teachers.\n\nNote: Note that there is no specific prompt or question for the students to write their essays on, it is an open-ended assignment that encourages students to express their opinions on the matter. As such, there are multiple topics that are addressed in the essays and it is essential to analyze the various arguments and counterarguments presented in the essays. Additionally, each student has their own tone and writing style, and it is essential to take these differences into account while analyzing the essays.",
+ "prompt_name": "Cell phones at school",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:20848",
+   "sha256": "cd80af0ad04ac802d491e7fcd2d3524feca5a5c7abf46aad3d8187975054b859"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:22080",
+   "sha256": "a1ded2cb1f88c38a3bb1b5f4b44c50d3d517b0ddfe39a3f8bcbe714c5dc046ef"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21126",
+   "sha256": "54a216f8e3729ba2b93b7d34e2a78f3d8df34087722aff78cdb080a866850ede"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.396,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201031,
+  "dtype": "bfloat16"
+ },
+ "n_words": 342,
+ "date": "2026-12-01"
+}

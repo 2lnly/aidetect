@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:qwen3.5-4b:015",
+ "model": "qwen3.5-4b",
+ "repo": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "text": "My position in this issue is I would be in favor of having a C average as the new requirement to get a student involved in sports. I think that if a student has a B average or a higher average they would already be involved in sports, because most of the students that have grades over a B average already involved in a sport already. This means that there isn't going to be a lot of new students to play sports if you raise the requirements for a B average. My argument is that if the new policy was a B average most students would not be able to play sports so it's only a C average. This means that there is enough students that will be involved in sports if the new requirement for sports is a C average.\n\nThis means that there isn't enough students who want to participate in sports to form any new teams. This could be a very negative effect in schools like ours, but it is not the case. There is enough students who want to participate in sports if the requirement for a student to get to play on any of the teams is a C average. The amount of students who want to participate in sports is not a problem. The only problem that this will be to solve is to increase the grade requirement in the new school policy and the amount of students who want to participate in sports will go up. The amount of students that have grades lower than a B average who are not involved in any sports are very low because they are involved in other activities. I know this, but it is just a thought. My point is that if it is changed to a C average the amount of new students who will play sports is high because they currently do not play on any teams or activities.\n\nIn conclusion, I think this will benefit the whole school by involving more students and creating new teams for students who are not involved. But to be honest if you look around, there is not enough students to form a team for if you were to require a B average in order to get involved.\n\nMy position in this issue is I would be in favor of having a C average as the new requirement to get a student involved in sports. I think that if a student has a B average or a higher average they would already be involved in sports, because most of the students that have grades over a B average already involved in a sport already.\n\nMy position in this issue is I would be in favor of having a C average as the new new average they would already be involved in sports, because most of the students that have grades over a B average already involved in a sport already.\n\nThis means that there isn't enough students who want to participate in sports to form any new teams. This could be a very negative effect in schools like ours, but it is not the case. There is enough students who want to participate in sports if the requirement for a student to get to play on any of the teams is a C average.\n\nThis means that there isn't enough students who want to participate in sports to form any new teams. This could be a very negative effect in schools like ours, but it is not the case. There is enough students who want to participate in teams. The only problem that this will be to solve is to increase the grade requirement in the new school policy and the amount of students who want to participate in sports will go up. The amount of students that have grades lower than a B average who are not involved in any sports are very low because they are involved in other activities. I know this, but it is just a thought. My point is that if it is changed to a C average the amount of new students who will play sports is high because they currently do not play on any teams or activities.\n\nIn conclusion, I think this will benefit the whole school by involving more students and creating new teams for students who are not involved. But to be honest if you look around, there is not enough students to form a team for if you were to require a B average in order to get involved.\n\nThere are some points that could be made about a B average and sports, such as the fact that a lower than average grade might encourage some students to be more active in order to get more A's. However, this point is not that important. The important thing to consider is what is the current status of sports participation for students, and the grade levels that students are involved in. Since the majority of the students",
+ "prompt_name": "Grades for extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:16508",
+   "sha256": "6eba9b7f3596b920807c13f9b5de0ecc783b90fde6e98eed8f942485de42d9fb"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:16500",
+   "sha256": "3f8fe5a4aba2d922830e22663dbe79c5635a9cf162146f10d5b46cb18015c78a"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:16159",
+   "sha256": "f0eedcf52d282f47e2434773ab0470528a633a3f0e7375324cd9c0057a2e5622"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.306,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 204015,
+  "dtype": "bfloat16"
+ },
+ "n_words": 838,
+ "date": "2026-12-01"
+}

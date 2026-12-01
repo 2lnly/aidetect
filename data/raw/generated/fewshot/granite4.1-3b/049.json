@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:049",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "Do you have an interest in a particular subject area? Are you bored during the summer months when you don't have school? Would you like to expand your knowledge on your favorite subjects or try something new? Many people would say that they are doing these things during their summer vacations, however, their time is often wasted in front of a television, playing video games, or hanging out with friends. Summer should not just be about relaxing and playing but also learning new things and exploring your interests. Summer projects should be teacher designed so that the student can focus on learning, not how to design or create the project. If students design their own summer project the most common outcome is procrastination, and if the student decides to procrastinate on the project they will have little to no knowledge of the subject. To avoid this problem, teachers should assign and create a summer project that helps students learn more about the subject in their classes.",
+ "prompt_name": "Summer projects",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4810",
+   "sha256": "eef467574ead9f812f76a46432a81ee3d77fe81578dc94728795be68430c3fc8"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:3603",
+   "sha256": "fe09ded2c6ced913624b6ef7c7d8c106724b12bd2cf4719bf1aeb2a55f9b3d63"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:3342",
+   "sha256": "56fa2f804310ed491898964ce95cb7d2e75d367f51b9b25ab30a06de06f08b09"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.24,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202049,
+  "dtype": "bfloat16"
+ },
+ "n_words": 166,
+ "date": "2026-12-01"
+}

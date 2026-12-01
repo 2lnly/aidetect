@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:006",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "I do agree with the principal's proposal, because it will positively impact the students in many different ways. For example, when students participate in extracurricular activities, they are able to make new friends who have the same interests as they do, and they will become more active in their community. Another positive impact of these activities is the improvement of skills, both physically and mentally. When students participate in sports, they will learn how to be a part of a team and communicate with others, and this can translate into their academic success as well. Also, students who participate in clubs or other activities will become more familiar with the community and will learn how to make a difference in it.\n\nAlso, extracurricular activities can be beneficial for students' mental health. When students participate in activities that they enjoy, they are likely to be more positive and have a lower stress level. This is because they are doing what they like, so they don't have to think about it, which leads to less stress. As a result, students can learn how to enjoy life and have fun. Also, students can learn to be more responsible by taking responsibility for their actions in extracurricular activities and how it relates to school work.\n\nLastly, participation in extracurricular activities can benefit students' social skills and character development. Students who participate in activities are more likely to be a leader and to be confident in themselves, which is important for their future in the workplace and beyond. Also, students can learn how to be more respectful and to work well with others, which are important skills to have in life.\n\nI do agree that some students may not have the time for these activities, but the principal can offer alternative solutions for students who cannot participate in these activities. For example, the principal can offer students who are struggling to catch up a chance to participate in after-school tutoring sessions.\n\nIn conclusion, I do agree with the principal's proposal, because it will positively impact students in many different ways, such as improving skills, mental health, social skills, and character development.",
+ "prompt_name": "Mandatory extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:6437",
+   "sha256": "d28eccd3a7b9d037c454f85f9a99f29865bb1e474f25ee8f5aa987c6b73324e0"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7208",
+   "sha256": "6651ac74e777e317314586871195b9c6c11a62dc2221d8d51b0c5397c73dba7d"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7914",
+   "sha256": "ea18979ddea7e256ee7728ccb15340d35d1567d594f905c1c9f412d82e104e9b"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.057,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203006,
+  "dtype": "bfloat16"
+ },
+ "n_words": 356,
+ "date": "2026-12-01"
+}

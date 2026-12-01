@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:032",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "It seems that many students and adults alike are questioning the value of community service. Is it really worth it? I say it is! Community service is a way to give back to one’s community and to gain valuable life experience. By participating in community service, one can develop leadership skills, build character, and make a difference in the lives of others.\n\nFor those who may not see the value in community service, I say that it is a way to challenge oneself and to learn. By participating in community service, one can gain a new perspective on the world and develop a sense of social responsibility. Community service is not just a way to earn community service hours or to check off a box on a list. It is a way to make a positive impact on one's community and to leave a lasting legacy.\n\nCommunity service is also a way to bring people together and to build bridges between different communities. By working together on community service projects, individuals can develop a sense of unity and shared purpose. This can lead to greater understanding and empathy between different groups of people.\n\nIn addition, community service is a great way to gain valuable skills and experience that can be applied in all areas of life. By participating in community service, one can develop problem-solving skills, learn to work with others, and gain experience in leadership and teamwork.\n\nIn conclusion, community service is a valuable and rewarding experience that can have a lasting impact on one's life and the lives of others. It is a way to give back, learn, and make a difference in the world.\n\nNote: This essay is written in a more formal and persuasive tone, with a clear structure and logical arguments. It is an example of a well-written essay on the topic of community service.",
+ "prompt_name": "Community service",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:13671",
+   "sha256": "09d8743d90e30cc75387183f50af0265dd9ed12562d5e3eebcc2b457dbdad5ca"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14999",
+   "sha256": "0c756f72ea9a3d50f8add8fab81dfdc040f03a3d02772bc282a66c66fe097e7e"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:13896",
+   "sha256": "18ecc0220ee30e26b294bfab70e58a72a3487bf14e67c0184d9b655f2f568c22"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.085,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201032,
+  "dtype": "bfloat16"
+ },
+ "n_words": 310,
+ "date": "2026-12-01"
+}

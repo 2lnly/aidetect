@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:034",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "Dear Senator,\n\nPlease do not take away the\n\nElection College because many people that are in America has to be treated with respect and kindness like we do. We are a democratic country but it's also a country of many different types of people. I believe that we are not a democracy we are a country that is always changing to become better than what we were yesterday. Also, the people of the United states can pick their president in a fair way if we take away the election College. And let all of the people vote not just one person. The electors could be considered like the people that actually get to vote but that person has a lot of power because his vote counts for more then a regular person. I don't really understand why people are saying that if we do not have the election college it will be very unfair, but we have all been voting and that's how the electors get to decide on who is best. We should let the people vote. I can't tell you how many times the elector has picked a person who is not really a person who the people want as president.\n\nIn my opinion, I believe that people have a better chance to win the election if the people vote in a fair way. And, I do not agree with taking the election college away because if people were to vote then we would have a chance to vote for someone who will be great for our country. We do not want to risk having a bad president for our country because many people think that he/she will be good and maybe the electors will vote for someone who will not do a good job for us. If we let all the people vote then we can have a better president who can do what we need him/her to do for us. The people should be able to choose the president and elector. What do you think about that senator. The electoral college is a good system but we need to change it just a little so that people have a better chance of choosing a good president.\n\nThank you very much for taking your time to read this essay.",
+ "prompt_name": "Does the electoral college work?",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:20005",
+   "sha256": "4fa89cce83a53176f18d1e234cfbfe204f188b143a0a6fa6a6935cdd30799f6c"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:18906",
+   "sha256": "916ec3ac6f8dc6fc444c410d14bba73717cd4c7ca38fed90fac5ee7d3916676c"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:20601",
+   "sha256": "122bf8f9217f6e3d13b96b188c5eae080a93ec84d96df0310e8eeee815f8ed29"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.13,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202034,
+  "dtype": "bfloat16"
+ },
+ "n_words": 382,
+ "date": "2026-12-01"
+}

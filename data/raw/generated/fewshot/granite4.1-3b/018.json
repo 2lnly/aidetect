@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:018",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "One example I can think of where a person asks more than one person for advice is when trying to decide what to wear for an important day such as an exam or a first day at work. They might feel that what they are wearing could affect the way people will see them so they may feel that they need to make sure they look their best and ask the advice of others so that they can make sure they make a good impression. Another example could be when they need to know what the correct answer is in an exam question or when they are trying to solve a math problem. In both cases they could seek the advice of a friend, parent or teacher to make sure that their decision is correct and that they have fully understood the material so that they are able to come to the correct answer. Seeking advice from more than one person could be helpful in these situations as it may provide different perspectives or explanations which may help the person arrive at the correct answer or choice. For instance, if a person is unsure of what to wear for an important day, they might ask a friend, a parent, and a teacher. Each one may have a different opinion or perspective on what to wear, which could provide the person with a more rounded view of the situation and help them to make a more informed decision.\n\nAnother reason someone might ask multiple people for advice is to gain confirmation or reassurance. They may be unsure of their own decision or feeling like they made the wrong choice and may seek the opinions of others to gain support and validation. In such cases, asking more than one person for advice can be helpful as it provides an opportunity for the person to hear different perspectives and to gauge the consensus on a particular issue. For example, if someone is considering a big life decision such as moving to a new city or changing their career, they might ask friends, family, and a career counselor for their opinions. Each person may have a different viewpoint based on their own experiences and knowledge, and by hearing multiple perspectives, the person may gain a more complete understanding of the situation and feel more confident in the decision they ultimately make.\n\nIn conclusion, asking more than one person for advice can be helpful in a variety of situations. It can provide a more rounded view of the situation, allow for the consideration of different perspectives, and provide confirmation or reassurance. Ultimately, seeking the input of multiple people can help a person make more informed decisions and feel more confident in their choices.",
+ "prompt_name": "Seeking multiple opinions",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25764",
+   "sha256": "b1b672bd7f1ac84eb4cbc268cdb47c1435f530fbc071d184edf7d7b655ccecdd"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:24557",
+   "sha256": "56c0fd0b2cbe014af08355955a5e396bcd84cf12d1121a642572d90e9a0d956f"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:24902",
+   "sha256": "3962aa9dddabc91142a5bfa1c7ba1ba176512c7a43d8f27386927f64675acac2"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.2,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202018,
+  "dtype": "bfloat16"
+ },
+ "n_words": 458,
+ "date": "2026-12-01"
+}

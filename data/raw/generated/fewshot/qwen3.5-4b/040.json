@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:qwen3.5-4b:040",
+ "model": "qwen3.5-4b",
+ "repo": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "text": "The Impact of Limiting Car Usage\n\nLimiting car usage has its advantages, but also the disadvantages of going from car dependent to car free living. It could also be said that you have to face reality of not having your own vehicle. If you depend on a car, then there can be several problems with limiting your usage of a car. For example, you wouldn't want to leave the house in a rainy weather if you have no car. Then you wouldn't be able to go anywhere during winter when the weather is snowy or when the weather is rainy, you will be in the position where you will be left outside with no shelter and you can't leave your house because of the weather. Also you would have to rely on others to get to and from your jobs and home and this can be difficult and will be less convenient. Also, a lack of public transportation can leave you stranded without access to a car which can leave people out and in some places are even left homeless because they didn't have the money for a car.\n\nIf you look at other places like VAUBAN (Germany), they do allow their citizens to have a car; they limit its use in the city to encourage people to walk or ride public transportation, bicycles, etc.\n\nOn the other hand, there is a limit on car usage, there is no downside for the citizens; you could walk more safely and healthier without the risks of having accidents caused by drunk drivers and you would have better breathing for the citizens because the pollution is much less than the other cities.\n\nSome people will not agree with this, and that is why there is a difference of opinions. Some people may believe that a car is for its convenience in terms of getting to their job quickly or home quickly without delay. If they depend on the car, and they do not want to change, they may not want to limit their use of a car because they might not be able to get to work without one. They may think that going without cars may leave them stranded without any shelter and would make them homeless.\n\nAlso some people do believe that limiting the usage of cars can be difficult to explain and is just not a logical idea at times because cars are such a big part of today's society. People would rather walk instead of riding a car because of the benefits. They can get fit and walk faster and safer which makes it more reasonable for them.\n\nWhy limit the usage of cars? What is the reason for having limitations on car usage? There is many reason and we all have to make decisions of how our daily lives will be affected when we decide to limit car usage.\n\nThe main goal of this paper is to write why limiting car usage is beneficial.\nThere is more reasons as to why one should limit the usage of cars. For example:\n\nLimiting car usage can have great advantage to the citizens and the surrounding community. For instance: if a lot of people use cars in cities, this leads to more traffic, more gas and other chemicals in the air. The air can be bad and the people don't have access to their breathing air. But if citizens limit the use of their cars, this could help clean up our city, improve health, and get the surrounding area better.\nThere could be an economic advantage if fewer people use their cars in the city. There are fewer cars on the roads. It is easier to get where you need to go without as much delay. People would use less gas and money on cars and the cost of the gas can go down. And less cost is an advantage for people as they will be able to use their money for other things such as saving money for later.\nIn a neighborhood, people may share the responsibility of a car, but no longer have the stress or the danger of losing control of a car and the responsibility for their own driving. Some people might not like this idea and others would like the idea and get it to their liking.\nCar accidents are a problem for the community. If drivers take fewer risks when the use of the car is limited. There will be less traffic and accidents.\n\nConclusion:\nThe main reason why people limit the use of their cars in the city, the area is more clean, the area is healthier and the cost of the cars can be lower. And also car accidents will be lower which will benefit the surrounding community as well.\nI think that there are several advantages to limiting the use of",
+ "prompt_name": "Car-free cities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:2196",
+   "sha256": "80aea9394f81e30bb685d8c9c991d9fec7a91f9779f19fb4a550aad97ce17a92"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:1782",
+   "sha256": "f6e81871f158d340f40fcb5edf46bd1092d2b000084914b4cf4ebda23cf4da15"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:1986",
+   "sha256": "0a0b396f0f436f52c7db0ce270361fda06ea78b362115a36c02a497dcba79da6"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.343,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 204040,
+  "dtype": "bfloat16"
+ },
+ "n_words": 809,
+ "date": "2026-12-01"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:000",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "In our ever-changing world, a great deal has to do with the advancement of technology and the growth of our nation. Though many great inventions have taken place since the Industrial Revolution, I believe that we have not improved enough environmentally. In fact, our technological advancements have worsened our environment. For example, many of our modern-day vehicles burn fossil fuels and emit high levels of pollution, and our reliance on gas-powered cars has greatly increased our carbon footprint.\n\nNot only are there many negative effects on our environment, but also on our health. For instance, polluted air is often filled with carbon monoxide, which can lead to a whole host of health problems. This air pollutant is also highly dangerous for pregnant women. In addition to breathing problems, increased carbon dioxide in our environment has led to global warming. It has also greatly affected the lives of plants, animals, and insects. The rising levels of carbon dioxide in our atmosphere has even caused our oceans to warm and become acidic. Acidic waters threaten the survival of coral reefs and other marine life.\n\nIf we fail to stop relying on cars and automobiles, our health and environment will continue to degrade. But there are solutions. One suggestion is that we should create a nation-wide plan to replace gas-powered automobiles with more eco-friendly alternatives. The government could implement a car ban for certain days of the week. Additionally, we could encourage more people to walk, bike or take public transportation to reduce pollution. Many cities have already begun implementing these solutions. For instance, some cities like Paris have begun a car-free day in an effort to reduce pollution. We should all take a lesson from them and make a change to the future.",
+ "prompt_name": "Car-free cities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:2571",
+   "sha256": "4c88f756a10d664afe926f3dd28de3997056b85333772e6fc6d586931b2ae584"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:1865",
+   "sha256": "a1142a00795aafc6182851938bd9936a5b6d1fed8932a811b51d34010fbaea1e"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:1996",
+   "sha256": "bad07d76a7912b653ecc024d087d3ab1b1bb55364ae6714a05d96b082cff9830"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.091,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202000,
+  "dtype": "bfloat16"
+ },
+ "n_words": 291,
+ "date": "2026-12-01"
+}

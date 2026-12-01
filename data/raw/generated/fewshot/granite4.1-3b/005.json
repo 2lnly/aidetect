@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:005",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "Dear principal,\n\nThe new policy you are trying to change is not very nice. If this happens, I'll lose my friends because we are the good sports in the class room, and on the playing field. Please, don't do what you're doing, because I know a good many people will miss me.\n\nIf you lower the grades to get on sports, I'll lose all my friends because you are taking away a big part of me that I like. Some people think they don't care, but the ones that really care do.\n\nIf I have a C average or below and still want to get on the team, you should be helping me to pass the grade and be a part of something big, even if I am a good player and can be helpful. If I get on the team I will try my best, but what good is trying, if the school is against me all the way.\n\nAlso, when people lose what they love, they are so much hurt that they want to kill themselves. It's very serious.\n\nYou must lower the grade policy if you don't want me to think of leaving the school.\n\nsincerely, me",
+ "prompt_name": "Grades for extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15949",
+   "sha256": "74997c406dbd4ec7d3f1fb0473f61a1e2343c65753aeeced8b41d7b8e8872da6"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15245",
+   "sha256": "76009b67ebbbb1541e93e738d63a1e281907da96b52ac653991f3b7d57def9af"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:16059",
+   "sha256": "f04bc2c57ef277f69fadd517ccf385bd01be1b90f787e222227eae46dc18ef9e"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.368,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202005,
+  "dtype": "bfloat16"
+ },
+ "n_words": 200,
+ "date": "2026-12-01"
+}

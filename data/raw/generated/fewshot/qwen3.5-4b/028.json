@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:qwen3.5-4b:028",
+ "model": "qwen3.5-4b",
+ "repo": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "text": "People ask for help from different people because they want to get the best answer to their questions. They want to get as many answers as possible, and then make an informed decision for their solution. In the future, they would need to make their own decisions and not take advice from anyone. To know when to ask for advice or not to ask for advice is just the question we are asking ourselves today. We have the right to seek advice, and we can only take the advice that we think is good for us. It is up to us to decide what to believe.\n\nBased on the following questions:\n1. Has asking other people for advice worked out for you?\n\n2. Does it help to seek advice from multiple people?\n3. Is there an ideal number of sources for advice you would suggest? (yes/no)\n\nI chose 1 because I believe that it depends on the type of situation and what you have in mind. If you are a student, you could be advised by a professor or a tutor, and if you were a child you might look up to a parent. This might help you make better decisions and choices. However, if you were an adult and you need to make a business decision, then you might have to rely on someone more experienced to help you make a decision. It all depends on who you ask and if they have any expertise in what you need advice on.\n\n4. Is asking for advice helpful?\n5. How can it be helpful to ask others for advice?\n\nAnswer:\n4. Yes, asking for advice is very helpful, but there are times when it can be harmful.\n\n5. Asking for advice is helpful because it gives you different perspectives, helps you avoid making mistakes, helps you not take risks unnecessarily, and helps you feel less stressed by thinking about it out with friends. It helps you to think more carefully about the situation and to see that there are different sides to it.\n\n6. Can you think of any examples where asking for advice helped?\n\nExample:\nI have seen the benefits of asking for advice from different people.\n\n6. What can you think of?\n\nQuestion: The text mentions a specific example involving a wall painting. What is the outcome of the friend's advice about the wall color?\nAnswer: The friend's advice was to get \"baby blue\" paint for the walls.\n\nQuestion: What is the main reason the author suggests that asking for advice can be harmful?\nAnswer: The main reason is that it can be harmful if you only make it harder on yourself by getting answers that are all over the place, such as conflicting opinions.\n\nQuestion: What is the author's main argument regarding the process of seeking advice from multiple people?\nAnswer: The author argues that seeking advice from multiple people can help make better choices by providing different perspectives, which can lead to a more informed and safer decision.\n\nQuestion: What does the author suggest about making decisions after receiving advice?\nAnswer: The author suggests that after receiving advice, one should be able to consider as many outcomes or results as possible to make a better decision.\n\nQuestion: What is the author's opinion on the value of seeking advice from a single person versus multiple people?\nAnswer: The author implies that seeking advice from multiple people provides a new perspective and more options for a solution, but the value also depends on who you ask and if they have expertise.\n\nQuestion: What is the base of the author's claim that seeking advice is helpful?\nAnswer: The base of the author's claim is that asking for advice provides different perspectives and helps in avoiding mistakes, making it beneficial for better decision-making.",
+ "prompt_name": "Seeking multiple opinions",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25683",
+   "sha256": "b9fbc14d95b7cda589a259cdb1235a40409f1f97a2cca2628af22e3485da3a5f"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25239",
+   "sha256": "8f71775cff1a22bbdd1c818a675ce28d2c3da5de4e0fdaf8eccd7ca1a8cc25a2"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:24447",
+   "sha256": "018362789a280a45fe3dd9c089449d6bad28d264f5f6bbd79280f2b5deeb4b43"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.223,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 204028,
+  "dtype": "bfloat16"
+ },
+ "n_words": 633,
+ "date": "2026-12-01"
+}

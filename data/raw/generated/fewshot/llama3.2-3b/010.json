@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:010",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "We need to save the planet as much as we can. And one of the biggest culprit that has taken up a huge chunk of the damage is our transportation system in the United States. If our air polution and smog in the air is at its peak then we need to put our cars aside. First of all, cars emit greenhouse gasses in the process that cause our environment. Those emmisions, that is carbon monoxide, sulfuric oxides, lead, etc, have become the primary culprit in cause of global warming. Our streets are the places that have higher carbon emissions. Some cities are giving more parking lots for vehicles while we had once parking lots had paved sidewalks with plants, now we had taken them out . This took our walkability, and walking can be considered as a positive impacts on the environment.\n\nLet us consider the global warming aspect of things and know that traffic and all its related car usage cause 8.8% of all the greadhouse gasses emmition s. If some countries do it on a smaller scale so will we.\n\nThe author suggests for we all to switch to cycling, cycling can be easier when not busy streets to ensure bicycle lanes exist, although that still may not be there or have less bike lanes and there still be drivers that don’t bike and can be troublesome and then ride . Then think about other alternatives in town center . Furthermore, bicycles will not only aid us with a more sustainable traffic system but as well will increase the efficiency in health benefits of daily exercising from driving instead, it can save many more green gases and more effectively provide transportation at the same time. The outcome would not be positive for our cities unless there were bike lanes or other sustainable ways of transportation and there wasn’t as big as the level of traffic and the huge volume of vehicle emissions.\nFrom Essay 4 we got a more deeper understanding of what cause global warming and even how to reduce it also. The way we should drive by walking is better alternative in bringing in pollution less, with the car usage we cause carbon emission , heat traps more emissions. and start us off in affecting this air pollution that harms everyone.",
+ "prompt_name": "Car-free cities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:2775",
+   "sha256": "ea92415bba3578531f214b6a957f6e849e43db0639a0f62978174ab293466675"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:1869",
+   "sha256": "bab74666c8370c0dd019f3cc73bf222ca352752d31fcdf2d7ba6b611aa97d6c6"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:2561",
+   "sha256": "c94a2e0939e9af8cb9254e1fe8c7b66d9c090d81fc23433e90ff5c3eaf8bb7c3"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.552,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201010,
+  "dtype": "bfloat16"
+ },
+ "n_words": 386,
+ "date": "2026-12-01"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:027",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "Driving is a hazardous profession with the constant threat of collision. The lives of individuals are always at risk, and even brief moments of distraction can lead to disastrous consequences. Driving and cell phone use are particularly hazardous combinations that can compromise a driver's safety, judgment, and responsibility. These distractions can cause severe consequences, resulting in accidents and potentially causing the death of another driver or motorcyclist.\n\nThis distraction can also affect a driver's reaction time, as their attention is divided between the road and their mobile phone. Furthermore, many drivers have unrealistic notions of how capable they are of multitasking while driving. They might believe that they can swiftly text a response and immediately continue driving without losing control of the vehicle. However, research has consistently demonstrated that even a simple task, such as responding to a text message, requires extensive cognitive resources.\n\nBy driving while engaged with a phone, a driver puts not only themselves but other road users in grave danger. According to a survey conducted by the National Highway Traffic Safety Administration (NHTSA), cell phone distracted driving accounted for 24% of fatal crashes, which claimed 3,448 lives. This trend has continued in the subsequent years, serving as an unmistakable warning that the dangers of distracted driving remain a pressing concern.\n\nOverall, there are clear implications to driving while using a phone: compromised cognitive ability, impaired situational awareness, and, perhaps, a tragic event that changes lives forever.\n\nThis essay is in first person (I).\n\nYou can help your brain functions as well by not driving with a mobile device while on the road, because there are more important things in your life then driving while trying to do two things at the same time and keep you safe. Using your mobile device while driving is illegal and that is for our safety.\n\nBecause there are so many different distractions in the world such as emails or the radio, there isn't need to make it illegal to get your phones out in a case, it is too late, technology is far enough in time since all phones are wireless and always connected. If we make it illegal, it would only make our drivers do other things like roll down their window. Therefore, we should just limit usage and try not to promote to get it off the road because this could lead to just a better health, health in this aspect.\n\nIn that scenario, one would consider this idea of people can manage the balance between the road and their mobile device usage while being aware of what would be important at that moment, thus taking it without much chance of considering how this situation might impact road safety.",
+ "prompt_name": "Phones and driving",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:147",
+   "sha256": "c58486e215c15c476908ba85f2112470d47b8b387f646e2fc9e69c774bfae49f"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:216",
+   "sha256": "ad18d85ba98812db5dcbe81c626268437d60cfa948ee74cf7b65f116176538ef"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:712",
+   "sha256": "7026a6452046a30d2b651a3688044f11bce1544b542af840501393b49c716e5a"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.455,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201027,
+  "dtype": "bfloat16"
+ },
+ "n_words": 451,
+ "date": "2026-12-01"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:021",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "Dear Principle,\n\nI believe that phones in school should be allowed. Phones in school can be beneficial to both the students and the school. It can allow us to contact our parents and have peace of mind when we are in trouble. A phone can be a savior when an emergency is needed. Phones can also be a valuable resource when trying to do homework assignments or even asking questions about topics we don't understand. If phones are allowed in school, it can also make it easier to see where we need to go by simply typing in the address to our phone's GPS device.\n\nOne good idea, would be to not let phones be used during class. It would make sure that people were not texting or taking pictures at any given time during class. Phones in school should be used in such a manner that allows them to be of the most benefit. With a proper phone policy, we would be able to use our phones to their full potential. Phones could also be used to let the students know that they have a long lunch or an early out on certain days.\n\nI would strongly urge you to consider phones being allowed in school as a way of benefiting everyone. Please feel free to use my suggestions as ideas that could help.\n\nSincerely,\nLauren",
+ "prompt_name": "Cell phones at school",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:22084",
+   "sha256": "af3a1e0a79b3b9daed70d471724b0acbbff5c49ef1528a426d831ef6b99fb863"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21198",
+   "sha256": "0dd3128a1203f9cb6f19dfac686c97a2b5b9aabb7337427f3b7de5791ccd2b07"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21898",
+   "sha256": "c673c9a21661cc9d418ec3de70dd48e3ecdf8fac64319fb0be272b326f8a2659"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.241,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202021,
+  "dtype": "bfloat16"
+ },
+ "n_words": 227,
+ "date": "2026-12-01"
+}

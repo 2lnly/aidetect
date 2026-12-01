@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:039",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "Summer is the time to relax and unwind after the long academic year. Many schools have summer projects that put students in a stressful situation. With such assignments being stressful, some students tend to put off the assignment until the last minute which can result to less than optimal performance. For a student to truly be able to learn and absorb information, a student should be allowed to take ownership of their project. By giving students the opportunity to choose their own topic, students can pursue an idea that truly fascinates them. Moreover, this will allow students to express their creativity without constraints and limits.\n\nTherefore students go through a stressful school year and a student-designed summer project is beneficial for students because it gives students the opportunity to complete their own project, express their creativity, and allows students the opportunity to display their work with something that they want to do and display their creativity in their project. As explained before a teacher-designed project can sometimes result in a student creating something they are not comfortable with. With the teachers designed projects a student might be giving less effort on their project because there might be no chance of them displaying anything of themself on their work.\n\nIn addition a student-designed summer project benefits students because students can choose a topic that truly fascinate them, students can complete their own project without feeling stressed or put under pressure, and students are able to create something that expresses their own ideas without any restrictions. The opportunity of choosing their own topic and creativity gives a student more control over their academic projects, which will help build their confidence and responsibility. Therefore implementing the summer projects as student-designed will promote better academic outcomes for students. Students should be able to design their project in order for them to take their academic projects in an entirely new way. It should be a student's creation as there will be no limitations of their ideas.",
+ "prompt_name": "Summer projects",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4300",
+   "sha256": "a05b4cd1fa7046fb73c29720c87c310006180b3a99ea929ad88c5ba62c88ec72"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4049",
+   "sha256": "fe277263884b3d6c62d989dffc3a03012ddb776d2a6d0df1400af6cc29ac47e6"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:3513",
+   "sha256": "94ad6a280ac8dba04011406a03301d7b5aea866ef79464b228b4e20e5f441b31"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.426,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201039,
+  "dtype": "bfloat16"
+ },
+ "n_words": 331,
+ "date": "2026-12-01"
+}

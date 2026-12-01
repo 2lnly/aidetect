@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:qwen3.5-4b:048",
+ "model": "qwen3.5-4b",
+ "repo": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "text": "Seeking advice from others helps to guide individuals who are unsure or facing difficult situations. Some people do this by asking only a single person for their advice but others utilize a broader approach to get a clearer picture. However, in crucial decisions and situations where there's limited space for failure, individuals should seek advice from more people for better guidance. The primary reason for this is the opportunity to get different perspectives and insights which can enrich the decision making. This can make you open to different solutions to your problems. With each interaction with different people, you are likely to receive more constructive feedback that allows for continuous improvement of the advice being sought. Finally, more people will help refine and narrow the search and focus on what really matters. Having access to multiple sources helps with decision-making especially in scenarios where success matters most.",
+ "prompt_name": "Seeking multiple opinions",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25787",
+   "sha256": "6bd772b8b2bd9a5e9c5bea98c511f1874bfa9ce2cbd3dafebc5d70714d0a2660"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:24953",
+   "sha256": "e3f7dd2db00be8e578d50c21bbf081de5bc7a912bf4bf8699fd215f5118f26f6"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25260",
+   "sha256": "293bf9207cb16447a7eee25976f0146c6f92c7563e8c4535bbe156e3433c9ffb"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.585,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 204048,
+  "dtype": "bfloat16"
+ },
+ "n_words": 147,
+ "date": "2026-12-01"
+}

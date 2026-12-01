@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:043",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "At present, social distancing rules for learning have come in place for safety reason. The goal of those rules is to keep a minimum amount of contact with others in order to lessen the chance of being exposed to disease. Schools should do as many learning online.\n\nA major drawback is that many kids feel that their school environments do not exist to prepare them for work life in the 21st century. They feel that too many teachers don't spend enough time with them and make sure that they understand. With learning at home students can have more time one on one with teachers instead of worrying about those around them, they could also work in smaller groups. This should make it more easier for children to succeed in their classwork.\n\nSince we can't avoid everyone in the school environment, some schools allow testing for children who get the disease. In this case, students that take online class won't have to be stressed out on missing their final or be worried about how they could recover in time for class.\n\nThose who say that working and learning from home won't allow kids to socialize are simply being narrow minded. Online schools aren't limited to having chats or sending videos and pictures to each other. With tools like skype it will not only be possible for kids to do assignments together but also play games that can also expand their understanding of concepts. Skye has long been used for communication and learning purposes so children today have many options available.\n\nConclusively, keeping some of the learning online during the social distancing rules, in my opinion, could prevent children from catching disease but also allows more focus on helping them excel academically.",
+ "prompt_name": "Distance learning",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:24353",
+   "sha256": "e21236775d805cbe36a22f10e5bc4c312ae4dc1f07f279b3b3e29da4dd673c24"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:23454",
+   "sha256": "2b7ab34fa2ea514cbeb1c24e7296adf6fa3cc770ead6612504761d77c3fb9a0d"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:23154",
+   "sha256": "a2d20528b2b20d9cd0ad441102b7270c512c998ea2fc962f15f0d71371220fca"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.558,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202043,
+  "dtype": "bfloat16"
+ },
+ "n_words": 290,
+ "date": "2026-12-01"
+}

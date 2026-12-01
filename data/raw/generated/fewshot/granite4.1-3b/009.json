@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:009",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "It is not right for teachers to dictate what projects a student will do and what topic they should choose. It is not fair because it could make a student feel that what they think is wrong and what they want to do is not good enough. Students should be able to come up with their own idea, plan their project, and get the freedom that they need in order to feel that what they are doing is valuable. A student should be able to go over to their teacher's desk and explain why they think their project is going to be good and what they plan on doing for it.\n\nLet's say you were a student and your teacher tells you that you have to do a project about your favorite book. A student that likes books about cars would have to come up with a project that revolves around cars in books, when what that student would really like to do is a project about dogs and all the different kinds of books about dogs. That would make that student feel like what they want to do is not important and not right. The students that like to work with other people would rather get into a group than be assigned a topic and partner, which could turn out to be a bad relationship for the both of them.\n\nIn conclusion, students should be allowed to pick their projects and topics on their own in order to show more individuality and creativity as well as feeling that what they want to do is valued and accepted by their teacher.",
+ "prompt_name": "Summer projects",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4810",
+   "sha256": "eef467574ead9f812f76a46432a81ee3d77fe81578dc94728795be68430c3fc8"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4518",
+   "sha256": "2f3221aa666daefe6cc1732caa6775b563fe0b61bb31b035e3dabace3fb6f27d"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4018",
+   "sha256": "e77607553aa56cc1eee8f9bc3c083332c551fc40f95ab8651b7fe7550bad63b7"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.197,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202009,
+  "dtype": "bfloat16"
+ },
+ "n_words": 271,
+ "date": "2026-12-01"
+}

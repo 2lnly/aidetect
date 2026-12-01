@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:qwen3.5-4b:016",
+ "model": "qwen3.5-4b",
+ "repo": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "text": "The most interesting extracurricular activity I can think of is volunteering with a local animal shelter. It is a great way for students to help a local community and make sure animals have homes and a proper treatment. This would be a very valuable experience for students in order to get better work ethic or more responsibility. By being there you can help animals like dogs and cats by putting them in cars and giving them water as they walk with them or training them for service animals. You can also take the whole class and take the cars in to do service animal training, helping pets out is a great way for a lot of students to build on their work ethic. Helping out at the local pet shelter also allows you to see more real things of the lives of others which will make you a more caring and considerate person.\n\n<think>\n\n</think>\n\nBased on the four essays you provided, it appears you are submitting arguments for or against (with conditions) whether **all** students should participate in extracurricular activities.\n\nHere is a brief breakdown of each essay's main argument, followed by some constructive feedback on how to strengthen them for future writing.\n\n### Summary of Arguments\n\n**Essay 1: Supportive (Pro)**\n*   **Core Thesis:** All students should participate in extracurriculars because the experience replicates that \"high school hero moment.\"\n*   **Key Points:**\n    *   **Teamwork:** Essential for the modern workforce and learned best through late nights/early practices.\n    *   **Character:** Instills perseverance and teamwork from a young age.\n    *   **Health & Wellness:** Mentally aids students by helping them unwind from stress. Physically helps keep the body healthy, leading to a \"better life.\"\n*   **Weaknesses:**\n    *   There are frequent grammatical errors (e.g., \"where\" instead of \"were,\" \"extracurricular\" misspelled, inconsistent capitalization).\n    *   Repetition is high (e.g., \"a extracurricular\" repeated constantly).\n\n**Essay 2: Conditional Skeptic (Con)**\n*   **Core Thesis:** While participating out of school is good, **mandatory** sports/extracurriculars are not feasible for all families due to cost or caretaking responsibilities.\n*   **Key Points:**\n    *   **Economic Barrier:** Families may not afford gear (uniforms, shoes, etc.). The writer suggests looking for free community alternatives (church groups, dog walking) or school support.\n    *   **Childcare/Safety Issues:** Students may need to watch siblings if both parents work. The writer shares a personal cautionary tale about leaving siblings home alone when doing something reckless.\n*   **Conclusion:** Students should have a *choice* rather than being forced into sports/activities that could jeopardize their family's financial or physical safety.\n\n**Essay 3: Supportive (Pro)**\n*   **Core Thesis:** Extracurriculars are enjoyable and beneficial for schools, homes, and personal growth.\n*   **Key Points:**\n    *   **Academic Performance:** Focuses improve grades, attitude toward school, and understanding of difficult topics.\n    *   **Mental Health:** Provides relief and benefits mental wellness.\n*   **Weaknesses:**\n    *   Very repetitive structure (says \"Extracurricular activities may benefit you...\" multiple times in nearly the same sentence structure).\n    *   Sentence fragments (\"Which a extracurricular can really do for a person.\").\n    *   Logical flaw: Saying an activity makes one's brain \"flip\" to understand math seems stretched without specific evidence.\n\n**Essay 4: Enthusiastic Support (Specific Example)**\n*   **Core Thesis:** Instead of listing general benefits, this essay highlights a **specific** activity as beneficial: Volunteering at an animal shelter.\n*   **Key Points:**\n    *   **Community Service:** Helps local communities and ensures proper treatment for animals.\n    *   **Skill Building:** Teaches work ethic and responsibility.\n    *   **Empathy:** Builds care and consideration for others/lives.\n    *   **Flexibility:** Can be done individually or with the whole class.\n*   **Strengths:** It avoids the generic \"teamwork",
+ "prompt_name": "Mandatory extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7355",
+   "sha256": "ee1287f74b7a0a58f19923d4d8f8fc4c6ac4a8fd3565e18c49af61659d50779e"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:6366",
+   "sha256": "32cf45fd4e59042ed8897a04ac02a3d2a0c4dfd8ee7f5cd148fc7767b96628ee"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7645",
+   "sha256": "dcea6341d336af2c0204fb68bdeb57d37eeb050fa75d089eba4af53129d829a8"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.558,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 204016,
+  "dtype": "bfloat16"
+ },
+ "n_words": 586,
+ "date": "2026-12-01"
+}

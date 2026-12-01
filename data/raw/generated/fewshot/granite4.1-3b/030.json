@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:030",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "There are many arguments whether limiting car usage is a wise decision and it should be put to practice now to save our earth. Though it is impossible for people to go back in time and get the earth in its normal state before the emergence of car industry, we should definitely restrict how much car usage there will be in today's time, by either encouraging people to use a different form of transportation or by introducing green car production.\n\nCountries like Italy, France and even Washington DC have taken their part to reduce emissions by encouraging the usage of a public transportation system. For example, during the Olympic games in Athens, Greece they took a total ban on car usage just for that month, and instead forced people to use public transportation, it worked well according to Athens Mayor Prokopiou-Kalyvas, \"It was fantastic – the entire city was a huge car-free zone…\". Instead, many buses took passengers at a discounted rate and people also started using buses to go to work from 1996 (Source 3). In addition, reducing car usage has many benefits than what it currently is at the expense of people's conveniences: it reduces gas emissions, limits congestion caused by traffic, reduces accidents on the roads and greatly increases our sense of health. A person who walks at the minimum of three miles in one hour consumes 100 to 140 calories while a person who rides a bike consumes 200 to 590 calories. Bicyclists, in addition, have to exert enough power to improve heart functioning. Plus, everyone can agree that traffic jams cost people hours of productive time in addition to raising air pollution levels in our city by 30 to 60%. \"In general, it takes people three or four times longer to go to work on foot than by car\", as said by Prof. Mario Puzo.\n\nReducing car usage and enforcing public transportation is crucial not because we could completely eradicate gas emissions; it is the fact that the decision must begin to shape a shift in mind-sets in our daily living. Many cities, as proved, had been able to function fine without so much car traffic, so does the implementation of \"zero car usage\" by enforcing people to take alternative transportation should be reasonable?\n\nSource:\n1- New York Times, 19-2011-03-27\n\n2- Time, 03-05-2008\n\n3- Economist, July 03,2009",
+ "prompt_name": "Car-free cities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:2892",
+   "sha256": "91641f5f3c290c1cc3e5350e37032830b550f33a7f1668760aec52687eb543d6"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:1934",
+   "sha256": "63c688f715e2df96b0abe457e23145af88ceb8a094b2d33c2b7543b8358ecea1"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:2675",
+   "sha256": "c2c931a714c3b8bedbd62e59c4bb28c1126d0f0f7241f215a3c9f116eee5da21"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.586,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202030,
+  "dtype": "bfloat16"
+ },
+ "n_words": 392,
+ "date": "2026-12-01"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:qwen3.5-4b:046",
+ "model": "qwen3.5-4b",
+ "repo": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "text": "Is it possible for students to find motivation in extracurricular activities? Do people tend to go into activities on their own? This question is extremely important because you know who you want and you want to make sure that it helps you with your life or is it just wasting away the whole school day? Many students will fall victim to being \"forced\" into doing activities because they say its needed and because of teachers who have all of these decisions they have to make. The problem is when students are forced, and forced I mean that you have no say on your decision and you can't change your mind easily. The students tend to dislike being forced into activities but also don't know about how those activities can help them out. It's extremely frustrating when students are not only forced but they don't know the benefit of it. They all want something different from everyone, and you can't compare them to each other, since everyone's life's goal can differ and have a different view on things.\n\nIf someone feels bad about an extracurricular activity then they might stop wanting to try the activities and could even not want to join any type of extracurricular activity.\n\nSo all I want to tell my classmates, to please take advantage of the opportunity that is given to you at school and learn,\n\nIs it possible for students to find motivation in extracurricular activities?\n\n\n# 03\n0\n00:00\n09:11\n# 2\n10\n00:00\n09:11\n\n<think>\nHere's a thinking process that leads to the suggested output:\n\n1.  **Analyze the Request:**\n    *   **Input:** The user provided three drafts of short essays (Essays 1, 2, 3) and a fourth header that looks like a video timestamp/question prompt (\"Essay 4: Is it possible...\", \"# 03 0 00:00 09:11\", \"Essay 4: Is it possible...\", \"# 2 10...\"). It seems like a mix of text and metadata from a video platform (like a YouTube video script or a class assignment list).\n    *   **Context:** These look like student essays debating whether extracurricular activities are good for students or necessary. The user hasn't explicitly asked a question or given an instruction. However, based on common patterns with AI assistants, the user likely wants one of the following:\n        *   A summary of these essays.\n        *   Edits/Proofreading for Essay 4.\n        *   An essay written in response to the prompt in Essay 4 (since the text cuts off there).\n        *   Feedback/Editing on the existing essays.\n        *   Formatting the content nicely.\n    *   **Problem:** Essay 4 starts with the same topic (\"Is it possible...\") and has timestamps hanging from the bottom, but then cuts off abruptly (\"...and you know who you want and you want to make sure...\"). It's fragmented.\n    *   **Task:** Since there is no explicit instruction, the most helpful response is to organize the provided text, identify the central theme, and offer a polished version or a completion for the unfinished parts (specifically Essay 4, or just offer help). Given the likely intent of a student or teacher pasting a collection of drafts for review or AI analysis, I should:\n        1.  Summarize the common theme.\n        2.  Point out that Essay 4 appears incomplete.\n        3.  Offer a polished/refined version of Essay 4 based on the intro (or write one).\n        4.  Offer feedback on the others.\n\n    *Wait, looking closer at the prompt structure:*\n    The last part looks like it might be a request to *write* Essay 4. The timestamps (# 03 # 2) look like YouTube comment counts or view counts, or maybe chapter markers. The line \"# 2 10 00:00 09:11\" suggests a video length of 9 minutes, 11 seconds, starting at a specific point? No, it looks like metadata artifacts.\n    However, the *most likely* intent is simply: \"Here are drafts, help",
+ "prompt_name": "Mandatory extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7659",
+   "sha256": "003729ec177e5b4c6ecaafbcbfd2db8e9ef7727b171301cfccd573e1e22295c5"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:6562",
+   "sha256": "48461cbb16488ba9e53ea769f81b697c2680faa55862098c10663dd467dde6d7"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:6485",
+   "sha256": "e75b0377108f2e002cf933a7dc92812b86bdabdb6ddd526bbdc5d0d61d2e08ec"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.491,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 204046,
+  "dtype": "bfloat16"
+ },
+ "n_words": 627,
+ "date": "2026-12-01"
+}

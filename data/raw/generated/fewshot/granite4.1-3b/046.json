@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:046",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "Should students be forced to participate in extracurricular activities? Should all students participate in one or more extracurricular activities? This is a question that many of you might think is ridiculous because forcing students to participate in these activities would not be fair. You might even be thinking that it's a crazy idea. But think again. I believe students should be forced to participate in these activities because it will help students learn how to balance their lives, it will help them learn valuable life skills, and it will help them make new friends.\n\nFirst of all, if students are forced to participate in activities outside of school they will learn how to balance their lives. Most students have school work, after-school jobs, extra-curricular activities, and chores. Learning how to balance all of these things is a very important life skill. For example, imagine a student that has a 4.0 GPA and is on the football team, participates in drama club, works at the local McDonald's and also has a part-time job at the mall. Now imagine another student with the same grades, but the second student does not participate in any extracurricular activities. Which student would you say is more mature, and can handle adult like tasks? Of course the first student. Therefore, students would learn how to balance their lives if they were forced to participate in activities outside of school.\n\nSecondly, students will learn valuable life skills by being forced to participate in extracurricular activities. For instance, many of the clubs and sports that are offered at school require organization, leadership, and teamwork. Students will learn how to organize their own practice sessions, how to lead their team to victory, and how to work as a team with others to reach a common goal. For example, the football team is going to practice next Saturday for the big game on Sunday. The coach told the players to organize their own practice session. Since it is the players responsibility to organize the practice session, the players will have to work together and learn how to communicate with each other and reach a common goal. This will help the players learn valuable life skills that will be used throughout the rest of their lives.\n\nFinally, students will make new friends by being forced to participate in activities outside of school. Most of the people that participate in these activities are the same age as the student. Since these activities happen after school, the student will have more time to spend with these new friends, which means that they will become closer to one another. For example, a student who participates in drama club after school will have more time to spend with his or her new friends in this club. This will help the student develop a close friendship. Also, since this student will spend more time with his or her new friends they will become closer, which will make them better friends.",
+ "prompt_name": "Mandatory extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:6481",
+   "sha256": "ac04abbd3987d50b87a95e9bd9a9539f4584849721fe6a90c17bdc139922f78f"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7151",
+   "sha256": "608c9c772160ca67df73158a8653acc1db4cf5085cc948bcd40132ebb4098b60"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7104",
+   "sha256": "d8f1f3e26a74f046a046eaca8d77a3820003154b67ab301e73bfadafeb95320d"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.009,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202046,
+  "dtype": "bfloat16"
+ },
+ "n_words": 494,
+ "date": "2026-12-01"
+}

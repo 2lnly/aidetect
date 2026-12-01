@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:033",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "There are various pros and cons for this topic, but I will list a couple that might persuade the readers that online schools can be a good thing for kids and they should try it in their lives. First, I am going to mention the cons that most people would agree with, and then I am going to mention a couple of pros. First, many people think it is a good thing to be educated from other people who know better, but in reality, all the people who make the decisions at the education department are usually only a little smarter than you, so they should not be considered professionals or smarter than you. Some people may say they know more, but who decides who the real professionals are and who knows better? Let them take the test, they may pass it if they know what they are doing.\n\nI am not trying to sound like a genius, but if people know what they are talking about, then I will prove it and you should try and give it a try yourself. So what we need is not to spend many days in classes or talk to other students in the classrooms because it is boring to most of the students, especially if there are not good teachers in that particular school. Let them know the pros and cons by talking to students at various schools and find out who has the best teachers. Students are usually better educated by going to online schools; if you read this, then you will think that this is true, and you should try to go and find out who the best teachers and schools are and try it for a while. Then you will have the proof that you need.",
+ "prompt_name": "Distance learning",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:22532",
+   "sha256": "7577dc42307f214d61f7072950af4f5efbc8e90ef043a307cfe080b7b658b461"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:23909",
+   "sha256": "d3aa0db9b45f7e299d861942c2939f4cf8804908c7c3ea3f398cc412ba743ea2"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:22480",
+   "sha256": "8a54be4a3f30c2fe74cc9502323e9b44d717467274d8e6103797ab73fea07cf4"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.373,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202033,
+  "dtype": "bfloat16"
+ },
+ "n_words": 297,
+ "date": "2026-12-01"
+}

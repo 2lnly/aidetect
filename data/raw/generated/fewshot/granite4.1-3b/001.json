@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:001",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "My favorite policy out of all of these options is the third one because it will keep our kids safer. I know that this policy will not stop every kid from talking on a cell phone in class but if most kids can keep their phones off that will definitely decrease the amount of students who talk on their phones while they are supposed to be doing work. My reason is that some kids who talk on their phones in class could be distracting the people around them from doing the same so their phones can be turned off before they begin class so when kids begin working they can concentrate on the material.\n\nAs you know a lot of the parents in our community have to travel far distances for work and some families may not have a lot of money to keep their kids safe, this policy will help them to contact their family and know where they are if anything bad were to happen to them. The school also wants kids to have a great education and for the kids to be safe during the day.\n\nOverall I think that keeping their phones off in school will keep them out of the teachers' way so they can focus better on the subject and it will also help the parents contact their kids in case of an emergency. If the parents contact their kids with the cell phone they brought to school they can call them and make sure they are safe if they are walking to and from school. Most importantly I think it's an important skill for a student to have the ability to not touch their phone and keep their eyes on their work. I know that they will have a hard time but with practice they will get better at it. We can do this for our kids.\n\nSincerely,\n\nKelli McCall",
+ "prompt_name": "Cell phones at school",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21326",
+   "sha256": "5a54e183f4fce16577cac193afaf04bdd046ad1c34b28f03a6de75cd260a364d"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:22088",
+   "sha256": "ce0cbd81ae5f8685c58ffeaba409c5f8e087518534450747673834b82127822e"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21167",
+   "sha256": "332c9297ae4a56a81947c7cad9a6e9173383586ffb0e4e030cd314e1d5ea05ae"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.293,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202001,
+  "dtype": "bfloat16"
+ },
+ "n_words": 317,
+ "date": "2026-12-01"
+}

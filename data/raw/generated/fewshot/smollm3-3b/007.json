@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:007",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "In today’s era, phone is an important and convenient device which we all use for multiple purposes. Cell phone users are addicted to it and most of the time, they are distracted when driving because of their smartphones. In such cases, cell phones cause dangerous situations.\n\nIt takes a distracted driver nearly 5 seconds to answer a call or to read a text message, which can be dangerous while driving because there might be many other vehicles that are present on the road. A car crash can occur in only one or two seconds, which shows just how dangerous phone use while driving can be.\n\nMoreover, the level of distractions and accidents involving a smartphone in the United Kingdom increased from 58,000 to 66,000 from 2011 to 2016. Therefore, the government introduced rules to ban smartphone usage when driving in the United Kingdom. According to the law, if you get involved in a car accident due to texting or chatting, you will be fined heavily, even if the other party is not responsible for the crash.\n\nFinally, phones should not be used while driving at any time because it puts a huge amount of other people at risk. Also, if drivers choose to drive distracted, it may result in a lower quality of life for the driver due to possible injuries. I suggest that drivers put their phones away while driving and concentrate on the road ahead, so as to maintain the quality of their lives.",
+ "prompt_name": "Phones and driving",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:247",
+   "sha256": "53798bf59589e82bb07d7c6a22360cb17b6e328e7bc54b7c2f90fe772e2eb5e8"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:116",
+   "sha256": "88f27c07f5dec0be41a3f7bc47a5cfc819bd060282c67b060d6f25a0e5aecb05"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:96",
+   "sha256": "61a522d5b0abecd3a48594dd624f6002b5422f042a9775cba8e47c8a17a632f0"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.34,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203007,
+  "dtype": "bfloat16"
+ },
+ "n_words": 246,
+ "date": "2026-12-01"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:qwen3.5-4b:012",
+ "model": "qwen3.5-4b",
+ "repo": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "text": "I think that making the middle school students participate in community service will make them better people and therefore the whole community and world would improve. Because we know that one of the biggest things that the middle school students are exposed to on a daily basis is the world around them which is a lot of bad news, the news.\n\nFor the past several years news reporters have reported on all things bad in our world. There was a shooting in the United States at an elementary school last week where people lost their lives and another event that happened that would have caused the whole world to suffer from it. These incidents of crime and terrorism will not stop with our country. There is always something going down there that it is no surprise that most of the news is covered in all of the negativity and violence.\n\nI don't think I should be worried that most of the time I feel that community service can make a difference in these horrible events. Every time that a crime report is coming out and if there is people who participate in it for community service then they could be there to stop or catch the suspect, if someone is really bad at being on the news.\n\nI don't think that community service can just stop these bad things.\n\nMy conclusion to all my ideas is to ask if community service would improve life and what kind of impact on our lives it has to our community or not. Because I know that there is a big impact it is important that students take part in it and we could become a better people who has an open mind and better people.\n\nDear Sir or Madam,",
+ "prompt_name": "Community service",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:13692",
+   "sha256": "b6de00a02a943a9a0146be03494c4201825ff15d38cf3a37d106072ed118de17"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14376",
+   "sha256": "f14e0009af3b4fbd7a1beaf60b64f8d03cb38cb4677a2ea5c131d87af3b7d02f"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14395",
+   "sha256": "fc30818f5afec084cddde02e4fab681086ae5aa3691f0de48f839cc5f5f95529"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.424,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 204012,
+  "dtype": "bfloat16"
+ },
+ "n_words": 296,
+ "date": "2026-12-01"
+}

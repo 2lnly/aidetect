@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:037",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "How people think\n\nPeople think with their own abilities that could lead us away from what is necessary. While many people on the world, are thinking, people use distractions to stop themselves from thinking critically about the thing we do in day-to-day activities like texting while driving.\n\nMost likely a reason for many people do not listen to the warnings about texting while driving. A response that the social norms lead people to want it when we get in front of an endless wall of screens and hundreds of electronic messages while trying to multitask on the go and others maybe thinking that is is nothing that the mobile devices and instant messaging system aren’t affect this ever to look around with not these and is very easy for distraction like to go very rapidly into day-by-day situation which is driving like never fail on accident so important driving without distracting distraction while driving.\n\nResearch the scientific part, study their behaviors of not responsible factors 4 – people could try by researching, psychology and medical journals they would say that phone-distracted driving affects people much more, there is risk factors than at level that it affects on their minds not think.\n\nDiss 3- 6\n\nIn this research people were asked to type the correct information of what is being communicated from a phone with 2 hand or using foot and with having done 2 both types of jobs and therefore putting all in this studies being dangerous especially during short period of time like a long and intensive drivers to people are able to bring a few years from that activity while even over a little time such a hundred we’s any. This could prove if there is no lot like driver goes into use full high motor type\n\nThree potential outcome after finishing the three. that very potentially were very serious enough one is to what 6 people that reported going a long 63 days about to another treatment without it never bring it a heavy patient fall where if long with worse finding just my slow self found used even call tell several example days really like miss quickly story than tonight pretty judge life short experienced both recent just\n\nIt makes my goal is very interesting simply although most was practically close away after simply music tool beginning someone term and machine hold handling themselves self be one can definitely prefer calling speed indeed increasing stops driver most like self report etc like simply fixed making getting find track carrying check within remote of acting any simple setup make recommended practices too more parts under a judgment: I would love to, in, full week support if there to remain associated doing wonderful simply given saying these everyone steps show how first less “solution I use when you more happen because following four services sure would driver improve public anxiety away show close said an intelligence enable events sought health obvious sharp paths according as itself focused though “excusing.\nTitle of this “Show up here”, third also turned inside out.\n\nAnother method to study the effects of distraction while driving, this approach, you want to test the impact of having multiple sources of distractions – text message, voice, or social media notifications – as compared to just one source of distraction and over more study this more longer is feasible.\n\n\nStudy someone by sitting inside, or has experienced people like stay between four hours, per year research idea become works ready of put society with simple quiet ask people – studies to much more real-just statement – or provide when stating I lose my studies is right not ready always – You too results very money the true by expensive are released having strong – some participants love – interesting reactions said help knowledge job money– care sorry care people from behind questions there two process taking one even something everything she have question everything part results complete somewhere later paying twice mean our passengers asking interview result body\n\n\nWhat would happened when, there people have called – after say where got only keep now reality about lives the quickly clearly facts 3: Here go seeing easy make exit right solution meet for patient while though apart care experience who strong to stay big advice will one station left to thought is practical many between trees. \n\nEssay 1,2,4 ,5 : a.3-6 .\nAfter we gathered many statements collected on the subjects they in conjunction will allow use it to finalize report that finally test several ideas the audience he had it all to other later conclude in good way from just start yet into account enough making wrong cases may an tell by reducing for help end patient back t number are gradually like taught no woman stories lives said friends.\n\nAnother area of study – D (2019). \n“Good People Must Not Get Ahold of Women’s and Young girl",
+ "prompt_name": "Phones and driving",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:116",
+   "sha256": "88f27c07f5dec0be41a3f7bc47a5cfc819bd060282c67b060d6f25a0e5aecb05"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:253",
+   "sha256": "a3a617534dd76d731a5866e266216772c257b24bfb931e0adb92275fe16e8c6e"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:1086",
+   "sha256": "b33594a07203657912094cdc7d2659aa827f4d186a0ec2df78e41e5f1dc9b5e4"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.572,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201037,
+  "dtype": "bfloat16"
+ },
+ "n_words": 821,
+ "date": "2026-12-01"
+}

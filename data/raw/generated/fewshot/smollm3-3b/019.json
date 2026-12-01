@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:019",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "Should teachers design summer projects or students? While summer break comes, students' minds go off, away from the lessons, into play time and sports. They hang with friends, practice for sports, and just enjoy their time off. This means that most students completely shut down their brains for summer break, while some do continue thinking about academics. This brings teachers up, to prepare lessons that the students may forget, and help them return to focus after the summer break. One thing that most of these summer lessons require students to think more critically, to avoid going back to bad learning habits, and to maintain high intellectual abilities that were forgotten during break. Now teachers could have to work around busy schedules for all the student's, as well as their own, to make time to collect materials, explain in depth, to give each student sufficient help. Teachers spend hundreds of hours, crafting and making activities that keep all students learning effectively and to make a project work, it can't be too hard, nor too easy. Summer break is short, so these teachers give their best, designing project activities that will require a full intellectual process for students and to make a perfect fit to all types of students. Still, students do not have enough knowledge about the tasks teachers provide that teachers see are a necessity that they know students will struggle, but also feel overwhelmed or stress, about learning tasks. The same can be said of the projects students create themselves. If students designed summer projects, there will still be students that would make some very good projects that teachers can show in the class, but when teachers have to complete activities that the students can make they struggle to adjust for every group of students at the same time. If teachers design projects for summer it ensures a thorough project for each and every student, and all will receive quality summer break materials from their favorite teacher's lesson plans.",
+ "prompt_name": "Summer projects",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4314",
+   "sha256": "dc91a6c0e5385d9a95dfdee4db34dad34afd4d9d4f09fd3b11fd93abbbc1541b"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:3342",
+   "sha256": "56fa2f804310ed491898964ce95cb7d2e75d367f51b9b25ab30a06de06f08b09"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4718",
+   "sha256": "ccf6b0acfb3cfa328e24091bd5b8be74dd34cf90ab672f495a273f0df131a900"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.595,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203019,
+  "dtype": "bfloat16"
+ },
+ "n_words": 330,
+ "date": "2026-12-01"
+}

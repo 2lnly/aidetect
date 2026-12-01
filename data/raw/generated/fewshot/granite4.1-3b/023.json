@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:023",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "Going to school is a big responsibility to a lot of kids because it takes away most of their free time and can be stressful for them, but one solution that would benefit the students is to use distance learning programs. These programs consist of online learning or video conferences, where students are not physically at school, but they still get to attend their classes. These programs also have some other advantages too: first, because students can be in a more relaxing environment, second because it would reduce the anxiety and depression of some students. The distance learning program would provide them with a very productive way to learn and the students' stress would be greatly reduced.\n\nThe distance learning program is a great alternative for the students to take their classes from their homes. This is very important for the students' because when they are physically at school, they are spending most of their free time there. This makes them to have little or no free time in their days and therefore their stress gets higher because they don't have time to rest or just do the things they like to do. It is also important to note that students attending the distance learning program have a more relaxing environment, in the home, compared to the school environment. This means that they would feel more comfortable at home, where they can have the freedom of being in a calm environment and work and study in a more relaxed way.\n\nStudents can also develop anxiety and depression, especially if they have conflicts or problems in the school or their social relationships with their peers, and therefore they would want to get away from school. The distance learning program would be a good choice for them, because they would have more privacy and space, where they could feel comfortable with their feelings. The distance learning program is the best alternative for these students, because it would provide them with the necessary relief from their stress and depression. The distance learning program is a great way for students to have a productive way to learn. The students will have more free time for doing the things they like and having some rest. It would greatly reduce their stress, because they can be in a more relaxed environment. The distance learning program is a great alternative that can be very beneficial for the students to have a more productive way to learn at home and reduce their stress.",
+ "prompt_name": "Distance learning",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:22380",
+   "sha256": "77eb3626226e6f0fee24ae1780657e01742990e01ce2e08a029a7930d262fa55"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:22994",
+   "sha256": "c5630acfda1ab53c9122855aa9e0a29c55cd48f2bee6db3a9d2bb9f103ce5963"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:23154",
+   "sha256": "a2d20528b2b20d9cd0ad441102b7270c512c998ea2fc962f15f0d71371220fca"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.192,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202023,
+  "dtype": "bfloat16"
+ },
+ "n_words": 415,
+ "date": "2026-12-01"
+}

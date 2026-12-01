@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:003",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "I believe that the American Education System is in a crisis state due to the way it is run. As it stands now, it is in place since 1950's and the system hasn't evolved in a while. Because it has been in place for decades, many students have grown up with a very traditional view of learning, where there is limited freedom and more restrictions, teachers are limited in their ability to create lesson plans and make sure the student is getting the education they deserve.\n\nAnother issue with the education system in America is the emphasis on standardized testing, which is believed to be the sole indicator of student performance. There are many concerns that standardized testing can have a negative impact on students who are more creative or may have to struggle with the material that is being tested. In fact, many educators argue that a teacher's role is not to teach, but to train and coach, not to prepare the student for a specific test, but to make the students to think for themselves.\n\nThe problem with the education system in America is also the way teachers are treated. The salary is relatively low, and the working hours can be long. Because of this, teachers may have a reduced energy for their profession. They often struggle with the mindset of being a teacher. With the current salary and long hours, many have turned their passion to other job.\n\nIn addition, there are many barriers that prevent students to attend school and finish their education. The lack of access to quality internet at home can make it very hard for the student to do their work. Moreover, many students have a large family, and parents who are not educated may not have the opportunity to be present at school or to supervise their children's work. Another problem that can prevent students from attending school and finishing their education is poverty. The poverty in America can lead to many problems such as food insecurity and lack of clothes, which may make students to skip school and finish their education. In conclusion, in order to improve the education system, there needs to be change in the way it is run and taught. This will include providing a better learning environment, increasing the value on teacher education and training, as well as implementing alternative education methods that accommodate different learning styles and needs, such as online classes and community based education.",
+ "prompt_name": "Distance learning",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:23209",
+   "sha256": "adb3a9ea60fadbad4b89178c2fc3afb79afc9e924b04e7bbb333fb0740d7bf5b"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:22532",
+   "sha256": "7577dc42307f214d61f7072950af4f5efbc8e90ef043a307cfe080b7b658b461"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:24106",
+   "sha256": "6c20bf3490cd1d66711756cb6646a13a2d121fda0eb31f2bdedabc2411916594"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.215,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201003,
+  "dtype": "bfloat16"
+ },
+ "n_words": 410,
+ "date": "2026-12-01"
+}

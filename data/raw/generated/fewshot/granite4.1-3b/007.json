@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:007",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "Distracted Driving: The Cost Of Our Convenience\n\nWhen you text, you take your eyes off of the road for about five seconds. That's enough time to cover the length of a football field driving 55 mph (texting while driving facts). No matter where you are, people can get in trouble and be very dangerous if they use a mobile phone while operating a vehicle. For example, the passengers can get very frustrated and sometimes cause road rage when a driver uses his/her phone while driving. The passengers get frustrated because they think that the driver isn't paying attention to driving and cause some accidents. People also get hurt when drivers use their phones while driving. The passengers will be very sad knowing that they might have been in an accident because of their driver using his/her phone while driving. My belief is that phone use should be limited when operating a motor vehicle.\n\nFirst, phone use while operating a motor vehicle can cause a lot of accidents. Phone use has caused so many car accidents that some states have put a ban on text messaging and driving (Distracted Driving). Over 3000 teens have died in car crashes due to phone use while driving (\"What is distracted driving?\"). The risk of crashing while texting is 23 times more than just driving with no distraction at all (texting while driving facts). There are many different kinds of accidents that happen when using phones. One example is \"Distracted driving caused more than 3,100 deaths in 2013 and over 391,000 injuries\" (\"Texting While Driving\").\n\nThe people who use their phones while driving and cause accidents, or even crash their car into something else, can get very sad or depressed after they realize how bad they were distracted while driving. They can lose their license to drive, they can lose their job, and they can lose their car because of driving too slowly or because their insurance will be very expensive. Phone use should be limited while operating a motor vehicle because it can cause too many accidents.",
+ "prompt_name": "Phones and driving",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:743",
+   "sha256": "e7f304072ce6fce935989ed772d83d4007e151adcb911506a9f4ef508e7db089"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:1086",
+   "sha256": "b33594a07203657912094cdc7d2659aa827f4d186a0ec2df78e41e5f1dc9b5e4"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:312",
+   "sha256": "1540d4106ee03127531522764c8ef49be55861672888c4e3d1b6a4bb9e65a4dc"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.263,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202007,
+  "dtype": "bfloat16"
+ },
+ "n_words": 343,
+ "date": "2026-12-01"
+}

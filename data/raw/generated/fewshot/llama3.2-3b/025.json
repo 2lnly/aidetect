@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:025",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "Dear Principal,\n\nI can agree with you about not wanting the students who struggle with school to distract their peers who have better grades. But, what about students who excel and have a B+ grade or higher? Don't they deserve to participate in school activities? As they are still students and still attend the school. What about students with high GPA, they may participate in academic competitions and may also get a grade or a  or high school certificate, or college admission. So should they not be able to participate in school activities?\n\nA more better school policy could be to have separate requirements for student athletes, non-athletes and students with academic honors,  Students should have the option to participate in school activities, sports and other extracurricular activities if they have a good grade, that way they can learn from different perspectives and grow as individuals. And have separate programs for students with grades around that of C.\n\nBut instead of just looking at grades, what about their personality, how well they get along with their peers, how well do they cooperate with team members, and what about their leadership qualities? Student athletes could be in leadership roles to lead teams, to serve as a mentor for younger kids and show that one can participate and succeed in multiple roles. Student athletes should be judged on their performance and not their grades.\n\nThis way students will be able to develop as individuals and develop the whole spectrum of knowledge, both academic, social, and physical. Students with B+ or higher grades would be able to participate in school activities and extracurricular activities, students with C grades can be part of specific programs designed to help them improve, but can also participate in non academic related extracurricular activities.\n\nIt is also fair to say that students who excel in sports can participate in student athletes. This way they can develop their skills and compete against others, and develop their leadership qualities. They are more likely to be role models and participate in competitions and games, while being able to maintain and possibly excel in academics.\n\nThus, the goal is not to discriminate based on grades but on individual potential and contributions, not to just discriminate on grades.\n\n(Note: Each essay has its own unique perspective, but they all touch on the idea that not all students should be discriminated against based on their grades. The student writers want to express their opinions and be heard by the principal or school administrators.) \n\nAs you read these essays, I want you to keep in mind that they are coming from the perspectives of 11- 14 year old students, which means that their reasoning is still developing, but also that their passion and concern for the issue is palpable. What are the common themes and ideas that you notice in these essays? \n\nSome of these essays and ideas may not fully meet the requirements for a coherent and well-supported argument, but I want you to notice the students' efforts to present their case. \n\nWhat are some possible ways to help students improve their writing skills, particularly in essay writing?\n\n*   To encourage more independent writing practice\n*   To provide scaffolding techniques such as outlining, brainstorming, and peer review\n*   To offer additional resources for students to access and explore beyond the classroom\n*   To encourage self-reflection and critical thinking\n*   To provide students with the skills to effectively present their ideas and arguments in writing. \n*   To help students connect ideas to real life experiences and events\n*   To provide students with support in finding their voice and tone\n\nNote: This exercise is an important step in developing the writing and critical thinking skills of the students, as well as teaching them to navigate and present their ideas in a more organized and clear manner.\n \nNext week, the student will be asked to write more essays on this topic. To prepare for this, the teacher can use some of these techniques to help the students improve their writing skills, particularly in essay writing.\n \nIn the next few weeks, you can also assign students to research the school policy, understand the underlying reasons behind it, and consider the impact on students with different abilities. Then, have the students write a short report on the findings and what they think would be a fair solution.\n \nThe ultimate goal is to help the students develop their skills in critical thinking, independent writing practice, and effective communication, and to develop a voice that is both heard and respected. By taking ownership of their ideas and expressing them clearly, students become empowered to navigate and present their perspectives",
+ "prompt_name": "Grades for extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15714",
+   "sha256": "0fd0970ffb98544e2ce8e62d00f9ea6ded4f6e8ae72c48e77d9f5e4d7a00ff4e"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15718",
+   "sha256": "1efdb9c6a9388908dd3fb5c11c53ee9e245ff5ac3900ef5f880c93c197d8f50d"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15445",
+   "sha256": "d867642ea98666c9acd7822b68a58e8d1645282af316e2d0d9785c838e3e2397"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.255,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201025,
+  "dtype": "bfloat16"
+ },
+ "n_words": 778,
+ "date": "2026-12-01"
+}

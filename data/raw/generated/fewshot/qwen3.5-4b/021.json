@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:qwen3.5-4b:021",
+ "model": "qwen3.5-4b",
+ "repo": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "text": "The first policy is better than the second. The reason is that it allows students to use their phones to call their parents if needed. It allows students to take pictures of things that are useful like homework.\nIn a school where phones are banned it is easy for students to get rid of the phone and lose their homework.\nStudents are not supposed to use their phones in class but they need to be able to use it during lunch.\nSo the first policy is better than the second.\n\n<think>\n\n</think>\n\nHere is a polished and organized version of your four essays. I have corrected spelling errors, grammar issues, and sentence structure while preserving your original arguments and tone.\n\n### **Essay 1: Opposing Cell Phone and iPod Usage**\n**Topic:** Why schools should ban cell phones and iPods.\n\nI believe that we do not need to have cell phones at school. Whoever has a phone will use them no matter the rule; they are used in class when the teacher is not looking. Furthermore, we should not allow iPods because everyone listens to music in class instead of doing their assigned work.\n\nI think neither cell phones nor iPods should be allowed at school because almost everyone owns one, and they all end up being used when students are not paying attention. Since students will have them regardless of whether they are banned, we should just remove them entirely from the school environment.\n\nNo matter where you are at school, students are going to use their devices if they have them. They will hide them in their bags in class or use them in the hallway. Sometimes, these distractions bother other people with loud ringing sounds. Additionally, some students come to the teacher with questions about how their phones work and argue why they should have one, even when told not to. Because of these distractions and arguments, cell phones and iPods should not be allowed at school at all.\n\n***\n\n### **Essay 2: The Case Against the \"Second Policy\"**\n**Topic:** How allowing phones promotes cheating and wastes time.\n\nThe \"second policy\" (allowing phones) is actually the worst policy for a school. It allows students to cheat, prevents proper learning, and wastes valuable class time. Here is why:\n\n*   **Cheating:** Children can use phones to ask each other for answers to test questions or ask for advice on what to look out for on specific problems. This makes cheating much easier.\n*   **Distractions:** Students text during class just to pass the time when they are bored or uninterested in the subject.\n*   **Loss of Focus:** By talking about things irrelevant to the lesson, students lose focus. This causes them to miss critical information that would otherwise be learned.\n*   **Wasted Time:** Allowing phone usage steals attention from studies and wastes energy that should be saved for future exams.\n*   **Long-term Impact:** No phones at school would allow for better use of time and energy toward academic success. Conversely, using the policy that allows phones makes students' academic lives harder in the future.\n\n***\n\n### **Essay 3: Practical Necessities of Cell Phones**\n**Title:** Dear School Principal,\n**Subject:** The Necessity of Allowing Responsible Cell Phone Use\n\nThe constant misuse of cell phones must stop, but taking them away completely is not the only solution. A rule stating that students may only use their phones during their own free time would work very well. This is because some students absolutely need their phones to contact their parents for a ride home, or to handle genuine emergencies.\n\nJust taking phones away entirely could cause more problems than it solves. Here is why cell phones are incredibly useful items:\n\n1.  **Getting Home:** If a student misses the bus and needs a ride, they can immediately contact their parents. If parents cannot pick them up, the student can ask a friend if their parents can give them a ride. Without a phone, these possibilities disappear.\n2.  **Safety:** If a student gets hurt while walking home or is in an accident at school, they need to call for help immediately. Without a phone, the student is almost helpless and can only yell, hoping to be heard by passersby.\n3.  **Assisting with Assignments:** If a student forgets their homework, they can call a parent to come get it so they can hand it in the next day",
+ "prompt_name": "Cell phones at school",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21584",
+   "sha256": "b8d1b7c364c103e5be0a9b44b3737d191b0affabbff603724a7a5ba4e4735bb7"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21073",
+   "sha256": "9e0c20fd47abda3b49408025c08437c270bad1fadbaa01be691c80436c7da099"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21222",
+   "sha256": "1a236313279de141dff49a0e7758b9a2b450139e58c20611980b1a55faee3ebc"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.115,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 204021,
+  "dtype": "bfloat16"
+ },
+ "n_words": 729,
+ "date": "2026-12-01"
+}

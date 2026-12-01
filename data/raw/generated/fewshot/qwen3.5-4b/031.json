@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:qwen3.5-4b:031",
+ "model": "qwen3.5-4b",
+ "repo": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "text": "Dear Principal,\n\nI am writing to you to share my thoughts and thoughts about phones in schools. I think we need to follow a school phone policy, but I believe Policy 2 would work better for everyone in school.\n\nI have noticed that Policy 1 makes most of the students very unhappy about using their phones. My friends have gone home and have been grounded because they have used their phones. My friend goes to school every day for 6-9 years and she cannot use her phone. That's my opinion that the phones policy should be Policy 2 and the phones should not be taken. But they need to be kept in their lockers when we are in class. When they are out of the classroom they can use their phones. They will be out of the class every day.\n\nThis is my opinion that policy 2 is better than policy 1 because Policy 1 makes the students very unhappy and if policy 1 was chosen most of the students will be sad and frustrated and will be grounded for using their phones. This will make students get upset and make them not to want to use there phones, and I feel if Policy 2 is used it would be better.\n\nThe answer to your letter is in Policy 2.\n\nTo be honest, the problem is not about policy or the phones, but what people can do with those phones. If you let them use their phones with out restrictions and they might not use them right. The problem is not that the phones are taken out, it is the phone policy. We need to understand what people use the phones for. For some reasons i would like to share, like I know people that will use the phones to help the environment like recycling. Some people also use it to call their family, send a message to let someone know to pick them up from school, and use the phones to do research online to help them learn. I think the schools are good to let the students use their phones but if we are in class and not allowed to do any of that and the students will be sad. The school needs to understand that students need the phones in school but they need to know the rules and follow them. If they don't understand that students will think that the school does not understand what the students want to do with phones, it will get them angry. They will say that the school does not understand. They might take it personally and they will do it more.\n\nIn conclusion, Policy 2 will be better because it allows the students to use their phones in school but it won't make students have too much freedom or not to follow the rules and they should follow them because it will be in their best interests.\n\nWrite an introduction to this project with some reflection of what you will do\n\n<think>: Here is a reflection of the project. The content provided above is a series of four distinct student essays. Each is a different perspective on the debate regarding \"Policy 1\" (no phones in school) vs. \"Policy 2\" (phones allowed during lunch and free time) for a school.\n\nI have reviewed the four drafts and will now proceed to create an introduction to this project, including a reflection on what the student will do in the course of writing these drafts. The project appears to be an assignment that requires a student to explore multiple viewpoints on a school-related issue, likely for a persuasive writing unit.\n\n**Introduction and Reflection**\n\nThis project involves crafting four different student essays, each presenting a unique stance on the debate surrounding school phone policies. The central issue is whether the school should adopt \"Policy 1,\" which strictly prohibits phones during instructional time but allows them during lunch and free time, or \"Policy 2,\" which may restrict phone usage differently. The essays range from a letter written from a student who favors strict monitoring and privacy for emergencies, to a reflection from a student who argues that phones should be entirely banned. The project encourages the writer to step into various roles—supporter, opponent, and mediator—to understand the complexity of the issue from multiple perspectives.\n\nIn reflecting on this project, I realize that the process will require more than just generating text; it will involve deep research into the real-world implications of device usage in educational settings. As the writer, I will need to carefully consider the emotional and practical impact of each policy on students, teachers, and parents. I will have to weigh arguments related to academic focus, emergency communication,",
+ "prompt_name": "Cell phones at school",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21094",
+   "sha256": "22b8f796ab95af283f70d33b4545847eec231a7a48f08d35005e48afb9786aec"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21922",
+   "sha256": "c9e6b914da93a452b9ef8009071b8a43b67d5068e4f26eaac8a156ea55b16fb8"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21722",
+   "sha256": "a610a5b22847cbe604cd50c4f0a0c7ba57589573148f3056defbfe84f2709b05"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.277,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 204031,
+  "dtype": "bfloat16"
+ },
+ "n_words": 785,
+ "date": "2026-12-01"
+}

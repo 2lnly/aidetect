@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:qwen3.5-4b:018",
+ "model": "qwen3.5-4b",
+ "repo": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "text": "Why is it important to seek multiple opinions?\n\nAsking for opinions from different sources helps you make better decisions and avoid negative consequences.\n\nSeeking multiple perspectives helps you to understand a wider range of possibilities and options, rather than just one way of thinking.\n\nAsking multiple people for opinions helps you to consider all sides of an argument and not get biased.\n\nIf you ask someone for advice, they might only have one opinion and that is not enough information.\n\nBut when you ask different people for their opinion on something, it helps you to see the bigger picture and understand the topic better.\n\nAsking multiple people for their opinion on something, such as a book or vacation spot, helps you to understand a topic better.\n\nBut if you only asked one person for their opinion, you might miss out on valuable information that you could learn from other people's experiences.\n\nIf you only ask for the opinion of one person, you might not get the full picture of the topic.\n\nIf you ask different people for opinions, you can compare their ideas and find commonalities.\n\nThis helps you to see a pattern and find the truth, and it also helps you to understand the topic better.\n\nAsking for multiple opinions can help you make decisions that are more informed and better for your life.\n\nAsking for opinions from multiple sources can help you to find the most effective solution to a problem.\n\nAsking for multiple opinions allows you to learn from each other and grow as a person.\n\nAsking for multiple opinions allows you to see things from a different perspective and helps you to avoid making mistakes.\n\nAsking for multiple opinions helps you to find the best solution to a problem, by comparing different solutions.\n\nAsking for multiple opinions allows you to learn from others and gain new knowledge.\n\nAsking for the opinion of multiple people allows you to see things from different perspectives and make more informed decisions.\n\nAsking for multiple opinions helps you to find the most effective solution to a line of work.\n\nAsking for multiple opinions allows you to learn from each other and grow as a person.\n\nAsking for multiple opinions allows you to see things from a different perspective and helps you to avoid making mistakes.",
+ "prompt_name": "Seeking multiple opinions",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25768",
+   "sha256": "c48babf70af30a55f4e70cdf8b7644fbc96383e5933e4afedc39483e34ec459d"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25625",
+   "sha256": "8b7b4b53aa8520adc6ae1f70912f98cb7c815c531a649164c64e37c18627aa41"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25031",
+   "sha256": "5f6da3cb4cf91a5a6712491056eb2fc50a657eda95a76eb814471a7fb313543f"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.021,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 204018,
+  "dtype": "bfloat16"
+ },
+ "n_words": 384,
+ "date": "2026-12-01"
+}

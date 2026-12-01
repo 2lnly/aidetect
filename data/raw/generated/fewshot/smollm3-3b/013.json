@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:013",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "Online learning gives students flexibility which was not a big consideration back when students only had to attend traditional school. Now students can focus more on their assignments without as much stress and can go to school when they are most productive. Students can balance their study schedule more easily at home, whereas with traditional school, it's very difficult to do so. At a traditional school you cannot carry assignments in your backpack, a laptop, cell phones and other personal items around, they will usually be forgotten or left in a locker, especially on days that are longer than the last and that increases stress in trying to finish tasks. Even when taking home assignments, you end up being unable to study more because it might distract you or others around. Studying from home allows a student to be able to learn their schedule based on the time of day when their concentration and energy level is best, rather than it being predetermined by a school calendar schedule.\n\nThere has been a belief that online learning is harmful for developing social skills as kids are not interacting with their peers. But with this statement, the fact is left out that face-to-face interactions can also hinder one's development in social skills and even lead to anxiety issues, as it was once believed that \"quiet time\" at school was a great learning experience to prepare children for higher levels in society as the amount of time spent listening to teachers was essential in growing students' literacy abilities.\n\nForced school bus transportation, starting school early and sitting in a confined school environment with your classmates can lead to a lot of social pressure on teenagers. Just from what the media has to offer, bullying, sexting, and various other things have made adolescence a difficult time in life for any individual, making it essential to ensure a positive social environment for teens. Therefore, it is absolutely imperative that schools offer options to their students when it comes to choosing between traditional and home school.",
+ "prompt_name": "Distance learning",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:23911",
+   "sha256": "92d1f4edca753de4f28e3e3fd74f3e0c4f56521df28b33bc6009ab593a1436e4"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:23350",
+   "sha256": "ce2c8de6a49e36f642ee15138f6d53c407487e26f1a4efcb9c25e8901024c27a"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:23054",
+   "sha256": "2706feabdbd13230a8ba5943dcf0b022f1bc303529ac3f9b812c7a8ac3472806"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.464,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203013,
+  "dtype": "bfloat16"
+ },
+ "n_words": 340,
+ "date": "2026-12-01"
+}

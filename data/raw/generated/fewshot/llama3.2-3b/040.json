@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:040",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "The use of cars has become a major factor in our daily lives. It has both positive and negative effects. Some people consider it a necessary evil because of the convenience and independence that cars provide. However, there are many consequences that come with the use of cars. In this essay, I will argue that limiting car usage can have numerous benefits for the environment, public health, and safety.\n\nOn the other hand, there are several disadvantages associated with the use of cars. For example, they emit greenhouse gases and contribute to climate change. Additionally, they can cause air pollution, which can lead to respiratory problems and other health issues. Furthermore, cars can lead to traffic congestion, accidents, and noise pollution. All these negative effects can have a significant impact on our environment, health, and safety.\n\nHowever, by limiting car usage, we can mitigate some of these negative effects. For instance, reducing the number of cars on the road can lead to a decrease in air pollution and greenhouse gas emissions. This can contribute to a healthier environment and a better quality of life for urban residents. Furthermore, limiting car usage can encourage people to use public transportation, walk, or bike, which can lead to improved physical activity and reduced obesity.\n\nAnother advantage of limiting car usage is that it can lead to safer roads. When there are fewer cars on the road, there is less risk of accidents, and the roads become more peaceful and calm. This can make our daily commutes and other travels safer and more enjoyable.\n\nIn conclusion, limiting car usage can have numerous benefits for the environment, public health, and safety. By reducing our reliance on cars, we can lead to a healthier environment, improved air quality, and safer roads. We can also encourage more sustainable and active modes of transportation. Therefore, it is essential that we consider alternative transportation options and strive to reduce our car usage.",
+ "prompt_name": "Car-free cities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:2824",
+   "sha256": "dfce29942fe6aab24be70960354b1a4cd80061f180b6190ba8b4e4061d420084"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:1965",
+   "sha256": "f52af178c34ce13de64df11eba6de948f8458bfc4bf45d9478b668520774900f"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:1882",
+   "sha256": "5f7d65fc58a35556f9bdf7747009c94677c0f1aa77e4e28c0ff4c70a66827bf4"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.045,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201040,
+  "dtype": "bfloat16"
+ },
+ "n_words": 323,
+ "date": "2026-12-01"
+}

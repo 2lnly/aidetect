@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:021",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "Dear Principal,\n\nThis essay will convince you to use policy number 1. In the first place, I think students should be allowed to bring their phones into school. This is because I believe that every single student, or every group of students, may need to make a call outside of class. Maybe a student has a parent call them to tell them about an unexpected trip to the hospital, or they may have an urgent question for their teacher. Using the phone in these cases will prove to be extremely helpful and relieve the student's stress level.\n\nThe second reason why the school should allow the use of phones is that students don't really stop talking and texting just because the school has rules in place. If they're really serious, they would be forced to stop anyway. Or so I believe. In my experience, it's been shown that students usually find ways to disregard rules and find what they want, regardless of what teachers say. Since the students can't stop talking and texting, it would be even better if they have a means to call for help in case of an emergency. Having their phone with them allows that possibility for students to call for help or contact their parents if they need it.\n\nTherefore I firmly believe that policy number 1 would be more efficient and beneficial, because students will be more likely to call for help if their phones are allowed with them. This would lead to safer learning environments because students will feel more connected to their surroundings, and more prepared for any possible situation.\n\nIn conclusion I firmly believe that policy number 1 would be better than policy number 2.\n\nNote: While this essay appears well-written and follows a structured format, there are some errors in grammar and punctuation. These can be easily corrected, but they do not detract from the overall effectiveness of the argument.",
+ "prompt_name": "Cell phones at school",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:22226",
+   "sha256": "0887e9644dd249507d01b1ba17c4bcd16496ee9e36d2fc43b91d17827441bb35"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21477",
+   "sha256": "35ae9b29b60ae617a14871573aecad5c1f335cd02f9e77489419099ec53c46b2"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21626",
+   "sha256": "21139b481be9fe6608bd76ef446624ec2ab2ffa89ba7bd9d9a6ae66ea94b25f5"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.338,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201021,
+  "dtype": "bfloat16"
+ },
+ "n_words": 320,
+ "date": "2026-12-01"
+}

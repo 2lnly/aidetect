@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:024",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "Dear Senator,\n\nI strongly believe that the Electoral College should be abolished. I think it's time for our country to move past a system that is outdated and undemocratic. The idea that a candidate can win the presidency without receiving the most popular votes is absurd. It's a relic of a time when the founding fathers were afraid of direct democracy.\n\nThe current system allows for candidates to focus on winning a handful of key states rather than appealing to the entire country. This leads to a narrow, regional focus rather than a national campaign. It also allows for the outcome of the election to be determined by a small group of voters in a few states, rather than the collective will of the American people.\n\nFurthermore, the Electoral College has been the source of many disputes and controversies over the years, from the 2000 presidential election to the 2016 election. It's time for our country to move beyond this outdated system and towards a more direct and representative form of democracy.\n\nSincerely,\nAlex\n\nNote: The essays are written in a style that is typical of high school students, with some grammatical errors and a lack of polish. However, they also demonstrate the students' perspectives and opinions on the issue, which can be helpful in evaluating their critical thinking skills and ability to express their thoughts.",
+ "prompt_name": "Does the electoral college work?",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:20601",
+   "sha256": "122bf8f9217f6e3d13b96b188c5eae080a93ec84d96df0310e8eeee815f8ed29"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:18757",
+   "sha256": "847096e8ed2e353d156b7e46136d16a030d4ed71a27c1b2f55eff38460bf7166"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:20105",
+   "sha256": "802a5b2f40bba4832c0e1c4a11a4d1ea6c34311c45c09f45b0df5ccd7044651e"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.023,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201024,
+  "dtype": "bfloat16"
+ },
+ "n_words": 226,
+ "date": "2026-12-01"
+}

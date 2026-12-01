@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:019",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "The assigned summer projects by teachers are something that students often dread. But if the assignments were designed by students themselves, students would have more opportunities to express their creativity and showcase their knowledge. Moreover, this approach would make the learning experience more engaging and enjoyable for students, as they would have more control over the project.\n\nTeachers, being experts in the field of education, may feel that their experience and knowledge are essential to designing projects that students must complete during the summer break. However, it is also crucial to remember that students often know more about the subject matter they are studying than the teacher. Therefore, allowing students to design their own projects could be the best approach, as it would allow them to demonstrate their own understanding and learning, rather than just following the teacher's instructions.\n\nMoreover, with students in charge of designing their own projects, there would be a more realistic assessment of their learning, which would enable teachers to evaluate students' progress more effectively during the next academic year. Teachers would have access to the same resources that the students use to research and gather information for the project, thereby ensuring that the projects are comprehensive and accurate. With a collaborative effort between students and teachers, they would both have the opportunity to grow and learn from one another. \n\nIn conclusion, allowing students to design their own summer projects would be a more engaging and interactive way to continue their learning over the break. This approach would provide them with the opportunity to showcase their skills and knowledge, while also demonstrating their creativity and innovative thinking. By putting the students in charge, they would have the freedom to take ownership of their learning, leading to a more enjoyable and successful experience.",
+ "prompt_name": "Summer projects",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4314",
+   "sha256": "dc91a6c0e5385d9a95dfdee4db34dad34afd4d9d4f09fd3b11fd93abbbc1541b"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4200",
+   "sha256": "4b3a4691ad7c90c35d6e663998b92bd5457f9283009b63b2cbe14910bd6c3436"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4404",
+   "sha256": "81af58c710cfd769c9fa33d489ee38a0ddd0641bb7820819adcd10373a495e59"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.332,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201019,
+  "dtype": "bfloat16"
+ },
+ "n_words": 296,
+ "date": "2026-12-01"
+}

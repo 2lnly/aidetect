@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:045",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "Dear Principal,\n\nI was reading the news about our school and I was very disappointed that you changed the rule of what you let people play on the team if their average is B or higher. I don't think this rule is fair to students that are good students but may not be very athletic or that are athletic but may not have the best grades.\n\nI think that this rule is very unfair because not every student is the same. Some students may not be good in sports but may excel in other areas, such as band or dance. And some students may be athletic but struggle with academics. By changing the rule, I think that you are only rewarding students that excel in both areas and leaving the students that are good in one or the other out.\n\nFurthermore, I think that this rule will discourage students from participating in extracurricular activities, not because of the rule itself, but because of the emphasis that the rule is placing on the importance of grades. This is not what extracurricular activities should be about. They should be about learning and growing outside of the classroom.\n\nSincerely,\n\nJessica Johnson",
+ "prompt_name": "Grades for extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15545",
+   "sha256": "b2264364fe8da9dad5f06093dea370901bc7e2ea5323130776dffce6e3c37a13"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15449",
+   "sha256": "0e5e017cb0c5f6f98cdab05ce922ec814c5adcc1a73dfd5349f2c2d2ea73a327"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15214",
+   "sha256": "82ddd5b820675aa320a7fe830f4b5dc748ecbf067229773a6ed6d4d12e33ccaa"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.206,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201045,
+  "dtype": "bfloat16"
+ },
+ "n_words": 198,
+ "date": "2026-12-01"
+}

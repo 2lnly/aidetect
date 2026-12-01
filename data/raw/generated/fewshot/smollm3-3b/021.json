@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:021",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "To Principal,\n\nI don't know how you could even think about taking away the student's phones. The school has plenty of other ways to keep them focused. The phone is a great learning tool. If students could use the phones when it is allowed, they would be better at studying and be better at taking notes. Students would use it during free periods when they have time to study. They would use it to do research when the teacher gives them a time limit. It is also a great time to learn how to text in class and it teaches them how to be responsible.\n\nIn addition to that, if you took the phones away, students wouldn't know how to keep them in their pockets or backpacks and the school would have to buy more locks. Then the phones would be stolen and the school would have to pay for that. Also the police would have to be called if someone takes a phone from another student. It would be very costly and take away from the school budget, which could be used for books and new furniture for the classrooms.\n\nLastly, you wouldn't be able to contact students in case of an emergency. If there was an emergency in school, like a fire or something happening in the classroom, the students wouldn't be able to call you for help.\n\nIn conclusion, I think the best policy for the school is to keep the phones.",
+ "prompt_name": "Cell phones at school",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21267",
+   "sha256": "d3f8294a45c4c4e24cb401042ec81224bc0d04a739af7cc5a1b5afdd96190209"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21477",
+   "sha256": "35ae9b29b60ae617a14871573aecad5c1f335cd02f9e77489419099ec53c46b2"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21294",
+   "sha256": "3d5964d6df7311a4f672e7655ab88b0e1df7ebaa61580a39ad7073c565da9c5d"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.029,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203021,
+  "dtype": "bfloat16"
+ },
+ "n_words": 245,
+ "date": "2026-12-01"
+}

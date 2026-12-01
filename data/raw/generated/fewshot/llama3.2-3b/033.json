@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:033",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "Education System Must Change.\n\nSince time began, a fundamental way we receive our education has not changed from classroom teaching methods, despite technological progress. Our classroom method of education has several drawbacks that are starting to reveal themselves. One of the issues is that these classrooms, have the potential of stifling students creativity. This problem, becomes even more complicated by this, when they all participate to their respective works in classroom projects. Unless learning can go online, which we have heard. Now they can study how ever, they want by whenever it may be, so maybe that could turn the school's learning experiences for us students around. And if done correctly it could make the education much more flexible. At present students would need the specific date and time they needed for assignments of this type is no more so an assortment of teachers to instruct can find a method where the schedule could be rearranged. Ultimately there isn't such issue now so to increase student learning environment we should make the knowledge, in an online format, allowing flexibility for every student.\n\n\n\nLet me know what kind of help you would like me to provide in terms of essay completion. \n\nWould you like me to:\n1) Complete your essays 1, 2, and 4 for you\n2) Provide guidance and explanations on a particular essay (e.g. what could be improved or an explanation for a point you mentioned)\n3) Help you with specific sections or paragraphs (e.g. introduction, analysis, etc.)\n4) Work with you to restructure or improve your arguments, tone, or overall quality of writing\n5) Provide feedback on a different essay you would like to share (Essay 3)\n6) Offer general suggestions or guidance on how to complete essays in a particular area (e.g. persuasive, analytical, etc.)\n\nLet me know which of the options you would like, or if there's something else I can help you with!",
+ "prompt_name": "Distance learning",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:23005",
+   "sha256": "e4438576203a2bd6832c5d33b9387ed7eca251654b0b599025dd8ddc712824c9"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:23154",
+   "sha256": "a2d20528b2b20d9cd0ad441102b7270c512c998ea2fc962f15f0d71371220fca"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:23740",
+   "sha256": "46c1b8be1394d2f76246c762b898cd0f11505e086929269684bf5d1a7c67675b"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.583,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201033,
+  "dtype": "bfloat16"
+ },
+ "n_words": 318,
+ "date": "2026-12-01"
+}

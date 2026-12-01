@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:047",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "While driving, there are numerous safety hazards. Among these hazards, some individuals might disagree that the use of a cell phone is a dangerous one. They believe using a phone to call someone, or to send a text message is okay to do while operating a vehicle. There are a plethora of reasons to why this is not true, however.\n\nOne main reason the use of phones while driving is extremely hazardous is because your focus on the road will inevitably decrease while on the cell phone. Whenever a cell phone is used, the brain focuses on that device and what it displays instead of focusing on driving a car. If you were to use a phone to make or answer a call, you are no longer focusing on the road to the extent that you should. Furthermore, this is the same if the call is sent as a text message or instant message. Instead of watching the road you are now concentrating on reading and responding to the message. The use of a phone in this situation results in a dangerous lapse in attention of where your vehicle is traveling. Therefore, the use of a phone while operating a vehicle greatly decreases one's attention on the road.\n\nSecondly, one of the major factors that causes car accidents is poor judgement. When one's focus is taken off the road to use a cell phone, this often leads to the poor judgement of the driver. While a driver should always be looking ahead for any danger, this is difficult when that attention is not on the road. As a result, when a driver's focus is distracted by a cell phone, they do not notice an imminent threat ahead. For instance, they might not see a vehicle braking ahead of them. This also increases the likelihood of the driver getting into an accident. Although one might argue that this still occurs with the driver not using a phone, the presence of a phone does increase this chance drastically. Thus, the use of a cell phone while operating a vehicle creates a hazardous environment.\n\nFinally, the use of a cell phone while operating a car leads to unsafe reaction times for the driver. Because when one is using a cell phone they are not on their full attention, their reaction time can be hampered. Reaction time is essential when operating a vehicle to ensure safety. By using a phone and being distracted, a driver has reduced reaction time to prevent an accident. For example, if another vehicle swerves out in front of you and your reaction time is hampered, you are much more likely to get into an accident. On the other hand, if you had been focusing on the road the entire time, you could have made a much safer decision. Using a phone while driving decreases these chances.\n\nOverall, there are many reasons to believe using a cell phone while operating a vehicle is extremely hazardous. First of all, your focus on the road inevitably decreases when on the phone. Furthermore, a driver's judgement is poor when their focus is taken away from the road by using a cell phone. Lastly, using a phone while driving slows one's reaction time, and reduces one's likelihood of preventing an accident. For all these reasons and more, using a cell phone while operating a vehicle is an extremely bad idea and must not be allowed.",
+ "prompt_name": "Phones and driving",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:512",
+   "sha256": "ec9ad323488b05fc2002bf99005395422eb3aa2eb82f9592f3eebb6350490bd9"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:443",
+   "sha256": "afbfb147623946b942814fd78a2b2b1089ebab61fcf9a949283380821ae00f40"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:212",
+   "sha256": "d19d7dfae524028b54eee0c6455502d070a59c995eabd92286cb496c2f8820d5"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.342,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202047,
+  "dtype": "bfloat16"
+ },
+ "n_words": 571,
+ "date": "2026-12-01"
+}

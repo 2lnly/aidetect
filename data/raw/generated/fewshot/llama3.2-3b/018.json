@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:018",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "Many people still try to give advice and some advice will not be good. When you ask for advice, some people will try to trick you and some may give advice based on their own views and experiences and not really based on facts.\n\nHow do you know what is good advice? One way to know is to find trusted advisors who have proven themselves in the past to be good advisors.\n\nAnother way is to find people who are more knowledgeable about the situation you are asking for advice on. Someone who has actually done it and succeeded will have valuable insights that can help you make the right decisions.\n\nAlways look for advice from experts and also take notes on the different advice you get from different people. By analyzing different pieces of advice, you may be able to come to your own conclusion.\n\nNever be afraid to seek multiple opinions, but at the same time be aware that not everyone is an expert in a particular area.\n\nAlways be open to receiving and sharing feedback. It can be a powerful tool to help you grow and improve. Give people the opportunity to share their insights and listen to their perspectives. This will help you develop your own point of view and gain new insights.\n\nAvoid advice from people who don't have a proven track record of success. A person's success is a great indicator of their credibility, therefore you may want to be more cautious when taking advice from people who have not shown their expertise in the past.\n\nIt is also good to take a step back and think about what you really need. Don't take advice without thinking about what is best for you. Think about your goals and priorities. Do your research and make sure you're not basing your decisions on rumors, speculation or misinformation. Finally, try to give advice to others as well. By doing so, you will develop your own expertise and gain experience.\n\nIn conclusion, giving and receiving advice is an essential part of human communication and is a crucial skill that should be developed in order to improve personal and professional relationships. When seeking advice, be selective and take multiple opinions from trusted sources. Trust your instincts and think critically about what you're being told. Don't take advice without researching or seeking feedback. Always give feedback to others as well, to build stronger relationships and develop your own expertise.",
+ "prompt_name": "Seeking multiple opinions",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25060",
+   "sha256": "91c909064c733168d979f24d810ed72f1561f08df22efe0106b9b56e337f3452"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25929",
+   "sha256": "c9b987574fd354229ff78a4680aa0a29754599ba7b184f134cfeccc18d4c38d4"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25068",
+   "sha256": "e5fb7142f5c21a0ddb355278d412f5b1aa913c2b3930d8b007e71914367ba7af"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.296,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201018,
+  "dtype": "bfloat16"
+ },
+ "n_words": 409,
+ "date": "2026-12-01"
+}

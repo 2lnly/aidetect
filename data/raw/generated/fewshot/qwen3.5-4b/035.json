@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:qwen3.5-4b:035",
+ "model": "qwen3.5-4b",
+ "repo": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "text": "Dear Principal,\n\nI am writing to request a reduction of the school policy requiring students who achieve a C or below average grades in all of their classes to be removed from the athletic program.\nCurrently, the policy is based on the assumption that high grades are the only metric for determining student success in athletics. I believe this assumption is flawed because it fails to consider the unique challenges faced by students from diverse educational backgrounds, socioeconomic status, and academic performance. \n\nFirst, there are many students who are not able to keep up with the school's curriculum due to a lack of resources or support at home. They may come from underprivileged backgrounds where they do not have access to tutoring, technology, or quiet study spaces. These students are not necessarily incapable of participating in sports, but the current policy penalizes them unfairly.\n\nSecond, the policy does not account for the fact that not all students need to excel academically to achieve success in sports. Many students who are not good at math or reading may excel in sports, such as soccer, basketball, and football. Some of these students might be able to train with the school's athletics program and still get good grades in the other subjects.\n\nThirdly, the language in the policy is too broad and includes students who are not capable of balancing both academic and athletic commitments. This could be due to the fact that these students are already working or have other responsibilities outside of school.\n\nFourth, the policy might also fail to consider students who have special needs such as disabilities. Some students may need extra time to complete assignments or have medical conditions that affect their ability to do their homework.\n\nFifth, there are students who are part-time or full-time employees of the school who work long hours outside of school. These students are also not able to keep up with their grades.\n\nFinally, the policy is based on the assumption that high grades are the only metric for determining student success in formal and informal settings. It fails to consider the potential benefits of sports on a student's academic performance and mental health.\n\nI hope this letter convinces you to consider a revision of the policy.\nSincerely,\nA student\n\nBased on the context of the previous three letters, how do the 2nd and 3rd letters differ?\n\n<think>\nHere's a thinking process that leads to the suggested answer:\n\n1.  **Analyze the Request:**\n    *   **Input:** Four essays/letters (Essay 1, Essay 2, Essay 3, Essay 4).\n    *   **Context:** Essays 1, 2, 3, and 4 appear to be variations of a persuasive letter about a school policy regarding athletic eligibility and academic grades.\n    *   **Task:** Based on the *context* of the previous letters (1, 3, 4 provided in the prompt text, but wait, I need to look closely at the input structure).\n    *   **Correction/Clarification:** The user provides \"Essay 1\", \"Essay 2\" (blank), \"Essay 3\", and \"Essay 4\". The prompt asks: \"Based on the context of the previous three letters, how do the 2nd and 3rd letters differ?\"\n    *   **Problem:** The prompt asks about the \"2nd and 3rd letters\" but the provided text has \"Essay 1\" and \"Essay 3\" complete, while \"Essay 2\" is empty. However, looking at the provided text block:\n        *   \"Essay 1\" contains a letter to Mr. Wilson.\n        *   \"Essay 2\" contains only the title \"Grade Change\" and the salutation \"Dear Mr. King,\" but *no body text*.\n        *   \"Essay 3\" contains a letter (no salutation addressed to a specific name initially visible, but clearly addressing the policy).\n        *   \"Essay 4\" contains a formal letter to the Principal.\n    *   **Interpretation:** The user is asking about \"the 2nd and 3rd letters.\" Since Essay 2 is incomplete/blank, I must address that limitation. However, looking closer at the provided text, Essay 2 *starts* \"Grade Change\" and ends at \"Dear Mr. King,\". It is effectively empty. Essay 3 is a distinct letter (informal/",
+ "prompt_name": "Grades for extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:16508",
+   "sha256": "6eba9b7f3596b920807c13f9b5de0ecc783b90fde6e98eed8f942485de42d9fb"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15618",
+   "sha256": "68c8ac5fb5c2efda753e019adaf09a073da92bb2ae6e85d21a741f6e0d7168df"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:16004",
+   "sha256": "c77706bc8392d97e8cb4c473e4d302fbdba084ef51ff157449ec3c15c144ee99"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.069,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 204035,
+  "dtype": "bfloat16"
+ },
+ "n_words": 655,
+ "date": "2026-12-01"
+}

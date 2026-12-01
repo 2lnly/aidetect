@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:qwen3.5-4b:047",
+ "model": "qwen3.5-4b",
+ "repo": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "text": "Phones & Driving\nCell phone usage is very dangerous while driving.\nWhile it's important to have a cell phone, people can't do both.\nNot many people have hands free phones that is what is is dangerous to text while driving.\n\nHere are two main reasons why using cell phones while driving can be dangerous.\n\nThe first main reason, that it will distract the driver from the road and can cause accidents.\nThe second main reason, is that if you crash, you will get injured in the accident.\nIt is bad because texting is easy to do while driving. But it's bad for our health that we aren't able to use hands free.\n\nWe live in a fast paced world. This is very true right now because a lot of people use their cell phones while they drive. We all are supposed to know what cell phones are important but there are more important things to do when driving a car.\n\nI believe that people shouldn't use their phone at all when they are driving and people should keep their phone at home. Also, when you text and drive you're focusing all your attention on the road you aren't thinking of your surroundings.\n\nCell phone usage is very dangerous while driving because you are in no way focus on the road in front of you. Also it is difficult for you to turn on your headlights for your safety at night.\n\nConclusion\nWe live in a world where the use of cell phones is very popular. There are more and more reasons to discourage the use of cell phones while driving. Cell phones are essential for our day to day life, and to be safe, people should not use their phone at all while driving or talking.\nEveryone should not be texting or calling or holding conversations while driving their vehicles.",
+ "prompt_name": "Phones and driving",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:96",
+   "sha256": "61a522d5b0abecd3a48594dd624f6002b5422f042a9775cba8e47c8a17a632f0"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:212",
+   "sha256": "d19d7dfae524028b54eee0c6455502d070a59c995eabd92286cb496c2f8820d5"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:112",
+   "sha256": "26dcbb89c96032eccf49885eb0d578e6b2523507df7784d04ceb0a20b4660ed5"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.393,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 204047,
+  "dtype": "bfloat16"
+ },
+ "n_words": 310,
+ "date": "2026-12-01"
+}

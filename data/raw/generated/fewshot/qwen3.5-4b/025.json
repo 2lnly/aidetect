@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:qwen3.5-4b:025",
+ "model": "qwen3.5-4b",
+ "repo": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "text": "Dear Mr. Adams,\nMy name is Carlos Diaz. I am writing to you because I want to get on the football team. The new rule that was made was if you have a B+ you are on the team or a B- not good enough. The rule is fair and clear because students have a minimum grade requirement of a B- not good enough. I do not agree with this because if a student has a D or B they get on the teams or if the teacher give good feedback. But I understand that a lot of the student is not going to try out this time but will be happy about the result of a B+ which will be a plus grade for a team.\n\nThis might have to make a student work harder than they do currently on academics because it might not help them play sports. Also this might not give students motivation for sports because a student may just want to do anything in order to get on the football team without making any effort. This doesn't mean I'm saying don't have a grade requirement, but students should also try harder and better prepare. The new rule doesn't help students learn anything else because they just work and just to get a good enough grade, they can also play.",
+ "prompt_name": "Grades for extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15345",
+   "sha256": "2ba49aee8f274adfc5b8503696d27e881d6994399e4d120e3b5c1e5c07ce43fb"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15759",
+   "sha256": "523fe3cc5f266d8b5662f1639dcfbf55042a60c4d5e307adf272c475aa5ef600"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15718",
+   "sha256": "1efdb9c6a9388908dd3fb5c11c53ee9e245ff5ac3900ef5f880c93c197d8f50d"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.386,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 204025,
+  "dtype": "bfloat16"
+ },
+ "n_words": 224,
+ "date": "2026-12-01"
+}

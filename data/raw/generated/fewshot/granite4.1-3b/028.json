@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:028",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "When you need advice you have to talk to different people to get all the information. The reason why seeking multiple opinions can help is because they have different perspectives and opinions and can help make the right decision, give different resources, and more people you can talk to means more chance of getting the right answer.\n\nFirstly, when you are seeking multiple opinions, you'll get a variety of different perspectives, and opinions to make the right decision. When you are seeking help from another person you are more likely to get a better option. Secondly, multiple people can provide a wider range of resources that you could use to your advantage. Not all resources may be helpful and not all people have the same knowledge of resources. Lastly, by talking to more than one person you increase your chances of finding the right answer. Everyone has different experiences and different ways of thinking about problems and ideas which may result in better decision-making skills.\n\nIn conclusion, seeking multiple opinions can help with finding the right decision, have more resources, and increase the chances of finding the right answer.",
+ "prompt_name": "Seeking multiple opinions",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25460",
+   "sha256": "0f6e21e1226efd3065b98d82634c0c6b9b69334e911aacb09f1a130d2d3fdc02"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25160",
+   "sha256": "e1aec063c92c0639d44da421aa87bfe87657b55572b52917819c6d875d11c838"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25678",
+   "sha256": "29cef9dccfe4668c1a1e0625abe950e1af5cdb9b9c7fc1de13cf82881fb07f67"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.249,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202028,
+  "dtype": "bfloat16"
+ },
+ "n_words": 189,
+ "date": "2026-12-01"
+}

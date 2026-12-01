@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:015",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "Dear Principal,\n\nI have one thing to say to you; that policy of letting in people with an A grade only on school soccer teams, is seriously one of the dumbest ideas ever. While on one hand I know it's supposed to keep lower achieving kids from having too big of a bubble for when they fail class, I say that it's just wrong.\n\nFirst of all, not everybody gets an A grade in class. I would have an 85 grade point average every year and honestly that's a good enough for me. To single out individuals on soccer teams that don't deserve to be there is just sad, don't you see? Also if they have been on a team before, wouldn't you think their soccer skills speak for themselves even with an A's? No offense meant here, but maybe their good soccer skills make up for their lower grades.\n\nAlso you guys, need to be careful who you exclude. Some kids I know personally struggle because of parents. Some kids are raising themselves from being born to probably 30 by being home alone for a majority of the day. Their parents can't control their grades, because they need to work so much to make ends meet to have anything to offer. If your going to take these kids soccer away, I would hope that your at least offering them free after school care, and a mentor to look after them so they wouldn't fall through the cracks more.\n\nSincerely,\nFrank Smedley",
+ "prompt_name": "Grades for extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:16659",
+   "sha256": "2010ab19aa10418b5e44dd5ea2f90e2268f61df9b912a0c48878fa703bc50946"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:16251",
+   "sha256": "1fe7b141a3321ff7c63c42153e2cf43fcb5fb5ef6797358197f3817fbe819c89"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15908",
+   "sha256": "fe9243a01bca5a8f7843179d1c828d41d20c053fa3d478507ed5ca390619bd70"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.583,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203015,
+  "dtype": "bfloat16"
+ },
+ "n_words": 252,
+ "date": "2026-12-01"
+}

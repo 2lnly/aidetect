@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:007",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "Phones and Driving: The Hidden Dangers\n\nA text message can change the course of your life in just seconds. With the advancement in technology and the rise in the number of smartphones users, people are using their phone to communicate and navigate. However, doing so while driving is a highly detrimental and life-threatening activity. Phone use while driving is a major cause of accidents, injuries, and fatalities. According to the National Highway Traffic Safety Administration (NHTSA), a significant portion of car crashes are due to distraction, and the phone is the most significant distraction.\n\nThere are numerous reasons why phone use while driving is so hazardous. Firstly, when a driver is distracted by their phone, they take their eyes off the road, which increases the risk of an accident. Secondly, driving requires focus, concentration, and reaction time, which can be compromised by the use of a phone. Thirdly, the phone's addictive nature and the pressure to respond to messages in a timely manner can lead to a state of emergency, resulting in a dangerous distraction.\n\nThe consequences of phone use while driving are severe. A distracted driver can cause a fatal accident, resulting in the loss of life, injury, and long-term damage to loved ones. Furthermore, the economic cost of a distracted driver can be astronomical, with medical bills, lost wages, and property damage adding up quickly.\n\nIn light of these dangers, it is imperative to take steps to prevent phone use while driving. Governments, insurance companies, and individuals can take action to prevent this hazardous behavior. Governments can enact laws that ban phone use while driving, insurance companies can offer discounts to safe drivers, and individuals can make a conscious effort to stay focused on the road while driving.\n\nConclusion:\n\nPhones have become an essential part of our daily lives, but using them while driving is a deadly habit. According to statistics, phone use while driving increases the risk of accidents, injuries, and fatalities. As technology advances and our reliance on smartphones grows, it's crucial to take precautions to prevent this hazardous behavior.\n\nDriving is a serious responsibility that requires focus, concentration, and reaction time. Anything that compromises these qualities can lead to disaster. Phones, no matter how convenient they may be, should not be a distraction while driving. Governments, insurance companies, and individuals must take a stand against this menace.\n\nUltimately, the safety of ourselves, our loved ones, and our communities depend on it.",
+ "prompt_name": "Phones and driving",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:316",
+   "sha256": "4fee3077fed317f12837fccec29ca17f87027e6b3234bdb74d24d53d23ea51a7"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:1161",
+   "sha256": "2a25ad1b8f9dae4117fac1523490f2583d0cacd991a6b73bc33f2fecacf781e0"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:612",
+   "sha256": "8bf2e2197c2c7eb0cc6161baea9cd1a46f4930f29395e293d7a372d934ade341"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.289,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201007,
+  "dtype": "bfloat16"
+ },
+ "n_words": 406,
+ "date": "2026-12-01"
+}

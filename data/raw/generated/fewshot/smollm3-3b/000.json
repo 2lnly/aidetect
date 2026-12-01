@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:000",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "Do you like to be able to go places? Do you like to be able to buy anything you want? Well, a large portion of this is because of the automobile, and while this might be a benefit, the downsides to the automobile are far worse than any good. One of the first disadvantages that come to mind when thinking of automobiles is the negative affect it has on the environment. With all those cars emitting pollution, it is destroying our very planet. According to a source, \"The automobile industry is the second largest contributor of pollution in the world.\" With this in mind, it is no wonder that many countries have outlawed the use of automobiles. Instead, they encourage the use of public transportation.\n\nThis leads us to the next point that I want to make about automobiles, which is that they take up far too much space on our roads. As you may know, roads are very expensive to build and maintain. If we did away with automobiles, we could use the same money to build parks, public spaces and things like that instead. We can also reduce the amount of people that are injured or killed due to car accidents. According to a source, \"More people are injured in car accidents each year than are murdered or killed in terrorist attacks combined.\" This is a very staggering statistic, but shows that cars are very dangerous.\n\nFinally, automobiles can be very expensive. According to a source, \"The cost of purchasing a new car is around $30,000.\" If you factor in the costs of fuel, maintenance, and insurance, the costs just keep going up. This means that if we do away with automobiles, we can give a lot of people money that they would otherwise be spending on cars.\n\nIn conclusion, automobiles are very detrimental to society. If we get rid of them, we can save the planet, free up road space for other uses, and give people more money that they can spend on more productive things than cars.",
+ "prompt_name": "Car-free cities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:2379",
+   "sha256": "e4302462c6062bfc88daccb2bcdc4b6a4f354f70124fdcf298d1b49027bf2550"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:3017",
+   "sha256": "b2bceac89a9c5191d8e91e5e927285fb70aed8abd25684a8a14605c673aca87a"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:1686",
+   "sha256": "a3dc3b3422c5d044b32abf09b6a73ae2abb4344f49b10930294078c7ecb9bf32"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.054,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203000,
+  "dtype": "bfloat16"
+ },
+ "n_words": 341,
+ "date": "2026-12-01"
+}

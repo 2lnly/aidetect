@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:019",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "I disagree with the idea that summer projects should be student-designed, I believe that the summer projects should be teacher-designed. This is because teachers know what they want the students to learn in the upcoming school year, they know how to make the projects fun for the students, and they know what is needed in the next grade.\n\nTeachers know what the students need to learn in the next grade. A teacher knows exactly what they want the students to learn in the upcoming school year. If the students are going to make their own project, they wouldn't know what they need to learn so they would just end up doing something completely useless. Teachers also know how to make the projects fun for students, so they will want to do the project and be more engaged with it.\n\nTeachers are responsible for the students education, and they should have a say in what the students are going to do over the summer. They know how to make the students want to do the project and to make it interesting, so that they can learn and enjoy themselves. The teacher should design the project because they know what the student is going to need in the next grade.",
+ "prompt_name": "Summer projects",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:3142",
+   "sha256": "cb1efcac4a7cbf77b4df85679ca4fa9a161f09864e43a2b48fb5d16a52085925"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4345",
+   "sha256": "132636f99b1bc2a412685e308af50226d7c2b60db9996d037ec5873932c663fa"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4414",
+   "sha256": "18eaa372af84167f0fe11b92daec7df334c565e410ce106997ba20bd91c9082c"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.098,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202019,
+  "dtype": "bfloat16"
+ },
+ "n_words": 208,
+ "date": "2026-12-01"
+}

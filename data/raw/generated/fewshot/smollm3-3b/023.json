@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:023",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "With the world moving at its ever-increasing speed, many schools around the country have chosen to take an online approach for learning and incorporating it into their curriculum. With online learning, students are given the opportunity to work at their own pace, thus giving the power back into the student's hands, with a much more effective learning experience. It takes a student from a more typical classroom setting of twenty kids in one classroom, to allowing an unlimited number of students at each location or class time with only limited distractions and each one going through the exact process at their own pace and individually. With so many benefits to an online learning system it is the next big thing for the school of tomorrow.\n\nAnother important factor to consider is time and space. Time for online school means less time sitting at home watching television while learning. This could improve a child's overall GPA and many other learning areas of a student. As technology develops and as online learning expands so too does its popularity as more and more students begin to appreciate the benefits this provides to them. With online schooling being more popular these days, online schooling should be further developed and considered to ensure that it gives the students the learning environment that is best for them.",
+ "prompt_name": "Distance learning",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:23005",
+   "sha256": "e4438576203a2bd6832c5d33b9387ed7eca251654b0b599025dd8ddc712824c9"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:23958",
+   "sha256": "e6c48d0f9c013cb49d7cc69d2781b3e5fc772166edaaac60d675b7eb06b0fa24"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:23405",
+   "sha256": "7d1cdfafc95b18ad9fc5da2248b1c13234628fb2a2840a49cfb06f5afd2358bf"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.502,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203023,
+  "dtype": "bfloat16"
+ },
+ "n_words": 221,
+ "date": "2026-12-01"
+}

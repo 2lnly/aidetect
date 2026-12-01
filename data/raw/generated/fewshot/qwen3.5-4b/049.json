@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:qwen3.5-4b:049",
+ "model": "qwen3.5-4b",
+ "repo": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "text": "Student-designed summer assignments have several advantages over teacher-designed ones, but there are also drawbacks to each style. While teacher-designed assignments ensure that the student is maintaining a curriculum of study, student-designed projects allow for individualized instruction and personal interest. It is difficult to find the middle ground between the two, but students are in charge of their own learning.\n\nSome teachers may believe that students will not be able to successfully complete the project and do not know the standards of the subject matter well enough to do so.\n\nHowever, the teacher can trust that the student knows how to handle their work.\n\nThe teacher will not be able to accurately assess the student if the project is self-designed.\n\nIn the past, teachers have been able to accurately assess students in a self-designed summer project.\n\nSome students may choose a topic that is too difficult to complete.\n\nSome students may choose a topic that is too easy.\n\nA student-designed assignment allows students to pursue their individual interests without being limited by a standardized curriculum.\n\nIn a teacher-designed assignment, the student is forced to choose from a list of topics that the teacher has assigned.\n\nThis limits the students' freedom of choice and restricts their ability to explore their own interests.\n\nIf the student chooses a topic that the teacher considers inappropriate, the student's work may be rejected.\n\nStudent-designed summer assignments should be allowed because they encourage student ownership of their learning, promote critical thinking, and provide teachers with valuable information on their students' abilities and interests.\n\nIf a teacher is not able to accurately assess students, that is not the fault of the student.\n\nStudents will learn the standard curriculum.\n\nA teacher-designed assignment is a safe choice.\n\nSome teachers may have trouble determining if the student is actually working on the assignment or just submitting it.\n\nSome teachers may not be able to grade the assignments accurately if they are not aware of the project requirements.\n\nA teacher-designed summer assignment is beneficial because it ensures that students meet the educational standards.\n\nBut this only covers a small portion of a student's knowledge.\n\nA student-designed summer assignment will be beneficial because it gives the student the chance to explore their own interests and think critically about what they are doing.\n\nI will evaluate both teacher and student-designed summer assignments to determine which is better for students.\n\nI believe that student-designed summer assignments are better for students, but only if the teacher can accurately assess the project.\n\nSome students may struggle to come up with a project and it may be difficult for them to meet the teacher's expectations.\n\nTeacher-designed assignments may limit student creativity and personal interests.\n\nTeacher-designed summer assignments are not appropriate because they limit student creativity and do not allow students to explore their own interests.\n\nStudent-designed summer assignments are better for students.\n\nI will evaluate both teacher and student-designed summer assignments to determine which is better for students.\n\nTeacher-designed summer assignments are more appropriate because they provide a clear structure and focus on the curriculum.\n\nThey ensure that all students receive a standard level of learning.\n\nA teacher-designed summer assignment is a safe choice.\n\nHowever, this can result in limited student engagement and motivation.\n\nTeacher-designed assignments may lead to a lack of interest in learning during the break.\n\nA teacher-designed assignment is a safe choice.\n\nSome teachers may have trouble determining if the student is actually working on the assignment or just submitting it.\n\nSome teachers may not be able to grade the assignments accurately if they are not aware of the project requirements.\n\nIf a teacher is not able to accurately assess students, that is not the fault of the student.",
+ "prompt_name": "Summer projects",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4241",
+   "sha256": "643587a66ad0760729ac7401a6d9774f7e43906f9e1fab251c3edaa6eb4e38b8"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4249",
+   "sha256": "ee50ad6087355be6fe9e7188ce5341cd945e7c534ef7e3ed214dbb24120ac690"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4649",
+   "sha256": "4c38dfa82d122c32777f1b7b72e096a72f8990cd30e340ef73b912be8fffde56"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.089,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 204049,
+  "dtype": "bfloat16"
+ },
+ "n_words": 614,
+ "date": "2026-12-01"
+}

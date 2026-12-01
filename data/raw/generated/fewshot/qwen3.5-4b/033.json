@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:qwen3.5-4b:033",
+ "model": "qwen3.5-4b",
+ "repo": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "text": "Is School Free Education?\nDistance learning by way of online and video conferencing is a great way to reach kids. Even with a rise in interest from distance learning programs in the schools today, the high school teacher does not really teach the children through this program because most programs are based upon preregistered courses such as Coursera. It might take an hour to give all information that could have been given during an actual hour of an English class. If I went to school every day to learn these types of skills and a good time passing through this, I might get in debt because distance learning is not free education.\n\nMany people may want distance learning in the school because it saves the student money to drive to school; the daily meals to come to the school in person and even the cost of any materials that may be purchased to support the material in the school classroom. Money and other supplies can be found for free on the internet and the online programs that would help students.\nHowever, parents might not agree. Distance learning programs will often cause more money than students who live to come to school. The daily costs involved would be a lot more that buying materials, a laptop and buying food is not going to take very long. Students are at the stage they need to spend money to pay their bills and maybe go to school. Some parents that cannot afford school costs for themselves and children are willing to be distanced or cost cutting. If distance learning was made completely free education and it will make millions of dollars more than the normal students would be able to attend school,\n\n#4\nHome schooling does not seem like a great plan since this makes the student grow slowly. First and foremost, if he is only relying on self-teaching himself, it makes sure that his skills will stay slow and maybe even stop if he was lazy to self-teach. Self-education is good and is something you can enjoy during your free time, but home schooling is only available if you find a mentor teacher for him to learn with. The second part is, even if you are trying to find a great teacher you do not have the time and experience needed to teach a high school level academic course that requires special training and patience in dealing with student in order to succeed. For example, a senior needs to prepare their capstone. There can be an hour in time alone that you have to do this alone without parental and a tutor's help. Home schooling students is often in a hard place if they run into roadblocks without their school to support or to learn the answers.\n\nHome school is just an extreme thing that parents may want their children do, which is only accessible if parents can make time for school and also the kid has enough maturity for that. And maybe the biggest advantage or advantage is if you don't have to worry about dealing with school and a teacher in a place you hate it can't afford. Even though the world outside school is crazy and interesting. The advantage is the best for this, I think you get there only if you want to force yourself home.\n\nYou have clearly shown that students gain more benefits through distance learning compared to students who stay at school. Some people think that students will lose the same concept from distance learning, but it really seems that it can give more time and less stress to the students who need it. It can help kids that are expelling because of behavior issues such as anxiety and depression as long as there is the necessary tools needed in order to help them succeed.\n\n#3\n\nSome schools have decided to provide a way for the students to do their distance learning that will not harm the learning and grade points of a student. Distance learning has a major benefit for those with a serious medical condition like anxiety disorder where they cannot focus or focus for their time during class hours. While those students benefit by receiving distance learning, they have more challenges that a regular classroom student who is required to put in the hours as stated before. When we think that people have health issues during class hours, most do not see that those same students also face psychological or other diseases like depression. And they only have to take one course where they fail and get a reminder that there was a different instructor that didn't notice these things to pass and proceed on.\nStill, people will argue against the notion of distance learning since it will affect social and communication skills. And this can be problematic since the student would miss out on school hours where you learn things",
+ "prompt_name": "Distance learning",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:23005",
+   "sha256": "e4438576203a2bd6832c5d33b9387ed7eca251654b0b599025dd8ddc712824c9"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:22332",
+   "sha256": "f2b590e619c96e5c9a8bb202726371c43ac829cfae5a5c0fba209cb59eadddc8"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:24357",
+   "sha256": "49ea0d9cadf83455a22cba158dab6234384b81315966e428171483b797ad3389"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.599,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 204033,
+  "dtype": "bfloat16"
+ },
+ "n_words": 819,
+ "date": "2026-12-01"
+}

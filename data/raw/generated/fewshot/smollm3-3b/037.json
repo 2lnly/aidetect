@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:037",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "Phone usage while driving is a serious issue. People have to realize that using their phone behind the wheel is dangerous and can put anyone in a car at risk for an accident. Although a person might not consider talking on a phone while driving to be as bad as speeding, the fact is it has the potential to be a fatal mistake. If you need to talk or get an answer, pull over to a safe location to respond. People do not need to get distracted behind the wheel. In fact, it is illegal in some places to use your phone while driving.\n\nThis is not just a problem of personal safety but a concern for everyone on the roads. If one person's phone goes off, another person driving next to you could easily get distracted as well. For those who need their phones while driving for work purposes, make sure they are in a hands free mode to keep themselves safe. If there are passengers in the car, tell them to help you respond to texts or calls, it can save your life as well as everyone else's.\n\nCell phone use while driving has gotten worse and needs to be stopped. Even if you have a hands free device in your car, it is still unsafe. You need your attention and focus on driving. Your phone usage might seem insignificant, but it could lead to an accident that changes everyone's life. You are never just \"a minute away\" from your destination; it could easily be minutes until the accident happens. You might also consider putting the phone down for the duration of the trip in order to stay focused. It may seem tedious to not use your phone while driving, but your safety and the safety of others depend on it.",
+ "prompt_name": "Phones and driving",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:24",
+   "sha256": "0cb19d23b5660437bac40fafdaf33956307eaf64bfc2dfab800bc2f0fa1a9f44"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:112",
+   "sha256": "26dcbb89c96032eccf49885eb0d578e6b2523507df7784d04ceb0a20b4660ed5"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:347",
+   "sha256": "e04c1bc3ef45852db9e4b494a0a8d0e2af7994a93b3461b7d219ebd7dce2587b"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.133,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203037,
+  "dtype": "bfloat16"
+ },
+ "n_words": 303,
+ "date": "2026-12-01"
+}

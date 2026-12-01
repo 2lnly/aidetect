@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:047",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "To this day there has been over one million car accidents in the United States. With most being caused by using phones while driving. They say a distracted driver is ten times more likely to have an accident than a sober driver who is not distracted. They also say that you can look down at your phone and the amount of time you look at it can vary depending on how short the look is or if your phone goes off and interrupts you for a few seconds. Even the shortest look can be bad enough to cause an accident.\n\nMost of these accidents could have been prevented if someone had a little more self control. Many people in today’s world are way to dependent on their phones. I believe that people shouldn't be able to use their phones while driving at all. Some states have laws in place about phones and driving which help with this issue.\n\nFor example, Georgia and California, and many more states require you not to use your phone while driving. They have set up programs and also fines and penalties in order for you not to use it while driving. Everyone knows that drinking and driving is wrong. However, the act of texting or using a phone while driving is becoming a major issue.",
+ "prompt_name": "Phones and driving",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:612",
+   "sha256": "8bf2e2197c2c7eb0cc6161baea9cd1a46f4930f29395e293d7a372d934ade341"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:916",
+   "sha256": "6a9c435405302fd778bdbc0886c7ac3a032bf0c06f57e0b9e8911570f2b4f799"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:247",
+   "sha256": "53798bf59589e82bb07d7c6a22360cb17b6e328e7bc54b7c2f90fe772e2eb5e8"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.328,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203047,
+  "dtype": "bfloat16"
+ },
+ "n_words": 220,
+ "date": "2026-12-01"
+}

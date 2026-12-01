@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:012",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "Dear Sir/Madam,\n\nThere's no doubt that doing community service can greatly benefit the future. Not only can it improve the environment around them, but it can also boost one's education and social development. Community service can give children the opportunity to improve their knowledge while being able to help others. Additionally, participating in community service will enhance the future generation by increasing their social skills, such as communication and cooperation, as well as developing empathy in the younger generation.\n\nCommunity service will increase knowledge because it gives a chance to learn more and understand how to work in groups. When children help others in the community, they are exposed to different ideas and opinions. Community service also allows students to express their creativity while having fun. In the future, these children will have a higher chance of being more successful in life if they practice community service as it can broaden their perspective, especially when it comes to finding employment opportunities and developing friendships.\n\nCommunity service has the ability to increase social skills as children are working with people outside of their social circle. Students are able to experience and learn how to communicate with people they do not know. Children will also learn the importance of cooperation and collaboration as they will be working together in groups. Lastly, community service will also increase children's empathy as they will learn that there are many others that are in need. They will be able to realize that they are part of a community, and that they should care about their community. By doing community service, children will learn how to put themselves in other people's shoes. They will gain more empathy and learn how to be a good person in the future.\n\nTo conclude, participating in community service is beneficial for future generations as it allows children to learn more and interact with people from outside of their social circle. By practicing community service, it is a great way to increase one's knowledge and social development. These children will have a higher chance of being more successful in life and be more empathetic in the future. I sincerely hope that this will persuade you to consider having your students to participate in community service.",
+ "prompt_name": "Community service",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15018",
+   "sha256": "d26cbf7ed57fda529a8a18e389ef2aa5c913801089c59fa0c1809ab67db306e9"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:13671",
+   "sha256": "09d8743d90e30cc75387183f50af0265dd9ed12562d5e3eebcc2b457dbdad5ca"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14085",
+   "sha256": "a0c7924210bbd54970522f03e3f65f9b0de83e940c9c8a3b9d88930e3a0a645d"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.151,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202012,
+  "dtype": "bfloat16"
+ },
+ "n_words": 373,
+ "date": "2026-12-01"
+}

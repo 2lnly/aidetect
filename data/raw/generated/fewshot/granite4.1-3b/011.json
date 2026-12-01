@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:011",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "Dear Principal\n\nYou should consider allowing cell phones in the classroom to be used during free time.\n\nIf students are to receive their needed homework on time they need the fastest form of communication between a teacher and student.\n\nNow I will explain why i feel so strongly that this should happen.\n\nTake into consideration that homework assignments could be emailed straight from your office to a students email or through other secure programs. For example, Google classroom or Edmodo both secure and fast ways to communicate between teacher and student. If a student receives his homework through secure, private methods, and there is any doubt the homework assignment he has in hand is not correct he can ask for confirmation from the teacher through these secure programs or by texting his question or concern.\n\nThese secure methods of communication would be even more secure and reliable if they could be used by students in the classroom to clarify any misconceptions of their homework assignment in the privacy that such methods would assure.\n\nIn addition if they had this ability, they could then show this clear and understood work to their parents, or if not able to finish it that very night or for some unforeseen reason, they would have time during free periods in the classroom to get their assignments done at school, rather than having to come back the next day with an unfinished or half completed assignment.\n\nReviewing these points is something you have to consider very hard.\n\nFor better communication between a student and teacher should always be the priority, it is important that it be so because teachers get frustrated and stressed when a student returns with an incomplete assignment, when it has been completely the students own fault that the assignment is incomplete. But by considering the ideas above, the overall education of our school would be boosted considerably.\n\nSincerely,\n\nZachery Yount",
+ "prompt_name": "Cell phones at school",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21694",
+   "sha256": "813963ccaf6eda0ef5fcdfcd815d70b0277d9c37c1ee50164797f92b01b1b749"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21763",
+   "sha256": "64351570ef96cd6984d83e9222692b342693c7422673eb02ab43625c84ec9e56"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21222",
+   "sha256": "1a236313279de141dff49a0e7758b9a2b450139e58c20611980b1a55faee3ebc"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.425,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202011,
+  "dtype": "bfloat16"
+ },
+ "n_words": 318,
+ "date": "2026-12-01"
+}

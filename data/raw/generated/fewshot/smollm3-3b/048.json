@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:048",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "When making important decisions, such as who to date or how to spend time after work, there are a few things that can guide us to make a good decision. Perhaps we should ask multiple people their opinions, whether those opinions are helpful or not. First of all, why seek multiple opinions? There are many people who always think that having multiple opinions is best. Yet, how many people who follow this belief have the majority of these individuals lived their life very well? Moreover, there are people who do not seek out many opinions, yet live happy lives. Clearly, there is not enough evidence to support that people need to seek out multiple opinions. That is why you should take people's advice with a grain of salt.\n\nSecondly, one must also take into account their own feelings about making certain decisions. Often times, people seek out others' opinions, yet do not take their own feelings into consideration. For example, they decide whether to study at the library or to go out with friends based solely upon their friend's advice rather than what makes them feel more accomplished. When people act in a certain way without thinking about themselves, they are bound to become stressed out and anxious. For instance, if they spend their study break with friends instead of going to the library, they might miss an opportunity to make up for an incomplete assignment. They are stressed about their school performance and then also become anxious about what others will think of their decision. Consequently, they regret making the choice that their friends advised them to make.",
+ "prompt_name": "Seeking multiple opinions",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:24547",
+   "sha256": "cb4cb2aa84adafd76712b55f92386d4ffae3fbb9aa0a35a45bbab97546642dde"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25893",
+   "sha256": "f45d96ef190875e13f21ad842713c6d5d2b25e046285c7fe7a6114942ed916a3"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25135",
+   "sha256": "98955c0a498a19e0798e1156ae204ea62f7b6b717a14d1dd4a7a484c0035cd69"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.36,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203048,
+  "dtype": "bfloat16"
+ },
+ "n_words": 269,
+ "date": "2026-12-01"
+}

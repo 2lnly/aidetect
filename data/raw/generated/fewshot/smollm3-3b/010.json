@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:010",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "Today cars are seen everywhere you go. It's a major part of every one's lifes. But we are starting to get sick of it. Maybe we should start thinking of ways to cut down on the number of cars that are driven. I believe that one way that we can do this is by getting people to use public transportation more. There are many good things that can come out of this.\n\nFirst off, when we use more buses, we will use less space. And with that being the case, more and more trees will be planted. This will improve our environment. More and more forests will grow, more plants will grow, and more animals will live in them. All of the animals and the trees are getting a little sick of being stepped on. They just need some space to themselves. Less space means less room for our vehicles, and that means less pollution and greenhouse gasses.\n\nAnother thing is that it will help us save a ton of money. We will spend less on gasoline and we will also save money on parking. And it will also save money for the companies that provide transportation. This means they will hire more people and they will also invest more of that money into the transportation system. It will make things better for everyone.\n\nThere's one thing we should think about though. What if we tried to eliminate cars. I don't think that's a good idea because then people would have nowhere to go. They would be stuck without transportation and they would be able to get to nowhere. There is a much better way of thinking of this.",
+ "prompt_name": "Car-free cities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:2338",
+   "sha256": "150a63f099a4e71bdf013bcc3e916f7602e4f92fca377f3d0f371c9c4901756e"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:2238",
+   "sha256": "298245cd876f525544791d5edcd2c3189d4fe35d5e123a0da5c6df1441faa9e3"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:3017",
+   "sha256": "b2bceac89a9c5191d8e91e5e927285fb70aed8abd25684a8a14605c673aca87a"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.064,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203010,
+  "dtype": "bfloat16"
+ },
+ "n_words": 279,
+ "date": "2026-12-01"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:017",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "If you see somebody texting behind the wheel, you probably shouldn't judge them too hard. People don't pay much attention to texting and driving statistics and they never will. It's common to see someone swiping at their phone while driving down the road.\n\nWhether or not you text and drive is personal, it's one of those \"moral choices.\" You either think it's safe, or you don't. Maybe you'll drive safely while people who text and drive put themselves and others at risk. But just because you don't text and drive doesn't mean that people who do text and drive don't care about the consequences. Some people argue that it's not right for anyone to judge other people.\n\nWhen people drive, they usually rely on their memory because it's not a lot of work for them to just focus on the road ahead. If they're in an accident with someone texting, it doesn't really affect them because they probably couldn't remember what they did. The car they hit, the skid marks, and their own bruises would all likely be wiped off by police.\n\nBut let's not forget the people on the receiving end. The passengers, the pedestrians, and those stuck in traffic that didn't make it through the intersection when they got a green. All these people were potentially distracted or not paying attention to texting and driving because that's the cause.\n\nSome would even say that it's okay to judge others for texting and driving, as they would certainly judge people who are rude while they're driving. They're in front of us. It's a public roadway where laws are being violated.",
+ "prompt_name": "Phones and driving",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:1086",
+   "sha256": "b33594a07203657912094cdc7d2659aa827f4d186a0ec2df78e41e5f1dc9b5e4"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:612",
+   "sha256": "8bf2e2197c2c7eb0cc6161baea9cd1a46f4930f29395e293d7a372d934ade341"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:216",
+   "sha256": "ad18d85ba98812db5dcbe81c626268437d60cfa948ee74cf7b65f116176538ef"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.424,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203017,
+  "dtype": "bfloat16"
+ },
+ "n_words": 271,
+ "date": "2026-12-01"
+}

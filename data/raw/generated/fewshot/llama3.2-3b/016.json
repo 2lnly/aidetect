@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:016",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "The required after school attendance for the students can be viewed as an unfair practice and has a negative impact on many aspects of life.\n\nAn excessive focus on extracurricular activities can cause students to neglect other essential life skills such as physical and mental health, socialization, family relationships, and overall well-being.\n\nSports and music programs that may require students to stay after school can be a chore for those students who dislike sports or music, potentially causing a decline in the quality of the students who participate in those activities.\n\nStudents should be able to make choices that affect their educational and personal experiences and extracurricular activities should not be compulsory.\n\nWhen schools make students stay after school after regular class hours, students have less time and energy for other things which might be really important for their own well-being, this might make many students who are over-stressed.\n\nIt would be better if schools were to provide flexible or alternative opportunities for students who may not have time to participate in traditional extracurricular activities or for those who may not be interested in them at all. For instance, clubs or online platforms where students can connect with like-minded peers.",
+ "prompt_name": "Mandatory extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:6581",
+   "sha256": "4f7c38eb15cc70bac4723accb2437b91b8c08b512063d0ba03133377312eaec5"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7341",
+   "sha256": "475e51093c8f35c52ab3b268600c458083a756952ea68f6fafb3dd621ae3da78"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7418",
+   "sha256": "722392038a6ef52dff5f73e4e7a7a978a6aa2f05160facfcf060f8c78fdb8cde"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.588,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201016,
+  "dtype": "bfloat16"
+ },
+ "n_words": 200,
+ "date": "2026-12-01"
+}

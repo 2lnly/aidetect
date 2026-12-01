@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:003",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "Some students have difficulty completing high school in a traditional classroom setting. Therefore, distance learning through the internet is an ideal option for many students.\n\nFirst, many students find it easier to study when they can complete work in familiar surroundings. Many teenagers are not motivated to attend high school and many would rather spend their time at home doing their homework. Because distance learning programs operate on a flexible schedule, students can work at their own pace while focusing on an environment in which they feel comfortable. While a classroom can be noisy and stressful, a student’s home is less distracting and provides a calm environment conducive to learning.\n\nSecond, distance learning allows students to pursue other opportunities. Many students participate in extra-curricular activities such as sports, music lessons, or part-time jobs, which often interfere with school. Distance learning allows students to be successful in both schooling and extracurricular activities because the curriculum can be completed anytime and anyplace. Distance learning does not limit students to a classroom setting. Therefore, they are able to participate in classes while completing a full schedule of activities.\n\nFinally, distance learning enables students to earn credit from classes not offered at their school. Students can take part-time online courses alongside their regular classes. Some schools have limited opportunities for electives or advanced courses. By enrolling in courses from an online program, students can enhance their transcript and prepare themselves for post-secondary education.",
+ "prompt_name": "Distance learning",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:23958",
+   "sha256": "e6c48d0f9c013cb49d7cc69d2781b3e5fc772166edaaac60d675b7eb06b0fa24"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:22932",
+   "sha256": "817e5928d89a01d30571bc7a749261895ec28a2165f0483a271020492f80a237"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:23009",
+   "sha256": "bf35c7f3124beee7ff0cd72df9adf2d04c836738eb892fd371ab53a347106f3d"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.297,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202003,
+  "dtype": "bfloat16"
+ },
+ "n_words": 239,
+ "date": "2026-12-01"
+}

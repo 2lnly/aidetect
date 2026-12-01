@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:041",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "I think students should be allowed to have cell phones in school so they can contact their parents to let them know what time they're going to get picked up or home early, especially if it's a weekend.\n\nJust imagine if students had to ask other students in case you're late so they can check your schedule or your parent's and see when and if you're leaving school.\n\nStudents shouldn't be allowed to use phones during class, or text because teachers give out plenty of work on one day, and they have a lot of questions but since they're getting too busy with their phone they're not answering teachers questions or getting their work done.\n\nThe only reason they should be allowed is for emergencies, but then there's the risk they'll be on there phone all day.\n\nThen most phones you get come with an alarm clock so no more getting caught in class in the morning.\n\nStudents would actually start doing their homework in class instead of at home texting, and putting their phone down.",
+ "prompt_name": "Cell phones at school",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21698",
+   "sha256": "3d63c022470ca2d5262136005b69f0723c8976d5dc17a8f3dd9b554bd86e134f"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21784",
+   "sha256": "7439829559f4bb5da47c40b57ffd814a77b21efa2e747d1de8b07578f78c5746"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21990",
+   "sha256": "f3f117f423aa6422be8efcefc707687b1c794e379b7f91082ce8540076ad83fa"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.502,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202041,
+  "dtype": "bfloat16"
+ },
+ "n_words": 176,
+ "date": "2026-12-01"
+}

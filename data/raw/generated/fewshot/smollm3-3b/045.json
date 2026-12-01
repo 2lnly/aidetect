@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:045",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "Dear,\n\nPrinciple,\n\nThis letter is in reference to your rule that students must get at least a B in grades in order to play sports in high school. In my opinion, students shouldn't be forced to make straight A's and A-minuses just to participate in athletics. \n\nMost students don't necessarily have the ability to get straight A's, and restricting the opportunity to participate in something students have always looked forward to is just wrong. I am a student at your school, and I was denied to participate in the soccer club because my grade was a D. I play soccer, I've been doing this for several years. \n\nIn addition, athletics serve a purpose greater than just keeping you physically fit and healthy. Many students need the activity as a stress reliever from their everyday school life, not to mention many of us come here from poor families where we need financial assistance like free lunch, or just want a little excitement while they are here. Allowing those who struggle academically to be unable to participate in any physical activity could lead to depression and/or drug addiction.\n\nAlso, schools need to work together to find more funding for sports, rather than restricting it to only students who have straight As in classes. There has to be a way to allow athletics to be a good option for students of all different skill levels and abilities to be able to participate.",
+ "prompt_name": "Grades for extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15545",
+   "sha256": "b2264364fe8da9dad5f06093dea370901bc7e2ea5323130776dffce6e3c37a13"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15210",
+   "sha256": "033f875857710d8ddbbf77092e401faa32909c54b23e792f82d8a33949a515f3"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15941",
+   "sha256": "aa07835b2099cbd8958e24db49bae0b1488ba521bce566f2af4fe589120e87ed"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.431,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203045,
+  "dtype": "bfloat16"
+ },
+ "n_words": 239,
+ "date": "2026-12-01"
+}

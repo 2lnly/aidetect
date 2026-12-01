@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:049",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "Is a teacher designed summer project better than one that is student designed? It is not an easy question to answer because both have their advantages and disadvantages. A teacher designed project will keep students from coming up with ideas that are not good enough for the classroom. A teacher will know if a project is good enough and will make sure that students are learning the right information. However, a teacher-designed project may not give students the freedom to come up with their own ideas or creativity.\n\nOn the other hand, a student designed project can provide students with the freedom to come up with their own ideas and creativity, but may not give students the guidance and structure that they need to complete the project. Students who design their own projects may not know how to properly organize and complete the project, and may need more guidance and support from teachers and peers.\n\nOverall, it is not necessarily a teacher designed project that is better than a student designed project. The type of project that is best for a student will depend on the individual student's learning style, creativity, and needs. The teacher should consider these factors when assigning a summer project to ensure that the student is given the right level of autonomy and guidance.\n\nA teacher designed summer project is like a challenge to students, but at the same time a student designed project is also an opportunity for students to showcase their creativity and individuality.\n\nI do agree with the idea that teachers should design the summer project, but with a twist, the teacher should give the student the freedom to come up with their own ideas and create their own project. This will give students the autonomy and creativity they need, while also ensuring that they are learning the right information and meeting the learning objectives.\n\nSome students may argue that if teachers design the summer project, it would be easier for students to complete it and would provide a sense of security and stability. However, this may not be the case. Students need to learn how to work independently, take responsibility for their own learning, and problem solve. A teacher designed project can take away from these important skills. Therefore, while a teacher designed project may be a more straightforward and easy option, it is not necessarily the best option for students.\n\nIn the end, the type of summer project that is best for a student will depend on the individual student's needs and learning style. Teachers should consider these factors when assigning a summer project and give students the freedom to come up with their own ideas and create their own project. This will allow students to learn and grow in a way that is engaging and meaningful for them.",
+ "prompt_name": "Summer projects",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:3342",
+   "sha256": "56fa2f804310ed491898964ce95cb7d2e75d367f51b9b25ab30a06de06f08b09"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4018",
+   "sha256": "e77607553aa56cc1eee8f9bc3c083332c551fc40f95ab8651b7fe7550bad63b7"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4149",
+   "sha256": "1033d8c39145277ee9ac2f79f7e10a1acf53eda206a8e3f673762711b0d61701"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.212,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201049,
+  "dtype": "bfloat16"
+ },
+ "n_words": 468,
+ "date": "2026-12-01"
+}

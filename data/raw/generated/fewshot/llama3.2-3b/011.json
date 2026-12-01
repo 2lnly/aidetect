@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:011",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "Dear Principal,\n\nAs you consider implementing a new cell phone policy, I wanted to take a moment to express my thoughts on the matter. I believe that having a cell phone policy would be beneficial for our school community.\n\nHaving a cell phone policy would help to increase student engagement in class. When students are allowed to have their phones out, they can take notes and stay connected with parents, friends, and teachers during breaks. This would increase the overall learning experience, as students would be able to interact with their phones in a way that enhances their learning.\n\nMoreover, having a cell phone policy would also help to reduce bullying and peer pressure. When students are allowed to have their phones out, they are less likely to be influenced by their peers, as they can focus on their own work and stay connected with their support network. This would lead to a more positive and supportive school environment, as students would feel more confident and in control.\n\nAnother reason why I think having a cell phone policy would be beneficial is that it would allow students to stay in touch with their parents and guardians during breaks and after school. This would be especially helpful for students who have busy schedules or need to attend after-school activities. It would also provide parents with an opportunity to stay connected with their children and check in on their well-being.\n\nIn conclusion, I believe that implementing a cell phone policy would have a positive impact on our school community. It would increase student engagement, reduce bullying, and provide students with a more positive and supportive learning environment. I think that with the right policy, our school could become a leader in mobile education.",
+ "prompt_name": "Cell phones at school",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21926",
+   "sha256": "fe837c4ff742ca48c22699a64519a252af3cb4f29aa6dc88c086b161edfb186f"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21094",
+   "sha256": "22b8f796ab95af283f70d33b4545847eec231a7a48f08d35005e48afb9786aec"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21173",
+   "sha256": "e82b05280d47bd2b442743e28d80dd9b6d7b134e0f1098af57235e6d9220c8a6"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.112,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201011,
+  "dtype": "bfloat16"
+ },
+ "n_words": 291,
+ "date": "2026-12-01"
+}

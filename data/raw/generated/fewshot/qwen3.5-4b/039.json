@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:qwen3.5-4b:039",
+ "model": "qwen3.5-4b",
+ "repo": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "text": "In order to continue the educational experience for students after school has ended and summer vacation is just around the corner, students are assigned summer reading and projects. Summer reading assignments are not that big a deal but summer projects are where the issue comes in. Summer projects should be designed by students because it would give the students the freedom to think critically and express themselves, which would benefit both teachers and students.\n\nSummer projects should be designed by students because it gives the students the freedom to think critically. Students are able to do this when they design their projects instead of a teacher forcing the topic. For example, instead of a teacher making students write about the Civil War, the students could write about their own experiences with the war or how it would affect their lives. It could even be about a character from the book you read last year or how it could change their lives. This benefits the teacher as well because they will learn what the students know and learn to better prepare for the next school year.\n\nFor the benefit of both teachers and students, summer projects should be designed by students. This would help the students to become more independent and allow them to be more creative and have their own opinions. It would give the students the opportunity to research and find out more about what they have already learned about their subject. The students would then have more time to enjoy their summer because there would not be a lot of projects to complete and instead they could just focus on completing their own project.",
+ "prompt_name": "Summer projects",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:3446",
+   "sha256": "759cf8df4e7bac26f5df2d0e0581ab9d733ab0adaa9a38439c1cc06cbd5ae668"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:3742",
+   "sha256": "8a6deaa7f7dbafc4d84593126c2164fc1ea5fcffe057daa1734a1cbca8d19d37"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4459",
+   "sha256": "398115a93645e80cad23a9209b0df2f8ece86760e7c6c4eb469fc1befef94b1c"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.031,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 204039,
+  "dtype": "bfloat16"
+ },
+ "n_words": 276,
+ "date": "2026-12-01"
+}

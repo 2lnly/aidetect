@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:039",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "School is over for the summer and students are usually excited to just relax for a little while and not have to worry about school for a while. But, if you want to be ready for next year, then you should have a summer project. A summer project is not anyone's favorite thing to do over summer time, and it is best if teachers should assign a project that you don't have to think of or design. Why would a teacher want to waste their time having a student think up a project? Well, because they have to learn what students will pick and what projects will get done by the time school starts back up again. Students may think that having a teacher-designed project is pointless but they shouldn't have to worry about designing a project because it will save time.\n\nDesigning a project could take more time than just the teacher saying, “This is your project for this summer.” For example, students might not want to pick a topic they have to research, read books, and learn about. Sometimes the teacher may come up with an interesting project that has little to no research to be done. Teachers know the summer topic and what the class is going to be learning about, so the teachers can come up with something that makes sense to be learned this summer and for the next class. It could even be something they want you to learn more about as well, so they can build off of it for the next school year.\n\nStudents could also just not have the time or interest in thinking up their own project. The students are still going to have a busy life with their job or extracurriculars to worry about so they do not have the time to think up an idea for a project, and possibly make it their own and still have a successful summer break.",
+ "prompt_name": "Summer projects",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:3313",
+   "sha256": "f3358b830ef5727ddd13add925eb3ca4b10560c64c45d6044618af3c484feab3"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4659",
+   "sha256": "2c93e5f0268d85d37f044c506856516da5d4e94a9555d2c8cb737100305ad2c4"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4345",
+   "sha256": "132636f99b1bc2a412685e308af50226d7c2b60db9996d037ec5873932c663fa"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.275,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202039,
+  "dtype": "bfloat16"
+ },
+ "n_words": 323,
+ "date": "2026-12-01"
+}

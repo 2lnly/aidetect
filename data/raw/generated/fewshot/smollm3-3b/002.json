@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:002",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "The Benefits of Community Service\n\nBy Isaac Allen\n\nAs I walk through the streets of my town, I see all sorts of litter and trash lying around. It is truly a shame how careless and lazy people can be when it comes to taking care of our community. If we all worked together, we could make a huge difference. We must all start working together and begin to take care of our community by doing something as simple as picking up trash and cleaning up our streets.\n\nFirst and foremost, community service can help create a positive and productive community. Imagine a community where litter and trash are a thing of the past, where people are working together to maintain cleanliness, and where children play freely. Community service can make such a community a reality. By working together, we can reduce pollution, litter, and keep our streets clean and organized.\n\nCommunity service can also help provide valuable work experience for students. Students can gain skills and knowledge they can use in the future to better their own lives. By learning to be responsible and dependable, students can also become more productive and successful. Furthermore, students can learn important social skills such as teamwork, communication, and time management. By doing community service, students can make new friends and gain new perspectives on life.\n\nAnother benefit of community service is the opportunity to volunteer and help those who are in need. Imagine a student helping at a soup kitchen or at a local animal shelter. Such volunteer work can provide students with a sense of purpose and fulfillment. It can also give them a sense of pride and accomplishment when they see the positive impact their work has on others.\n\nIn addition, community service can help students develop a sense of empathy and compassion for others. By working with people from different backgrounds and with different needs, students can gain a deeper understanding of the world around them. They can learn to appreciate the diversity of people and cultures in our community.\n\nFinally, community service can help create a more positive and welcoming school environment. When students see their community leaders and teachers doing their part to make a difference, they are more likely to participate in community service themselves. By working together, we can create a positive and productive school community where everyone is valued and respected.\n\nIn conclusion, community service can help create a better, cleaner, and more positive community. By working together, we can make a significant difference and create a better world for ourselves and for future generations. I believe that students should be required to do community service and I hope that our school will take this step to make our community a better place.",
+ "prompt_name": "Community service",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14399",
+   "sha256": "b0ef206cc34ab59f705fd9dfd57061f9d53277d566c6f4af2ddc9cbc638afed9"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14895",
+   "sha256": "a5bb75217286606b85d38d6f7df7d34a132733690399dc81786d8c5ba93ed923"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:13971",
+   "sha256": "223272bb593112419df2a4aed99298a1c3562680da7e6f7f9ff1f821ab32761a"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.024,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203002,
+  "dtype": "bfloat16"
+ },
+ "n_words": 458,
+ "date": "2026-12-01"
+}

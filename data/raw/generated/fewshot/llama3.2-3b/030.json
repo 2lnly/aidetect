@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:030",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "Limiting car usage is a necessity to protect our environment. The automobile has been a huge factor in contributing to pollution, emissions, and other environmental concerns. Studies have shown that a significant portion of the gases released are produced from the combustion of gasoline and other fossil fuels. This has led to severe consequences on our air, soil, and water.\n\nCities and towns have already begun to take measures by banning or restricting vehicle usage. In Germany, for instance, the city of Vauban has implemented a ban on vehicles within designated city limits. Residents who do not own a vehicle are forced to pay a fee of $2,000 upfront and $500 a month to cover the costs of transporting goods and supplies. This has led to a significant decrease in air pollution and a notable change in community dynamics.\n\nA more practical approach would be the development of alternative transportation methods. In recent years, various innovations have emerged to provide more eco-friendly and sustainable transportation options. Electric buses, hydrogen-powered vehicles, and high-speed trains are just a few examples of these alternatives. Governments and corporations must prioritize the adoption of these solutions to mitigate the effects of pollution.\n\nAnother argument in favor of limiting car usage is the increase in health concerns. Obesity rates continue to rise due to a lack of physical activity, which is directly related to driving. By promoting walking, cycling, and other eco-friendly modes of transportation, we can encourage people to prioritize their well-being. Additionally, communities that adopt alternative transportation can expect to experience an increased sense of community and connection, as residents rely on one another to navigate their daily commute.",
+ "prompt_name": "Car-free cities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:2379",
+   "sha256": "e4302462c6062bfc88daccb2bcdc4b6a4f354f70124fdcf298d1b49027bf2550"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:1996",
+   "sha256": "bad07d76a7912b653ecc024d087d3ab1b1bb55364ae6714a05d96b082cff9830"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:2279",
+   "sha256": "87d122eefa174d292af0d58274b313b2fa6ac9dc7838432bc3f56a98052ba54d"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.457,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201030,
+  "dtype": "bfloat16"
+ },
+ "n_words": 275,
+ "date": "2026-12-01"
+}

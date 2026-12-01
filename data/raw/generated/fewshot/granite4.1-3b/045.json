@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:045",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "Dear Ms. Walker,\n\nI think you should make a policy allowing every student to participate in sports or activities, no matter what their grades are. You will find out who is a true student and who is a player, because the people who are truely students will have good grades but will not be able to participate. If you get rid of participation, you get rid of many good students.\n\nHaving a sports team that is only made up of the students who are good students would not be a very good sports team. We need to keep the good students in school and help them to have a well rounded experience while at our school. Also, giving all students the chance to participate is the right thing to do. The schools should want all its students to be happy and succeed in all aspects of their lives. If a student needs more help with their school work, then they can have teachers help them in the evenings or on the weekends. After a hard day in class, sports would be a great way to relax and forget about the stress of schoolwork.\n\nStudents should not be penalized for not having good grades, as there may be underlying reasons that affect their grades that you are not aware of. Some students might have a bad home life, or problems at home with their parents that might be effecting their grades. Also, some students may just be naturally slower at learning than others, and need extra time with their teachers to catch up. You should not judge students for having bad grades, but should strive to help them to succeed in life. I think that you should make all students eligible for sports, regardless of what their grades are.\n\nSincerely,\n\nJeremy Allen",
+ "prompt_name": "Grades for extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15818",
+   "sha256": "d0c7ff5ec44e158b93af80c0ffc026ac666c845cdde9d77480645f0a30fc6474"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15504",
+   "sha256": "f956aec792853d17716e10b79dcb01b7c9aac71f568f1e8d37c1c76689428676"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15210",
+   "sha256": "033f875857710d8ddbbf77092e401faa32909c54b23e792f82d8a33949a515f3"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.209,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202045,
+  "dtype": "bfloat16"
+ },
+ "n_words": 301,
+ "date": "2026-12-01"
+}

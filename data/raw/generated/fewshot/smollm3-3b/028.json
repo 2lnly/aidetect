@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:028",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "It is much better to ask for someone's advice when you are making a decision that will have a long-lasting or significant impact on your life. Many people are able to give more opinions on a matter because they have had experience with it before. By looking at the advice given to you by others, it is easier to understand the long term effects of their advice and help you make the best decision. For instance, a mother who has lost her job many times is better equipped to advise you about how to prepare for losing a job than someone who has never lost their job. In addition, the advice from others can come at a much better rate than when you are trying to make the decision yourself because it is not taking a lot of time and energy, so that you can spend more time on other things that you need to be doing. For example, you can ask a friend for advice about choosing a college or a career when you are young, and by the time you have to actually start school or college you will have a good idea about what you should be doing.",
+ "prompt_name": "Seeking multiple opinions",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25287",
+   "sha256": "798fc291849e3ffa9118d8314c9beaee8da4dfc394f99997ecf231bbdf37d190"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25168",
+   "sha256": "6a7d27de9d8ec967b2253c02bc3f3ddf403fb0bb3bd0d40f610f2f1a12cde1ec"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25335",
+   "sha256": "0cc0347cae431e54806c9d03662424c350903f1cf4aaa106b2ab37406522ee6e"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.067,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203028,
+  "dtype": "bfloat16"
+ },
+ "n_words": 201,
+ "date": "2026-12-01"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:016",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "My main question is why can't we be allowed to just stay home all day and do whatever we want? Don't we already have to go to school? Don't we have to go to bed? The answer is, you're still doing what you don't want to do, but with a different face. School is like an activity, if you don't like it you have to do it because you have to, which is just the same for extracurricular activities. You have to go to one because you have to, but you have a choice on which activity you want to be in.\n\nMy opinion is, don't force us to be in something we do not want to do. The reason why the principal wants all of us to do one extracurricular activity is so we can develop social skills and learn new things about ourselves. But, this also creates anxiety and stress in students. Why make us do something that makes us stressed? If someone asked me to do something I don't want to do I would refuse. There's nothing wrong with being selfish sometimes and wanting to do what makes you happy.\n\nAn extracurricular activity is something you choose. Why would someone be forced to do something they do not want to do? You can't force someone to eat broccoli if they don't like it. The principal can't force me to do something I don't like. Everyone is different. Some people may like school and some people may hate it. Everyone needs a break sometimes.",
+ "prompt_name": "Mandatory extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7545",
+   "sha256": "52ba734bf0d171b89d3db4aa85b5bba07340061001a60d95b84fe9d9a360949b"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7908",
+   "sha256": "68bdd87469d0f50f1a13dc9918c320da4d688f9dbe84f501d5fb6f913c2a0449"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7718",
+   "sha256": "d41ace6436b686d7ac25b74c11b76cee4f5297f87bb8830c2a8c0c9531c8a363"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.111,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203016,
+  "dtype": "bfloat16"
+ },
+ "n_words": 256,
+ "date": "2026-12-01"
+}

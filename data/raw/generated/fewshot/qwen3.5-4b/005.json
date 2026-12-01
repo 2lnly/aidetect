@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:qwen3.5-4b:005",
+ "model": "qwen3.5-4b",
+ "repo": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "text": "To the principal,\n\nI feel the students with the D, F averages in the first grade were allowed to go on their first grade school sports. Since then I don't feel it's fair to not allow it now. Why were they able to play sports when they were first graders?\n\nTo answer your question, the students with a C average get a F the students in D, F, and F. The reason why the students were allowed to go on sports because they weren't in grade B average was that we need them to be happy and we don't want the kids to lose themselves in their studying.\n\nThe other reasons as well if anyone was on their D average they are allowed to go on their D average sports team.\n\nIf I agree, i have my point.\n\nThis is what i think the policy should be & what I think of your possible policy.\n\nFrom: Student\nwrite 2 paragraphs\nassistant\n<think>\n\n</think>\n\nWhile the proposal to mandate a B average for student-athletes appears to aim at ensuring academic focus, I strongly disagree with the assumption that academic excellence is the sole metric of success. Sports have always been more than just academic balancing; they are essential opportunities for students to develop confidence, resilience, and teamwork skills outside of the classroom. For many learners, particularly those struggling with test-based assessment who excel in character or practical application, the requirement to hold a B average or above could exclude capable, hardworking individuals simply because their grades reflect different strengths than what a standardized score measures. By enforcing a rigid grading threshold as the primary gatekeeper, the school risks inadvertently penalizing students who have shown a C average despite putting in tremendous effort, effectively barring talented participants before giving them a chance to grow into better students rather than holding them back as poor performers.\n\nFurthermore, raising the bar too high creates logistical problems that could harm the very sports programs the administration claims to protect. If a significant portion of potential players cannot meet the B average requirement, teams might face shortages of eligible athletes, leading to imbalanced rosters and disrupted seasons. Since academic performance varies wildly among individuals throughout the school year, requiring a consistent B average ensures that seasons rarely happen and that eligibility becomes impossible for many during critical times of the semester. The solution lies in finding a balanced approach that recognizes a C average as a passing, acceptable grade while perhaps considering lower-grade limits for other activities, rather than setting an arbitrary floor that jeopardizes the enjoyment of sports and the inclusiveness of our student body. Let us instead foster an environment where students feel supported to succeed, understanding that participation in athletics can be just as valuable as classroom attendance, provided everyone has the opportunity to step forward.",
+ "prompt_name": "Grades for extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15710",
+   "sha256": "9c0a2cb9782f1b8209bb5039b5474d77b9b315fb572340475dd99f635f4d773f"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:16259",
+   "sha256": "a01ac4bb5be6bd2323ac826923d27ee340ee82c7092a2a6e2d785069ab25d9ab"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:16518",
+   "sha256": "7f86592dacc90e47d3b7ab329dde433dbf7566353aff717ef05d1f8aad8371d3"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.534,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 204005,
+  "dtype": "bfloat16"
+ },
+ "n_words": 473,
+ "date": "2026-12-01"
+}

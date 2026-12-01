@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:040",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "In today's world, it seems as though we are unable to function without using cars. Everyone wants to be able to drive fast and to be able to have the latest vehicle to show off to everyone else. However, with this increase in car use, we have experienced an increase in pollution, noise, and stress. Some people think that we should switch to a car-free lifestyle, which could be beneficial to us in many ways, but I feel that cars are a part of our modern society and it is too late to change.\n\nOne advantage of having a car-free lifestyle is that there would be less pollution. Cars produce many harmful gases that are polluting the air and the ground. In Europe, cars are responsible for 12% of the total greenhouse gases, which is a major contributor to the climate change. In the U.S., there are areas where cars contribute up to 50% of the total greenhouse gases. This pollution not only harms the environment but also affects our health. There have even been bans on driving in some places because the smog became so bad that it became unhealthy for people to be outside. The pollution is not only from the cars' exhaust, but also from the oil that is spilled when people are driving. In the German suburb of Vauban, they have cars, but the residents there are much happier because they don't have to deal with the pollution and noise that cars bring to their city.\n\nAnother advantage of having a car-free lifestyle is that it would be better for our health. When we walk or ride a bicycle, we get more exercise which can help us maintain a healthy weight and prevent diseases such as diabetes and heart disease. Cars also create a lot of noise pollution which can be stressful and damaging to our hearing. In a car-free city, the noise levels would be much lower which would make it a more pleasant place to live.\n\nAlthough there are some advantages to having a car-free lifestyle, I still believe that cars are a part of our modern society and it is too late to change. Cars have become so deeply ingrained in our culture that it would be very difficult to switch to a car-free lifestyle. It would also be very inconvenient for many people who rely on their cars to get to work or to run errands. In addition, there are many industries and businesses that depend on cars for transportation of goods and services. These factors make it unlikely that we will ever be able to completely eliminate cars from our society.",
+ "prompt_name": "Car-free cities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:2575",
+   "sha256": "593912b9b73b22d6fc0912c91dd4755634f74656b0ecb76e383ed525b2f82203"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:2971",
+   "sha256": "414155cf9bf39973724f01e1bab0affa21400c67ba2bcbf9ba5eb0c1b11539b5"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:1986",
+   "sha256": "0a0b396f0f436f52c7db0ce270361fda06ea78b362115a36c02a497dcba79da6"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.019,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202040,
+  "dtype": "bfloat16"
+ },
+ "n_words": 440,
+ "date": "2026-12-01"
+}

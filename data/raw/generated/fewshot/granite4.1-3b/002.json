@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:002",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "Dear Principal,\n\nI think that students should have to complete community service hours in order to pass a class because then it will get students out of their homes and make them aware of problems in the community they may never notice if they never left. It would be a lot harder for someone to see trash, pollution, homeless people, or drug dealers if they never left their homes to look at them. By requiring students to help others in their communities, they would be able to solve more problems because of awareness of what is happening in the community.\n\nIt would be a great idea because it will not only help with community service but also help with grades. A lot of students aren't good in school and they are trying to graduate but if the community service can help a student graduate, than it's all good.\n\nAlso if there's a community service required for you to pass the class then you'd have to attend and complete the assignments. Community service is about helping out the people around you so it's really good to help others.\n\nIt might not always be the easiest thing to do and everyone may not like doing it, but everyone can still go and help others. Helping others can always get you into something you like or might find the skill that you are passionate about. There's always a chance you can do more then just your duty, maybe help more then the amount you need and gain more points and do more with your time.\n\nOverall this would benefit everyone as community service can help improve one's knowledge and grades.",
+ "prompt_name": "Community service",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14362",
+   "sha256": "ad63a46160b44659b13dbebb37d9d13e874c69c0a6d823eb75171204f0aea4f2"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14123",
+   "sha256": "a99292a5aa0d0019e5691177158ac1e5dff5fc9d618ad29b01396e5c9f1363ae"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14991",
+   "sha256": "852eb53932f9190047e9f02f049c0fa5facbae918fae88f416cd8afa0b45e5ec"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.374,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202002,
+  "dtype": "bfloat16"
+ },
+ "n_words": 277,
+ "date": "2026-12-01"
+}

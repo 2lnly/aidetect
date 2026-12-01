@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:qwen3.5-4b:022",
+ "model": "qwen3.5-4b",
+ "repo": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "text": "Dear Principal,\n\nI am writing to express my concerns about what i believe is the most important aspect of a person's life; happiness. It is generally accepted that as people enter adult life , they will need a few basic essentials , such as food , clothes and housing. If those basic essentials have been met by a person, they will move on to the pursuit of happiness .\n\nFor many students that attend our school community service is an opportunity for them to do their own homework by helping other people in a more meaningful way, like cleaning up the trash and removing waste .My view is that children who work and can finish a job quicker than their fellow classmates are the true leaders. Not only will they help to make our school community better but they will help us as a person become happy too. It is the responsibility of the school to teach them the importance of doing community service. However if all my opinion that community service will make them more happy .But do you really want children to work?\n\nFor children who have their own interests to pursue they are not willing to waste their time on work .Why do you believe that kids are obligated to participate in a certain thing? Do you not know that everyone can find happiness somewhere else and there will always be someone with no interest in the work .\n\nSincerely ,\n\nStudent",
+ "prompt_name": "Community service",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14495",
+   "sha256": "7c9b78f51f2a0579dcd3ceb07eb4b46d10d5fa169e5908c1587e8def1f217db2"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15041",
+   "sha256": "aef7e89090f9c001e5b49aa23cf4b00df44da76f8eec275c86be2618cd66b6bd"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14672",
+   "sha256": "4bea4bd3a253fbeb04375e9d1fc17bd07867642d6eac91320a2dccd6bafcd86c"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.463,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 204022,
+  "dtype": "bfloat16"
+ },
+ "n_words": 245,
+ "date": "2026-12-01"
+}

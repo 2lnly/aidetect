@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:027",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "When most people are driving, they are distracted by their phone. Every time they get a message they answer immediately. Drivers lose their attention of the road for an average of 2 seconds on each message they receive. This can easily result in a fatal collision. If the driver takes their eyes off the road for a few seconds, the result may not be so bad. For example, if there is a pothole on the road, the driver may take their eyes off the road for a couple of seconds, but then look in time.\n\nHowever, when a driver is talking on the phone, they are still distracted by it, especially when they are using Bluetooth headsets. It is easier to respond to messages on a smartphone than to talk on a cell phone because the user only has to say 'okay' or 'yes'. If you have to say more to answer the question or if it was a lengthy message, then it is harder to stay on the same subject or to drive safely. Another problem is that the driver's mind is not completely on driving when they are texting because the text messages could be about something completely different. They might have been laughing about a funny story from the last week while driving to work.\n\nA study has shown that when drivers take their eyes off the road for four to five seconds, there is a very good chance of them being involved in an accident. For example, if a driver is talking on the phone with their partner, they may not see an obstacle that is coming up on the road. However, if they take their eyes off the road for around 2 seconds, they are more likely to take another action. It is suggested that the safest way to drive is to not use a cell phone at all. Instead, turn it off or switch it off while you are driving. In addition, when you are driving, do not read emails, make calls, or answer texts. This way, you will have full control of the situation, and you will not get distracted by the distractions in your phone.",
+ "prompt_name": "Phones and driving",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:1086",
+   "sha256": "b33594a07203657912094cdc7d2659aa827f4d186a0ec2df78e41e5f1dc9b5e4"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:96",
+   "sha256": "61a522d5b0abecd3a48594dd624f6002b5422f042a9775cba8e47c8a17a632f0"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:1061",
+   "sha256": "b51c8ebed7945b7575333bd19054421226dcda619fd6529c36f7b5ab1eb4a1f7"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.245,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203027,
+  "dtype": "bfloat16"
+ },
+ "n_words": 363,
+ "date": "2026-12-01"
+}

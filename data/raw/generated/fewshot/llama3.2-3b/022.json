@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:022",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "Community Service: A Key to a Brighter Future\n\nCommunity service has been an essential component of individual growth and civic responsibility for decades. It is a vital factor in shaping the character of our young people and ensuring a harmonious coexistence between generations. While some may argue that community service should be left to voluntary efforts, I firmly believe that it should be made mandatory for all students, starting from an early age.\n\nBy engaging in community service, students gain valuable life skills such as teamwork, communication, and problem-solving. These skills are essential in making informed decisions in both personal and professional settings. Moreover, community service promotes social responsibility, allowing students to develop a sense of ownership and appreciation for their community. By giving back to their community, students demonstrate their commitment to the betterment of their society, fostering a sense of responsibility and respect for the rights and freedoms of others.\n\nFurthermore, community service provides a platform for students to develop their self-discipline and self-control. By assuming new roles and responsibilities, students learn to prioritize tasks, set goals, and achieve objectives. This growth in self-discipline is crucial in tackling the challenges of adolescence and setting them up for success in their future endeavors.\n\nSome may argue that requiring community service will infringe on students' personal time and freedom. However, I believe that this is a misconception. By making community service mandatory, schools can integrate it into the curriculum, ensuring that it is aligned with academic priorities and not compromising them. Additionally, students can benefit from this program, developing their character, and setting them up for a brighter future.\n\nIn conclusion, community service is an essential component of individual growth and civic responsibility. By making it mandatory for all students, we can instill valuable life skills, promote social responsibility, and develop self-discipline in our young people. I firmly believe that this program will have a lasting impact on the lives of our students and contribute to a brighter future for our society.",
+ "prompt_name": "Community service",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14099",
+   "sha256": "117c6865f850c5363a02678d94e8580011f247b54cfc9b8a2c2ffeec2b3f9078"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:13620",
+   "sha256": "042ac8960acd75ce5250f939234e3ff954a592d29e6b56ea43ca0aff7ae1816e"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14262",
+   "sha256": "62e7364bf1a35d1089c51ee7ac13ffbdf28fbeb0efb795e7b470588918014127"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.475,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201022,
+  "dtype": "bfloat16"
+ },
+ "n_words": 332,
+ "date": "2026-12-01"
+}

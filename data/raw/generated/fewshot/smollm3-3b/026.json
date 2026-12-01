@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:026",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "Extracurricular activities should be required for all students. I think that every student should participate in at least one. One of the many reasons for this is that it will give students experience in a specific activity they enjoy, which they could pursue when they get older. Participating in something that interests them can really help them excel in their life goals. Another reason is that it helps students develop a sense of community. Most extracurricular activities have members from a variety of backgrounds who can learn from one another and make friends. This can be really beneficial to students who may struggle socially. Finally, participating in these activities can help students learn how to manage their time better. This is because they have to attend meetings or practice sessions at a specific time every week, which can help with their organization. When students can manage their time more effectively, they are able to balance their school work and activities better. I believe that every student should participate in at least one extracurricular activity to benefit from these advantages.\n\nWhen students participate in extracurricular activities, they are able to find something they are passionate about and develop a sense of community. If a student is passionate about playing basketball, for example, they can join the school team and work towards a common goal. This helps them develop social skills, such as teamwork and communication. Furthermore, when students participate in clubs, they get to meet people who share similar interests. They can then expand their network of friends and learn new things from each other. Participating in these activities also teaches students to work with others to achieve a common goal. They learn how to compromise, communicate, and make decisions as a group. These skills are essential for success in school and in the workplace. In addition to helping students develop social skills, participating in extracurricular activities can also help them learn how to manage their time. When students participate in clubs, they have to commit to regular meetings and practice sessions. This helps them learn how to prioritize their time and stay organized. They learn how to set goals for themselves and how to work towards them. These skills are essential for success in school and in life.\n\nWhen students participate in extracurricular activities, they develop social skills, such as teamwork, communication, and problem-solving. They also learn how to manage their time and prioritize their tasks. They develop a sense of community and learn how to work with others to achieve a common goal. These skills are essential for success in school and in life. They prepare students for college and careers, where teamwork and communication are highly valued. Students who participate in extracurricular activities are more likely to be successful in their futures because they have the skills to succeed.",
+ "prompt_name": "Mandatory extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:6333",
+   "sha256": "1c298edafddd82a2322f8cf04a7089fc5295fe0e67537d104aa99f08990d6cb4"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7500",
+   "sha256": "cc1a06dadedc04b52e5f6038c9bdd16991872e78a35f8278d8ab2a00460290ce"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7108",
+   "sha256": "be3527276dd55ed021ade566411a3796206bb3b72332c6c36d6bd8bbcf899685"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.037,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203026,
+  "dtype": "bfloat16"
+ },
+ "n_words": 471,
+ "date": "2026-12-01"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:002",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "Dear Principal,\n\nCommunity service has a lot of benefits, especially for students. For a student it's good to practice their life skills like helping others and working as part of a team. Community service can also give you a sense of self-confidence and self-worth. It makes you realize what is important in life and what you can contribute to the community. Moreover, it also teaches you how to handle difficult situations and make decisions that are not just about yourself, but about the community.\n\nI think that community service should be mandatory for students. In a society that values community service, we should encourage students to take on this role. We should be inspired by the idea that we can make a difference in our communities. I believe that by being a part of community service, students can develop a sense of responsibility and civic duty. This can also make them more aware of social issues and problems that need to be addressed in the community.\n\nAdditionally, community service can help students to develop skills such as communication, problem-solving, and leadership skills. These skills are essential for personal and professional growth, and can be applied in a variety of settings. For example, if a student is involved in a community service project, they may have the opportunity to work with different groups of people, learn about different cultures, and develop their communication skills.\n\nIn conclusion, community service is an essential part of a student's development. It provides students with opportunities to develop life skills, gain experience, and make a positive impact on their communities. By making community service mandatory, we can inspire students to take an active role in giving back to their communities. I believe that this is a great way to promote social responsibility and civic duty among students.",
+ "prompt_name": "Community service",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:13824",
+   "sha256": "207f34a37ac7d7dbc286b67ffd78b229698e56cf24ac9619075daa23cfe62533"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14095",
+   "sha256": "80d9390936aa497fa687bffd84c104da44f6a98ae8e42fc894cb5095e554f07c"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:13775",
+   "sha256": "bf162c8c2359249ca4a7244af516699aea3404ef828e343dc26c9a9b27c97ad3"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.002,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201002,
+  "dtype": "bfloat16"
+ },
+ "n_words": 301,
+ "date": "2026-12-01"
+}

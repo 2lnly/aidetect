@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:qwen3.5-4b:000",
+ "model": "qwen3.5-4b",
+ "repo": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "text": "Cars are not necessary in modern life. The reason why this is true is because of the environmental damage that cars cause. Cars produce a lot of toxic gasses that contribute to the overall pollution in the cities and the environment. The Paris air ban is a good example of this. Cars also cause a lot of traffic, which results in more accidents, which result in more people losing their lives and suffering from injury.\n\nAnother major disadvantage to cars is that they contribute to global warming. The main cause of this is the fact that cars use oil, which creates a lot of carbon dioxide. This is very harmful to the environment. Carbon dioxide is a greenhouse gas that contributes to global warming. Paris is already suffering from this due to the pollution.\n\nThe fourth reason why cars are not necessary in modern life is because people are not healthy. People tend to use cars to get around. This means that people spend a lot of time in a car and don't walk. Walking and using public transportation is better for the environment as well as the body. The best thing is to use both, which would reduce the amount of cars on the road, and improve the overall health of the people.\n\nIn conclusion, cars are a product of modern life and can be replaced. They cause a lot of pollution, which is very harmful to the environment. They contribute to global warming and are a major cause of health issues in people. The best thing to do is to use public transportation and to walk more.",
+ "prompt_name": "Car-free cities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:2971",
+   "sha256": "414155cf9bf39973724f01e1bab0affa21400c67ba2bcbf9ba5eb0c1b11539b5"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:2292",
+   "sha256": "41028910beeccd9156aa76fffe109c65f206aee861459cf97a1f4dae0977ad90"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:2824",
+   "sha256": "dfce29942fe6aab24be70960354b1a4cd80061f180b6190ba8b4e4061d420084"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.004,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 204000,
+  "dtype": "bfloat16"
+ },
+ "n_words": 269,
+ "date": "2026-12-01"
+}

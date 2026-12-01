@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:034",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "I recently came across some arguments for and against the electoral college. I had heard that the electoral college was outdated and unfair to the citizens, and that is true. I disagree with the notion that the electoral college is outdated because it has been the same for decades and has worked for the most part. In fact, most presidential elections have been decided by the winner-take-all system in each state.\n\nHowever, I think the electoral college is a great way to encourage candidates to campaign in every state, not just the swing states. For instance, in the 2004 presidential election, John Kerry did not campaign in any state that did not participate in the electoral college. This is not true for presidential candidate who is running in only one state, they do have more chances of getting their candidate elected in those states.\n\nI believe that if the electoral college is abolished, presidential candidates will start campaigning in every state, not just the swing states. They would have to campaign more across the country in order to win the presidency. This is actually what John Kerry did and it paid off in some ways.\n\nFurthermore, I don't think the popular vote is a reliable way to determine the winner of the election. As in the 2012 presidential election, Barack Obama won the popular vote by a landslide, but lost the electoral vote to Mitt Romney. The electoral college is a better way to determine the president, as it takes into account the differences between the urban and rural areas of the country.\n\nIn conclusion, while the electoral college may be unfair to some extent, I believe it is a good system that has worked for decades. It encourages candidates to campaign across the country and it takes into account the differences between urban and rural areas. Therefore, I believe we should keep the electoral college.",
+ "prompt_name": "Does the electoral college work?",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:20244",
+   "sha256": "16f3fb391b051c5464dcd92061adc0bbb55a642e15473be83397a71a3ebf09c0"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:19283",
+   "sha256": "29ff06a3ef5f45bd3228ad230bfe98abf130a7e2856f09ba545254e256770b62"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:19339",
+   "sha256": "945f7e731d97678f7f49511c9a838939268aaaf344411e9381aec73aef6c9631"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.152,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201034,
+  "dtype": "bfloat16"
+ },
+ "n_words": 316,
+ "date": "2026-12-01"
+}

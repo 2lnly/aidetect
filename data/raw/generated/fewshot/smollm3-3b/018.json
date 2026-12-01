@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:018",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "It is sometimes essential to ask other people their viewpoints before making a decision, for instance in decision of whether or not to buy a house. One single perspective may lead you to think that it is the right choice when it may not be. Asking for diverse opinions, however, provides you with a variety of perspectives on the issue, making sure that your decision is made after careful analysis, not after a rush or emotions take hold of you.\n\nIn a study that involved analyzing the buying process for people who bought houses and then made comparisons between the process of buying a house alone with one consultant to that of two or three consultants, it was found that a single opinion can greatly influence your decision when you're under the influence of stress and anxiety, such as when buying a house. A study in England (2003) showed that many of the buyers who chose not to use a mortgage broker were negatively impacted by the lack of professional advice. These people didn't seek multiple advisers but rather bought a home in haste, only to later regret their purchase and end up in financial struggles.\n\nMoreover, research suggests that asking multiple people's opinions provides different perspectives to consider, which is often critical, as the truth and advice aren't just found in a single individual but rather the accumulated and various thoughts and experiences of those around you.",
+ "prompt_name": "Seeking multiple opinions",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25860",
+   "sha256": "7451f5fbe51b550a73f412f86f83e000327ebdf7acd71860c71c2c968292c0aa"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:24706",
+   "sha256": "68baf6a0654ebe69723ee01ed1328ba46b119c941dff4ba02f7ca7f6fcc34e9b"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25760",
+   "sha256": "1eb314c5615e0c54821d19127c0748a7422bf7a9c7f3dfc0493c7fee11ae8c08"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.401,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203018,
+  "dtype": "bfloat16"
+ },
+ "n_words": 238,
+ "date": "2026-12-01"
+}

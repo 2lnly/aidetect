@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:028",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "When trying to make a big decision, many people prefer to ask just one person for advice. However, asking more than one person can be much more effective in making a decision. This is because different people have different thought processes and perspectives, which can provide more comprehensive and informed decision-making. As the saying goes, \"the devil is in the details,\" and having multiple opinions can help uncover those details that may have been overlooked. Furthermore, asking more than one person can also provide a more objective perspective, reducing the influence of personal biases and emotions.\n\nIn my experience, I have seen firsthand the importance of seeking multiple opinions when making a significant decision. For instance, when I was choosing a college, I sought advice from family members, friends, and even a school counselor. I asked each person to share their thoughts, concerns, and advice, and I carefully considered their input before making my decision. By doing so, I was able to weigh the pros and cons of each option and make an informed decision that best suited my needs and goals.\n\nIn conclusion, asking for advice from more than one person is a wise decision-making strategy that can lead to a more informed and effective choice. It allows you to consider different perspectives, weigh the pros and cons, and make a decision that takes into account the needs and opinions of others. In a world where decisions are often complex and influenced by various factors, seeking multiple opinions is a crucial step in making a decision that is well-rounded and thoughtful.",
+ "prompt_name": "Seeking multiple opinions",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25135",
+   "sha256": "98955c0a498a19e0798e1156ae204ea62f7b6b717a14d1dd4a7a484c0035cd69"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25564",
+   "sha256": "0490acb25e19700cb1f2fc1474721d025bddef20701d9e3b4d7a4e5905f2059b"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25287",
+   "sha256": "798fc291849e3ffa9118d8314c9beaee8da4dfc394f99997ecf231bbdf37d190"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.139,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201028,
+  "dtype": "bfloat16"
+ },
+ "n_words": 262,
+ "date": "2026-12-01"
+}

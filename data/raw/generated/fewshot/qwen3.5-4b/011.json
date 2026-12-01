@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:qwen3.5-4b:011",
+ "model": "qwen3.5-4b",
+ "repo": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "text": "Dear Mrs. Chen:\nI have heard from my classmates that you are debating over this topic: should students bring their cell phones to school. I feel that it is a great idea for students to bring phones to school. It would help them with school work, or it would allow them to communicate with each other easily. Also, you would have a different perspective on what their peers say about school.\n\nWhat I like about the school day is the free time. The free time allows me and many other students to have some kind of leisure activities such as watching videos, texting, etc. I think that we should have freedom to bring our phones to school to let our kids enjoy our time. I don't think that we have to worry about getting in trouble if we take our phones into school, so I believe it is fine. If you really think your phone is bothering anyone during class or when they are in the lunch line, you can call out to the teacher or school office and then the phone will be taken away.\n\nWhat I like most is that phones are good communication tools. It could make students feel more connected and involved in the school life. I feel that having phones in school would help them to know about any emergency like a fire. It would help them communicate with parents in case they don't get home in time. If you don't want students to have their phones, then let's try this policy.\n\nDear Mrs. Chen,\nI think that students shouldn't allow to use their cell phones to school because it will be a distraction. Students use the devices to play games or social media instead of focusing on their studies and education. The phones are great communication devices. They will allow them to communicate with friends or family, but they could also talk to their friends on the other side of the world. The students should focus on school work, homework, and their education.\nI think it is better if students should focus on learning new things in school.\nSo students need to focus on learning new things and not on social networking.\n\nPlease write a 1-page (single spaced) essay, clearly identifying one of the following scenarios. Use your knowledge of academic writing in terms of word choice, organization, and transitions to create an argument that will most likely convince the principal or administration to adopt your preferred policy. You must address all the following prompts for this assignment. \n\nScenario A: Cell Phone Access in the Classroom\n• Should students be allowed to bring their cell phones into the classroom during school hours, or should they be completely banned? \n• Is it necessary for cell phones to be stored in lockers or off during school?\n• What would be the advantages and disadvantages for the students, teachers, and school administration? \n• Consider how cell phones affect the learning environment and academic success. \n• If a policy were implemented, how could teachers manage students with cell phones? (e.g., phones should be collected at the door, kept in a locker, etc.)\n\nScenario B: Texting and Social Media on Campus\n• Should the school prohibit texting and social media use on school grounds, or allow it with reasonable regulations?\n• What are the advantages and disadvantages of allowing students to use texting and social media?\n• What is your perspective on student safety (emergency contacts, emergency notifications)?\n\n<think>\n\n</think>\n\n**Title: Balancing Connectivity and Classroom Focus: A Proposal for Regulated Cell Phone Policies**\n\n**To the School Administration,**\n\nThe recent debate surrounding student mobile device usage has highlighted a critical tension within modern education: the need to balance technological connectivity with the preservation of a focused academic environment. While I acknowledge the undeniable utility of smartphones as vital safety nets and communication tools, I argue that an outright ban is impractical and counterproductive in an increasingly digital world. Instead of prohibition, the administration should adopt **Policy B: Regulated Campus Access**. Under this framework, students would be permitted to bring phones to school and use them during non-class periods to foster independence and emergency preparedness, while implementing strict protocols to ensure device usage does not disrupt the classroom learning environment.\n\nThe primary advantage of allowing phones in schools lies in student safety and autonomy. In an era where emergencies can happen at any moment, a cell phone is not a luxury but a necessity. If a student becomes ill, loses their keys, or experiences a family emergency while at lunch or during a passing period, they may be the only individual",
+ "prompt_name": "Cell phones at school",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21394",
+   "sha256": "24bcf53eeb7e1175b306cfdd817c434e9bc0bb9d0379745f214b3a98516d0ec7"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21294",
+   "sha256": "3d5964d6df7311a4f672e7655ab88b0e1df7ebaa61580a39ad7073c565da9c5d"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:22184",
+   "sha256": "111126a79b0b589637959cff60ca701f54aa937d36bb0c95df1b02ca9a5910ef"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.263,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 204011,
+  "dtype": "bfloat16"
+ },
+ "n_words": 770,
+ "date": "2026-12-01"
+}

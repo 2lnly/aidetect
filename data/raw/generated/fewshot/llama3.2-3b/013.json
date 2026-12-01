@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:013",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "In the present day, technology has transformed the way we live and learn. The rise of online education has opened up new avenues for students to learn and access educational content from anywhere in the world. With the increasing trend of online learning, there are also concerns about the impact it can have on the quality of education. One of the most significant advantages of online education is that it offers flexibility and accessibility to students who may not be able to attend traditional classes. Students with disabilities, those living in remote areas, or those with conflicting schedules can now access educational resources and engage with courses that fit their needs.\n\nHowever, there are also potential drawbacks to online education. One of the major concerns is the lack of human interaction and face-to-face communication. Students may struggle to build relationships with their peers and instructors, which can lead to feelings of isolation and disconnection. Another concern is the difficulty in gauging student performance and understanding the quality of education provided. Online assessments and feedback mechanisms can be limited, making it challenging for students to evaluate their own performance and progress.\n\nUltimately, the key to success in online education lies in finding a balance between the benefits and drawbacks. To mitigate the risks, educational institutions and online platforms can provide students with opportunities for regular feedback, support, and guidance. Additionally, incorporating interactive and engaging learning materials, as well as providing students with tools for self-assessment and reflection, can help to enhance the quality of online education.\n\nReferences:\n* DeLorenzo, K., & Sancila, D. (2009). The Benefits of Online Education: A Study of the Effectiveness of Online Courses. Journal of Educational Technology Systems, 38(3), 251-263.\n* Martin, G. (2012). The Impact of Technology on Education: A Review of the Literature. Journal of Educational Computing Research, 46(4), 375-394.\n* Park, J., & Kim, B. (2016). The Effects of Online Education on Student Motivation and Self-Efficacy. Computers in Education, 100, 164-173.\n* Wu, W., & Chen, L. (2018). The Effects of Online Education on Student Engagement and Academic Performance. Journal of Educational Technology Systems, 47(2), 141-155.\n\nNote: These essays are written in a neutral tone and represent different perspectives on the topic, including both advantages and disadvantages of online education. They also include references to external sources to support the arguments presented.",
+ "prompt_name": "Distance learning",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:22680",
+   "sha256": "7e794a0f78960d4c2bafe2a56fa290eaf0b0ddd8e1224fc5a65a981d34ba6199"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:23109",
+   "sha256": "ceebee2482be62c22ccceee5a6bf940ffc734eab4f08c671f9bd5edb60ed0ef8"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:24202",
+   "sha256": "f4d166b7563ccb95a3572846f805db2b87311459dd55e24d29c51ea95c1d75ff"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.052,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201013,
+  "dtype": "bfloat16"
+ },
+ "n_words": 388,
+ "date": "2026-12-01"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:026",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "I disagree with principal because everyone wants to do their own thing and just relax and hang out with their friends. what if someone dont have friends or sombody dont feel like making new friends or get bullied thats not nice at all. somthing in school has to be for the kids that want to sit around and be social. I know some of the kid wont do it because they have other things they have to do and they think you waste a lot of time doing that. most of the kids dont know whats go on and they wont be interest by it.\n\nsome thing that is important to remember about kids is that, when you make decision, you need to think about others, not just yourself. your choice is not the right choice because its for your benefit. the principal think that it good for the whole school but it doesnt make a better school to start with. somthing other school may say different about that, just like everyone is different their feelings should be respect by everybody else and even the teacher.\n\nAlso you would think the student would say yes because they like the activity or maybe they get invited by a friend, but what about kids that dont feel the same way? Its not their choice to get bullied if they dont have the time. the whole school get to be involved by talking to students, listening to the concerns and also by reaching out and asking if they want to join. Make sure you give people there own choice to do something that they dont feel interested about, in this case it would be extracurricular activities.\n\nsometimes teachers who feel that their teaching method isn’t getting through can end up thinking, well if the student is just not interested than they will quit so its a good choice for them. the student can stop caring about the subject that they cant see the future or why would they. Students that are interested have more chances in the future\n\nIn conclusion, the principal is only thinking of some not everyone and that everyone want to do different things.",
+ "prompt_name": "Mandatory extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7700",
+   "sha256": "51186e46a9deb19d684987914762ad7fefd33919226e853f746970705d2f4f3a"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:6689",
+   "sha256": "401df5579e93b6e50b2aed57b95457a0049430348691d5551397f814f983969d"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7659",
+   "sha256": "003729ec177e5b4c6ecaafbcbfd2db8e9ef7727b171301cfccd573e1e22295c5"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.438,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202026,
+  "dtype": "bfloat16"
+ },
+ "n_words": 364,
+ "date": "2026-12-01"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:005",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "To the Principle,\n\nI have been thinking about why we have to be fair in sports, even with some of those kids that aren't on top of their work .  Those kids who get the grades that are good that usually have friends that are in their team too. If a kid that does bad has a friend on their team like I do with my friend I go to school with , even if they do have bad grades it wont be bad as much. But the problem is if the team is very good it is good for kids. And i think we can have sports and we can do more good work if we let kids on sports with A's 70 or up . Students should have to participate but ,we have to do better than one 70. We should also try to tell people why that the students that have bad grades will do more to go back to be on the team if that the team was doing bad. Those kids that were getting low on grades need some attention.  If you say a student cant play on a team because there grades are not good, we cant help and that's one reason that bad grades do not happen. Sincerely Alex Gonzalez",
+ "prompt_name": "Grades for extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15445",
+   "sha256": "d867642ea98666c9acd7822b68a58e8d1645282af316e2d0d9785c838e3e2397"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:16100",
+   "sha256": "2a58e9d143f70041820a864c4a71e40e1d7842ad1d753bdb58f3aab6325ccbf4"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15818",
+   "sha256": "d0c7ff5ec44e158b93af80c0ffc026ac666c845cdde9d77480645f0a30fc6474"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.39,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201005,
+  "dtype": "bfloat16"
+ },
+ "n_words": 217,
+ "date": "2026-12-01"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:006",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "One of the primary reasons we should have to participate in extracurricular activities is to develop skills and personal character that benefit a student through life. Studies have shown that students who participate in extracurricular activities tend to have better attendance and GPA's than those who don't participate, and to perform well on standardized tests. Participation in extracurricular activities also helps in developing teamwork and communication skills, problem solving abilities, and leadership skills. These skills are highly valued by employers in the workforce.\n\nMany schools have established extracurricular activities programs in order to encourage students to get involved and participate in a wider range of activities. This is one way of giving students the opportunity to engage in an activity that they have an interest in and explore a new passion or skill, for instance, band, sports team, robotics club, drama, and other extracurricular clubs. Because these activities have such a wide range, a student can engage in something they may enjoy and learn skills such as discipline, self-improvement, and communication. Moreover, getting involved with an extracurricular club such as band or a sports team shows a student commitment in their extracurricular activities such as contributing their time and energy, showing dedication to their club or team. Furthermore, extracurricular activities teach personal responsibility such as meeting commitments and follow-through to achieve goals or achieve success within those clubs or sports. Many students develop in the skills and attitudes needed to succeed in other areas such as careers and personal life through participating in an activity.",
+ "prompt_name": "Mandatory extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7708",
+   "sha256": "fa4409394394f98f04f89c2babda2c378f6860968179348706e72b0e7dbeed1e"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7500",
+   "sha256": "cc1a06dadedc04b52e5f6038c9bdd16991872e78a35f8278d8ab2a00460290ce"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:6537",
+   "sha256": "0d951cba39e56fa85c56009bab1e3d17f225525e2909256e54e1cebf81bd7023"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.445,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201006,
+  "dtype": "bfloat16"
+ },
+ "n_words": 255,
+ "date": "2026-12-01"
+}

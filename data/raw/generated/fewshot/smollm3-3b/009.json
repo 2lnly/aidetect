@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:009",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "One of the biggest advantages of having students design their own summer project is that they can have the freedom to choose what project they do. While many teachers assign summer projects, there is always someone who dislikes them. When students are allowed to pick their own projects, they are given the opportunity to find the assignment that they are interested in, or at least something they can work with. If a teacher is forced to assign a project to every student, chances are there will be at least one that almost every single student hates. Therefore, giving students the ability to choose their own projects gives them a chance to become involved and motivated to complete their assignments.\n\nAnother benefit of having students design their own summer projects is the time involved. Teachers tend to assign projects with a lot of structure to them and give a due date. This sometimes makes it so that the assignment has to be completed very quickly, meaning students do not get a chance to work with other materials or research as needed. Students also get a chance to work at their own pace. By letting students be more involved in choosing a project, teachers are also taking less time out of their summer to assign a project.\n\nOverall, students need the opportunity to select their own summer projects. While some may argue that teachers should control these projects to make sure all students get something out of it, student-chosen projects seem to benefit every student more. Students can choose the assignments they want to work on, as well as work on their projects when they are most likely to be able to concentrate. By allowing students to be involved in the selection process of their own summer projects, teachers give the students the motivation they need to work to do a good job, and the freedom to pursue the project they want.",
+ "prompt_name": "Summer projects",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4249",
+   "sha256": "ee50ad6087355be6fe9e7188ce5341cd945e7c534ef7e3ed214dbb24120ac690"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4518",
+   "sha256": "2f3221aa666daefe6cc1732caa6775b563fe0b61bb31b035e3dabace3fb6f27d"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:3642",
+   "sha256": "57f421d20bb56eb9201cdb03ca567d32f23d7b5a0face68c230f6cfd78385ce6"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.338,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203009,
+  "dtype": "bfloat16"
+ },
+ "n_words": 320,
+ "date": "2026-12-01"
+}

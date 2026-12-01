@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:031",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "Mr. Allen,\n\nI believe we should have the cell phones policy change because the current one is too strict and I think the kids will learn better. This policy states that students cannot bring phones into school or even use them during class. We could use them in case of emergencies such as if we are sick, or if we lost something or forgot something that we have. But we can't even use it for emergencies if it isn't allowed to come to school, which makes it useless to us, the students.\n\nAlso, we have the responsibility to learn and to educate ourselves. If we could access the internet on our phone we could learn new things we wouldn't be able to learn with the textbooks. This could also include homework and school related work.\n\nAnd if we do have the cell phones policy, even though we can bring them in, I think there should be rules with it. Like, no phones during class, you have to put it on silent and you can't text your friends, but you can use it to access the internet and for emergencies like I mentioned before.\n\nSo with these points in mind, I think that with the right policy cell phones could be a beneficial tool to the students of Southfield High School.\n\nSincerely,\nStudent",
+ "prompt_name": "Cell phones at school",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21273",
+   "sha256": "d37fce38bb653621ac3aa99cdf2ae3db134fe8dbeb21b15cb34dce1a9396f4e0"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21473",
+   "sha256": "2d23a6cd8db157dcd63c8624fee521059831946223fd0564a1c1cfdd472236a2"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21998",
+   "sha256": "878336c135fba9859915728781e1e92869b814b459e7d59bd4b24875744feac1"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.209,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203031,
+  "dtype": "bfloat16"
+ },
+ "n_words": 222,
+ "date": "2026-12-01"
+}

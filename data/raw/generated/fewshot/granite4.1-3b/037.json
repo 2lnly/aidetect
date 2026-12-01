@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:037",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "Phones and Driving\n\nDo you have a cell phone that you cannot let go while talking to your loved ones or reading emails? Well if so then there are some drawbacks to having your phone glued to your side. \"Almost 80 percent of drivers admit that they engage in at least one risky behavior behind the wheel involving their phone, whether through texting, answering a call, or looking up an address or GPS navigation instructions,\" says a article by Kelly Wallace and Larry Copeland.\n\nCellphone use and driving can be a big safety hazard for you and many others as you are at risk of more and more accidents with every single call or message that you take. Studies and data from surveys have shown that, \"while dialing a phone, motorists' risk of being in a crash is 4 times greater than for drivers not using a cell phone.\" In the year 2014 alone 3,179 people were killed because of texting or talking on their cell phones while driving and there is no question that this will become an even bigger concern. People are so addicted to their devices that they don't see any possible danger behind their actions and believe it wouldn't happen to them. However, no matter the device; be it your phone, iPad, laptop or the Xbox, people should understand that it should be used only in safe and permitted zones, and never while operating heavy machinery like an automobile.\n\nLast Name 5\nConclusion:\n\nNow more than ever before, we can see just how detrimental using a mobile device can be for us when we should be focusing solely on driving. The fact that most modern day drivers are so consumed by their phones makes them incapable of driving properly as they are too distracted by whatever is going on their device and not by their immediate environment and surroundings.\n\n\"Commonsense should not be a matter of contention, but a matter of agreement\", says author Anonymous and common sense should apply that phones should not be used while driving because you can easily cause an accident and a fatal one at that if you get too distracted while you're on the road.",
+ "prompt_name": "Phones and driving",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:253",
+   "sha256": "a3a617534dd76d731a5866e266216772c257b24bfb931e0adb92275fe16e8c6e"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:912",
+   "sha256": "bd9a477c887170f3a44f4e406078dcf59b4aedef8a42195d16285c29cf41e6bf"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:28",
+   "sha256": "ae4227d73e6cec2b0ab24a55b1c96c4ad64ad714e0e4aece921c1130aa02db0a"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.484,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202037,
+  "dtype": "bfloat16"
+ },
+ "n_words": 365,
+ "date": "2026-12-01"
+}

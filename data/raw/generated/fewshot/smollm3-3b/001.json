@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:001",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "Dear principal,\n\nI am writing this letter to express my concerns and ideas about cell phones in schools. As a student at your esteemed school, I've been considering how our use of cellphones can impact the learning environment and overall student safety.\n\nFirstly, I understand that banning all cellphone use isn't practical, especially given that emergencies such as family emergencies can occur unexpectedly and require quick response time. Therefore, a compromise such as allowing cellphone use only during lunch breaks would be beneficial for both the students and faculty.\n\nThis policy would give students the opportunity to stay connected with friends and family while allowing faculty to better focus on their primary responsibilities without constant interruptions. Furthermore, students would not need to disrupt their peers or teachers by texting or making phone calls during class time. Instead, these distractions could be avoided by simply using the cellphone during designated free periods.\n\nI believe this policy could enhance the school experience while ensuring that both students and teachers are able to work together effectively. If I had a student phone policy like this in place, I imagine many of my peers would appreciate being able to use their phones in a more structured environment.\n\nThank you for considering my thoughts, and I look forward to any feedback or discussions you may have on this topic.\n\nSincerely, \n[Student's Name]\nStudent's ID\nCourse Title",
+ "prompt_name": "Cell phones at school",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21380",
+   "sha256": "ecd5432653b17ffc19f4b1980b955e5ba2ba21898a6b4a75b70a15cb2fda7f40"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:20848",
+   "sha256": "cd80af0ad04ac802d491e7fcd2d3524feca5a5c7abf46aad3d8187975054b859"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21094",
+   "sha256": "22b8f796ab95af283f70d33b4545847eec231a7a48f08d35005e48afb9786aec"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.388,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203001,
+  "dtype": "bfloat16"
+ },
+ "n_words": 231,
+ "date": "2026-12-01"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:035",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "Dear Principal Martin,\n\nIt is my understanding that you are planning on changing the academic standards of students who want to participate in sports here at Oak Ridge High School from C average to B. I disagree with this change for several reasons, and I will elaborate upon these points in the letter that follows.\n\nThe first thing I would like to point out is the following: I find it hard to believe that all students in Oak Ridge are capable of getting a B average. To be able to achieve a B average in most high school courses, one must be either extremely intelligent, extremely diligent in completing their assigned work, or both. This is not the case for every student, and by removing all students with a C average, you would essentially be eliminating a large portion of our student body. By removing them, you would have a significant reduction in the number of players needed for each sports team.\n\nAnother point that I wish to make is that students who have a C average grade are still capable of participating in activities. If they are able to pass the courses, they should still have the opportunity to participate in activities outside of school. There are many extracurricular activities that are based on different standards, such as clubs and music, and they still have the opportunity to participate in these despite having a C average.\n\nA third point that I wish to make is that students should be able to choose their own path in life, and it is not your place to restrict them from this. Having a C average should not mean that you are not capable of participating in sports. These standards were put in place because they were meant to be standards of minimal quality, and in order to maintain quality, all players must be held at the highest level. However, I disagree with this mentality, and instead feel that in order to maintain quality, standards should be in place so that only students who are capable of participating in sports should be allowed to play. Therefore, all students with a C or better should be allowed to play, while the students with lower grades should have to try harder to reach that level, instead of simply being eliminated.\n\nLastly, I would also like to say that I believe that having all students play with a B average would create a sense of elitism, where only students who have achieved an academic standard of excellence are allowed to participate in sports. This is a mentality that does not encourage all students to participate and enjoy activities, as it would only allow a select few to play. Therefore, I strongly disagree with this change, and would instead like to see the standards changed to simply a C average.\n\nIn conclusion, I am writing to express my disapproval of the recent decision to change the academic standards for students participating in sports from C average to B. The reasons I have mentioned in the letter explain the reasoning behind my opposition to this policy.\n\nI hope this letter finds you well. Please don't hesitate to get back to me if you have any questions about the policy.\n\nThank you for your time,\n\n[Your Name]",
+ "prompt_name": "Grades for extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15841",
+   "sha256": "8372572c212a7dfe9ce0a618260291ee50d69025a96430f3499b215963fd9674"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15710",
+   "sha256": "9c0a2cb9782f1b8209bb5039b5474d77b9b315fb572340475dd99f635f4d773f"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15649",
+   "sha256": "9f41c73f2ea31eaf7fb83eb59e755e570e0609c5e3e1028bc27566eb6de4549a"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.166,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203035,
+  "dtype": "bfloat16"
+ },
+ "n_words": 548,
+ "date": "2026-12-01"
+}

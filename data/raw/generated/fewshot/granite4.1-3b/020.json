@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:020",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "Not only have car's pollute our air they also damage our environment. Car's create toxic gases which travel through our atmosphere and causes air pollution. This can cause severe respiratory issues or even worse. Our water is also becoming contaminated by these poisonous chemicals from car's. A few of those chemicals are mercury, lead, nitrogen and carbon monoxide. These toxins end up in the ground water and can kill our animals and fish and make them unable to survive in contaminated waters.\n\nAnother major effect caused by car pollution is acid rain. These chemicals create acid rain when they reach higher levels of the atmosphere where moisture and air collide, causing these gases to form acid and rain back down on to earth. This acid rain has major affects on the environment. When acid rain reaches our lakes and rivers it can kill off our wildlife. The chemicals in the rain will seep into plants and can eventually kill the soil. This then forces plants to die causing food chains to get broken and out of balance. Finally, when trees die, the carbon that they held in place will be released back into the atmosphere.\n\nIf people were to try to limit how much they drive, there would be less pollutants in the air. This would be better for everyone and all living things. Also, if people chose to use other forms of transportation such as walking, riding a bicycle, using a motorcycle, or even hitchhiking, there would also be a positive effect on our environment. With the decrease in the pollution caused by motor vehicles, it would also help in the decreasing the amount of carbon monoxide and toxic gases in the air and water. This is the reason why car usage should be limited.",
+ "prompt_name": "Car-free cities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:2771",
+   "sha256": "aef5862da13d43a4be65da21e4060662fab67ed7a991b1a4311eac0ff814f3d3"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:1934",
+   "sha256": "63c688f715e2df96b0abe457e23145af88ceb8a094b2d33c2b7543b8358ecea1"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:2671",
+   "sha256": "1314260ea340084831c0f57e2b5baaf29c16000f3dd33e0a01564b0e3c26038e"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.331,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202020,
+  "dtype": "bfloat16"
+ },
+ "n_words": 296,
+ "date": "2026-12-01"
+}

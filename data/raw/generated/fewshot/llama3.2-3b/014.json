@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:014",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "State Senator,\n\nMy name is [Name], I am writing to express my opinion on the issue of the Electoral College. I firmly believe that the current system of electing the president through the Electoral College is outdated and should be replaced with a popular vote.\n\nMany people may argue that the Electoral College system is a fair representation of the country's diverse populations, and that smaller states have a voice in the election process. However, I would argue that this is not the case.\n\nFor example, according to the information provided by Richard A. Posner, in the 2012 presidential election, Barack Obama won 332 electoral votes, while Mitt Romney won 206 electoral votes. Although Romney won the popular vote, he lost the presidency due to the electoral system. This highlights the fact that the popular vote does not always determine the outcome of the election.\n\nFurthermore, as Bradford Plumer points out, the Electoral College system is vulnerable to voter manipulation. For instance, in 1960, Richard Nixon won the popular vote but lost the election to John F. Kennedy due to the electoral system.\n\nIn conclusion, I believe that the popular vote system is the fairest and most democratic way of electing the president. It ensures that the winner of the election is the candidate who has the most support from the American people, rather than the candidate who wins the most electoral votes.\n\nI hope that you will consider my opinion on this matter and take the necessary steps to replace the Electoral College system with a popular vote system.\n\nNote: Essays 1, 2, and 4 are in a more formal tone, while Essay 3 is written in a more casual tone.\n\nNote: The essay topics can be changed to suit the student's writing style and the teacher's requirements.",
+ "prompt_name": "Does the electoral college work?",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:19531",
+   "sha256": "3bdd5334f05a855abc065426b4e38f374d1376a5578edd332be1e7f7e4ee6f32"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:19260",
+   "sha256": "2dd8a26b3c707596e00b8e666d68e012e6145ab657a708d1e777c8268cce1322"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:19368",
+   "sha256": "44ae4184b3a5ac8fc03c1f0b85d04412a84ca7f24a0857307c3ae16219ea3632"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.103,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201014,
+  "dtype": "bfloat16"
+ },
+ "n_words": 299,
+ "date": "2026-12-01"
+}

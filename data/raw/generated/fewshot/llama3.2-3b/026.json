@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:026",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "For Students who want to go to college or even to different jobs in their future they need to do after-school clubs, sports and many other groups because that can help their futures career in some way. An example, if your the best student and student at sports at school then one day you want to become doctor so then that sport must come to your help. Or if your not the best student at a school but your good in drawing then one day you must have your drawing skills help to your student get a career job.\n\nBut colleges are now looking for students to join their extracurricular clubs when applying for a college. Which is a very hard criteria because not everyone have such options, which can have many problems like not enough funding or limited participation which some clubs can be very hard to join because they are filled with many student so that you don’t even get an idea of joining one at school or you don’t have to pay anything, however, not everyone is able to join so. Thus creating that students be only the perfect students get the opportunity because those who don’t qualify its usually get by doing community service for some reason so many colleges have different criteria that you just do normal after-school clubs and groups like clubs is sports for instance and they would require you to have to have been in a school activity in past year for minimum 2 weeks which you don’t even have a team sport to join such clubs for in past 2 year and although student have limited funds as well. Here. Since that student may also be excellent and contribute the team, However their funds do not match in every club so that it is not possible to complete. By joining every school club then getting into college can also be very challenging.\n\nJust like my grandmother always told me you must take something from each subject so that you have better marks. One of my subject is english when she took is very good that she could not move. Therefore she used to take it for all her assignments in class because that really helped me to write some good reports. My parents did the same with me and they always help me with all my school work. Then, there was one sports team that I had. To start playing for school, I took physical therapy which may seem useless. Then at first one week or so after I took physical therapy. However, I feel sick. Also it seems that my legs hurts every night after practice because I practiced for a few weeks more which meant it wasn't physical therapy. And my parents had to take out the money to pay a medical bill. Although when the month went on then after more than 2 weeks of I had enough of doing sports. And also started playing practice because I do my chores.\n\nAccording to the original parents statement which is you must take something from each subject. The example that I gave above may show how my subject got better because of helping. If you always take it for each school work, you can really improve. Just take time to understand from what subject you are getting it from so you can get your work done right. The rules of taking a time out for 4 week before practicing sports, which helped me a great deal in understanding the body for taking my health at any cost for other things.\n\nEveryone agrees on having a balance between college preparation and student's freedom to engage in a self-chosen program of study and also to participate in an extracurricular or sport. We should focus to having students’ participation by attending to students’ desire of joining clubs and the responsibility they hold, because the students know they would not participate in a club which is to the advantage of most students. To have that benefit they should have the freedom to join and get a feeling of that satisfaction of participation, which can’t be gained if the system had been only focus on colleges criteria so students aren’t to feel any sense of disappointment about their career later so can avoid or is to put away all the negative at the students’ own choice. Essay 4",
+ "prompt_name": "Mandatory extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:6866",
+   "sha256": "369cab89e28afdd324a6d286d67f4f9f1baaf1dafca4d181245f04b8121fc29a"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:6437",
+   "sha256": "d28eccd3a7b9d037c454f85f9a99f29865bb1e474f25ee8f5aa987c6b73324e0"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7355",
+   "sha256": "ee1287f74b7a0a58f19923d4d8f8fc4c6ac4a8fd3565e18c49af61659d50779e"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.424,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201026,
+  "dtype": "bfloat16"
+ },
+ "n_words": 734,
+ "date": "2026-12-01"
+}

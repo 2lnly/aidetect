@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:024",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "Dear President\n\nThe Electoral College is a vital part in choosing the President and Vice President and keeping a strong democracy in America. This is why I think that we should keep it the way it is.\n\nOne thing I want to discuss is that every state no matter how small contributes to the national outcome in some way. In each election, candidates spend their time going to places in order to raise votes. This means that places with more people such as the biggest states contributes more to the whole country, but places such as California, Texas and Florida contributes too. Small states are vital to the election process, and I believe they should be taken seriously.\n\nSecondly, the Electoral College avoids run-offs. When we vote in any state, there is always one choice we should avoid, that is running a race again, only in another form. Presidential candidates are already more cautious during their campaign when they target states that have a higher percentage of votes. This also makes the election more precise, and therefore more predictable.\n\nLast but not least, the Electoral College can determine the certainty of the outcome of the election. Under the electoral college, there is only a possibility of having a tie in the national outcome of an election (or at least extremely rare). This is because, the electoral votes for each state is set, where only the winner takes all.\n\nTo conclude, in the system we have today, the Electoral College works great, and is necessary for our nation.",
+ "prompt_name": "Does the electoral college work?",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:19687",
+   "sha256": "685f91163a9d93e778f3c6c720aa54dd30828b0e0c8722cce7cf96cd37d4241b"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:19083",
+   "sha256": "2f03f74de1bc6f70b4d74e6c3f4b53b44f87ad54a36497e6c7c198af8d084488"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:20619",
+   "sha256": "8ac7b67ee7c04d7629157a737cf42a631a026274fcfd51c6afa098b745a61fb2"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.408,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202024,
+  "dtype": "bfloat16"
+ },
+ "n_words": 257,
+ "date": "2026-12-01"
+}

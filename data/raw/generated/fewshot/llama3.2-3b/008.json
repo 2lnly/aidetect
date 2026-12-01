@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:008",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "Many of us struggle to choose the right one, sometimes it can be difficult to choose just one thing or one product, like when purchasing a car, because of the many models available or when choosing a school or career. When people get confused or unsure about what to choose, we turn to people in our lives, such as friends and family members, for guidance and opinions. \n\nSeeking multiple opinions can provide a well-rounded view on any product, service, or situation. The idea behind seeking multiple opinions is that we are less likely to make an irrational decision when we seek the input from several sources. This is known as the \"dilution effect,\" where we are exposed to various perspectives and are forced to evaluate these multiple viewpoints.\n\nIf people get conflicting opinions, it may make them consider the options in a more holistic manner and assess each viewpoint based on the underlying principles of the product or service. The contrasting opinions might reveal flaws in the individual decision, that if they have looked only at the situation from a single angle they might not have noticed. For instance, while seeking opinions, you may not realize the difference that the colors might make in a room until someone else has pointed it out. \n\nThere are some occasions when you may not need a multiple set of opinions for the decision. It is true in certain circumstances, when people are a group of experts, or when the decision involves only the choice of one course of action, and when multiple opinions are a repetitive process or that of \"kicking the tires\", that you would likely get similar opinions among the group. However, in the majority of situations, especially those with less complex and intricate details, seeking multiple opinions can provide invaluable information to make an informed decision.\n\nThere is a case where this practice of seeking opinions is detrimental, particularly for the individuals involved, because some may be swayed by external opinions rather than making an independent decision based on their own values and priorities. Hence, there is a need for an internal validation and critical analysis that could outweigh the weight of an external opinion. \n\nIn conclusion, seeking multiple opinions has its benefits and drawbacks. In most situations, it is recommended to seek a diverse range of viewpoints before making a final decision. However, it is always important to remain vigilant about the potential drawbacks and maintain an internal decision-making framework that complements external input.",
+ "prompt_name": "Seeking multiple opinions",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:24902",
+   "sha256": "3962aa9dddabc91142a5bfa1c7ba1ba176512c7a43d8f27386927f64675acac2"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25678",
+   "sha256": "29cef9dccfe4668c1a1e0625abe950e1af5cdb9b9c7fc1de13cf82881fb07f67"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25739",
+   "sha256": "f265c20123846ae2c7ee7aadf58c51ece487bafce888cc92c2c7d5e3fae99895"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.284,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201008,
+  "dtype": "bfloat16"
+ },
+ "n_words": 415,
+ "date": "2026-12-01"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:048",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "When making an important decision, most people opt to ask for only one person's opinion or advice, while many experts would agree that it's better to gather a variety of opinions from multiple sources before coming to a decision. This allows you to consider multiple perspectives and approaches, increasing the chances of arriving at a well-informed, well-reasoned, and ultimately, the best solution.\n\nBy seeking multiple opinions, one can gain a more comprehensive understanding of the situation and avoid potential pitfalls and mistakes that may arise from relying solely on one individual's viewpoint. For example, in business or professional settings, gathering input from multiple sources can help identify potential issues or areas for improvement that might have otherwise gone unnoticed.\n\nMoreover, when considering gathering advice or opinions, one should also take into account the context and circumstances surrounding the decision. A situation that may be suitable for a single, confident advisor may require input from a group of people, whereas in situations involving significant risk or high stakes, it's more likely that more than one person will need to weigh in.\n\nIn addition, some individuals may have biases, motivations, or personal agendas that can impact the accuracy and validity of their advice. Seeking input from a diverse range of people can help mitigate these biases and ensure that the information gathered is as objective and unbiased as possible.\n\nOverall, gathering multiple opinions and perspectives before making a decision is a wise and informed approach, not only because it enhances the chances of making a better decision but also because it fosters a more collaborative and inclusive approach to problem-solving. In today's interconnected and increasingly complex world, seeking guidance from others is an essential aspect of personal and professional growth.\n\nThis essay emphasizes the importance of seeking multiple opinions when making an important decision and explains how it can lead to better and more informed decision making. The author explains how it can help to gain a more comprehensive understanding of the situation, identify potential pitfalls and mistakes, and avoid biases and biases. The author also emphasizes how seeking input from multiple people, context and circumstances surrounding the decision, and using diverse people, can help to make a better decision.\n\nHere's an overview of the argument:\n\n* Thesis statement: Gathering multiple opinions and perspectives before making a decision is a wise and informed approach that enhances the chances of making a better decision.\n* Claim 1: By seeking multiple opinions, one can gain a more comprehensive understanding of the situation and avoid potential pitfalls and mistakes that may arise from relying solely on one individual's viewpoint.\n* Claim 2: Gathering input from a diverse range of people can help mitigate biases, motivations, and personal agendas that can impact the accuracy and validity of their advice.\n* Claim 3: Seeking input from multiple people can lead to better decision making and foster a more collaborative and inclusive approach to problem-solving.\n\nLet me know if you need anything else!",
+ "prompt_name": "Seeking multiple opinions",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25931",
+   "sha256": "68941bc6fec30316d37f2cd0e4cce0a313e0a5141c6184e424a01d9a6596e287"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25660",
+   "sha256": "bd0d4c726ef4970fd9fac7f060a8009d2e25344f920be3066a2233ac1ba14aef"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25535",
+   "sha256": "1388d9ec4b9ba1787727fc9b61277a1022c368df6b7f529b20e2301214c36f28"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.41,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201048,
+  "dtype": "bfloat16"
+ },
+ "n_words": 495,
+ "date": "2026-12-01"
+}

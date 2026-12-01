@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:025",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "As a student, I think that the policy on sports is just unfair. It seems like taking away a valuable resource to most students. You can take away a calculator on an exam because it would be cheating. You can take away the computer. These are all tools that would be unfair to take away, but you are taking away a passion of many. So why should students be prevented from pursuing what they love. These students might have dreams of going to a top school and have a scholarship waiting for them. Why deny them that opportunity to make there dreams a reality. By limiting the opportunities, we are just limiting the future of our students. \n\nMany students also have to make decisions that require good sportsmanship skills such as playing on a team and cooperating with teammates and opponents. If you deny these students this opportunity, you are not helping them become well rounded adults. \n\nMany students also just want to be able to enjoy there education without pressure. If you have to have a B average, then a lot of students are not going to be happy, but are going to feel pressured. Some students may just give up all together if they do not have the ability to play sports.\n\nI believe that most teachers know there students. If a student is struggling in class, most teachers will have an eye out for them. Most will be able to identify those students who just have a C average, and give them the extra help that is needed.\n\nAlso, if this policy is applied, we would lose some amazing teams and school pride.",
+ "prompt_name": "Grades for extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15241",
+   "sha256": "ac1c23048452b3956f5fa3d109b3119dd640337cca92c18a3dd691256004e079"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:16259",
+   "sha256": "a01ac4bb5be6bd2323ac826923d27ee340ee82c7092a2a6e2d785069ab25d9ab"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:16251",
+   "sha256": "1fe7b141a3321ff7c63c42153e2cf43fcb5fb5ef6797358197f3817fbe819c89"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.257,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203025,
+  "dtype": "bfloat16"
+ },
+ "n_words": 276,
+ "date": "2026-12-01"
+}

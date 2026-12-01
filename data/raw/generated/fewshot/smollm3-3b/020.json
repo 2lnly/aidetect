@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:020",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "If more people start limiting car usage it can help our environment to get better and also have less air polution. Everyone should try and go by bike, walking, skateboarding or even a scooter. But many people dont because they think that the roads are too busy with other car drivers so its too dangerous. The goverment could make more bike lanes and walkways where people could go if they dont want to use the car. Also some people may not have a way to get where they need to go so maybe public transportation would be a good idea. With less car usage, pollution would decrease which would help animals and humans stay healthy. Thats why alot of countries like the UK, Denmark and Germany have started to have car free days in many major cities.",
+ "prompt_name": "Car-free cities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:2238",
+   "sha256": "298245cd876f525544791d5edcd2c3189d4fe35d5e123a0da5c6df1441faa9e3"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:2120",
+   "sha256": "548fb7bffd7c488bcccc74bd7491a8a5348de95f2b567c0068f4b83fcdf08c1e"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:1620",
+   "sha256": "70982634252df9931e040a08ea26544e435806bb1bac42e5fadcdc3bbab2c9c6"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.176,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203020,
+  "dtype": "bfloat16"
+ },
+ "n_words": 137,
+ "date": "2026-12-01"
+}

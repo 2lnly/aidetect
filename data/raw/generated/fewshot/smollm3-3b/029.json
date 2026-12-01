@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:029",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "Not all summers are exciting like some peoples. With long days of school and homework most student's summer days could not go without extra stress from school projects. Why are many student's being forced to do summer projects? While school breaks are meant to be exciting and fun it seems more stressful for some students. When people say break they think about time off without stress free summer without thinking about projects required for school. Students have been stressing about what assignments to get and grades for classes. Then suddenly summer projects pop out and now the students start to panic because now they have to stress about this even though the year ended. The point of summer projects being required is for the students to finish the school year stronger and ready to go on to high school.\n\nBecause summers have lots of free time not much student's utilize their summer wisely, projects could encourage summer activity that combines skills with students knowledge from school. On another perspective not everyone will have a specific knowledge about the type of project. How should I create projects to accomplish their goals when I never use this skill in school. Every teacher puts in stress during their breaks even students, students stress for grades. If schools could just let students study during summer break without being forced it would reduce summer projects' stress which student's need.",
+ "prompt_name": "Summer projects",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4541",
+   "sha256": "aed8143d6f0f1fa8076a0f3d9be9fe02857ec02c47105852cfac6d75209ce97e"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:3603",
+   "sha256": "fe09ded2c6ced913624b6ef7c7d8c106724b12bd2cf4719bf1aeb2a55f9b3d63"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4418",
+   "sha256": "6acf2d3744592f06cbe7dfd500151095803e007b647277e0ed81f021bd565fa4"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.586,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203029,
+  "dtype": "bfloat16"
+ },
+ "n_words": 234,
+ "date": "2026-12-01"
+}

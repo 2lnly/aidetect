@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:004",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "Dear State Senator,\n\nIn the last election, I believe that the Electoral College helped us to have a fair presidential election. We should keep it because it is fair and the best way for the election to work.\n\nThe Electoral College is a good idea. In the article What Is the Electoral College, the author talks about how \"In the 2008 election, Barack Obama won 52 percent of the popular vote, but lost the electoral college to John McCain, winning only 46 percent of the electoral votes.\" That is why the Electoral College is important for us to keep. In other words, this means that even though a candidate may have won the popular vote, if they did not win in the Electoral College they do not win. This is a fair idea, because that candidate did not get the full support from the people of the United States.\n\nAlso, another reason to keep the Electoral College is that in the article it says, \"Each candidate running for President in your state gets his or her own group electors, and state laws vary on how the electors are selected and what their responsibilities are.\" This means that the states are in control, but the electors are there to support the candidate they think is best for the job.\n\nIn conclusion, the Electoral College is the best idea for the presidential election because it is fair and it ensures that the president actually has support from all of the United States.\n\nSincerely,\n\n(Your Name)",
+ "prompt_name": "Does the electoral college work?",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:19735",
+   "sha256": "95d3c037de769c30362588566b1852d681916767d037e1d4937f3b3a00a5b01d"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:19339",
+   "sha256": "945f7e731d97678f7f49511c9a838939268aaaf344411e9381aec73aef6c9631"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:20419",
+   "sha256": "cb565e430549034c31f435e4fd009e3f15b60bd3adcd3d2aaa040f1ef9540727"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.094,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202004,
+  "dtype": "bfloat16"
+ },
+ "n_words": 253,
+ "date": "2026-12-01"
+}

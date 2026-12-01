@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:039",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "Summer is time for fun, for the kids and the adults. When thinking about summer, you most likely think of beach trips and fireworks. A few people may think about the projects and homework you will get over the summer, but that is rarely the case. Teachers should assign summer assignments, though. Here are a few reasons why teachers should assign homework during the break.\n\nFirst, this can be a great way for teachers to see how well students will do during the upcoming school year. Summer assignments can show what the students are capable of doing during the school year. Teachers can see how much effort the students have put into their homework over the summer, and how well they will do when it's time to start school again. The homework should be fun, though. Summer should not feel like school. This is a time for students to relax and unwind. The homework should not feel forced. It should be something fun to work on. For example, having the students learn something new over the summer break. A fun topic like learning how to do magic tricks. This can be done by reading books about magic, doing the tricks, or even putting on a show for the class to see.\n\nAnother reason why teachers should give out homework over the summer is to give students a break from school. When school is in session, students can get very stressed out. Summer break is a way for the brain to get a rest. This is also a time to go outside, play, and socialize with others. It is a time for the brain to have some downtime, and be able to recharge. Taking breaks from school is healthy for the brain. Teachers can make sure that the break is beneficial to the brain by giving out homework that is not too complicated. If the homework is too complicated, students might become frustrated and feel like they're back in school. This can be very stressful, and could ruin the fun of summer.\n\nSummer assignments should not be something that makes students feel bad. They should be fun. Summer break is a time for kids to relax and have fun. Not have to worry about school for a little while. A summer assignment should make them feel good, and excited about doing their work. It's a time to learn something new, have fun, and catch up on anything they might have missed during the school year.",
+ "prompt_name": "Summer projects",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4749",
+   "sha256": "557aa4112d03ad348a23d633d12a73dbad5e896b842f3f1c6f2c05a6f9653809"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4718",
+   "sha256": "ccf6b0acfb3cfa328e24091bd5b8be74dd34cf90ab672f495a273f0df131a900"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4510",
+   "sha256": "1e1c672b39098b2faa583902f324350255f08a457e98ccfb4e48a70ff6ff214b"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.007,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203039,
+  "dtype": "bfloat16"
+ },
+ "n_words": 414,
+ "date": "2026-12-01"
+}

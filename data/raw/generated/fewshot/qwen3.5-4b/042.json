@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:qwen3.5-4b:042",
+ "model": "qwen3.5-4b",
+ "repo": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "text": "Dear principal,\n\nI need some assistance for me and my roommate when I want to write an essay. Can I ask if my essay will be counted for our teacher's? If so, how many questions I have to answer? If I get them all correct will I get the points? Can you give me more help with the essay? Is it right to go to the principal's office if my essay is not passing?\n\nSincerely, a student\n\nI need a \"special\" or \"trump card\" so we can all have a better look at some of the best students in this grade and I have to show that I deserve it. When you show up with a \"special card\" I will give the students a pass and will grade the test the way they want. In a matter of time I will look at these grades and then I will decide how it's worth the money they put in the box. I feel as though all students need it so they can see if the system works as you think it does.\n\nMy favorite hobby is collecting rocks from different parts of the country and sharing them with friends. They give me lots of energy. It is a hobby because I really like it and I spend time collecting the rocks. I don't often have time to do them but when I do, I want to do them right. Sometimes it can't be helped but I will leave. But, my goal for each time I go out and look at rocks is that I will get as many rocks as possible to fill the box with different rocks.\n\nMy hobby also makes me feel good and the most fun I can have without talking to anyone else. My hobby also brings out the best of my personality so that I can show myself off to people that don't know what I am doing. It also helps me feel good because it makes me want to get more.",
+ "prompt_name": "Community service",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:13875",
+   "sha256": "cc9c2e782afa8a60e5c7c6d9d6e66fdedc4ec60a8194e184ca94fef2f923e9d5"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:14999",
+   "sha256": "0c756f72ea9a3d50f8add8fab81dfdc040f03a3d02772bc282a66c66fe097e7e"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15018",
+   "sha256": "d26cbf7ed57fda529a8a18e389ef2aa5c913801089c59fa0c1809ab67db306e9"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.377,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 204042,
+  "dtype": "bfloat16"
+ },
+ "n_words": 336,
+ "date": "2026-12-01"
+}

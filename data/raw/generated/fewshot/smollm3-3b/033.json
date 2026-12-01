@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:033",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "Attending classes at home isn't necessarily the new classroom, but rather the new solution to one of society's major concerns. Schools struggle to keep children engaged because of their focus being on smartphones and television for the majority of the day. One possible solution is the idea to incorporate video conferences into online education. Online video conferencing can be a valuable addition to school learning for several different reasons, most being more available, effective, and fun for students than an in person class setting.\n\nThe idea that online video conferences can be more beneficial to students is proven through the variety of options students can have when using different software. Schools can choose to utilize software that is either free or for a low price.  Most of these software options do not have the cost of school fees to invest in, which makes the overall cost of virtual education much less expensive. There are also a variety of programs available that offer different features.  With video conferencing, schools have the ability to organize projects, present information, ask questions, hold discussions, and provide additional support. The best feature is that schools can get real-time feedback and better communicate with students to avoid mistakes.\n\nAnother reason video conferencing works better in online classes than traditional teaching methods, is because it allows teachers to break up the curriculum in more entertaining and interactive ways. Since most classes today use textbooks for lectures, this makes the class feel monotonous. On the other hand, a teacher can utilize various activities including hands-on demonstrations, team projects, debates, group discussions, and other activities to keep students more engaged. Overall, the online environment helps students be more engaged while staying away from distractions outside the home setting.",
+ "prompt_name": "Distance learning",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:23354",
+   "sha256": "e4c59d4d26655032df2527dfa6b58551274be53cfb1bc8d88b01403ef89aeb20"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:23809",
+   "sha256": "45683aaad8f10a3d947be223f36e70ecb1c9edc9602a7cfae80434bc51d4a6ce"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:23550",
+   "sha256": "cb6c0d124fa3979aebd40e862874af7b13a6d8adb577ca55352c2ba50a768f91"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.428,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203033,
+  "dtype": "bfloat16"
+ },
+ "n_words": 289,
+ "date": "2026-12-01"
+}

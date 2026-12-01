@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:qwen3.5-4b:006",
+ "model": "qwen3.5-4b",
+ "repo": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "text": "Students have many reasons for why they don't join extracurricular activities. This includes too many activities at school, a full schedule, and the fact that it's a waste of time. This is why I agree with the principal and they shouldn't make joining activities compulsory.\n\nStudents have many activities to choose from at school, and a lot of them don't even know how to participate. For example, there could be a chess club, a soccer club, a baseball club, a volleyball club, and a basketball club. Each of these clubs require different skills and experience to join. Students who don't know what to do for themselves can be forced to pick one of them and might not enjoy the club they get picked for. If the student isn't interested in the club, then they will be bored and it won't be helpful.\n\nAnother reason I agree with the principal and they shouldn't make joining activities compulsory is because some of the students have to work part-time jobs after school. If they have to go to a job and go to a club, the student would have less time to go to the club. They would be late and they wouldn't be able to attend all the meetings. If the students can't make the job, the whole family will be in trouble.",
+ "prompt_name": "Mandatory extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7814",
+   "sha256": "01a9b389cc183da4f40c655b5c5c6c8de3bac8794f5514f071e6ae8fff8403e1"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:6489",
+   "sha256": "210a13161b8c93bea299e91270bffcc4e4be1c175ab00c876a33992a8d1c36ec"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7359",
+   "sha256": "98044d09ad21875e65aaafdf416a9e396757d74ca9a892991e726f3ee9d4385e"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.084,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 204006,
+  "dtype": "bfloat16"
+ },
+ "n_words": 221,
+ "date": "2026-12-01"
+}

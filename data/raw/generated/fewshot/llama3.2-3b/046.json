@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:046",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "To get a good education you need to know more than just the regular stuff you get from a teacher in school. The regular stuff will help with learning some of the things that are on the test. However you are going to lose touch with something really important, how to be a well rounded person. When people say that the only way to be good at a specific activity is by practice. This is what most extracurricular activities will be teaching you. Now you will know how to play basketball or how to read poetry but you will also learn how to get better and not to fall behind, you will get to know what makes the other team weak and you will use that knowledge to get better, you will use this to achieve your goals. In a job, to do any successful job you have to be willing to put the hard work into your craft and practice like every day to keep from being stuck in a job or not being able to do any other job.\n\nTo put it simply in the other word extracurricular activities are a must, because they will help you get a well rounded person and it will make your personal best you have more chances to success. So if you are trying to achieve the best things and make a good future you need to put in a great effort for one specific activity at the very least one activity that you are interested in. And don't just focus on winning in this you could give others a good influence you make new people you may learn some things too so your gain. and do more for society than yourself you have many chances so use it. Doing extracurricular activities can make you the leader of what you will be.\n\nSome people might say that extracurricular activities are not necessary and can be replaced with good grades and school experience. This argument is wrong because the people that did well in school without doing any extracurricular activity could not have gotten so good. Without extracurricular activities, some may have never found their interests. Also, extracurricular activities are great because they allow the student to participate in an activity they love with people that share the same passion. This gives them more time for socialization and friend making. Many schools try to help students to develop good communication and interpersonal skills by offering various extracurricular activities and sports that students can participate in.\n\nThere is a long list of famous famous people, like Timbaland, Dr. Dre and Justin Timberlake who did a part of their time at there school for an extracurricular activity which they loved. They found out they were good and their love for music had started. Most of those people went and worked for major music companies and played their songs all over the world. Their passion and love for the activity they participated in got them so far and is an example of why joining extracurricular activity is key to a big part of there life.\n\nEveryone must be curious about an extracurricular activity it's a lot better than sitting in class and hearing from teachers. By the time you sit on that seat on that boring class and hearing that same teacher teach that same old thing, you will not find anything special you find yourself bored and wish you were participating in another activity.\n\nNow a days being part of any extracurricular activity will be a very smart choice to be given to the people you know so they have to think a little while a long before telling their parents if you have some advice about extracurricular activity this would be good advice. Here’s why. Once your parents find out what their child wants to do extracurricular activity they will realize the importance of not choosing an activity but instead choosing an one that you feel interested to do, because it’s these kinds of people who usually turn out to be successful and that they take life less seriously. For instance when you were in the 4th grade you couldn’t really do anything or chose extracurricular activities at that time but let me ask you are the ones who end up being in their colleges now with the scholarship’s to their favorite institution? That is not possible if you don’t take interest in an activity early, with people like yourself who are born in a small family and didn’t have much money to spend on every thing your parents would spend your money on whatever you would need so that you can participate in a different school activity to gain valuable experience, education and character development from that. There may not be",
+ "prompt_name": "Mandatory extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:6381",
+   "sha256": "c66370bab2e0d14fc4fec2ede73bbe1f4d275dcaf3b39d8542fd3ce47e2de06f"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7418",
+   "sha256": "722392038a6ef52dff5f73e4e7a7a978a6aa2f05160facfcf060f8c78fdb8cde"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7108",
+   "sha256": "be3527276dd55ed021ade566411a3796206bb3b72332c6c36d6bd8bbcf899685"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.407,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201046,
+  "dtype": "bfloat16"
+ },
+ "n_words": 798,
+ "date": "2026-12-01"
+}

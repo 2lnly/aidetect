@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:038",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "In a world where people have different opinions and perspectives, getting advice from multiple people can help you make a better choice. One reason this is that different people have different backgrounds and experiences, which can provide unique insights into a particular issue. For instance, someone who has lived in a certain city their whole life may have a different perspective on the city than someone who has only recently moved there. Another reason is that multiple people can offer different solutions to a problem, and by considering multiple perspectives, you can choose the best solution. Furthermore, getting advice from multiple people can also help you to identify potential pitfalls and risks, and to develop strategies for overcoming them. Overall, getting advice from multiple people can help you make a more informed decision that takes into account different perspectives and experiences.",
+ "prompt_name": "Seeking multiple opinions",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25160",
+   "sha256": "e1aec063c92c0639d44da421aa87bfe87657b55572b52917819c6d875d11c838"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:25264",
+   "sha256": "d07a48e7ab41a1c49874e763d059e26a213ca6d27d398fe48f79e1dfe117b39e"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:24457",
+   "sha256": "ad380d162ac82ecb0699442d0358d2661fa0c3cffcd7aa5b7f9e04c5b90baec9"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.021,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201038,
+  "dtype": "bfloat16"
+ },
+ "n_words": 141,
+ "date": "2026-12-01"
+}

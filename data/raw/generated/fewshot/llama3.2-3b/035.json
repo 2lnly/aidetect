@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:035",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "I don't think this policy is a good idea. The idea that sports will improve students grades and get students to take their school work more seriously is not true. Research has shown that this has not been the case in most schools. Many students who participate in sports do not improve their grades.\n\nAdditionally, the policy would unfairly penalize students who may be dealing with personal issues or may need extra support in the classroom. It would also be unfair to students who may not be interested in sports and are willing to focus on their schoolwork.\n\nFurthermore, the policy would stifle creativity and individuality. Students who are passionate about a particular sport may be forced to drop that activity in order to meet the new grade requirements.\n\nIn addition, the policy would place an unfair burden on students and teachers alike. Teachers may be forced to take on more work in order to help students meet the new grade requirements, and students may become overwhelmed with homework and stress.\n\nOverall, I believe that this policy would do more harm than good, and that alternative solutions should be explored to encourage students to take their schoolwork seriously.\n\nSincerely, \n\nRachel M.\n\nNote: Essays 3 and 4 are similar, but Essay 3 is a direct quote from a student, and Essay 4 has more detail about why it is a bad policy. Essays 2 and 4 also both criticize the idea that sports will improve students' grades. Essays 1 and 2 are both written in support of the policy, but have different reasoning. Essays 1 and 2 have a more simplistic tone compared to Essays 3 and 4. Essays 2 and 3 are similar, but Essay 2 is more critical of the policy and the impact it would have on students. \nLet me know if you want me to add any more information or examples.",
+ "prompt_name": "Grades for extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15549",
+   "sha256": "f1d074f7a09f48918416e879e849fd34711ee4122a29e25cb53d900dec18eea2"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:15241",
+   "sha256": "ac1c23048452b3956f5fa3d109b3119dd640337cca92c18a3dd691256004e079"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:16408",
+   "sha256": "f8080f7c85a9e68afc1a48ba22dfc30f2839111ad9d12f956fe6fe330084f1a0"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.122,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201035,
+  "dtype": "bfloat16"
+ },
+ "n_words": 314,
+ "date": "2026-12-01"
+}

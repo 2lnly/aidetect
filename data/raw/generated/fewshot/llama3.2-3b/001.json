@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:001",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "Dear principal\n\nI strongly believe that students should be allowed to have cell phones at school, but only when necessary. There are some times when a student needs to contact their parents or a trusted adult about an important issue. This could be in case of a family emergency or if a student has a personal problem they need to talk to someone about. In these situations, having a cell phone is essential.\n\nAnother reason I believe students should be allowed to have cell phones at school is that it can be a distraction to turn off phones before class. However, having the option to have a phone at school can actually help students to stay on track. When students are allowed to have their phones during class, they can keep track of time and know exactly when class is ending.\n\nI don't think that banning cell phones from school is a good idea. Research has shown that allowing students to have cell phones can actually improve their academic performance and engagement. Studies have also shown that students are more likely to stay in school longer if they are allowed to have cell phones.\n\nI understand that there are some concerns about students using their phones to cheat or engage in other negative behaviors. However, I believe that implementing rules and consequences would address these concerns. If students are allowed to have their phones at school and are given consequences for misusing them, they will learn to use them responsibly.\n\nI believe that the benefits of allowing students to have cell phones at school outweigh the drawbacks. Allowing students to have their phones during lunch and at designated times can actually help them to stay focused and motivated in class.\n\nI hope that we can discuss this further and come to a decision that works for everyone.\n\nSincerely,\nJ.Miller\n\nNote that each of these essays addresses different aspects of the issue and uses different reasoning to support the position that students should be allowed to have cell phones at school, with some focusing on the benefits of responsibility, others on the benefits of staying connected, and others on the limitations of classroom rules. Additionally, note that while some students argue for allowing cell phone use in non-classroom settings, others argue that even limited cell phone use in those settings may be detrimental and not suitable for classroom learning.",
+ "prompt_name": "Cell phones at school",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:21898",
+   "sha256": "c673c9a21661cc9d418ec3de70dd48e3ecdf8fac64319fb0be272b326f8a2659"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:22088",
+   "sha256": "ce0cbd81ae5f8685c58ffeaba409c5f8e087518534450747673834b82127822e"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:22232",
+   "sha256": "4fbe9811b7947a308d4cf5921b93b31c7a559a40965ab1b9bae5f6947729a999"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.259,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201001,
+  "dtype": "bfloat16"
+ },
+ "n_words": 398,
+ "date": "2026-12-01"
+}

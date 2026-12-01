@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:qwen3.5-4b:030",
+ "model": "qwen3.5-4b",
+ "repo": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "text": "A better world with less cars is the best way to make the future, as the current world is too polluted. I will list five reasons why people would have to stop using cars in the future, as well as how life can be made better for everyone in the world with less cars.\n\n1. More cars causes more pollution. By removing all of the cars from the road we will have much less pollution in the air. This will lead to better air quality and less smoke from the cars being breathed in by people and animals. This is the first thing that would be good to do.\n\n2. If cars are banned, people will be able to find more land to build houses and parks.\n\n3. When people don't need a car to go to places, people don't have to pay money for gas. This means people would save a lot of money on gas. This would mean that people could afford to buy a better home.\n\n4. When cars are not on the road, the roads will become safer and there will be fewer accidents. There will be fewer accidents because the roads will become safe if there aren't as many cars on the road and the people driving would have more room to react when accidents happen.\n\n5. There will be more jobs if people don't need to use their cars. There are people working in the gas and car manufacturing industries who would lose their jobs. But people working in the construction industry would have more jobs building houses. This would mean that the world would be a much more peaceful and stable world.",
+ "prompt_name": "Car-free cities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:1665",
+   "sha256": "96d7fbfe6e658e871469343f71eee9423d5716cf61f384169a56dedeba43a90b"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:3017",
+   "sha256": "b2bceac89a9c5191d8e91e5e927285fb70aed8abd25684a8a14605c673aca87a"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:1682",
+   "sha256": "764619d3e308385e4ffb85d2f22ded1ff550d7ebbc98c8a3f6be32f28fb2daec"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.131,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 204030,
+  "dtype": "bfloat16"
+ },
+ "n_words": 279,
+ "date": "2026-12-01"
+}

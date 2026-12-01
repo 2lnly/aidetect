@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:009",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "Student-designed summer project is also better than teacher-designed summer projects in the way students will learn how to take responsibility and do things by themselves, especially by the end of their high school years. I think that students should be doing there own design work. One thing that they need to do is use resources. Use them to help them become more organized or focused or create plans of action and can make a plan if you need to change a situation and put your plan to action. This could help students become more responsible because you would be the one in the process of creating it.\n\nUsing resources to be a good student is to first thing to start. Use resources to get knowledge, then create an outline, create notes and begin to studying, and complete a homework assignment. Using resources is not a smart way to get an A, because they will want you to use those resources all through their research so you can make sense. Teachers just can’t read from other sources for other students unless you also pay him.\nFurthermore, being able to use resources is important as they would make student’s independent when they finish and eventually become teachers or authors in some point in there career or so to teach or teach their children. Once student learns to be independent from teachers and teacher to teacher will find them easier. I also learned that taking initiative is an important quality, as when student think about something to solve a problem they need to get information through the research. They should also use their knowledge gained from information found in order to change something they perceive is something wrong.\nBy design student, teacher won’t see this responsibility it should only be if student design. One thing is if the student take it and it’s really his responsibility so teacher will see that he or she would like to have a better future job or start his own company which the teacher can say to himself or his-self how do it make it because to such responsibility take some time, so. once the teachers have got a higher level job later they can speak at same time his new student say at them teacher of how teacher changed the students during their summer projects.\n\nIn the first three essays, the most common opinion is that the student-designed summer projects should take place instead of teacher-designed projects. In the three essays, they highlight various pros, including students taking more responsibility for their projects, being creative with their work, making better learning experiences, and having the opportunity to develop important life skills. These thoughts show the main idea that giving the students the power to take charge of the projects would have more benefits in comparison with a traditional teacher-created project. And if we use these ideas we may make the teaching system in general to be more focused and prepared for the real life career.\nWhen a student does design their projects, they develop self-motivation because they know what is it about in order to make the project different and much better if they do design in order to please others they feel no motivation in a project but they know exactly what has to be on the project and can use it to go up and achieve goals that are their desire.\n\nIn other words, it has become evident that most students will prefer designing and making their summer projects instead of taking them up by the teachers as there might have more benefits to come including getting better understanding and results after finishing project when is not giving responsibility, but mainly it will promote independence and help the teacher’s work in terms of organizing classes which have made fun activities such as, understanding summer camps ideas that is popular among the students, is encouraged the student participation in any type of business. It should all reflect on the knowledge that  when given the autonomy is who should take into responsibility to being active learners but who has given this ability, has fun to come out. It would do good if our school started teaching that after taking over that responsibility after taking over every course have to stay assigned a grade which students from the past did that with no any good for them. When did students get these qualities in what period is how they reflect today to some extent.\n\nIn short, from the above-discussed and noted thoughts, the most recommended statement will be for the teacher to not make the teacher-designed project while a student takes the designing one. And from the three essays we can see that they will show that students may gain many skills such as  in these aspects: responsibility, independence, learning experiences, skills in creativity etc., also may have more responsibility as they complete with their projects. However in school that may take over",
+ "prompt_name": "Summer projects",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:3417",
+   "sha256": "c4f02d16cac207c3e6d52a0ce1252b7560d22051d725e6d9f44b8996acf8f549"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:3946",
+   "sha256": "6b330d59895d4c76ff8d6f23273c2fccefdb19385abae111cae45eab42d2178c"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4141",
+   "sha256": "bf808318308f6e3901d4a94e4be6adc7ae32cf1069976544aafd9fb093e127f7"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.532,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201009,
+  "dtype": "bfloat16"
+ },
+ "n_words": 826,
+ "date": "2026-12-01"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:015",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "Dear Principal:\n\nPlease rethink about the new sports policy because i understand that some student's grades may not be very good but who is this school to judge these student's by there grades. If all of these student's where good at there classes then who is this school to tell them they aren't good enough to be on the sports team. Think about it what if all the good players where taken from the school and there is no more school spirit then how would that look for the school. Plus these student's put there bodies and hearts into these team and if that's all they have is they team then they deserve a chance. Yes of coarse they should work on their grades but what is going to happen to these student's who worked so hard at there sport but their grade wasn't up to par but they still need the sport for the well-being of there body and there health so what's your thoughts about all this. So please rethink and if you don't you might as well be throwing your student's who want to participate on there sports team away.\n\nYours Truly,\n\nMichael Montoya\n\n8th Grade Student",
+ "prompt_name": "Grades for extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:16651",
+   "sha256": "22af939937dbf194c9ba62e5b808b60fab5024016fc9a0a60b657005e63c6254"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:16659",
+   "sha256": "2010ab19aa10418b5e44dd5ea2f90e2268f61df9b912a0c48878fa703bc50946"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:16645",
+   "sha256": "2622b82f8cb6b4481ff1db8e57e5c0c0410f406171bfd342db76f6800e77e35e"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.338,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202015,
+  "dtype": "bfloat16"
+ },
+ "n_words": 200,
+ "date": "2026-12-01"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:030",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "Many people do not realize the negative effects that cars can cause to the environment. Many don't consider what happens when there is an explosion of cars in the atmosphere. In some communities in Germany, a town where car ownership is allowed, but not used very much, they have seen great benefits in their communities from limiting the number of cars.\n\nThe first advantage is that communities tend to see less air pollution and traffic congestion. When car ownership in communities decrease, you also decrease emissions in the atmosphere, which helps decrease smog (Source 2). According to the source, \"When smog clears up after 5 days, it demonstrates a significant decline in car traffic in the city of Paris.\" Since less cars are on the road, there is less air pollution, and less congestion, since cars are in the way of each other when driving through crowded roads. This shows that less cars can have a positive impact on the atmosphere and traffic, allowing for more cleaner air and less traffic congestion, creating a better community.\n\nAnother advantage is that limiting car usage in communities helps to prevent other problems. As a result of limiting the use of cars, more people will start using public transportation, bicycles and walking more (Source 3). Since more people are walking and using bicycles to get from point A to point B, it is obvious that more people are getting more exercise, and with that, more people are healthier. Healthier citizens are also more productive citizens. More exercise increases the ability to focus, decreases stress levels, and creates more energy overall. With the citizens in the community healthier, the community is more productive and thriving.\n\nThe advantages of limiting the number of cars in communities can create a more positive and healthy environment. Less car traffic and emissions allows the communities to see benefits in their environment and economy. Plus, less car usage causes people to engage in physical activities, which benefits them individually, and benefits the community overall.\n\nThe following essay will analyze whether or not having limited car usage in communities will lead to a better community.\nTitle: The Effectiveness of Car-Free Communities\nLength of paper: 750 words\nGrading standard: University-level\nEssay scoring: B\n\nAlthough many people are used to the idea of cars and transportation, a car-free community has become more popular in recent years. These car-free communities limit car ownership and only allow alternative transportation, resulting in better air quality and less traffic. Based on recent research, there is significant evidence that these car-free communities contribute to healthier, more productive communities. However, despite these benefits, the main obstacle to implementing car-free communities is the idea that people are too accustomed to having cars as a source of transportation.\n\nMany cities and towns have started introducing car-free areas in order to reduce emissions and traffic congestion caused by cars. Vauban is one such town that has been implemented car-free policies. Vauban is situated in Germany and was the first car-free community in the world to be built in the early 2000s. This town has about 5,500 residents and offers residents the option of buying a car, but parking facilities for cars are limited to large garages at the town's edges. Each of these parking spaces can be purchased for around $40,000, and is often seen as a luxury compared to the high cost of owning a car. According to Vauban residents, their lives have been transformed, and not only are they less dependent on cars, but they also experience significant improvements in their health.\n\nWith fewer cars on the road, the number of emissions has also reduced, leading to improved air quality and a healthier environment. According to Source 2, after France implemented a partial driving ban for five days, \"traffic congestion went down 60 percent.\" This is a dramatic reduction in car usage and is attributed to a decrease in emissions and air pollution. By reducing air pollution, residents are protected from health problems caused by poor air quality such as asthma and lung diseases. Moreover, residents in Vauban benefit from the cleaner air in their environment. They also enjoy a better quality of life in terms of aesthetics and tranquility, as less air pollution means less smog.\n\nCar-free communities also encourage residents to engage in physical activities by providing bike lanes, public transportation, and walking paths. With an increase in physical activity, the overall health of community members improves, reducing stress and increasing productivity. For instance, Bogota, Colombia, adopted a car-free policy in the city center, encouraging",
+ "prompt_name": "Car-free cities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:1269",
+   "sha256": "e5e17081dd5a28212623df7130470d56c2c849c8fe755d9cd6c13130caf976f9"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:3107",
+   "sha256": "39a551eceb9c912d4e8b88edf55f69617a703cf90690647eb6ea727bd093f08b"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:1761",
+   "sha256": "db25d4c0ad690acf7bc92ecef486ee2aeb75c8c015074bb6d443587dae844fae"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.342,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203030,
+  "dtype": "bfloat16"
+ },
+ "n_words": 758,
+ "date": "2026-12-01"
+}

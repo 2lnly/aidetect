@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:smollm3-3b:036",
+ "model": "smollm3-3b",
+ "repo": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+ "text": "Don't believe me when I say that activities in school should be mandatory. Have you ever watched the news? People are constantly complaining about teenagers lacking essential social skills such as eye contact, conversation, and understanding others. Some are diagnosed as sociopaths with zero emotional intelligence. Let's examine this. Are kids who spend their days glued to their phones even attempting to build friendships outside of social media?\n\nWhen parents don't allow their children to participate in extracurriculars because of their excessive homework or time-consuming classes they fail to realize that most of their children's friends are peers from the school they aren't allowed to participate in activities with. When a student cannot get a teacher's permission to be in a club they don't have the time to reach out to anyone. School is extremely competitive, and if a student isn't participating in an activity that only 1 or 2 other people attend then their participation is worthless.\n\nSome teenagers take up jobs or training for a hobby such as, babysitting or babysitting clubs or football camps, that's perfectly fine but after school is for work, not school activities. No matter how important that job is the most likely scenario is the following. You miss important deadlines and stress over your grades which affects your mental well-being. This affects you by affecting your grades negatively.",
+ "prompt_name": "Mandatory extracurricular activities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7659",
+   "sha256": "003729ec177e5b4c6ecaafbcbfd2db8e9ef7727b171301cfccd573e1e22295c5"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:6427",
+   "sha256": "4384b0341ddd265d1c900221d4dbcdd6ad674acf1cacbe62b21affaeefd507ae"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:6266",
+   "sha256": "5ad315cb9f462184a71c9c4797c042038a1de1ae4357fd03f27e4c8b7d00601f"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.493,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 203036,
+  "dtype": "bfloat16"
+ },
+ "n_words": 225,
+ "date": "2026-12-01"
+}

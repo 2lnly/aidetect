@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:029",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "When schools implement mandatory summer work it is important to determine who should design these assignments. Students should be responsible for designing the assignments due to the fact that they will be more engaged in them.\n\nDesigning assignments with the curriculum in mind but for their own purposes gives students a sense of empowerment as they get to express themselves. Summer is supposed to be a break from all the pressures students face in their academic year and designing a project they are passionate about ensures that they enjoy the experience. For instance, if a student were assigned to complete an essay on the impact of World War II in the Pacific Northwest, they might choose to base it around the lives of soldiers from the local area, or a topic they find personally interesting, such as Japanese internment camps.\n\nIt is also essential to note that having students design their own projects ensures that their summer work is not just busy work. When students are given a project on a topic they are interested in, they tend to put more time into it and their quality of work tends to improve. If a teacher were in charge of designing the assignments, chances are the projects would be the same as last year's. If students had a say, it would be something new and unique that they want to do, as well as something they want to know more about.\n\nBy allowing the student to design their own summer assignments it teaches them responsibility in addition to allowing them to take control of their learning. When a student designs a summer project they know they are accountable for it and therefore tend to do their best. This allows them to step out of their comfort zone, making it a fun break from school where they learn while still relaxing. By allowing students to design their summer projects it benefits them and allows them to leave school for a much needed break.",
+ "prompt_name": "Summer projects",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:3817",
+   "sha256": "92610c7de43ea2271977e46918c601a22776b8079ad25fed00a6ecf2b74f1440"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:4300",
+   "sha256": "a05b4cd1fa7046fb73c29720c87c310006180b3a99ea929ad88c5ba62c88ec72"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:3842",
+   "sha256": "a73208e2d7fdeb793239964c6f14878466d3ca628cbe4433fcd5496e28230869"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.273,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202029,
+  "dtype": "bfloat16"
+ },
+ "n_words": 331,
+ "date": "2026-12-01"
+}

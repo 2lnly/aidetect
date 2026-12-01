@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:granite4.1-3b:017",
+ "model": "granite4.1-3b",
+ "repo": "ibm-granite/granite-4.1-3b",
+ "revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+ "text": "Distracted Driving, texting while driving has resulted in 2.3 million accidents each year. Drivers' cell phones are one of the biggest contributors to this rate of crashes. When people text while they are in their vehicle they lose a sense of self, attention, and perception on the road causing accidents. Therefore texting while driving should be prohibited nationwide.\n\nDistracted drivers not only include people on cell phones or holding their phones with multiple functions like cameras or gps, but also people doing anything such as grooming, eating, talking, and daydreaming. A common term is \"multi-tasking\" used by drivers to justify their actions. There have been recent research done on multitasking that found when your brain multi-tasks on multiple things, there is only attention left for the most important task. Even on a computer there is a task manager which will let you see what programs are open on your device; if one of them isn't making it, another will suffer. In a vehicle multitasking, the more attention you give something that isn't critical for you, like talking, browsing the internet or texting, then you are leaving behind one or several major tasks like monitoring your car for collisions. This also leaves your reaction times lower because you were pre-occupied and have to return back to being conscious of your surroundings to be a safe driver.\n\nThe severity of not using your hands and attention in the right way causes crashes and loses lives on daily basis. According to the World Health Organization (WHO) it shows that in 2014 1.35 million deaths occurred in traffic accident resulting worldwide. Drivers who text while driving usually take their eyes off the road which will take five seconds, but that is long enough to cover the length of a football field at a speed of 55 mph. Some people still insist on their freedom and will argue it's their right to decide for themself. However, in New Zealand it's illegal to be on your cell phone unless in voice mode, as well as other parts of the world. Technology is something everyone must protect to ensure our road safety on every corner. Hence, texting while driving is indeed very dangerous. It can cause lives lost, and needs to be prohibited.",
+ "prompt_name": "Phones and driving",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:96",
+   "sha256": "61a522d5b0abecd3a48594dd624f6002b5422f042a9775cba8e47c8a17a632f0"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:443",
+   "sha256": "afbfb147623946b942814fd78a2b2b1089ebab61fcf9a949283380821ae00f40"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:147",
+   "sha256": "c58486e215c15c476908ba85f2112470d47b8b387f646e2fc9e69c774bfae49f"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.587,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 202017,
+  "dtype": "bfloat16"
+ },
+ "n_words": 376,
+ "date": "2026-12-01"
+}

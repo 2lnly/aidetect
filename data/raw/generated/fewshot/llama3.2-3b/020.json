@@ -1,0 +1,33 @@
+{
+ "id": "fewshot_gen:llama3.2-3b:020",
+ "model": "llama3.2-3b",
+ "repo": "meta-llama/Llama-3.2-3B-Instruct",
+ "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+ "text": "Over the past century, humanity has become increasingly dependent on automobiles. We use our cars to transport ourselves from one place to another, making it easier to go to work, go to the grocery store, or simply drive around for pleasure. However, the reliance on cars has a negative impact on our health, the environment, and our social well-being. The good news is that our modern transportation methods offer an alternative solution - reducing car usage.\n\nThe automobile has been a symbol of freedom and independence, but in reality, the air we breathe has become thick with pollutants from the increasing number of cars on the road. Research has shown that air quality in many urban areas is affected by cars. Furthermore, according to the United Nations Environment Programme (UNEP), \"One million tons of carbon dioxide are emitted every year, mainly from vehicle emissions\" which leads to climate change and global warming. Not to mention the money it costs to clean the air in urban areas, it costs billions of dollars.\n\nA great example is the city of Paris. In the fall of last year, the government implemented a series of bans on vehicles during peak pollution days. The effects were immediate, a noticeable reduction of smog, and air pollution decreased dramatically. Statistics showed that air pollution in Paris dropped by 47% with the bans in place. This solution provides a new perspective on how transportation and car usage contribute to air quality in urban areas.\n\nAs cities begin to move away from gas guzzling cars, a more sustainable and environmentally friendly transportation system takes its place, our citizens, including children, benefit from cleaner air that is not impacted by the emission of cars and truck. If there was not a drastic reduction in pollution we would be forced to deal with multiple possible catastrophies such as acid rain, desertification, or water pollution and damage.\n\nSome might say that public transportation and bicycles are alternatives to driving a car, while more advanced. They can transport many people, reducing the need for cars, providing a cost-effective means of travel. Others may argue that city planning should focus on designing walkable and bikeable communities, which should alleviate traffic and reduce car dependency.\n\nLimiting car usage is the first and most fundamental step towards a healthier and more sustainable transportation system. By reducing car usage and increasing use of clean modes of transportation, we can improve air quality, reduce carbon emissions, and enhance overall public health.\n\nWhile some people view car dependence as a reflection of freedom, for me, limiting car usage is about preserving and investing in the long-term health, well-being, of our children. The effects of our lifestyle can affect children, in years to come. As parents and responsible citizens, we need to re-evaluate how and where we live to preserve a future for the younger generation.\nWe must pass legislation that promotes reduced driving practices or even simply simply rethink our lives and try our best to walk to work for that matter. A mix of policies is needed for the varied goals.\n\nWorks Cited.\nSource 1: According to Source 1, passenger cars alone are responsible for up to 50 percent of greenhouse gas emissions within car-intensive areas of the U.S. such as Chicago and Detriot.\n\nSource 2: In 2014, air pollution in Paris recorded 147 micrograms of particulate matter, one of the most toxic gases present.\n\nSource #3: Cities such as Copenhagen and other developed cities in Denmark are heavily reliant on cycling to travel because of there efforts to move away from driving cars to get to places. (This source is a primary example but unfortunately is not cited fully.)\n\nLast Note:\n\nThe final paragraph to be used for a final answer and as final conclusion.\n\nIn this analysis essay I demonstrated that the car free or car limited idea of reducing smog and pollution is definitely worth looking into as an important and effective approach in lowering the negative side effects caused by private transportation in the modern day. The articles from different countries and areas also proves that limiting car usage can have beneficial effects in various ways such as a lower air pollution level, contributing to overall social wellbeing by making people healthier to live and have cleaner surroundings. There are many methods of approach to reducing smog and pollution from the vehicles, the benefits for society would be clear and their implementation is beneficial as well for us, the children of today, so we should pass the legislation necessary to carry out this vital objective and make some significant impacts and shifts over time and contribute to the preservation of the world's natural resource for",
+ "prompt_name": "Car-free cities",
+ "examples": [
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:3046",
+   "sha256": "5a22d3ed4f55d81640b24b3846a1e33e5fc9984b314dbde3c131e86043cc5aed"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:1620",
+   "sha256": "70982634252df9931e040a08ea26544e435806bb1bac42e5fadcdc3bbab2c9c6"
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:2824",
+   "sha256": "dfce29942fe6aab24be70960354b1a4cd80061f180b6190ba8b4e4061d420084"
+  }
+ ],
+ "sampling": {
+  "temperature": 1.428,
+  "min_p": 0.05,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 900,
+  "seed": 201020,
+  "dtype": "bfloat16"
+ },
+ "n_words": 781,
+ "date": "2026-12-01"
+}
