@@ -35,3 +35,8 @@ All four must hold. If they do, the larger pair is adopted: the bundle records i
 evaluation set is scored again with it. Held-out and report-only results are reported afterwards whichever way the
 decision goes, and are not used to decide. The time to score a 1,000-word document is reported next to the current
 pair's (0.5 s on this GPU).
+
+## Speed rule outcome (recorded before any feature of the pair was used)
+
+The 500-row benchmark of `corpus_public` took 86 s (5.8 rows/s, batch 16): above 1.5 rows/s, so the candidate stays
+Qwen3-4B / Qwen3-8B.
