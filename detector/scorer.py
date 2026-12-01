@@ -7,7 +7,8 @@ preceded by `<|endoftext|>` (Qwen3 has no BOS token), so every chunk token is pr
 - `mu[AB]`, `s2[AB]`: mu_AB = sum_v A(v) log B(v) and s2_AB = sum_v A(v) (log B(v))^2 for every (sampling A,
   scoring B) pair, A, B in {O, P}. Both models share one tokenizer and vocabulary, which the sums need;
 - `samp[AB]`: log B of `n_samples` (32) tokens drawn from A's distribution at that position (decision
-  002: sampling-based Fast-DetectGPT reading), seeded by the chunk's crc32 so a chunk always gets the same draws;
+  002: sampling-based Fast-DetectGPT reading), by inverse-CDF sampling with uniforms from a CPU generator seeded by
+  the chunk's crc32, so a chunk gets the same draws whatever the batch it is scored in;
 - `hid[key]`: mean-pooled hidden states (over the chunk's tokens) of 4 layers per model, keys like "O7", "P28";
 - `lp_asst`, `rank_asst`: the observer's log-probabilities and ranks of the same tokens when the text is framed as
   its own chat reply (assistant context), for the `aux` features;
@@ -61,7 +62,14 @@ def token_stats(logits, ids, n_samples=N_SAMPLES, generator=None):
         out["rank"][m] = ((lpm > tok[:, None]).sum(1) + 1).cpu().numpy().astype(np.int32)
     for a, lpa in logp.items():
         pa = lpa.exp()
-        draws = torch.multinomial(pa, n_samples, replacement=True, generator=generator) if n_samples else None
+        draws = None
+        if n_samples:
+            # inverse-CDF sampling: uniforms from a CPU generator seeded by the chunk text, searched in a float64
+            # cumulative distribution, so the draws do not depend on batch composition or GPU kernel choice
+            u = torch.rand((pa.shape[0], n_samples), generator=generator, dtype=torch.float64).to(pa.device)
+            cdf = torch.cumsum(pa.double(), dim=1)
+            cdf = cdf / cdf[:, -1:]
+            draws = torch.searchsorted(cdf, u).clamp_max(pa.shape[1] - 1)
         for b, lpb in logp.items():
             out["mu"][a + b] = (pa * lpb).sum(1).cpu().numpy().astype(np.float32)
             out["s2"][a + b] = (pa * lpb * lpb).sum(1).cpu().numpy().astype(np.float32)
@@ -162,7 +170,7 @@ class PairScorer:
                     ids, offs = enc[i]
                     n = len(ids)
                     tid = torch.tensor(ids, device=self.device)
-                    gen = torch.Generator(device=self.device).manual_seed(zlib.crc32(texts[i].encode("utf-8")))
+                    gen = torch.Generator().manual_seed(zlib.crc32(texts[i].encode("utf-8")))  # CPU generator
                     st = token_stats({m: res[m][0][j, :n] for m in ("O", "P")}, tid, self.n_samples, gen)
                     hid = {}
                     for m in ("O", "P"):
