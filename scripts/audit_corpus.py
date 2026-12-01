@@ -11,6 +11,8 @@ Checks over every existing corpus:
 5. CV-family merges: two training families whose human rows share text (>= 5% of one family's human rows have
    >= 5 shared shingles with the other's human rows) are merged into one CV family, transitively.
 6. Manual exclusions (data/processed/manual_exclusions.json, one reason per row) are applied as they are.
+7. Training rows that copy an evaluation document (>= 50% of the row's shingles in one document of a frozen
+   evaluation set, data/processed/eval_*_ids.json) -> excluded (decision 006).
 
 Writes data/processed/audit.json: {"exclude": [ids], "exclude_reasons": {id: reason}, "cv_merges": {family:
 merged family}, "stats": ...}.
@@ -140,6 +142,24 @@ def main():
             excl.add(rid)
             why[rid] = f"manual: {reason}"
             stats["manual"] += 1
+    # 7. training rows that copy an evaluation document (decision 006)
+    import glob
+    from corpus.evalsets import load_set
+    epost, eids = defaultdict(set), []
+    for p in sorted(glob.glob(os.path.join(PROCESSED, "eval_*_ids.json"))):
+        for did, text, _ in load_set(os.path.basename(p)[len("eval_"):-len("_ids.json")]):
+            for x in shingles(text):
+                epost[x].add(len(eids))
+            eids.append(did)
+    for i, r in enumerate(rows):
+        if r["split"] == "train" and sh[i]:
+            c = Counter(k for x in sh[i] for k in epost.get(x, ()))
+            if c:
+                e, k = c.most_common(1)[0]
+                n = len(sh[i])
+                if k >= 0.5 * n:
+                    exclude(i, f"training row has {k}/{n} of its shingles in evaluation document {eids[e]}")
+                    stats["copies_eval_document"] += 1
     out = {"exclude": sorted(excl), "exclude_reasons": dict(sorted(why.items())), "cv_merges": cv_merges,
            "merge_evidence": sorted(merges), "stats": dict(stats), "rows": len(rows),
            "excluded_by_split_label": sorted([[*k, v] for k, v in Counter(
