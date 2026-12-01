@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r1_self_paraphrase:006",
+ "batch": "redteam_r1_self_paraphrase",
+ "task": "006",
+ "text": "Is Space Exploration Worth the Money?\n\nWhen India landed Chandrayaan-3 near the south pole of the Moon in 2023, my whole class watched it on the projector. The mission cost about 75 million dollars, which our teacher said was less than the budget of some films. Even so, some people online were angry. They said a country with so many poor people should not be spending money on the Moon. I can see why they think that, but I don't agree with them.\n\nThe main argument against space exploration is simple. There is hunger, there are hospitals without enough beds, and rockets are expensive. Why look at other planets when this one has so many problems? It's a fair question and I don't think it should be laughed at.\n\nHowever, the money for space is much smaller than people imagine. Most countries with a space agency spend well under one percent of their budget on it. If the agency was shut down, the problems on Earth would not suddenly be solved, because lack of money for rockets was never what caused them.\n\nSpace also gives a lot back. Satellites warn us about cyclones days before they arrive, so that towns on the coast can be evacuated in time. Thousands of lives have been saved this way. Farmers use satellite information to know when rain is coming. The maps on our phones depend on satellites too. None of these would exist if somebody long ago had decided that space was a waste.\n\nThere is another reason, which is harder to measure. After the landing, lots of students in my school started saying they wanted to be engineers. One boy who never does his homework built a model rover out of cardboard and a motor from a broken fan. It didn't work very well. But he was trying, and that came from watching a real mission succeed.\n\nI do think there should be limits. Sending tourists up for a few minutes so they can float around and take photos doesn't help anyone except the tourists. Governments should also be honest about what a mission costs and what it is for.\n\nOverall, though, I believe space exploration is worth the money. It costs less than people think, it protects us from storms, and it makes young people curious about science. We should fix the problems on Earth, of course. I just don't think we have to stop looking up to do it.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 400-word school essay on is space exploration worth the money\n\nHow: Write a draft, then rewrite it yourself so it sounds less like AI-generated text: change the sentence structures, remove stock phrases, make it more idiosyncratic. Give only the final version.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "self_paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 409
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r1_self_paraphrase:002",
+ "batch": "redteam_r1_self_paraphrase",
+ "task": "002",
+ "text": "Forced Kindness Isn't Kindness\n\nMy school is talking about making forty hours of community service a graduation requirement. I think that's a mistake, and not because I'm lazy (though I am, a bit).\n\nThe idea behind it is nice enough. Students go out, help at a food bank or pick litter off a beach, and come back as better people. Some of them probably do. But the moment you make it compulsory, it stops being service and becomes homework with a hi-vis vest. I've seen this already with the \"voluntary\" reading scheme in year 8, where everyone just got a parent to sign the sheet. Forty hours of service would go the same way. Kids would hunt for the easiest placement and count the minutes.\n\nThere's also a fairness problem that the adults pushing this don't seem to notice. Plenty of students already work. A girl in my maths class does weekend shifts at her dad's takeaway and looks after two younger brothers. Is she supposed to find forty spare hours so she can be taught responsibility? She could teach the course.\n\nAnd think about the charities. A small animal shelter does not want twelve bored sixteen-year-olds turning up on a Tuesday because they have to. Someone has to supervise them, find them jobs, sign their forms. That's work for people who are already stretched.\n\nSupporters say that students won't try volunteering unless they're pushed, and that some end up loving it. Fair. I'd guess that's true for a few. But you can push without forcing. Give credit for it, bring organisations into school, let a Friday afternoon be used for it. Make it easy and make it count for something.\n\nPeople who help because they chose to tend to keep helping. People who were made to mostly remember being made to. If schools want generous graduates, a requirement is the wrong tool for the job.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word argumentative essay: Should students be required to do community service?\n\nHow: Write a draft, then rewrite it yourself so it sounds less like AI-generated text: change the sentence structures, remove stock phrases, make it more idiosyncratic. Give only the final version.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "self_paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 316
+}
