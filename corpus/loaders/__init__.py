@@ -1,8 +1,8 @@
 """Raw dataset loaders. Each module `corpus/loaders/<name>.py` defines
 
     SOURCE = "<directory under data/raw>"
-    CORPUS_SOURCE = "<value of the corpus rows' `source` field>"   (defaults to SOURCE)
-    FAMILY = "<heldout/CV family prefix>"                          (defaults to CORPUS_SOURCE)
+    CORPUS_SOURCE = "frontier"        (only for the 2025-26 frontier collection; rows' source is otherwise SOURCE)
+    FAMILY = "frontier:<owner>"       (frontier only; otherwise the family is SOURCE)
     def load(path):  # path = absolute path of data/raw/SOURCE
         yield doc(...)  # corpus.loaders._util.doc
 
@@ -29,8 +29,10 @@ def get(name):
 def load(name):
     """Iterate the docs of loader `name`, with `source` and `family` filled in."""
     mod = get(name)
-    src = getattr(mod, "CORPUS_SOURCE", mod.SOURCE)
-    fam = getattr(mod, "FAMILY", src)
+    # rows' `source` is the data/raw directory name (as in the first build and ESSAY_SOURCES); only the frontier
+    # collection overrides it with "frontier" and a per-owner FAMILY
+    src = "frontier" if getattr(mod, "CORPUS_SOURCE", None) == "frontier" else mod.SOURCE
+    fam = getattr(mod, "FAMILY", src) if src == "frontier" else src
     for d in mod.load(os.path.join(RAW, mod.SOURCE)):
         d["source"], d["family"], d["loader"] = src, fam, name
         yield d

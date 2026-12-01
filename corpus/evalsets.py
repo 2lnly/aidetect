@@ -1,0 +1,222 @@
+"""Evaluation-only document sets (REBUILD.md §6.6, FACTS §2.6, decision 003 §8).
+
+Each set is written to data/processed/eval_<set>.jsonl (ignored: it holds the texts) and its ids are frozen in
+data/processed/eval_<set>_ids.json (committed) the first time it is built. `load_set(name)` yields
+(id, text, meta) in frozen order and refuses to run when the file no longer matches the frozen ids.
+Rows: {"id", "text", "label" (0, 1, -1), "meta": {...}}.
+"""
+import json
+import os
+import re
+from collections import Counter
+
+from corpus import loaders
+from corpus.build import read_jsonl, write_jsonl
+from corpus.corpora import PROCESSED, existing
+from corpus.essays import fill_placeholders
+from detector.textutil import Index, h, shingles
+
+ESSAY_INDEX_SOURCES = ("LLM-AI-Generated-Text-Detection", "OUTFOX", "ELLIPSE-Corpus",
+                       "Assessing-LLM-Text-Detection-in-Educational-Contexts", "chatgpt-student-essay-study")
+
+
+def set_path(name):
+    return os.path.join(PROCESSED, f"eval_{name}.jsonl")
+
+
+def ids_path(name):
+    return os.path.join(PROCESSED, f"eval_{name}_ids.json")
+
+
+def write_set(name, rows):
+    ids = [r["id"] for r in rows]
+    assert len(set(ids)) == len(ids), f"{name}: duplicate ids"
+    write_jsonl(set_path(name), rows)
+    if os.path.exists(ids_path(name)):
+        frozen = json.load(open(ids_path(name)))
+        if frozen != ids:
+            raise RuntimeError(f"eval set {name}: rebuilt ids differ from the frozen list ({len(frozen)} frozen, "
+                               f"{len(ids)} now, {len(set(frozen) ^ set(ids))} different)")
+    else:
+        json.dump(ids, open(ids_path(name), "w"), indent=0)
+    return rows
+
+
+def load_set(name):
+    frozen = json.load(open(ids_path(name)))
+    rows = {r["id"]: r for r in read_jsonl(set_path(name))}
+    missing = [i for i in frozen if i not in rows]
+    if missing:
+        raise RuntimeError(f"eval set {name}: {len(missing)} frozen ids missing from {set_path(name)}")
+    for i in frozen:
+        r = rows[i]
+        yield i, r["text"], {**r.get("meta", {}), "label": r["label"]}
+
+
+def corpus_index(min_shared, sources=None):
+    """Shingle index over the rows of every existing corpus (optionally only rows of some sources)."""
+    idx, split = Index(min_shared=min_shared), {}
+    for p in existing():
+        for r in read_jsonl(p):
+            if sources is None or r["source"] in sources:
+                idx.add(r["id"], r["text"])
+                split[r["id"]] = r["split"]
+    return idx, split
+
+
+def _filled(d):
+    return fill_placeholders(d["text"], h(d["text"][:200]))[0]
+
+
+# ------------------------------------------------------------------------------------------------ essay sets
+def build_persuade(n=1000):
+    """1,000 PERSUADE 2.0 human essays from the DAIGT copy (source persuade_corpus), >= 150 words, in
+    crc32(text[:300]) order, rejected at >= 3 shared shingles with a row of the indexed essay datasets."""
+    idx, _ = corpus_index(3, ESSAY_INDEX_SOURCES)
+    cands = [d for d in loaders.load("daigt") if d["label"] == 0 and d["meta"].get("source") == "persuade_corpus"]
+    cands.sort(key=lambda d: (h(d["text"][:300]), d["doc_id"]))
+    rows, rej = [], Counter()
+    for d in cands:
+        if len(rows) >= n:
+            break
+        t = _filled(d)
+        if len(t.split()) < 150:
+            rej["under 150 words"] += 1
+            continue
+        if idx.hits(t):
+            rej["shares >= 3 shingles with an essay-dataset row"] += 1
+            continue
+        rows.append({"id": f"persuade:{d['doc_id']}", "text": t, "label": 0,
+                     "meta": {"prompt_name": d["meta"].get("prompt_name"), "doc_id": d["doc_id"]}})
+    print("persuade", len(rows), dict(rej))
+    return write_set("persuade", rows)
+
+
+def build_ellipse(n=600):
+    """600 ELLIPSE essays (train and test files) by the same rule."""
+    idx, _ = corpus_index(3, ESSAY_INDEX_SOURCES)
+    cands = sorted(loaders.load("ellipse"), key=lambda d: (h(d["text"][:300]), d["doc_id"]))
+    rows, rej = [], Counter()
+    for d in cands:
+        if len(rows) >= n:
+            break
+        t = _filled(d)
+        if len(t.split()) < 150:
+            rej["under 150 words"] += 1
+            continue
+        if idx.hits(t):
+            rej["shares >= 3 shingles with an essay-dataset row"] += 1
+            continue
+        rows.append({"id": f"ellipse:{d['doc_id']}", "text": t, "label": 0,
+                     "meta": {"subset": d["subset"], "text_id_kaggle": d["meta"].get("text_id_kaggle"),
+                              "grade": d["meta"].get("grade"), "doc_id": d["doc_id"]}})
+    print("ellipse", len(rows), dict(rej))
+    return write_set("ellipse", rows)
+
+
+def build_kaggle(n_human=1500):
+    """The released Kaggle test essays: every AI essay and 1,500 human ones (crc32(text[:300]) order); an essay is
+    excluded when any corpus row has >= 50% of its 8-word shingles in it."""
+    rows_sh = []
+    for p in existing():
+        for r in read_jsonl(p):
+            s = shingles(r["text"])
+            if s:
+                rows_sh.append(s)
+    post = {}
+    for i, s in enumerate(rows_sh):
+        for x in s:
+            post.setdefault(x, []).append(i)
+    docs = [d for d in loaders.load("kaggle_test") if d["subset"] == "test"]
+    hum = sorted((d for d in docs if d["label"] == 0), key=lambda d: (h(d["text"][:300]), d["doc_id"]))
+    ai = sorted((d for d in docs if d["label"] == 1), key=lambda d: (h(d["text"][:300]), d["doc_id"]))
+
+    def excluded(t):
+        es = shingles(t)
+        cnt = Counter()
+        for x in es:
+            for i in post.get(x, ()):
+                cnt[i] += 1
+        return any(c >= 0.5 * len(rows_sh[i]) for i, c in cnt.items())
+
+    rows, rej = [], Counter()
+    for group, cap in ((ai, 10 ** 9), (hum, n_human)):
+        k = 0
+        for d in group:
+            if k >= cap:
+                break
+            t = _filled(d)
+            if excluded(t):
+                rej[f"label {d['label']}: a corpus row has >= 50% of its shingles in it"] += 1
+                continue
+            k += 1
+            rows.append({"id": f"kaggle:{d['doc_id']}", "text": t, "label": d["label"],
+                         "meta": {"generator": d["generator"], "prompt_name": d["meta"].get("prompt_name"),
+                                  "doc_id": d["doc_id"]}})
+    print("kaggle", Counter(r["label"] for r in rows), dict(rej))
+    return write_set("kaggle", rows)
+
+
+def build_asap_human(per_set=250):
+    """ASAP-AES sets 1, 2, 7, 8, 250 per set in crc32(essay_id) order, Liang et al.'s 88 Hewlett essays excluded
+    (>= 10 shared shingles with one of them), @-tags filled."""
+    liang = Index(min_shared=10)
+    for d in loaders.load("liang_bias"):
+        if d["label"] == 0 and re.search(r"hewlett|8th|us", (d["subset"] + json.dumps(d["meta"])).lower()):
+            liang.add(d["doc_id"], d["text"])
+    rows, rej = [], Counter()
+    docs = [d for d in loaders.load("asap") if d["meta"].get("essay_set") in (1, 2, 7, 8, "1", "2", "7", "8")]
+    for s in ("1", "2", "7", "8"):
+        cands = sorted((d for d in docs if str(d["meta"]["essay_set"]) == s),
+                       key=lambda d: (h(str(d["meta"]["essay_id"])), d["doc_id"]))
+        k = 0
+        for d in cands:
+            if k >= per_set:
+                break
+            if liang.hits(d["text"]):
+                rej["one of Liang et al.'s Hewlett essays"] += 1
+                continue
+            k += 1
+            rows.append({"id": f"asap:{d['doc_id']}", "text": _filled(d), "label": 0,
+                         "meta": {"essay_set": int(s), "essay_id": str(d["meta"]["essay_id"]),
+                                  "grade": d["meta"].get("grade")}})
+    print("asap_human", len(rows), dict(rej))
+    return write_set("asap_human", rows)
+
+
+# ------------------------------------------------------------------------------------------ benchmark sets
+def _all(loader, prefix, keep=lambda d: True):
+    rows = []
+    for d in loaders.load(loader):
+        if d["lang"] != "en" or not keep(d):
+            continue
+        rows.append({"id": f"{prefix}:{d['doc_id']}", "text": d["text"], "label": d["label"],
+                     "meta": {"generator": d["generator"], "subset": d["subset"], "variant": d["variant"],
+                              "group": d["group"], **{k: v for k, v in d["meta"].items() if k != "text"}}})
+    print(prefix, len(rows), dict(Counter(r["label"] for r in rows)))
+    return rows
+
+
+def build_slop():
+    return write_set("slop", _all("slopbench", "slop", lambda d: d["domain"] == "essay"))
+
+
+def build_bias():
+    return write_set("bias", _all("liang_bias", "bias"))
+
+
+def build_humdet():
+    return write_set("humdet", _all("russell", "humdet"))
+
+
+def build_bench2026():
+    return write_set("bench2026", _all("bench2026", "bench2026"))
+
+
+def build_gedecmp():
+    return write_set("gedecmp", _all("gede", "gedecmp", lambda d: bool(d["meta"].get("in_mixed_dataset"))))
+
+
+BUILDERS = {"persuade": build_persuade, "ellipse": build_ellipse, "kaggle": build_kaggle, "asap_human": build_asap_human,
+            "slop": build_slop, "bias": build_bias, "humdet": build_humdet, "bench2026": build_bench2026,
+            "gedecmp": build_gedecmp}

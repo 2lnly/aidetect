@@ -65,7 +65,7 @@ def humanizer_rows(docs, tok, seen, dups):
     return rows + seen_rows, info
 
 
-def build(corpus, table):
+def build(corpus, table, out=None):
     tok = tokenizer()
     seen = seen_keys(corpus)
     rows, dups, info = [], [], {}
@@ -96,14 +96,15 @@ def build(corpus, table):
     assert not bad, bad[:10]
     ids = Counter(r["id"] for r in rows)
     assert max(ids.values()) == 1, [k for k, v in ids.items() if v > 1][:5]
-    write_jsonl(path(corpus), rows)
+    out = out or path(corpus)
+    write_jsonl(out, rows)
     conflicts = [(a, b, la) for a, (b, lb), la in [(x[0], x[1], x[2]) for x in dups] if la != lb]
     rep = {"corpus": corpus, "rows": len(rows),
            "by_source_split_label": sorted([[*k, v] for k, v in Counter(
                (r["meta"]["loader"], r["source"], r["split"], r["label"]) for r in rows).items()], key=str),
            "duplicates_dropped": len(dups), "duplicate_label_conflicts": len(conflicts),
            "duplicate_label_conflict_examples": conflicts[:50], "special": info}
-    with open(os.path.join(os.path.dirname(path(corpus)), f"report_{corpus}.json"), "w") as fh:
+    with open(os.path.join(os.path.dirname(out), f"report_{os.path.basename(out)[:-6]}.json"), "w") as fh:
         json.dump(rep, fh, indent=1, default=str)
     print(f"{corpus}: {len(rows)} rows, {len(dups)} duplicates dropped ({len(conflicts)} with another label)")
     print(dict(sorted(Counter((r["split"], r["label"]) for r in rows).items())))
@@ -117,7 +118,8 @@ def main():
     table = PUBLIC if args.corpus == "public" else FRONTIER
     if args.only:
         table = [t for t in table if t[0] in args.only.split(",")]
-    build(f"corpus_{args.corpus}" if not args.only else f"debug_{args.corpus}", table)
+    corpus = f"corpus_{args.corpus}"
+    build(corpus, table, path(corpus).replace("corpus_", "debug_") if args.only else None)
 
 
 if __name__ == "__main__":
