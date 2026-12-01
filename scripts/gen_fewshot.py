@@ -73,7 +73,8 @@ def main():
     from transformers import AutoModelForCausalLM, AutoTokenizer
     repo = MODELS[args.model]
     mdir = os.path.join(ROOT, "models", "fewshot", args.model)
-    snapshot_download(repo, local_dir=mdir)
+    snapshot_download(repo, local_dir=mdir, allow_patterns=["*.json", "*.safetensors", "tokenizer*", "*.txt", "*.model",
+                                                         "*.tiktoken", "*.jinja"])  # no pickled original/ weights
     from huggingface_hub import model_info
     rev = model_info(repo).sha  # the revision snapshot_download fetched (today's main)
     tok = AutoTokenizer.from_pretrained(mdir)
