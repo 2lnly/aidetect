@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:037",
+ "batch": "opus_paraphrase",
+ "task": "037",
+ "text": "Here's a rewrite:\n\nThe 29-year-old soccer star pushed back his wedding and set a new date so that he could take part in the European Championship. Known for his commitment to the game, he felt the tournament was simply too big to miss.\n\nPostponing the wedding was a tough call, but he believed it was the right one so he could concentrate on his career. Months of planning had already gone into the big day, yet when the chance to play at the Euros came along, he knew he couldn't turn it down.\n\nDespite the delay and the change of plans, his fiancée fully backed his decision. In fact, she was thrilled at the prospect of watching him shine on the field.\n\nA few months later, the wedding finally went ahead, and it turned out to be a lovely, joyful celebration. His dedication to the sport paid off as well, since he helped his team win the tournament. In the end, everyone came out a winner.\n\nA couple of small changes worth mentioning:\n\n- The original says \"Euro 201,\" which looks like a typo (maybe Euro 2012 or Euro 2016). I've simply called it the European Championship, but you can add the correct year if you know it.\n- It also says \"the bride and groom were understanding,\" even though the groom is the player who made the decision. I reworded that part so it's his fiancée who supports him.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Rewrite the following text in your own words:\n\n{input}",
+ "inputs": [
+  {
+   "id": "ImBD:data/generation/Deepseek-7b/xsum_generation_Deepseek-7b.raw_data.json:73:rewritten",
+   "sha256": "894af3dce1adcc629fa992c7f277eb8de9a3f99472677e0e557fe5c1e8b172d7"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 240
+}

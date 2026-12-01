@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:035",
+ "batch": "opus_paraphrase",
+ "task": "035",
+ "text": "**Paraphrased version:**\n\nThere are more cars being driven today than at any other point in history. According to the National Highway Traffic Safety Administration, the number of vehicles on the road now exceeds the figure from 1950. Part of the reason is technological progress, which has allowed people to drive more safely and efficiently. On top of that, car ownership has become possible for a larger share of the population.\n\nEven so, there are several possible explanations for this situation. For one, cars have become more expensive. For another, people are less inclined to own a car because more of them now live in cities. Lastly, fewer people can afford a car than before.\n\nTaken together, these factors make driving harder for people. This may be because people are less likely to buy a car they cannot afford, or because they do not feel at ease behind the wheel. It is also worth keeping in mind that cars come in many different kinds, and that each person has their own needs and preferences.\n\n---\n\nJust so you know, I kept the meaning as close to the original as I could, which means its logical problems came along with it. The first paragraph says car use is rising and more people are able to own cars, the second lists reasons ownership would fall (higher prices, fewer people able to afford one), and the third concludes that driving is getting harder overall. If you're planning to submit or build on this, I'm happy to help rework the argument so the points support each other.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Paraphrase this so it reads differently but keeps the meaning:\n\n{input}",
+ "inputs": [
+  {
+   "id": "ArguGPT:toefl_200",
+   "sha256": "1819af7500b580e6966e9b96aa7d96132c8cb985655b8fb05a072df657f8e7a7"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 262
+}

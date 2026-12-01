@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:033",
+ "batch": "opus_paraphrase",
+ "task": "033",
+ "text": "England's back row has been hit hard by injuries, with James Haskell, Sam Jones and Mike Williams all sidelined, as well as the versatile Maro Itoje. The blow comes at a crucial moment for the national side and could upset its plans for the upcoming internationals.\n\nAs a result, the coaches are having to rethink their selections, looking closely at both up-and-coming players and seasoned stand-ins. Discussing one possible replacement, Chris Jones pointed to the encouraging form of a young flanker who has been making real progress in recent games.\n\nThe injury problems show just how demanding international rugby can be, with strength in depth and flexibility proving essential. With several key players out of action, the coaching staff face some difficult decisions if the team is to remain competitive.\n\nOne possible answer is the return of Tom Wood, who Jones believes has a \"great chance\" of being picked to fill the vacant back-row spot.\n\n---\n\nThe original breaks off partway through its last sentence (\"to fill the critical...\"), so I finished that line in the way it most likely continued. If the full article says something different, adjust the ending to match.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Rewrite the following text in your own words:\n\n{input}",
+ "inputs": [
+  {
+   "id": "AdaDetectGPT:exp_gpt3to4/data/xsum_claude-3-5-haiku.raw_data.json:sampled:62",
+   "sha256": "4392f6fd60b61df69d5ada4d6d3010098315fc36e26bc4049d0e4d0f2610ff26"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 193
+}

@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:034",
+ "batch": "opus_paraphrase",
+ "task": "034",
+ "text": "Here's the text reworded:\n\nUganda's electoral commission announced on Saturday that the 71-year-old had taken 60.75% of the vote, well ahead of his closest challenger, Kizza Besigye, on 35%. The result hands President Yoweri Museveni a sixth term in power following the general election. Opposition leader Bobi Wine, however, has refused to accept the outcome and alleges that the vote was rigged. The election was also overshadowed by violence, curbs on internet access and reports of human rights violations, and the authorities had blocked social media platforms ahead of polling day.\n\nBobi Wine, a well-known musician who moved into politics, has spent years challenging Museveni's hold on power. He has accused the president of deploying state security forces to intimidate and harass opposition candidates and their supporters. Incidents of violence and intimidation were reported during the vote as well, with the opposition saying that security forces had detained its agents and supporters.\n\nSeveral international observer missions, including those of the African Union and the European Union, followed the election closely. Although the observers pointed to some irregularities during...\n\n**A heads-up before you use this:** the source seems to mix up two different elections. The 60.75% to 35% result against Kizza Besigye, with Museveni aged 71, matches the 2016 election, which gave him his fifth term. Bobi Wine's challenge and the sixth term belong to the January 2021 election, when Museveni won roughly 58% and Bobi Wine was his main rival. I've kept the details exactly as they appear in the original, but you'll want to correct them if accuracy matters. The source also cuts off mid-sentence, which is why my last line is unfinished.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Can you reword this so it doesn't look copied?\n\n{input}",
+ "inputs": [
+  {
+   "id": "DALD:exp_gpt3.5turbo0301/data/xsum_gpt-3.5-turbo-0301.raw_data.json:sampled:53",
+   "sha256": "abe6aed2c47a7c51fa9e41075ac1e9001d9b8ba3bc50632f6fa27cc3a2eaec3d"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 274
+}

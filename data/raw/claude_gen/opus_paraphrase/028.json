@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:028",
+ "batch": "opus_paraphrase",
+ "task": "028",
+ "text": "Here's a reworded version that keeps the casual, first-person feel of the original while smoothing out the flow:\n\nSo what's really going on inside us as our cardio fitness improves? What changes in the body that lets someone go from struggling through their very first mile to eventually running ten?\n\nOne of the big ones is lung capacity, which is basically how much oxygen we're able to breathe in while we exercise. That's true of any cardio activity, whether it's running, walking or playing a sport. It all comes down to oxygen uptake: how much oxygen we can pull into the body through our lungs.\n\nSomething I found really interesting to learn about was ventilation. Put simply, that's our breathing pattern, or how many breaths of air we manage to take in over a set period of time.\n\nI'd always assumed that running helps you lose weight because you push your body hard enough to sweat all the fat away. That seems logical, but it turns out that's not really what happens. In fact, the body produces something called glycogen...\n\nA couple of things worth flagging:\n\n- **The text cuts off.** The original stops mid-sentence, so my version stops at the same place. If you have the rest, send it over and I'll rework that part too.\n- **\"Glycogene.\"** The source calls this a \"hormone or a chemical called glycogene.\" It most likely means either *glycogen* (the stored form of carbohydrate your muscles and liver use as fuel, which isn't a hormone) or *glucagon* (a hormone that helps release that stored fuel). I went with \"glycogen\" as the closest match, but check which one the full text is describing.\n\nAlso, if accuracy matters for whatever you're using this for: most of the improvement from endurance training comes from the heart pumping more blood with each beat and the muscles getting better at using oxygen. Lung capacity itself doesn't change much in healthy adults, so you may want to soften that claim.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Rewrite the following text in your own words:\n\n{input}",
+ "inputs": [
+  {
+   "id": "Lastde_Detector:datasets/human_llm_data_for_experiment/reddit_llama2_13b.raw_data.json:135:sampled",
+   "sha256": "c889e56baf515f2f26c0e75cf684ea9b8b09bcb8e05c520c2ba2037049d540b9"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 331
+}

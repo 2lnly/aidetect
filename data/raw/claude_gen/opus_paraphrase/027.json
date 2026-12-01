@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:027",
+ "batch": "opus_paraphrase",
+ "task": "027",
+ "text": "Here's the passage rewritten:\n\nAccording to a study titled \"Awareness about Breast Cancer among Women in India,\" nearly three-quarters of respondents (73%) did not realize that self-examination plays an important part in catching breast cancer early. The gaps in knowledge went further than that: 68% of the women surveyed did not know that early detection saves lives, and close to 75% could not identify the symptoms of the disease.\n\nIn a press statement, Dr. Anupam Sibal, Group Medical Director of Apollo Hospitals, India, pointed out that breast cancer is one of the leading causes of cancer deaths among Indian women. He stressed that people need to know far more about its warning signs and symptoms so that more patients get treatment in good time.\n\nThe research, which drew on a survey of 270 women, is the first of its kind to look at how much women in India know about breast cancer.\n\nAsked why awareness was so low, Dr. Sibal said the most likely explanation was a lack of education about the disease. He added that in India, patients most often come forward late either because they don't know enough about the condition or because misconceptions about cancer lead them to put off seeing a doctor. Among those misconceptions, he said, were the beliefs that the symptoms were nothing unusual, that cancer could not be cured, and that treatment would be painful or bring side effects.\n\n---\n\nI turned the direct quotes into reported speech, since rewording something inside quotation marks would misquote Dr. Sibal. If you'd rather keep his exact words, use the original quotes as they are and attribute them to him.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Rewrite the following text in your own words:\n\n{input}",
+ "inputs": [
+  {
+   "id": "Binoculars:datasets/core/cc_news/cc_news-llama2_13.jsonl:275:generated",
+   "sha256": "3492a047e3b2618458034ab912953b0a182460743802c841347ae7fcbaaabc42"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 274
+}

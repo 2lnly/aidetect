@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:029",
+ "batch": "opus_paraphrase",
+ "task": "029",
+ "text": "The one you love more than anyone else in the world has been sent to hunt you down. To spare them a fate they will never learn of, you did something unforgivable, and now everything has turned against you in the cruelest possible way. The truth stays hidden behind a veil, and pulling it aside would only do more damage than good. You think back to days that were full of laughter and promises; now there is nothing but a cold silence and the shadow of someone on your trail. Deep in the night you flee through the woods, your heart hammering, not just from running but from the bitter sting of betrayal. Each rustling leaf sounds like an accusation, each breath of wind like a sentence being passed. The cruel irony of your sacrifice is that by saving them, you have torn apart the bond between you beyond any hope of repair. To them you are a monster. They have no idea that the terrible thing you did grew out of a love that would not bend, a desperate attempt to keep them innocent. And so the chase goes on, a heartbreaking dance between love and duty, every step drawing you both deeper into sorrow.\n\nIf you'd like it to sound less dramatic than the original, or to switch from second person to first or third, I can adjust it.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Paraphrase this so it reads differently but keeps the meaning:\n\n{input}",
+ "inputs": [
+  {
+   "id": "Lastde_Detector:datasets/human_llm_data_for_experiment/writing_gpt4turbo.raw_data.json:21:sampled",
+   "sha256": "46c22f38cd1576ab2e1e4927c61c2e0e4fe213447f52a806ea2c2c26dd1fc238"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 231
+}

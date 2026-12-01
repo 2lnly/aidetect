@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:032",
+ "batch": "opus_paraphrase",
+ "task": "032",
+ "text": "Here you go:\n\nThe pound climbed 1.86% against the US dollar to $1.3240 and gained 1.73% against the euro to reach €1.1623, extending its recent rally as the UK economy held up well amid global uncertainty.\n\nThe currency's gains come as investors look for safer places to put their money while market turbulence grows. Comparatively solid GDP growth in the UK, along with the Bank of England's choice to leave interest rates where they are, has lifted confidence in Britain's economy.\n\nThe euro, on the other hand, has come under strain amid doubts over whether the European Central Bank can revive the eurozone's sluggish economy. Although the ECB has unveiled a string of rate cuts and stimulus measures, investors remain unconvinced that they will work.\n\nAll of this has made sterling an appealing choice for investors seeking a safe haven. The pound is expected to keep rising in the near term, though analysts caution that it could see sharp swings over the next few weeks.\n\n**Note:** The original gives the rates as \"$1.32.40\" and \"€1.16.23,\" which aren't valid figures because each has two decimal points. I've written them as $1.3240 and €1.1623, which is almost certainly what was meant, but double-check them against your source.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Can you reword this so it doesn't look copied?\n\n{input}",
+ "inputs": [
+  {
+   "id": "ImBD:data/generation/Llama-3-8B/xsum_generation_Llama-3-8B.raw_data.json:123:rewritten",
+   "sha256": "94e3455ba3dba5abdd5d946aa1305223757763f3313f8ae4bb4861a2cb8dbccb"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 205
+}

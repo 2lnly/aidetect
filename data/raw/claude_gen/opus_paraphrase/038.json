@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:038",
+ "batch": "opus_paraphrase",
+ "task": "038",
+ "text": "Her writing also offers a moving account of how she understood gender and the place of women in society. At a time when women were largely shut out of political debate, Manon pressed passionately for their contributions and rights to be acknowledged. To her, the Revolution was a chance to remake society, and she was acutely aware that freeing France would mean little unless women were freed as well. Holding such a conviction about women's empowerment was radical in its own right, and it marks her as one of the early figures of feminist thought. Looking at the world through a philosophical lens, she drew attention to the ways gender and politics are bound up with each other, maintaining that real justice is impossible as long as some voices are left out.\n\nAs the Revolution descended into turmoil, Manon Roland's fortunes took a tragic turn. Amid the clashes between rival factions, the very principles she had championed were turned into instruments of repression, and she was eventually arrested. The Girondins, who had once led the push for revolutionary change, were swept away by the Reign of Terror, and Manon went to the guillotine in 1793. Her legacy has lasted all the same, not only because of the political circles she belonged to but because of her philosophical writings, which still strike a chord today. Written in moments of both personal and public crisis, her reflections are deeply affecting, and they shed light on the complexities of revolutionary ideas as well as the realities of human life.\n\nOne thing to be aware of if this is going into an essay: historians usually describe Madame Roland as fairly ambivalent about women's political rights. She exercised a lot of influence behind the scenes, but she wrote that women should not take a public role in politics. The original passage's framing of her as an outspoken advocate for women's rights is a stretch, so it's worth checking against your sources or softening slightly.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Rewrite the following text in your own words:\n\n{input}",
+ "inputs": [
+  {
+   "id": "stylometric-ai-detection:Thinkers and theories/Thinkers and theories - 32.txt",
+   "sha256": "17eb7a9fbdd7302f26c1e50b367b18fcfdd20a632eb6ec6a0a1e340e5b95e0d0"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 329
+}

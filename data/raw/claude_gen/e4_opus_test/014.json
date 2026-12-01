@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_opus_test:014",
+ "batch": "e4_opus_test",
+ "task": "014",
+ "text": "Video Games: Good or Bad?\n\nMany adults think video games are bad for young people. My parents think this too. Every time they see me playing, they say I am wasting my time. But I don't think it is so simple. Video games can be good or bad. It depends on how much you play and how you play.\n\nFirst, video games are not only for fun. They can teach you things. For me, games helped my English a lot. When I started playing online games, I had to read the missions and talk with other players. At the beginning I didn't understand much, so I looked up the words, and slowly I understood more. Some words I know now, like \"ambush\" and \"cooldown,\" I learned from games and not from school. Also, some games make you think and plan. In strategy games you have to decide fast and guess what the other player will do next.\n\nSecond, games can help you stay close to people. My cousins live in another country and we don't see each other very often. But on weekends we play together online and talk the whole time. It feels almost like we are in the same room. For shy people, games are also an easier way to make friends, because you already have something to talk about.\n\nBut video games also have a bad side, and I have to be honest about it. Last year I played too much. I stayed up until 2 or 3 in the morning, and then I was so tired in class. My grades went down, especially in math. I also stopped going outside and quit playing basketball. My mom was very angry with me, and she was right. Some games are made so you never want to stop. They give you rewards every day and they have things you can buy with real money. It is easy to lose control.\n\nSome people also say violent games make kids violent. I don't really agree with this. I have played shooting games, and I never wanted to hurt anyone in real life. I think most players know the difference between a game and the real world. But for very young kids, parents should probably check what games they are playing.\n\nSo, are video games good or bad? I think they are good if you use them the right way. Now I have a rule for myself: homework first, and no games after 10 on school nights. Since I started this rule, my grades are better and I still have fun with my cousins on the weekend. Video games are like a lot of things. A little is fine, but too much becomes a problem.\n\n---\n\nI kept the English simple and clear so it sounds like it came from you. If something isn't true for you (the cousins, the basketball, your gaming rule), change it to your real story. Your own details will make it better.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "my english is not so good, write essay for class about: Are video games good or bad for young people? Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 495
+}

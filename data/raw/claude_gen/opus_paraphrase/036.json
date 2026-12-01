@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:036",
+ "batch": "opus_paraphrase",
+ "task": "036",
+ "text": "Here's a version with new wording:\n\nYou're a teenager who can tell, just by glancing at someone, how \"dangerous\" they are on a scale of 1 to 10. This strange talent has been both a gift and a burden: it helps you move through life carefully, but it also keeps your mind in a near-constant state of worry. In a world where people are rarely what they seem, being able to read danger is worth a great deal.\n\nEarly on, you learned to rely on your gut. You could pick out the bullies, the schemers and the troublemakers long before they got close, so none of their tricks ever worked on you. The downside was that real closeness became hard to come by. The fear that someone might turn out to be a threat never quite went away, and it made letting anyone in a struggle.\n\nNow that you're a teenager, you're up against the confusing business of figuring out relationships. Where your classmates lean on instinct or learn by trial and error, you depend on the ability you were born with. It works like a sixth sense, steering you toward the friendships worth keeping and away from people who would only drag you down.\n\nStill, the gift comes at a price. Always being aware of what people might be capable of...\n\nThe source text stops halfway through that final sentence, so I've left mine open at the same point. If you send the rest of the story, I'll reword the remainder in the same style.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Can you reword this so it doesn't look copied?\n\n{input}",
+ "inputs": [
+  {
+   "id": "ReMoDetect:exp/data/writing_gpt-3.5-turbo.raw_data.json:14:sampled",
+   "sha256": "ca3320e5fb3e289171c077c2b7a42d58bed179da3d7b279277f1895c7db2eb0d"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 256
+}

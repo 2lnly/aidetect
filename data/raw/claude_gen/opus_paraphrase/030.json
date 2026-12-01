@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:030",
+ "batch": "opus_paraphrase",
+ "task": "030",
+ "text": "Below is a reworded version with the spelling mistakes cleaned up. I left out the opening line (\"Here is a 9 sentence news article based on the given summary\"), since it reads like a leftover instruction rather than part of the article itself, and I kept it at nine sentences.\n\nColchester United boss Kevin Keen faces a tough job as he tries to put together his squad for the coming season. Speaking today, Keen explained that it is hard to convince players to sign with the club while it remains unclear which division Colchester will be playing in. The club ended last season eighth in League Two, narrowly missing out on the playoff places. There is still a chance they could go up through the playoffs. Even so, not knowing which league they will be in next season is getting in the way of Keen's recruitment plans. Several of the players he wants are hesitant to put pen to paper without knowing whether they would be playing in League One or League Two. Keen admitted that other playoff clubs that already know their league status currently have the upper hand in the transfer market. For now, he is offering short-term deals in the hope that Colchester either stay in League Two or win promotion. He remains hopeful that once the club's division is settled, he will be able to bring in the extra players needed to strengthen the squad.\n\nOne thing you may want to check: the original says Colchester finished just outside the playoff places, but also that they could still be promoted through the playoffs. Those two points don't really fit together, so it's worth confirming the details before you use this.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Can you reword this so it doesn't look copied?\n\n{input}",
+ "inputs": [
+  {
+   "id": "DetectRL:Benchmark/Original_Dataset/xsum_2800.json:2006:adversarial_character_llm",
+   "sha256": "b337da8321cffc507826605d71ebcf3e212849dcee8641996e5ac01ec1ab649a"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 284
+}

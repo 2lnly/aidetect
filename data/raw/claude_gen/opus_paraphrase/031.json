@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:031",
+ "batch": "opus_paraphrase",
+ "task": "031",
+ "text": "Sure, here's a fresh version:\n\nPeople who are willing to adapt and pick up new skills tend to thrive in unfamiliar roles, whereas those who push back against change often find themselves struggling or falling short.\n\nOnce someone has settled into a new environment, their capacity to bring about change can take them even further. In schools and universities, inquisitive students who ask questions can spark discussion and reshape how their classmates see things. A student who questions an assumption a professor has held for years, for instance, might encourage others to rethink accepted ideas and open the door to new perspectives. The same is true at work: employees who question established practices, put forward new ideas and are prepared to take risks are frequently the ones who push their organizations to evolve and innovate. Because workplaces now change so quickly, being able to adapt and to manage change has become a vital skill for any company that wants to stay competitive.\n\nTo sum up, success in any field depends on first being able to cope with a new environment and then being able to reshape it. Whether the move is to a new school, a new job or a new country, those who can learn and adjust will go further. And once they have found their footing, their willingness to question the way things are done and to lead change can bring them even greater success. For this reason, it is crucial that we develop adaptability and the ability to manage change if we want to do well in a world that never stops shifting.\n\nIf this is for a class, check your course's rules on paraphrasing. Rewording someone else's essay generally still requires citing the original source, even when none of the sentences match.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Can you reword this so it doesn't look copied?\n\n{input}",
+ "inputs": [
+  {
+   "id": "ArguGPT:gre_1015",
+   "sha256": "82c3571966c66743531e5086714b6a186aeed0b71a72a95f851fddd84bb15b18"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 296
+}

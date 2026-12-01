@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:039",
+ "batch": "opus_paraphrase",
+ "task": "039",
+ "text": "Here's one way to put it:\n\nAs a teenager, you have an unusual gift: a single look at someone tells you how \"dangerous\" they are, rated anywhere from 1 to 10. Because of it, you've grown both wary of and fascinated by the people who cross your path each day. One afternoon, as you make your way through a crowded market, you spot a man who registers as a 9. Your curiosity gets the better of you, and you start trailing him quietly, careful to stay well back. As you watch how he deals with others, you notice that he carries himself with real authority and appears to be mixed up in some questionable business. Yet the longer you keep watching, the more you glimpse a gentler side to him too: he helps an older woman carry her shopping and stops to play with a group of kids. The encounter shows you that people are complicated and have many sides, and that a danger rating doesn't sum up who someone really is. From then on, you use your ability more thoughtfully, knowing that everyone carries both light and darkness within them.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Paraphrase this so it reads differently but keeps the meaning:\n\n{input}",
+ "inputs": [
+  {
+   "id": "ReMoDetect:exp/data/writing_gpt4turbo.raw_data.json:0:sampled",
+   "sha256": "1bfec5a55e211a6d3dedbb15a228893464a20aef022f30a5602eee415260ddba"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 191
+}
