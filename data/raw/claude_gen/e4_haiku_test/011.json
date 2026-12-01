@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_haiku_test:011",
+ "batch": "e4_haiku_test",
+ "task": "011",
+ "text": "Parks Over Parking\n\nDrive through almost any American downtown and you will notice a strange thing: the land is mostly for cars. Storefronts are separated from the sidewalk by a sea of asphalt, and the only green things are the sad strips of grass around the meters. Cities have spent decades deciding that parking spaces matter more than places where people might actually want to stand around. I think it is time for that to change, and that more cities should build parks on land now given over to parking lots.\n\nThe first reason is simple. A parked car takes up a lot of room for something that is used only a few hours a day. A single space in a surface lot is roughly the size of a small apartment bedroom, and a typical lot holds dozens of them. When those spaces are empty overnight, which many are, the land sits doing nothing. Turning a few of those lots into parks would give neighborhoods a place to sit, play, and meet people without forcing anyone to pay for a ticket to enjoy it.\n\nParks also do things a parking lot cannot. Trees cool the surrounding pavement, which matters more every summer as cities heat up. Grass and soil soak up rain that would otherwise rush into storm drains, reducing flooding. Studies of urban green space have connected access to parks with lower stress and more physical activity, especially for people who cannot afford a gym. For kids, a neighborhood park can be the only place within walking distance where they can run without traffic.\n\nThe obvious objection is that cities need parking, especially for businesses. That concern is real, and I would not propose removing every lot overnight. But many cities have far more parking than they use, and the requirements that force new buildings to include a set number of spaces often make housing and shops more expensive. A better approach is to study how much parking is actually used, convert the least needed lots first, and build parks that also support local business, with benches, cafes, and bike racks. Some cities have already tried this with pop-up parklets, and the feedback from residents has generally been positive.\n\nA city is more than a collection of places to store cars. It is where people live, shop, and bump into each other. Replacing a few parking lots with parks would signal that the city is built for those people first. It would be a modest change with large effects, and it is one that many residents are already quietly asking for.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a high school English essay (IB / AP level) responding to: Should cities build more parks instead of parking lots? Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "school_essay:ib_hs",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 432
+}

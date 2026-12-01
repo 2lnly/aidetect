@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_haiku_test:018",
+ "batch": "e4_haiku_test",
+ "task": "018",
+ "text": "Learning Something About Myself Through Failure\n\nLooking back, the most important thing I learned about myself did not come from a success. It came from a failure, and a fairly public one. In the spring of my junior year I tried out for the school's regional debate team, convinced that my instinct for argument would carry me through. I had won a few local practice rounds and assumed that the skill was mostly a matter of confidence. The tryout proved me wrong in front of a panel of judges and about thirty students who were watching me stumble through a rebuttal I had not prepared.\n\nI was embarrassed, but the embarrassment was not the lasting part. What stayed with me was the realization that I had been relying on confidence to hide the gaps in my preparation. When a judge asked a follow-up question about the economic data I had cited, I had no answer, and I tried to bluff my way through it. The bluff was transparent, and the room seemed to shrink around me. I left the room with a clear sense that I had mistaken looking capable for being capable.\n\nIn the weeks that followed I did something I had avoided before: I asked people who knew more than me to critique my arguments. One of the coaches, a patient man who had coached for almost twenty years, spent an afternoon showing me how to read a source critically and how to admit the limits of a claim. He told me that the strongest debaters are not the ones who never lose a point but the ones who can concede gracefully and then rebuild the argument on firmer ground. That idea changed how I approached every subject afterward, from history essays to conversations with my family.\n\nI made the team the following year. More importantly, I came to understand that my value does not depend on being the most confident person in the room. It depends on my willingness to be honest about what I do not yet know and to do the work to close that gap. That lesson has stayed with me well beyond debate, and it is the one I would most want to pass on to someone starting out.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "College composition essay: Write about an experience that taught you something about yourself. Use an academic tone. Casual tone please.",
+ "inputs": null,
+ "genre": "school_essay:college",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 376
+}

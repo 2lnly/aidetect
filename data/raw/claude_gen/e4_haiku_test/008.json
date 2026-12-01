@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_haiku_test:008",
+ "batch": "e4_haiku_test",
+ "task": "008",
+ "text": "Should Schools Teach Cooking?\n\nIn my opinion schools should teach cooking. Cooking is something every person need in life, not only people who want to be chef. When you are adult you need to make food for yourself and your family, and if you dont know how, you will eat fast food every day which is not healthy and cost a lot of money.\n\nFirst, cooking is a life skill. In many countries kids learn to cook from their parents or grandparents at home. But not every family has time or money to teach this. Some kids live with one parent who works two jobs, or they live in apartments where there is no kitchen to use. School can give these children the chance to learn. It is like how school teaches math even when parents can also teach math at home. School makes sure everyone has the same chance.\n\nSecond, cooking teaches other things too. When you follow a recipe you learn to read carefully and to measure things, which is math. You also learn about nutrition and where food comes from, which is science. In a cooking class students work in teams, so they learn to share jobs and talk to each other. Some students who are not good at sitting in a classroom all day may enjoy cooking and then do better in other classes.\n\nSome people say schools have no money for this, and they say that the time should be used for reading and math. I understand this problem. Cooking classes need kitchens, food, and teachers, and that costs money. But schools already have home economics in many places, so maybe the program can just be updated. Also, a few cooking classes a year is not a lot of time compared to everything else students learn.\n\nSo I think schools should teach cooking because it helps students in real life and helps those who do not have a chance to learn at home. It is a small investment with a big result, and students will use it every day for the rest of their lives.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "my english is not so good, write essay for class about: Should schools teach cooking?",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 350
+}

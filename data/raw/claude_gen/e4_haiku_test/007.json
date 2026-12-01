@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_haiku_test:007",
+ "batch": "e4_haiku_test",
+ "task": "007",
+ "text": "Are Video Games Good or Bad for Young People?\n\nOkay so this question comes up every time someone's little brother gets yelled at for staying on his console too long, and honestly I think the answer is sort of both, which is annoying but true. Games aren't like one thing. Minecraft and a shooter with a ton of swearing are not the same experience, and a kid who plays for twenty minutes after homework is not the same as a kid who plays till 3am on a school night.\n\nOn the good side, games are actually pretty good at teaching stuff. A lot of strategy games make you plan ahead and manage resources, which is basically what every adult job wants. Playing with friends online means you're talking, coordinating, and sometimes arguing, which is practice for real life. And for people who are shy at school, gaming can be a place where they feel comfortable talking to others. My friend Jordan is super quiet in class but in our squad game he's the one calling the shots, and it kind of changed how people see him.\n\nOn the bad side, the time thing is real. Some games are built to keep you going forever, with daily rewards and loot boxes and stuff that makes it hard to quit. People lose sleep, skip homework, and sometimes spend money they don't have. And there's definitely some ugly stuff in online chats, so kids need to know how to handle that or just log off.\n\nSo my take is that video games aren't automatically bad or good. It's more about what you play and how much, and whether it's crowding out sleep and friends and everything else. Parents who just ban everything probably miss the good parts, but parents who never check in probably miss the bad parts. Like most things, moderation and paying attention is the real answer.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a high school English essay (IB / AP level) responding to: Are video games good or bad for young people? keep it chill and informal",
+ "inputs": null,
+ "genre": "school_essay:ib_hs",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 316
+}

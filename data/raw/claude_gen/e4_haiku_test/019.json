@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_haiku_test:019",
+ "batch": "e4_haiku_test",
+ "task": "019",
+ "text": "Parks not parking\n\nIn my city there is a lot of parking lots and not enough park. When I walk to school I pass 3 parking lots in 1 block and there is no tree or grass anywhere. In summer it is very hot because the asphalt gets hot and the sun is on it all day. My opinion is that the city should build more parks instead of parking lots, because people need green places more than cars need spaces.\n\nThe first reason is that the parks are good for the health. My little brother likes to play outside but there is no place near our apartment, we only have the parking lot and the street. If there was a park he could run and play and not be in danger from the cars. Also my mom says when she was a kid in our home country there was always a park near the house where people sit and talk with their neighbors. Here everybody stays in the apartment and they do not know each other.\n\nThe second reason is about the environment. Trees make the air cleaner and they give shade, and grass helps the rain go in the ground so the street does not flood. The parking lot does not do any of this. It is just a big black place that is hot. A park would make the neighborhood cooler and nicer and maybe people would be happier.\n\nSome people say the parking is needed for the stores and the people who drive. This is a good point. I think the city should not take all the parking, only the lots that are empty most of the time. You can see the empty lots at night, there is nobody there. Those ones could become parks with benches and trees and maybe a small cafe for the people who walk.\n\nIn conclusion I think the city should build more parks in the place of some parking lots. The parks help kids, families, the environment, and the whole neighborhood. Cars are important but people are more important, and a city should be made for people first.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an essay like an ESL student in grade 9 would write it. Topic: Should cities build more parks instead of parking lots? Write it like a 9th-grade English-learner student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 358
+}

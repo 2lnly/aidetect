@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_haiku_test:017",
+ "batch": "e4_haiku_test",
+ "task": "017",
+ "text": "Should All Students Learn to Code?\n\nOk so for my English essay I have to argue whether every student should learn to code. Honestly I was kind of against it at first because I thought coding was for nerds who like computers more than people. But after doing some reading and thinking about my own life, I changed my mind a little. I still don't think everyone needs to become a software engineer, but I think everybody should learn the basics.\n\nThe first reason is that coding is everywhere now. My phone, my school's website, the app I use to check my grades, even the thermostat in our house all run on code. Most people never think about how any of it works. When something breaks or when an app asks for your location for no reason, you just click \"accept\" because you don't know what else to do. I think if you learned some coding you would at least understand what you're agreeing to. It's kind of like learning how a car engine works even if you never plan to be a mechanic.\n\nThe second reason is that coding teaches you to think in steps. When I tried to make a simple game in Scratch last semester, I had to figure out exactly what the computer should do first, then second, then third. If I forgot a step, the whole thing broke, and I had to go back and find the mistake. That process is actually really similar to what we do in math when we solve word problems. My math teacher said the same thing when I told her about it.\n\nPeople who disagree say that coding is hard and that not everyone will be good at it, which is true. I definitely struggled with my Scratch project and almost gave up twice. But that is kind of the point. Learning something hard and then figuring it out is valuable, even if you never use it for a job. Also, schools don't need to make it a huge required class. They could start with a short unit in middle school so everyone gets to try it and then decide if they want to keep going.\n\nSo I think all students should learn to code, at least the basics. It helps you understand the world you live in, and it teaches you to break problems apart. That's my argument, and I'm sticking with it.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an essay for my grade 10 English class. Prompt: Should all students learn to code? Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 405
+}

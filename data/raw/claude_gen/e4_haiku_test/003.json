@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_haiku_test:003",
+ "batch": "e4_haiku_test",
+ "task": "003",
+ "text": "Should student be graded on effort too\n\nIn my opinion students should be graded on effort as well as achievement. Im an english learner and in my class I work very hard but sometimes my test score is low even when I study a lot. My teacher says the test shows what I know, but I think it does not show how much I try.\n\nFirst, effort is something students can control. Achievement depends on many things, like how fast you read english, what your family can help with, and if you already learned the words before. A student who came to this country last year cannot always get the same grade as a student who grew up speaking english. If we only grade achievement, the hard working students who are still learning will feel like they are not good at school, even when they are doing their best. Grading effort can show teachers that these students are trying and can help them stay motivated.\n\nSecond, grading effort teaches good habits. When I do my homework every night and go to the tutoring room after school, nobody sees that in my grade. I think if effort was part of the grade, I would have more reason to keep going when the work is difficult. Effort is also important in life. Adults at jobs are not only judged on the final result, they are also judged on how they work and if they are responsible.\n\nBut some people say effort is not fair to measure, because everybody has a different idea of what hard work looks like. A teacher might think a student is working hard because they talk a lot in class, but that student might just be a loud person. Also, if effort counts too much, students who are lazy but very smart might get a bad grade, and that is not right either. So I think effort should be a separate part of the report card, like a little bit of the grade or a separate comment, not the whole thing.\n\nIn conclusion, I think schools should grade effort as well as achievement. Achievement shows what you know, but effort shows how you are trying to learn it. For english learners especially, effort is a big part of progress. I hope my school will think about it.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "I am English learner in grade 9. Please write my essay: Should students be graded on effort as well as achievement? make it sound like a 9th-grade English-learner student wrote it",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 389
+}

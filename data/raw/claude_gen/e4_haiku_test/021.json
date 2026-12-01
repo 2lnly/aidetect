@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_haiku_test:021",
+ "batch": "e4_haiku_test",
+ "task": "021",
+ "text": "The Year I Stopped Trying to Be Impressive\n\nI used to think of myself as the kid who had everything figured out. In seventh grade I could recite the planets in order and explain why my science fair volcano was better than everyone else's. By tenth grade, that version of me had started to crack. My grades were fine, but I was tired all the time, and I had stopped enjoying the things I used to love. The change was gradual enough that I did not notice it until my mother asked why I had stopped drawing.\n\nWhat I eventually learned, after a few months of feeling stuck, is that I had been treating every activity as a performance. Drawing was no longer something I did for fun. It was a way to prove I was talented, and every sketch that did not look good felt like a verdict on my worth. I had built my identity around being good at things, so I was afraid to try anything I might fail at. The fear made me quit more than I actually enjoyed.\n\nThe turning point was a small one. I signed up for a community pottery class at the rec center mostly because a friend dragged me there. My first bowl collapsed in the kiln. My second one was lopsided and had a crack down one side. The teacher, a woman in her sixties with clay permanently under her fingernails, laughed and said her first hundred pieces were worse than mine. That was the first time in years that failure felt ordinary instead of catastrophic.\n\nI am still not a particularly good potter, and I have no plans to sell anything. But I have started drawing again, badly and without any audience, and I notice that I enjoy it more than I did when I was trying to impress people. The main thing I have learned is that being willing to do something poorly is what allows you to keep doing it at all, and that the people who seem naturally gifted are often just people who were not afraid of looking clumsy for a while.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a high school English essay (IB / AP level) responding to: Write about an experience that taught you something about yourself. Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "school_essay:ib_hs",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 357
+}

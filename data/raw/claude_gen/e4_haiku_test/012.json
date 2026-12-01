@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_haiku_test:012",
+ "batch": "e4_haiku_test",
+ "task": "012",
+ "text": "Should Cities Build More Parks Instead of Parking Lots?\n\nAnyone who has circled a downtown block looking for a space knows that American cities have a parking problem. What fewer people notice is that the parking problem is also a park problem. Every surface lot is a patch of land that could have been a place for people to gather, and most cities have far more of those lots than they need. For that reason, cities should build more parks on land currently used for parking, and they should stop requiring new development to provide so much parking in the first place.\n\nConsider the math of a typical surface lot. A single parking space takes up roughly 300 square feet once you include the driving lane around it, and a lot of fifty spaces covers something close to a third of an acre. Much of that land sits empty for most of the day and every night. Converting it into a park would give a neighborhood a green space that could host children's play, community events, shade trees, and places to sit. The same land, used for parking, provides nothing but storage for vehicles that are often parked somewhere else for most of the time.\n\nThe benefits of parks are well documented. Trees and grass reduce the urban heat island effect, which makes cities hotter than surrounding areas and increases energy use and health risks during heat waves. Green space absorbs stormwater, which eases pressure on drains that are already overloaded during heavy rain. People who live near parks report better mental health and get more exercise, and those benefits are distributed across income levels in ways that paid gyms and private clubs cannot match. A park is one of the few public goods that works for almost everyone who lives nearby.\n\nCritics argue that removing parking will hurt local businesses, since customers need somewhere to leave their cars. This concern deserves attention, but the evidence from cities that have reduced parking requirements suggests the effect is smaller than expected, and that shoppers arrive by many modes, including walking, transit, and bicycle. Businesses also benefit when a park draws people to the street. The solution is not to remove all parking immediately but to measure how much of it is actually used, convert the underused lots first, and design the new parks to support nearby shops and cafes.\n\nCities are built by the decisions they make about land. For decades those decisions have favored cars over people. Shifting some of that land toward parks is a practical, affordable way to make cities cooler, healthier, and more pleasant to live in. It is a change that a city can start this year, one lot at a time.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Should cities build more parks instead of parking lots? Write a persuasive essay, I'm in 12th grade.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 456
+}

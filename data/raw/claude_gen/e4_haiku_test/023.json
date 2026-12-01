@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_haiku_test:023",
+ "batch": "e4_haiku_test",
+ "task": "023",
+ "text": "Should Cities Build More Parks Instead of Parking Lots?\n\nCities are built around cars, and nowhere is this clearer than in the large parking lots that surround shopping centers, offices, and downtown blocks. Many of these lots sit half empty for most of the day, while the neighborhoods next to them have little green space for residents to use. Converting some of this underused land into parks would make cities healthier, cooler, and more livable. For that reason, cities should build more parks on land currently devoted to parking.\n\nThe most immediate benefit of parks is that they provide places for people to spend time outdoors. Parking lots offer nothing but storage for vehicles, while a park can host playgrounds, sports fields, walking paths, and gathering spaces. Residents who live in dense neighborhoods often have little private outdoor space, so public parks become especially important. Research has linked access to green space with lower stress and higher levels of physical activity, which are benefits that accrue to people regardless of how much money they have.\n\nParks also help cities manage environmental problems. Trees and grass provide shade and release moisture, which can reduce the heat that asphalt and concrete absorb during summer. Permeable green surfaces let rainwater soak into the ground instead of running off into storm drains, which can reduce flooding during heavy storms. In a time when extreme heat and intense rain are becoming more common, these functions are not decorative. They are part of how cities protect residents.\n\nOpponents of this idea argue that parking is necessary for businesses and for drivers who depend on their cars. This concern should be taken seriously, and no city should eliminate all of its parking at once. But many cities have more parking than they use, partly because building codes often require a fixed number of spaces regardless of demand. A sensible approach would begin by measuring actual parking use, converting the least used lots first, and designing new parks to attract visitors to nearby shops. Transit, bicycling, and walking can make up for lost spaces in many areas.\n\nA city's land should serve the people who live and work in it. Replacing some parking lots with parks would move cities closer to that goal. It is a practical change that can start small and build over time, and it would give residents something that a parking space never can: a place to gather, relax, and enjoy their community.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an essay for my grade 11 English class. Prompt: Should cities build more parks instead of parking lots?",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 409
+}

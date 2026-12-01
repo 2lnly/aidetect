@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_haiku_test:024",
+ "batch": "e4_haiku_test",
+ "task": "024",
+ "text": "The Lesson I Didn't Expect to Learn\n\nMost of the lessons I have learned about myself came from unexpected places, but the one that stands out most came from a broken bicycle. The summer before my sophomore year, I decided that I would fix up an old bike my uncle had left in his garage. I had watched a few videos, bought a basic toolkit, and assumed the work would take an afternoon. Instead it took three weeks, a lot of frustration, and one moment where I nearly threw a wrench across the driveway.\n\nThe problem was the chain. Every time I tried to adjust it, it slipped off the gears, and every adjustment seemed to make things worse. I kept telling myself that I was close, that one more small turn would fix everything. My uncle came out to check on me and found me sitting on the pavement with grease on my arms and a look I can only describe as defeated. He did not fix it for me. He asked me to slow down and describe what I was doing, step by step.\n\nAs I talked through each step, I realized I had been rushing. I was turning the adjustment screw too far in one direction, then correcting too far in the other, and I had never stopped to check the wheel alignment. Once I saw the problem, the fix took about ten minutes. The bike rode smoothly for the first time that afternoon, and I felt a satisfaction I had not expected.\n\nWhat I took from that summer was not really about bicycles. I had a habit of treating every difficult task as something to power through rather than something to understand. The bike taught me that patience and careful observation often solve problems faster than frantic effort does. I still have that bike, and I still feel a little twinge of pride when it rolls down the hill without a sound. It reminds me that slowing down is sometimes the fastest way forward.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Essay prompt from my teacher: \"Write about an experience that taught you something about yourself.\" About 500 words.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 338
+}

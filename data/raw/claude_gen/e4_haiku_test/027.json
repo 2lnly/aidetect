@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_haiku_test:027",
+ "batch": "e4_haiku_test",
+ "task": "027",
+ "text": "nuclear power: good or bad\n\nok so for sociology we have to write about the benefits and risks of nuclear power and i honestly didnt know much about it before this, so i read some stuff and talked to my roommate who is an engineering major. this is what i came up with. its not perfect but i think i got the main points.\n\nthe biggest benefit is that nuclear plants dont release a lot of carbon dioxide when they run. coal and gas plants put out huge amounts of CO2 which is the main thing causing climate change, and nuclear can make a lot of electricity without doing that. my roommate said one nuclear plant can power a big city and it runs all the time, unlike solar and wind which depend on the weather. so for countries trying to cut emissions, nuclear is kind of a useful tool. france gets most of its electricity from nuclear and it has pretty low emissions for how much energy it uses, which is something people point to a lot.\n\nbut there are big risks too. the most famous is accidents like chernobyl and fukushima. those were really bad and people got sick and whole areas had to be evacuated. even though accidents are rare, when they happen the effects last for decades. then theres the waste problem. the spent fuel stays radioactive for thousands of years and most countries still dont have a permanent place to store it. thats kind of a weird thing to leave to future generations. also building a plant is super expensive and takes like ten years or more, so a lot of projects go over budget.\n\nsome people say the risks are overblown because modern reactors are much safer than old ones and statistically nuclear kills way fewer people per unit of energy than coal does, because coal pollution kills a lot of people through air quality problems. i think thats a fair point but it doesnt really answer the waste question or the fear people have, and fear is a real thing in politics even if the numbers look better.\n\nso overall i think nuclear power has real benefits for climate, but the costs, waste, and accident risk are serious and they need to be handled carefully. i dont think its a simple yes or no, which is probably why the debate keeps going.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a 1000-word paper for my sociology course on the benefits and risks of nuclear power. Can you write it the way a normal first-year college student would? Not perfect.",
+ "inputs": null,
+ "genre": "school_essay:college",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 399
+}

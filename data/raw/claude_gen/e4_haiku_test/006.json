@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_haiku_test:006",
+ "batch": "e4_haiku_test",
+ "task": "006",
+ "text": "Should all students learn to code?\n\nIm writing this for my english class and the teacher said to pick a side. I think yes, all students should learn to code, becuase almost every job now uses computers somehow and if you dont understand how they work then you kind of have to just trust whatever the company tells you.\n\nMy first reason is that coding is not just for people who want to be programmers. When you learn to code you learn how to break a problem into smaller steps. Like if you want to make a sandwich, you have to tell the computer every single step, and if you miss one step it does not work. That is a good skill for school and for life too. My math teacher says the same thing, that coding helps you think in order.\n\nMy second reason is about privacy and stuff. Lots of apps and websites decide what you see and what they do with your info, and most people dont know how. If kids learned even a little bit about how this works they could make better choices. Im not saying everybody needs to become a software engineer, just that everybody should understand what the computer is doing.\n\nSome people say it should be optional because not everybody is good at it, and that is true. Im not great at it either. My first try at a game in Scratch had like twelve bugs and I wanted to quit. But I think that is the point, you learn to fix things. Also some schools dont have enough teachers, so maybe they need to fix that first. But I still think it should be required in some form, maybe one class in middle school or something.\n\nSo yeah, i think all students should learn to code. Its not about being a genius, its about understanding the tools we use every day.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Should all students learn to code? Write a persuasive essay, I'm in 8th grade. Can you write it the way a normal 8th-grade student would? Not perfect.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 320
+}

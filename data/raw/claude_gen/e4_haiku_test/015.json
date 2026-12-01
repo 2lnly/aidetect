@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_haiku_test:015",
+ "batch": "e4_haiku_test",
+ "task": "015",
+ "text": "The Summer I Learned to Stop Pretending\n\nFor most of my life I thought being good at things meant never looking like you were struggling. In my family, you smiled through difficulty and did not ask for help until it was too late. I carried that habit into school, where I would copy my friend's math homework rather than admit I did not understand the lesson. I thought it made me look smart. It actually made me look like a person who had no idea what he was doing, because eventually the test came and I was lost.\n\nThe experience that changed this happened the summer after ninth grade. My grandfather had a small woodworking shop in his garage, and he had agreed to teach me how to build a bookshelf. I was excited for about ten minutes. Then I measured wrong, cut the first board at the wrong angle, and felt the familiar heat rise in my face. I was ready to hide the wood under a tarp and pretend I had meant to do it that way. My grandfather just looked at the board, said \"okay, what do you think went wrong,\" and waited.\n\nI did not know how to answer him at first. Nobody had ever asked me to diagnose my own mistake out loud. But I started talking, and I realized that I could see where the error happened once I slowed down enough to look. The angle was off because I had not checked the square. Once I said that, it was obvious and it was not a disaster. We recut the board together, and I spent the rest of the afternoon asking questions I would have been too proud to ask at school.\n\nWhat I learned that summer was not really about woodworking. It was about the difference between hiding a problem and solving it. Admitting confusion turned out to be the first step toward actually understanding something, and it felt much less humiliating than I expected. I still have that bookshelf. It leans slightly to the left, which my grandfather said was a reminder that I could learn from my mistakes. I think about that now whenever I am tempted to pretend I know something I do not.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an essay for my grade 10 English class. Prompt: Write about an experience that taught you something about yourself.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 375
+}

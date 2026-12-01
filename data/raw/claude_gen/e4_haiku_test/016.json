@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_haiku_test:016",
+ "batch": "e4_haiku_test",
+ "task": "016",
+ "text": "Should Students Be Graded on Effort as Well as Achievement?\n\nSo my teacher asked us to write about whether effort should be part of our grades, and I actually have a lot of thoughts about it, mostly because I've been on both sides. Last year I got an A in biology without really trying very hard, and in the same year I got a C in algebra even though I studied like crazy. Looking at those two grades, you'd think I was just \"good at science and bad at math,\" but that's not really what happened. The grades didn't tell the whole story at all.\n\nHere's the thing about effort. In algebra I did every single practice problem, I went to office hours twice, and I redid the quizzes until I understood them. But the test still came out low. My teacher gave me a C and wrote \"great work ethic\" on the report card, which felt kind of like a consolation prize. If effort were part of the grade, that C would have been a B or so, and I think it would have made me feel like the work I was doing actually counted. Right now, the only thing that matters is the number, and the number doesn't reward the hours.\n\nI also think effort is important because it's the thing that changes over time. Achievement is kind of fixed by where you are right now, but effort is what gets you somewhere else. If a school only grades achievement, then kids who are behind have a hard time catching up, because they're always being measured against kids who started ahead. Including effort gives students a reason to keep trying even when they're struggling, and that seems like a big deal for keeping people in school.\n\nOf course there are problems. Effort is kind of subjective. Some kids look like they're working hard because they're always talking in class, and some quiet kids are working way harder than anyone realizes. Also, you don't want effort to be so important that someone who is really smart but doesn't try gets a bad grade for being lazy. Honestly, I think the best version would be a separate section on the report card, or a small part of the grade, so that the number still reflects what you learned, but the effort gets noticed too.\n\nSo yeah. I think schools should grade effort, but not in a way that replaces achievement. Both matter, and right now only one of them is on the report card, which doesn't seem like the whole truth to me.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Essay prompt from my teacher: \"Should students be graded on effort as well as achievement?\" About 500 words. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 433
+}

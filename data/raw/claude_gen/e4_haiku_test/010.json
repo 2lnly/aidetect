@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_haiku_test:010",
+ "batch": "e4_haiku_test",
+ "task": "010",
+ "text": "The Time I Almost Quit\n\nWhen I was 9 my family moved from Vietnam to a small city in Ohio, and I did not speak english at all. I remember the first day at school, everybody was talking and laughing and I was just sitting there holding my lunch bag with rice and some pork inside. A girl asked me something and I just smiled because I didn't understand. That was the moment I decided english was going to be my enemy.\n\nBut I did not quit. Not for a long time. What happened was more slow. Every night my father made me read the newspaper out loud even when he could not understand all the words either. We used a dictionary that was so old the pages were falling out. I wrote down the new words on little papers and stuck them on the bathroom mirror. Some words I still spell wrong, like \"necessary,\" which I always forget has two c's.\n\nWhen I got to eleventh grade, I had a moment where I wanted to give up on my English class completely. I had a big paper due about a book and I could not make my ideas come out right. I wrote three versions and each one was worse. My teacher, Ms. Hale, did not just give me a bad grade. She sat with me after school and asked me what I wanted to say, and I explained it in Vietnamese first, then in broken English. She wrote down my words and showed me how they could become a sentence. I learned that my ideas were already there. I only needed help putting them in the right order.\n\nThis experience taught me that being bad at something at first does not mean you cannot do it. It taught me to be patient with myself, and also to be brave enough to ask for help even when I feel stupid. Now I help new students who come to our school from other countries, and I remember that girl at lunch, and I try to smile and then say something in their language if I can. I am still not perfect at english, but I am not afraid of it anymore, and I think that is what I learned about myself.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "I am English learner in grade 11. Please write my essay: Write about an experience that taught you something about yourself. Write it like a 11th-grade English-learner student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 381
+}

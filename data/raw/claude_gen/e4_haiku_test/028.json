@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_haiku_test:028",
+ "batch": "e4_haiku_test",
+ "task": "028",
+ "text": "Should Schools Have a Four-Day Week?\n\nOver the past several years, a growing number of American school districts have experimented with four-day school weeks, usually by lengthening the school day to compensate for the lost fifth day. Supporters point to lower operating costs, better teacher retention, and improved attendance. Critics worry that students lose valuable instruction time and that working families are left scrambling for childcare. The debate is real, and it deserves a careful answer. Schools should not adopt a four-day week as a default policy, but they should be allowed to try it where local conditions make it sensible, provided that they monitor outcomes honestly.\n\nThe most persuasive argument for the four-day week concerns cost. Many small and rural districts face budget shortfalls, and operating buses, cafeterias, and buildings for an additional day is expensive. Districts that have moved to four days often report savings on utilities, transportation, and substitute teachers. Those savings can be redirected toward salaries, which may help districts recruit and keep teachers in areas where competition for staff is intense. Some administrators also report that teachers appreciate the extra day for appointments, planning, and rest, which can reduce burnout.\n\nAttendance and student engagement are less clear. A few studies of districts that adopted four-day schedules found modest improvements in attendance, possibly because students had fewer long weekends to drift from. Yet other research has found that test scores in some subjects declined, particularly in mathematics, where students may lose continuity between lessons. The impact seems to depend heavily on how the extra instructional time is used. A longer school day that is filled with meaningful instruction can offset some losses, while one filled with filler activities may not.\n\nThe hardest problem is the effect on families. A fifth day away from school creates real difficulties for parents who work, especially those who cannot afford care for their children. Low-income families may depend on school meals, and their children may lose access to supervision, tutoring, and activities that schools provide. Any district considering the change should plan for these needs, perhaps by partnering with community organizations to offer childcare on the off day.\n\nIn the end, the four-day week is neither a clear success nor a clear failure. It can save money and may help some students and teachers in certain communities, but it carries risks for learning and for families that cannot be ignored. Districts should weigh it against their specific circumstances, commit to measuring its effects, and be willing to reverse course if the evidence points that way.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an argumentative essay for my AP Language class: Should schools have a four-day week?",
+ "inputs": null,
+ "genre": "school_essay:ib_hs",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 425
+}

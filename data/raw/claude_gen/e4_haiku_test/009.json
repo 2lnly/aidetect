@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_haiku_test:009",
+ "batch": "e4_haiku_test",
+ "task": "009",
+ "text": "Should Schools Teach Cooking?\n\nOkay so my teacher wants 400 words on whether schools should teach cooking, and honestly this is one of the more fun prompts we've gotten. I think the answer is yes, and not just because I like eating.\n\nThink about what most people actually do for dinner on a Tuesday. A lot of us are just microwaving something or ordering takeout, because nobody ever showed us how to make anything. My mom works nights so she never had time to teach me, and I basically learned by burning stuff and then YouTube-ing my way out. A cooking class would've saved me a lot of smoke alarms. It's a real life skill, like doing laundry or paying bills, and schools are supposed to teach real life skills, right?\n\nCooking also sneaks in a bunch of other learning. Measuring ingredients is math, even if nobody calls it that. Reading a recipe is reading comprehension, and if you mess up the order of steps you find out fast. Learning about food groups and why sugar makes you crash is basically health class, and it's way more interesting when you get to eat the results. There's also a team thing: in a group cooking project you have to split up jobs and not let the onions burn while someone is arguing about the spatula.\n\nPeople will say the school doesn't have money for kitchens or ingredients. That's fair, and I don't think it has to be fancy. Lots of schools already have home economics rooms that sit empty half the year. Even a few units a year, with basic recipes like eggs, pasta, and a simple salad, would be a start. And if a kid is really into it, maybe there could be an after-school club.\n\nAnyway, I think cooking belongs in schools. It's useful, it teaches you stuff in disguise, and it means you won't be the kid ordering pizza at 25 because you don't know what to do with a potato. That's my argument, and I'm sticking to it.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Essay prompt from my teacher: \"Should schools teach cooking?\" About 400 words. Casual tone please.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 341
+}

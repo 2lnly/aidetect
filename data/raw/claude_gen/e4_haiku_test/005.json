@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_haiku_test:005",
+ "batch": "e4_haiku_test",
+ "task": "005",
+ "text": "Should Students Be Graded on Effort as Well as Achievement?\n\nOkay so this is something I think about a lot, especially because English is my second language. Right now our report cards basically only show how well you did on tests and assignments. Like, if you get a B-minus, that's the whole story. But honestly the B-minus doesn't tell anybody how many hours I spent on that essay, or how I rewrote the same paragraph five times with my dictionary open. I think schools should grade effort too, not just achievement, and I'll try to explain why.\n\nThe big thing for me is that effort is the part you can actually control. You can't control how fast you learned to read English or whether your parents went to college. You can control whether you show up to tutoring, whether you ask questions in class, and whether you do the boring practice exercises. When a grade only measures achievement, students who started behind can feel like there's no point trying, because the gap will always be there. If effort counts, then working hard is rewarded even when the result is not perfect yet, and that feels a lot more fair.\n\nAlso, I think effort is a habit that matters later. My cousin works at a factory and she always says nobody cares if you're smart if you don't show up. Teachers could still care about the test scores, obviously, but seeing effort on a report card might make students take their work more seriously. It's like a message that the process counts, not only the finish line.\n\nSome people will say that effort is hard to measure. That's true. A teacher can't see inside your head. Maybe one kid looks like they're working hard because they're loud, and another quiet kid is actually doing more. And there's also the problem that if effort is worth too much, then people who are naturally good at school might not get the grades they deserve. So I don't think effort should be the whole grade. Maybe it could be a separate section with a comment, or a small part of the final mark, so it doesn't take over everything.\n\nAnyway, that's my opinion. I think grades should show both what you know and how hard you tried to learn it. For kids like me who are still learning the language, the effort part would make a big difference, I think.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "I am English learner in grade 12. Please write my essay: Should students be graded on effort as well as achievement? Casual tone please.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 406
+}

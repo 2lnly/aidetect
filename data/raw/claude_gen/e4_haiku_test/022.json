@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_haiku_test:022",
+ "batch": "e4_haiku_test",
+ "task": "022",
+ "text": "Video Games: Are They Good or Bad for Young People?\n\nEvery few months a new news story claims that video games are either rewiring kids' brains for the better or ruining them for good. If you are a ninth grader who just wants to know whether you can keep playing, these headlines can be pretty confusing. My view after looking at the evidence is that video games are not simply good or bad for young people. They can be genuinely beneficial, and they can also cause real problems, and most of what decides which one happens is how and how much a kid plays.\n\nStart with the upside. Plenty of games ask players to think fast and plan ahead. A strategy game might require you to manage resources, scout an opponent, and adjust your plan when something goes wrong. Team-based online games teach communication and cooperation, because a match goes badly when players stop talking to each other. For kids who find it hard to make friends in person, a shared game can give them an easy way to start a conversation. Many young players also learn to read, write, and problem-solve through games that have complicated rules and storylines, which can be surprisingly good practice.\n\nThe downside is just as real. The biggest risk is time. When a game is designed to keep you playing forever, with daily rewards and endless levels, it becomes easy to lose track of the hours. Kids who play late into the night often end up tired at school, and sleep loss can hurt grades and mood. Some games use loot boxes or other purchase systems that push young players to spend money they do not have. Online chats can also be unpleasant, and not every kid knows how to handle harassment or disengage from it.\n\nSo what should a young person or their parents do with this information? I think the most useful approach is to set reasonable limits and to pay attention to how gaming fits into the rest of life. If you are still sleeping well, keeping up with school, seeing friends, and getting some exercise, your gaming is probably fine. If it is crowding those things out, that is a sign to cut back. Parents can help by playing with their kids sometimes and by asking what they like about a game, which tends to open better conversations than a blanket ban.\n\nVideo games are a normal part of growing up now. They are not a villain or a miracle. Used with some balance, they can be a good hobby. Used without limits, they can take over. The goal is to figure out which side of that line you are on.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Are video games good or bad for young people? Write an argumentative essay, I'm in 9th grade. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 451
+}

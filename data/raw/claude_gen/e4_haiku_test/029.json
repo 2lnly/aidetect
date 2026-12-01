@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_haiku_test:029",
+ "batch": "e4_haiku_test",
+ "task": "029",
+ "text": "Every Student Should Learn to Code\n\nTen years ago, asking whether every student should learn programming would have sounded strange to most people. Today it is a question that comes up at school board meetings and in op-eds. The short version of my answer is yes, but I want to be specific about what I mean, because \"learn to code\" can mean anything from a one-hour tutorial to a four-year computer science degree. I believe that all students should gain a working understanding of how software is built and how it shapes their lives, even if only a minority will ever write production code for a living.\n\nSoftware now sits underneath nearly everything people do. It decides which videos appear in a feed, how a loan application is scored, and which route a delivery truck takes. Most young people interact with these systems every day without any idea how they work. Learning to program changes that relationship. A student who has written even a simple program understands that software is a set of choices made by people, which makes it easier to ask questions about those choices. In a democracy where algorithms increasingly influence public life, that kind of literacy seems close to essential.\n\nProgramming also builds a way of reasoning that transfers to other subjects. Writing code requires breaking a problem into precise steps, anticipating edge cases, and testing whether the result matches the intention. Those habits resemble the logic of mathematical proof and the structure of a well-argued essay. Teachers who have introduced coding in middle school often report that students become more systematic in their approach to unfamiliar problems, though the evidence on transfer is still debated.\n\nSkeptics are right that programming is difficult and that a rushed or poorly taught course can leave students discouraged. Schools also have limited time, and adding a required subject means removing something else. These are serious objections, and they argue for careful design rather than a universal, one-size-fits-all mandate. A sensible policy would include a required introductory unit, taught by well-prepared teachers, with optional pathways for students who want to go further. The aim is literacy, not mass production of programmers.\n\nLearning to code is not about turning everyone into an engineer. It is about giving every student the ability to understand, question, and eventually shape the technology that surrounds them. That is a goal worth building into the core of public education, and the effort required to reach it is modest compared with the benefits it can bring.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an essay for my grade 9 English class. Prompt: Should all students learn to code? Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 419
+}
