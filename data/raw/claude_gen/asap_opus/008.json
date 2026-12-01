@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:asap_opus:008",
+ "batch": "asap_opus",
+ "task": "008",
+ "text": "Sure, here's one that sounds like a normal 7th grader wrote it:\n\n---\n\nThe Longest Line Ever\n\nLast summer my family went to an amusement park for my cousin's birthday. The ride I wanted to go on the most was this huge roller coaster called the Thunderbolt. When we got to the line the sign said the wait was 90 minutes. My cousin and my aunt said forget it but me and my dad decided to wait.\n\nIt was SO hot that day. Like probably 95 degrees and the line was mostly not in the shade. After like 20 minutes my legs were already tired and my water bottle was empty. There was a kid behind us that kept bumping into me and his mom was on her phone and didn't even notice. I really wanted to say something but my dad gave me a look like \"just let it go\" so I did.\n\nThen the worst thing happened. When we were almost to the front the ride broke down and they made everyone wait while they fixed it. A bunch of people got out of line and some guy was yelling at the worker which wasn't even her fault. I was kind of mad too and I almost said we should just leave. But we had waited so long already and my dad said \"We've made it this far, what's 15 more minutes.\" So we stayed. We played 20 questions and I spy to pass the time even though theres not much to spy in a line.\n\nIt ended up being more like 30 minutes but then the ride started working again. Since so many people left, we got to go way sooner then we thought. And we got the front row! The ride was awesome and so fast, my stomach dropped on the first hill and I screamed the whole time.\n\nWhen I think about it now I'm glad I was patient. If I complained the whole time or left, I would have missed the best ride of the trip. Being patient isn't fun while your doing it but it's usually worth it in the end.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write this for my grade 7 class: Write about patience. Being patient means that you are understanding and tolerant. A patient person experience difficulties without complaining. Do only one of the following: write a story about a time when you were patient OR write a story about a time when someone you know was patient OR write a story in your own way about patience. Can you write it the way a normal grade 7 student would? Not perfect.",
+ "inputs": null,
+ "genre": "asap_set7",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 358
+}

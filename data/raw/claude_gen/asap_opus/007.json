@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:asap_opus:007",
+ "batch": "asap_opus",
+ "task": "007",
+ "text": "**Grandma and Pepper**\n\nWhen my grandma decided to adopt a dog from the animal shelter, everyone in my family thought she would pick a puppy. Instead, she came home with Pepper, a skinny gray terrier mix who was four years old and terrified of everything.\n\nThe shelter workers told Grandma that Pepper had been found living under a porch. Nobody knew exactly what had happened to her, but it was clear that she did not trust people. The first night, Pepper hid behind the couch and would not come out, not even for food. Grandma just set a bowl of water and a little dish of chicken nearby and went to bed.\n\nThe next morning, the chicken was gone, but Pepper was still behind the couch. This went on for days. Every time someone walked into the room, Pepper shook and pressed herself against the wall. My cousin said Grandma should take her back and get a \"normal\" dog. Grandma just smiled and said, \"She's not broken. She's scared. Those are different things.\"\n\nInstead of trying to pull Pepper out, Grandma sat on the living room floor every afternoon and read her book out loud. She didn't reach for Pepper or call her name. She just let Pepper get used to the sound of her voice. Some days I visited and sat with her, and I have to admit it was boring. I wanted Pepper to do something. Grandma never seemed bored, though. She never complained, even when Pepper had accidents on the rug or chewed the corner of her slipper.\n\nAfter about three weeks, something changed. One afternoon, while Grandma was reading, Pepper crept out from behind the couch, walked slowly across the carpet, and lay down with her head touching Grandma's foot. Grandma kept reading as if nothing had happened, but I could see her smiling.\n\nToday, Pepper follows Grandma everywhere. She sleeps at the foot of her bed and wags her whole body when the mail carrier comes. Visitors would never guess she was once too afraid to leave her hiding spot.\n\nWatching my grandma with Pepper taught me what patience really looks like. It isn't just waiting. It is staying kind and calm while you wait, even when you can't be sure things will get better. Grandma gave Pepper time, and in return, Pepper gave her trust.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Assignment (grade 7): Write about patience. Being patient means that you are understanding and tolerant. A patient person experience difficulties without complaining. Do only one of the following: write a story about a time when you were patient OR write a story about a time when someone you know was patient OR write a story in your own way about patience.",
+ "inputs": null,
+ "genre": "asap_set7",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 391
+}

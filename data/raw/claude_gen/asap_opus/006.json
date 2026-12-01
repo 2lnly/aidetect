@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:asap_opus:006",
+ "batch": "asap_opus",
+ "task": "006",
+ "text": "Here's a story in a 7th grade voice. It's simple and a little rambly, with a few small mistakes left in on purpose.\n\n---\n\n**Teaching Eli to Ride a Bike**\n\nOne time that I was patient was when I taught my little brother Eli how to ride a bike. He was 6 and I was 11. My dad was supposed to teach him but he was working alot that summer so my mom asked me to do it. I said ok but honestly I thought it would take like one day. It took almost two weeks.\n\nThe first day Eli wouldn't even get on the bike. He just stood there holding the handlebars and saying \"what if I fall.\" I told him he wouldn't fall because I was holding the back of the seat. He finally got on and peddled like three times then put his feet down. We did that over and over for an hour. I really wanted to go inside and play video games but I didn't say anything.\n\nThe worst day was when he actually did fall and scraped his knee on the sidewalk. He cried and said he was never riding a bike again and threw his helmet in the grass. I was kind of annoyed because we had been working on it for days. But I remembered when I was learning and my dad never yelled at me, so I just sat down on the curb with him until he stopped crying. Then I got him a Band-Aid with dinosaurs on it and he felt better.\n\nThe next day he wanted to try again. I kept holding the seat and running next to him, and then one time I let go and didn't tell him. He rode all the way to the stop sign by himself! When he found out I let go he was so happy he was yelling \"I did it I did it\" and our neighbor even clapped.\n\nBeing patient was hard because I wanted it to go faster. But if I yelled at Eli or gave up he probably would of been scared of bikes forever. Now we ride to the park together almost every weekend. I learned that being patient with someone can actually make a big difference for them.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write this for my grade 7 class: Write about patience. Being patient means that you are understanding and tolerant. A patient person experience difficulties without complaining. Do only one of the following: write a story about a time when you were patient OR write a story about a time when someone you know was patient OR write a story in your own way about patience. Write it like a grade 7 student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "asap_set7",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 381
+}
