@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_opus:042",
+ "batch": "g3_opus",
+ "task": "042",
+ "text": "Here's a polite email you can adapt:\n\n---\n\n**Subject:** Feedback on [Test Name] – [Your Name], [Class/Period]\n\nDear [Mr./Ms./Dr. Last Name],\n\nI hope your week is going well. I'm writing to ask whether you might have some time to go over my recent [subject] test on [topic] with me.\n\nI received a [grade/score], which was lower than I had hoped. I've looked back through the paper and I can see where some of my mistakes came from, but I'm still unsure about a few areas, especially [specific question or section, e.g., \"the extended-response questions on cellular respiration\"]. I'd really like to understand what I could have done differently so that I can prepare more effectively for the next assessment.\n\nWould you be available to meet briefly during [office hours / lunch / before or after class] sometime this week or next? If a meeting is difficult to fit in, I'd also be very grateful for any written comments you're able to share.\n\nThank you for your time.\n\nKind regards,\n[Your Full Name]\n[Class/Period or Student ID]\n\n---\n\nA few tips:\n\n- **Be specific** about which part of the test you want feedback on. It shows you've already reflected on your work and makes it easier for your teacher to help.\n- **Send it soon** after the test is returned, while it's still fresh for both of you.\n- **Keep it short.** Teachers get a lot of emails, so a clear, brief request is more likely to get a quick reply.\n\nIf you know this teacher well and want something a bit more relaxed, let me know and I can adjust the tone.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write an email to a teacher about asking for feedback on my last test.",
+ "inputs": null,
+ "genre": "email",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 272
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_opus:046",
+ "batch": "g3_opus",
+ "task": "046",
+ "text": "**Scientists Find Tiny Pieces of Plastic in Tap Water**\n\n*By [Your Name]*\n\nA new study has found tiny pieces of plastic in tap water, and it turns out they might be in a lot more places than people thought. The pieces are called microplastics and the scientists said they were in most of the water samples they tested.\n\nMicroplastics are bits of plastic that are smaller than 5 millimeters, which is about the size of a pencil eraser or even smaller. A lot of them are so small you would need a microscope to see them. They come from bigger plastic things breaking down over time like water bottles, bags and food packaging. They also come from clothes. When you wash clothes made out of polyester or nylon tiny fibers come off them and go down the drain with the water.\n\nFor the study, researchers collected tap water from homes and buildings and filtered it in a lab to see what was left over. Most of what they found were little fibers, but there were also tiny broken pieces of hard plastic. Water treatment plants are supposed to clean the water before it gets to our houses but they cant catch everything because the pieces are just too small.\n\nThis isn't the first time scientists have found this. Back in 2017 a group called Orb Media tested tap water from countries all around the world and found plastic fibers in 83% of the samples. The United States had one of the highest rates, at 94%.\n\nSo is it dangerous? The answer is nobody really knows yet. In 2019 the World Health Organization said there isn't enough evidence to show that microplastics in drinking water are hurting people's health, but they also said more research needs to be done. Some scientists are worried because plastic can have chemicals in it and really tiny particles might be able to get into the body. Other scientists think the amount in tap water is probably too small to matter.\n\nOne thing that surprised me when I was researching this is that bottled water isn't better. Some studies have actually found more microplastics in bottled water than in tap water, probably because of the plastic bottle itself.\n\nThere are some things people can do about it. Certain water filters can take out microplastics, but not all of them do, so you have to check the box before you buy one. Using less plastic in general, like bringing a reusable bottle to school, also helps because then less plastic ends up breaking down in the environment.\n\nFor now, scientists say people shouldn't panic and should keep drinking water because staying hydrated is important. But this study shows that plastic pollution isn't just something that happens in the ocean far away. It's in our kitchens too.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a news article about a study finding microplastics in tap water. Can you write it the way a normal 9th-grade student would? Not perfect.",
+ "inputs": null,
+ "genre": "news",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 469
+}
