@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_sonnet:017",
+ "batch": "e2_sonnet",
+ "task": "017",
+ "text": "**Should Students Learn About Personal Finance in School?**\n\nImagine graduating from high school and getting your first paycheck. You see that the amount is smaller than you expected, and you don't know why. Then a credit card company sends you an offer in the mail. Do you know what to do? Many teenagers don't, because most schools don't teach about money. I believe students should learn about personal finance in school because it helps them make smart choices, it prepares them for adult life, and it gives everyone an equal chance to succeed.\n\nFirst, learning about personal finance helps students make smart choices with their money. Skills like making a budget, saving, and understanding interest are things we use every day. If you know how credit cards work, you are less likely to spend too much and end up in debt. For example, if someone only pays the minimum on a credit card, the amount they owe can keep growing for years. Students who learn this in school could avoid mistakes like that.\n\nSecond, personal finance classes prepare students for the real world. In school, we learn a lot of things, like algebra and history, which are important. But after we graduate, we will have to pay for things like rent, food, taxes, and maybe college loans. A class that teaches how to do these things would be very useful. It could even make math class more interesting, because students would see how numbers are used in real life, like figuring out the cost of a car loan.\n\nThird, teaching personal finance in school would be fair for everyone. Some students learn about money from their parents, but others don't. Maybe their parents are too busy, or maybe they never learned about it themselves. If schools teach this subject, every student can learn the same things. This helps make sure that all students have a chance to be good with money, no matter where they come from.\n\nSome people might say that schools already have too many classes and not enough time. That is a good point. But personal finance doesn't have to be a huge class. It could be a short course or part of a subject students already take, like math or social studies. Other people say that parents should be the ones to teach about money. I agree that parents can help, but schools can make sure no one gets left out.\n\nIn conclusion, schools should teach personal finance. It helps students make good decisions, get ready for adulthood, and gives everybody an equal chance. If we learn these skills early, we'll be much better prepared for the future. After all, money is something we will all deal with for the rest of our lives.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write an essay for my grade 8 English class. Prompt: Should students learn about personal finance in school?",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 458
+}

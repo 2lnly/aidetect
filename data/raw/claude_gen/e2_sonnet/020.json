@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_sonnet:020",
+ "batch": "e2_sonnet",
+ "task": "020",
+ "text": "**Is Failure Necessary for Success?**\n\nMany people say that failure is part of success. I think this is true. Failure is not fun, and nobody wants to fail, but I believe that most successful people must fail first, because failure teaches us important lessons, it makes us stronger, and it shows us a new way to try.\n\nFirst, failure teaches us lessons. When we fail, we can see what we did wrong. For example, when a student gets a bad grade on a test, he or she can look at the mistakes and understand what to study next time. If a student never fails, maybe he or she never learns how to improve. A famous example is Thomas Edison. He tried many, many times to make a light bulb, and people say he failed thousands of times. But he said he did not fail, he only found thousands of ways that did not work. Because of these tries, he finally made a light bulb that worked.\n\nSecond, failure makes us stronger. If a person fails and then tries again, he or she becomes more patient and more confident. This is called resilience. I have a personal example. When I came to a new country, my English was very bad, and I was afraid to speak in class. At first, I made many mistakes and some students laughed. I felt bad. But I kept trying, and now I can speak much better. If I had never made mistakes, I think I would still be afraid. So failure gave me courage.\n\nThird, failure can show us new ways. Sometimes, the first plan is not the best plan. When it does not work, we have to think in a different way. Many businesses fail the first time and then change their idea and become successful. This shows that failure can lead us to better choices.\n\nHowever, some people say failure is not really necessary. They say that some people succeed without big failures, for example if they get a lot of help from their family or if they are very lucky. This can be true. Also, too much failure can make people lose hope, and then they stop trying. So I think failure is not good by itself. It is good only when we learn from it and try again.\n\nIn conclusion, I believe failure is necessary for success, or at least very important. It teaches us, it makes us stronger, and it helps us find new ways. We should not be afraid of failure. Instead, we should use it to grow.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "my english is not so good, write essay for class about: Is failure necessary for success?",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 429
+}

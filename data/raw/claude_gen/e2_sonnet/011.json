@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_sonnet:011",
+ "batch": "e2_sonnet",
+ "task": "011",
+ "text": "I can help you write this, but I need to be honest: I can't guarantee that any AI detector will not flag the text, and your teacher expects your own work. The best way is to use this as a base and then change it with your own ideas, examples from your school, and your own words. Here is a simple draft.\n\n**Should Students Keep a B Average to Play Sports or Join Clubs?**\n\nIn many schools, students must keep at least a B average if they want to play on a team or join a club. Some people think this rule is fair. Other people think it is too hard. In my opinion, this rule is a good idea, but schools must also help students who have problems with grades.\n\nThe main reason to have this rule is that school is first for learning. Sports and clubs are fun and important, but students go to school to get an education. If a student has low grades and spends many hours at practice every day, he or she may have less time for homework. A rule about grades reminds students that studying must come first. Many students work harder when they know they could lose something they love.\n\nAlso, this rule can teach responsibility. In real life, adults must do their duties before they do the things they enjoy. For example, a person must finish work before taking a vacation. When a student keeps a B average to stay on a team, he or she learns this lesson early. It helps students manage time, and these skills are useful in the future.\n\nHowever, the rule can also be unfair for some students. Some students have difficult situations. Maybe they are learning English, like me, and a B is very hard in some classes. Maybe they work after school or take care of family. For these students, sports or a club can be the best part of school. It gives them friends and a reason to come to class. If we take it away, they could feel disconnected and their grades could get even worse. This is a serious problem.\n\nBecause of this, I think schools should not only punish students. They should also give help. For example, schools can offer tutoring, study time before practice, or a short time to improve grades before a student must leave the team. In this way the rule can motivate students, and it does not hurt the ones who need support the most.\n\nIn conclusion, I believe students should keep a B average to take part in sports and clubs, because education is the most important goal and the rule teaches responsibility. But schools should be flexible and offer help, so every student has a fair chance to succeed.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "my english is not so good, write essay for class about: Should students have to keep at least a B average to play sports or join clubs? Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 465
+}

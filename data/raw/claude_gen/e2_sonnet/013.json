@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_sonnet:013",
+ "batch": "e2_sonnet",
+ "task": "013",
+ "text": "**Should You Need a B Average to Play Sports or Join Clubs?**\n\nHonestly, I think the answer is yes, but with a few conditions.\n\nHere's my thinking. School is supposed to be about learning first. Sports and clubs are awesome, and plenty of people (me included) show up some days mostly because of practice or rehearsal. But if your grades are tanking, that's a sign something's off, and a B average rule gives students a reason to fix it before things get worse. It's kind of like the old \"chores before video games\" deal at home. Not fun, but it makes sense.\n\nThere's also the time thing. Practices, games, and meetings can eat up hours every week. Students who are already struggling might fall even further behind if they're at the field until 6 p.m. and then have to start homework. Having a grade rule means the school is basically saying, \"We want you to have time to do both.\"\n\nBut let's be real, a B isn't equally easy for everybody. Some people have a tough class that drags down their whole GPA even when they're trying hard. Others work after school or watch their little siblings. If a student's sport or club is the main reason they like school, taking it away could make them care less, not more. That would be the opposite of what the rule is supposed to do.\n\nSo I think a fair version would give people a chance. Maybe there's a warning period first, plus free tutoring or study hall before practice. That way the rule pushes you to improve instead of just kicking you out.\n\nOverall, I'm in favor of keeping a B average to take part in activities, as long as the school helps students who are stuck instead of just punishing them. It teaches you to balance things, and honestly, that's a skill you'll need way past high school.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Essay prompt from my teacher: \"Should students have to keep at least a B average to play sports or join clubs?\" About 250 words. Casual tone please.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 318
+}

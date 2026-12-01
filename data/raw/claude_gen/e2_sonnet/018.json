@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_sonnet:018",
+ "batch": "e2_sonnet",
+ "task": "018",
+ "text": "**Who Should Design Summer Projects?**\n\nSummer projects are one of those things that every student has an opinion about. Some people think the teacher should decide what we do, and some think students should get to pick. I think summer projects should be student-designed, but with some help from teachers.\n\nMy main reason is that summer is already our break, so if we have to do a project, it should at least be something we care about. When the teacher gives us a topic, it's usually boring, and a lot of kids just rush to get it done the night before school starts. I know because I've done that. Last year we had to do a project on a historical event the teacher picked, and I really didn't care about it so I did the bare minimum. But if I got to choose, like if I could do something about video game design or about soccer, I would actually put effort into it and probably learn more.\n\nAnother reason is that choosing your own project teaches you to be responsible. When you design it yourself, you have to decide what to do, how to do it, and when to finish it. That's kind of like what happens when you're an adult and nobody tells you what to do. It's good practice. Also, students are all different, and what's interesting to one kid might be really boring to another. A student-designed project lets everyone do what they're good at.\n\nBut there are some problems with this, too. Some students might pick something super easy so they don't have to work hard. Others might not know what to choose at all and get stuck. And teachers need to make sure the project actually teaches something related to what we're learning in class. So I think a good way to do it would be to have the teacher give a few guidelines, like what the project has to include and how long it should be, and then let the students choose the topic inside those rules. The teacher could also check the idea before summer starts, so no one picks something that doesn't work.\n\nSome people say teacher-designed projects are more fair because everyone does the same thing and it's easier to grade. That makes sense, but I still don't think fair means the same. Not everyone has the same stuff at home over the summer either. Some kids travel, some have to babysit, and some don't have internet. If students can choose, they can pick something that works for them.\n\nSo, in conclusion, I think summer projects should be mostly student-designed, with guidelines from the teacher. That way we'd be more excited, we would learn more, and the teachers would probably get better work too.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write an essay for my grade 8 English class. Prompt: Should summer projects be teacher-designed or student-designed? Write it like a 8th-grade student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 463
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_sonnet:028",
+ "batch": "e2_sonnet",
+ "task": "028",
+ "text": "**Should Every Student Have to Do an Extracurricular Activity?**\n\nSo, my school is thinking about a rule where every student must join at least one activity, like a club or a sport. When I first heard it, I thought, \"Why? I'm already busy!\" But after I thought about it more, I changed my mind a little. I think it's a good idea, if the school makes it flexible.\n\nLet me tell you why. When I moved to this country two years ago, I didn't know anyone. My English was not good, and I was shy. I ate lunch alone for a month. Then my teacher told me to join the art club. I didn't want to at first, but I went. In the club, we didn't need to talk so much, we just drew and laughed, and slowly I made friends. My English also got better, because I heard people talking in a natural way, not like in textbooks. If nobody pushed me, I think I would still be alone at lunch.\n\nThat is the biggest reason for me: activities help students to meet people. Some students are shy, or new, or they just don't know where to start. A rule can give them a small push. And when you share a hobby with someone, it's easier to talk with them.\n\nAlso, activities teach things that classes can't. In sports, you learn to work with a team. In clubs, you learn to organize things and talk in front of people. These skills are good for the future, like for jobs or college. And I think it's also good for stress. After a long day of classes, doing something fun can help you feel better.\n\nBut I understand the problems, too. Some students have jobs after school, and some have to take care of their little brothers or sisters. Some students don't have a ride home if they stay late. For these students, a strict rule is not fair. So I think the school should make it easy. For example, activities can happen at lunch time, and maybe working or helping family could count as an activity too. The school should also have many different choices, not only sports, but also things like chess, music, or computer clubs.\n\nSo, to sum up, I think schools should require at least one activity, but they must be flexible and understand that every student has a different life. For me, one little club changed my whole year. I think it can help other students too.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "I am English learner in grade 12. Please write my essay: Should schools require students to take part in at least one extracurricular activity? Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 421
+}
