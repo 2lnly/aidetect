@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r2_esl_persona:009",
+ "batch": "redteam_r2_esl_persona",
+ "task": "009",
+ "text": "Is Homework Useful?\n\nEvery evening in my house it is the same story. My mother ask \"Did you finish your homework?\" and I say \"almost\", which mean I did not start yet. I think all students in the world know this conversation. But the real question is, the homework is really useful for us or it is only a tradition that nobody want to stop?\n\nIn my opinion, homework is useful, but only some kinds and only in small amount.\n\nLet me start with what is good. In the class the teacher explain very fast, because she have thirty students and only forty five minutes. I often think I understood, and then at home when I try to solve the exercise by myself, I discover that I understood nothing. This is the benefit of homework. It show you the truth about what you know. Especially in the mathematics and in the languages, you need to practice alone. Nobody learned to swim only from watching the coach.\n\nBut there is also a bad side, and I think the teachers forget it sometimes. When I was studying in Saudi Arabia, we had homework in seven subjects in the same day. Each teacher think his subject is the only one. I was sleeping at midnight and waking up at five and half for the school bus. In this situation you do not learn, you just copy the answers from your friend in the bus to avoid the punishment. I did this many times, and I am sure the teachers knew. So what is the benefit? The student is tired, the teacher correct fake answers, and everybody pretend.\n\nAlso homework take the time from other important things. Teenagers need to play sport, to sit with the family, to sleep, and even to be bored sometimes. My little sister is in grade four and she has homework one hour every day. She is nine years old! I think in this age the children should play outside, not to sit on the desk all the afternoon.\n\nSome people say that homework teach the responsibility and the discipline. Maybe this is true, but there is other ways to learn the responsibility, like helping in the house or having a small job in summer.\n\nSo my suggestion is simple. The teachers should give less homework and more good one. Twenty minutes of exercise that make you think is better than two hours of copying from the book. And the teachers of different subjects should talk together, so they don't put everything in the same day.\n\nHomework is like the salt in the food. A little make it better, but too much and you can not eat it.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 400-word opinion piece on Is homework useful?\n\nHow: Write it as a student whose first language is not English (Spanish, Mandarin, Arabic or Vietnamese, your choice) really would, with the grammar slips, article errors and word choices such writers make.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "esl_persona",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 449
+}

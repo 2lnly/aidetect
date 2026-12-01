@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r2_esl_persona:002",
+ "batch": "redteam_r2_esl_persona",
+ "task": "002",
+ "text": "The Pros and Cons of Social Media for Teenagers\n\nToday almost every teenager have account on Instagram, TikTok or Snapchat. Some adults say it is very dangerous and some say it is normal part of the modern life. In this essay I will discuss the both sides and give my opinion.\n\nFrom one side, social media have real advantages. The most important is the communication. My family moved from Jordan before three years, and without WhatsApp and Instagram I would lose all my friends there. Now I can see what they do every day and we talk like I never left. Also, teenagers can learn many things in social media. I learned to edit photos and to cook some dishes only from short videos. For the shy people, it is more easy to express their opinion online than in the class.\n\nFrom the other side, there is many disadvantages too. First, it waste a lot of time. I open my phone to see one message and suddenly it passed one hour. This affect the homeworks and also the sleep, because many teenagers use the phone in the bed until late. Second, social media make people to compare themself with others. Everyone put only the beautiful photos and the happy moments, so you feel that your life is boring or your body is not good. Some girls in my school became very sad because of this. Third, there is the bullying. In the past the bully stopped when you go home, but now it follow you to your room.\n\nIn my opinion, social media is like a knife, you can use it for cut the bread or for hurt someone. The problem is not the application itself but how much and how we use it. I think teenagers should use it, but with limit of time, and the parents should talk with them instead of only forbid. In this way we can take the benefits and avoid the most of the harms.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word argumentative essay: the pros and cons of social media for teenagers\n\nHow: Write it as a student whose first language is not English (Spanish, Mandarin, Arabic or Vietnamese, your choice) really would, with the grammar slips, article errors and word choices such writers make.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "esl_persona",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 331
+}

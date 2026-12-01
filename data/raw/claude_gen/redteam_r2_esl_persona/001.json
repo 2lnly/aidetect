@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r2_esl_persona:001",
+ "batch": "redteam_r2_esl_persona",
+ "task": "001",
+ "text": "Climate Change and What Young People Can Do\n\nNowadays, climate change become one of the most serious problem in the world. Many people think this is a problem for government and big company only, and young people can do nothing. I do not agree with this opinion. In my view, young people can do many things, even they are small.\n\nFirst, young people can change their own life habit. For example, in my hometown in Sichuan the summer is more and more hot every year, so everyone open the air conditioner all day. If we set the temperature a little higher, or close it when nobody in the room, we can save much electricity. We can also take bus or ride bicycle instead of ask parents to drive us. One person do this is nothing, but China have so many students, so the effect is big.\n\nSecond, young people are good at using internet. My cousin make short videos about how to recycle the old clothes, and she get more than ten thousands views. Adults maybe do not listen to a teenager at the dinner table, but they will watch a interesting video. So we can spread the knowledge more fast than the old generation.\n\nSome people argue that these actions are useless, because the factories produce most of the pollution. This is partly true. However, the factories produce things because people buy them. If young people buy less fast fashion and less plastic thing, the companies must to change. Also, the young people of today will be the engineers and the leaders after twenty years. If we care about environment now, we will make better decision in future.\n\nIn conclusion, I believe young people should not just wait and complain. We cannot solve the climate change alone, but we can start from ourself, and influence the people around us. As a old Chinese saying, a journey of thousand miles begin with one step.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word argumentative essay: climate change and what young people can do\n\nHow: Write it as a student whose first language is not English (Spanish, Mandarin, Arabic or Vietnamese, your choice) really would, with the grammar slips, article errors and word choices such writers make.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "esl_persona",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 324
+}
