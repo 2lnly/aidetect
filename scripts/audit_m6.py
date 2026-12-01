@@ -1,7 +1,7 @@
 """M6 audit of the reported bundle (REBUILD.md §8.8, FACTS §6): contamination, per-model detection, generalisation,
 test-set reuse, models and tools. Reads cached results only; no model is loaded.
 
-  .venv/bin/python -I scripts/audit_m6.py [--bundle bundle]
+  .venv/bin/python -I scripts/audit_m6.py [--bundle bundle] [--audit data/processed/audit_B_r1.json] [--tag B_r1]
 
 Inputs: the corpora and data/processed/audit.json, results/reports/{B_r1,B_r2,A_r1}.json and scores_*.csv,
 results/eval/*__<fp>.json and results/docs_eval/*__<fp>.json, results/bench/baseline_*.json, git history.
@@ -66,8 +66,8 @@ def share(flags):
     return [float(np.mean(flags)) if flags else None, len(flags)]
 
 
-def load_rows():
-    excl = set(json.load(open(os.path.join(ROOT, "data", "processed", "audit.json")))["exclude"])
+def load_rows(audit_path):
+    excl = set(json.load(open(audit_path))["exclude"])
     rows = []
     for c in CORPORA:
         for r in read_jsonl(path(c)):
@@ -138,6 +138,27 @@ def contamination(fp, rows, idx, thresholds):
             gs[g].add(r["split"])
     out["groups_straddling"] = sorted(g for g, v in gs.items() if len(v) > 1)
     return out
+
+
+def eval_copies(rows):
+    """Training rows with >= 50% of their shingles in one document of a frozen evaluation set."""
+    epost, eids = defaultdict(set), []
+    for p in sorted(glob.glob(os.path.join(ROOT, "data", "processed", "eval_*_ids.json"))):
+        for did, text, _ in load_set(os.path.basename(p)[len("eval_"):-len("_ids.json")]):
+            for x in shingles(text):
+                epost[x].add(len(eids))
+            eids.append(did)
+    hits = Counter()
+    for r in rows:
+        if r["split"] != "train":
+            continue
+        sh = shingles(r["text"])
+        c = Counter(k for x in sh for k in epost.get(x, ()))
+        if sh and c:
+            e, k = c.most_common(1)[0]
+            if k >= 0.5 * len(sh):
+                hits[f"{r['source']} | {r['subset']} | label {r['label']} -> {eids[e].split(':')[0]}"] += 1
+    return {"n_eval_docs": len(eids), "rows": sum(hits.values()), "by_source_and_set": dict(hits.most_common())}
 
 
 # ----------------------------------------------------------------------------------------------- 2. per model
@@ -245,19 +266,116 @@ def models_tools(bundle, fp):
             "fold_rounds": getattr(m, "fold_rounds", None), "provenance": prov, "baselines": base, "lock": lock}
 
 
+def pc(r):
+    return "–" if r is None or r[0] is None else f"{100 * r[0]:.1f}% (n {r[1]})"
+
+
+def f3(x):
+    return "–" if x is None else f"{x:.4f}"
+
+
+def markdown(res):
+    """The claims of docs/AUDIT.md, numbered for the independent verifier (C1, C2, ...)."""
+    c, g, ru, mt = res["contamination"], res["generalisation"], res["reuse"], res["models_tools"]
+    n = [0]
+
+    def claim(title):
+        n[0] += 1
+        return [f"### C{n[0]}. {title}", ""]
+    L = [f"## Claims (bundle `{res['fingerprint']}`, run {res['tag']}, data audit `{res['audit']}`)", "",
+         f"Computed by `scripts/audit_m6.py` from cached results only ({res['n_rows']} corpus rows after the "
+         f"{res['n_excluded']} audit exclusions). Numbers are in `results/audit/m6__{res['fingerprint']}.json`.", ""]
+    L += ["## 1. Contamination", ""]
+    L += claim("Evaluation documents sharing 8-word shingles with training rows")
+    L += ["| set | docs | >= 3 shared | >= 10 shared | >= 30% of shingles | largest share in one row | "
+          "AUROC all / clean | human 'likely' all / clean | AI 'likely' all / clean |", "|---|---|---|---|---|---|---|---|---|"]
+    for s, r in c["sets"].items():
+        a, cl = r["all"], r["clean"]
+        L.append(f"| {s} | {r['n']} | {r['docs_ge3']} | {r['docs_ge10']} | {r['docs_share_ge30pct']} | "
+                 f"{'–' if r['max_share_in_training'] is None else round(r['max_share_in_training'], 3)} | "
+                 f"{f3(a.get('auroc'))} / {f3(cl.get('auroc'))} | "
+                 f"{pc([a.get('human_likely'), a.get('human_n')]) if 'human_n' in a else '–'} / "
+                 f"{pc([cl.get('human_likely'), cl.get('human_n')]) if 'human_n' in cl else '–'} | "
+                 f"{pc([a.get('ai_likely'), a.get('ai_n')]) if 'ai_n' in a else '–'} / "
+                 f"{pc([cl.get('ai_likely'), cl.get('ai_n')]) if 'ai_n' in cl else '–'} |")
+    t = c["test_rows"]
+    L += [""] + claim("Test rows (chunks) against training rows")
+    L += [f"Of {t['n']} test rows, {t['ge3']} share >= 3 shingles with a training row, {t['ge10']} share >= 10 and "
+          f"{t['share_ge20pct']} have >= 20% of their shingles in one training row.", ""]
+    L += claim("Held-out view with and without test rows sharing >= 3 shingles")
+    for k in ("held_out_all", "held_out_without_ge3"):
+        v = t[k]
+        L.append(f"- {k}: n {v['n']}, AUROC {f3(v['auroc'])}, 'likely' TPR {pc(v['tpr_likely'])}, "
+                 f"FPR {pc(v['fpr_likely'])}")
+    L += [""] + claim("Splitting units")
+    L += [f"Splitting units with rows in both train and test: {len(c['groups_straddling'])} "
+          f"{c['groups_straddling'] if c['groups_straddling'] else ''}".rstrip() + ".", ""]
+    e = res["eval_copies_in_training"]
+    L += claim("Training rows that copy an evaluation document (>= 50% of the row's shingles in one document)")
+    L += [f"{e['rows']} training rows, against {e['n_eval_docs']} documents of the frozen evaluation sets:", ""]
+    L += [f"- {k}: {v}" for k, v in e["by_source_and_set"].items()] + [""]
+    L += ["## 2. Per-model detection (whole documents, default thresholds)", ""]
+    L += claim("Detection by generator; same-model training rows by normalised model name")
+    L += ["| set | generator | vendor | n | likely | possibly | AUROC vs the set's humans (n) | same-model training rows |",
+          "|---|---|---|---|---|---|---|---|"]
+    for r in res["per_model"]:
+        L.append(f"| {r['set']} | {r['generator']} | {r['vendor']} | {r['n']} | {pc(r['likely'])} | "
+                 f"{pc(r['possibly'])} | {f3(r['auroc_vs_humans'])} ({r['n_humans']}) | {r['same_model_train_rows']} |")
+    L += ["", "## 3. Generalisation", ""]
+    L += claim("AI chunks: 'likely' rate by vendor, out-of-fold vs held-out")
+    L += ["| vendor | OOF | held-out |", "|---|---|---|"]
+    for v, d in g["likely_by_vendor_oof_vs_held_out"].items():
+        L.append(f"| {v} | {pc(d.get('oof'))} | {pc(d.get('held_out'))} |")
+    L += [""] + claim("Held-out families: model A (no 2025-26 frontier training rows) vs model B")
+    L += ["| held-out family | n | AUROC A / B | 'likely' TPR A / B | FPR A / B |", "|---|---|---|---|---|"]
+    for f, d in g["held_out_by_family_A_vs_B"].items():
+        a, b = d.get("A", {}), d.get("B", {})
+        L.append(f"| {f} | {b.get('n', a.get('n'))} | {f3(a.get('auroc'))} / {f3(b.get('auroc'))} | "
+                 f"{pc(a.get('tpr_likely'))} / {pc(b.get('tpr_likely'))} | {pc(a.get('fpr_likely'))} / "
+                 f"{pc(b.get('fpr_likely'))} |")
+    L += [""] + claim("Repeat runs")
+    L += [f"B r1 and B r2 (separate processes) give identical scores on {g['B_r1_vs_B_r2_identical_scores']} of "
+          f"{g['B_r1_rows']} rows.", ""]
+    L += ["## 4. Test-set reuse", ""]
+    L += claim("Per-document caches by bundle fingerprint")
+    L += [f"{ru['doc_caches_by_fingerprint']}", ""]
+    L += claim("Training runs with held-out views")
+    L += [f"- `{k}`: fingerprint {v['fingerprint']}, held-out AUROC {f3(v['held_out_auroc'])}"
+          for k, v in ru["training_reports"].items()] + [""]
+    L += claim("Order of decisions and results (first commit of each file)")
+    L += [f"- `{k}`: {v}" for k, v in ru["first_commits"].items()] + [""]
+    L += ["## 5. Models and tools", ""]
+    L += claim("Bundle and boosting rounds")
+    L += [f"Schema {mt['schema_version']}; meta-model rounds {mt['n_rounds']} (early-stopping rounds per fold "
+          f"{mt['fold_rounds']}).", ""]
+    L += claim("Model provenance (data/raw/_provenance.tsv)")
+    L += [f"- `{k}`: {v['url']} @ {v['revision'][:12]} ({v['licence']})" for k, v in mt["provenance"].items()] + [""]
+    L += claim("Baseline caches")
+    L += [f"- `{k}`: revision {str(v['revision'])[:12]}, complete {v['complete']}, {v['n']} documents"
+          for k, v in mt["baselines"].items()] + [""]
+    L += claim("Locked versions")
+    L += [f"- {v}" for v in mt["lock"].values()] + [""]
+    return "\n".join(L) + "\n"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--bundle", default=os.path.join(ROOT, "bundle"))
+    ap.add_argument("--audit", default=os.path.join(ROOT, "data", "processed", "audit.json"),
+                    help="the data audit the bundle was trained with")
+    ap.add_argument("--tag", default="B_r1", help="the training run of the bundle")
     args = ap.parse_args()
     fp = open(os.path.join(args.bundle, "fingerprint.txt")).read().strip()
-    rep_b = json.load(open(os.path.join(ROOT, "results", "reports", "B_r1.json")))
+    rep_b = json.load(open(os.path.join(ROOT, "results", "reports", f"{args.tag}.json")))
+    assert rep_b["fingerprint"] == fp, f"bundle {fp} is not run {args.tag}"
     rep_a = json.load(open(os.path.join(ROOT, "results", "reports", "A_r1.json")))
     tb = {float(k): v for k, v in rep_b["thresholds"].items()}
     ta = {float(k): v for k, v in rep_a["thresholds"].items()}
-    rows, excl = load_rows()
+    rows, excl = load_rows(args.audit)
     idx = train_index(rows)
-    res = {"fingerprint": fp, "n_rows": len(rows), "n_excluded": len(excl),
-           "contamination": contamination(fp, rows, idx, tb), "per_model": per_model(fp, rows),
+    res = {"fingerprint": fp, "audit": os.path.relpath(args.audit, ROOT), "n_rows": len(rows), "n_excluded": len(excl),
+           "contamination": contamination(fp, rows, idx, tb), "eval_copies_in_training": eval_copies(rows),
+           "per_model": per_model(fp, rows),
            "generalisation": generalisation(rows, tb, ta), "reuse": reuse(fp),
            "models_tools": models_tools(args.bundle, fp)}
     os.makedirs(os.path.join(ROOT, "results", "audit"), exist_ok=True)
@@ -265,6 +383,9 @@ def main():
     with open(out + ".tmp", "w") as fh:
         json.dump(res, fh, indent=1, default=str)
     os.replace(out + ".tmp", out)
+    res["tag"] = args.tag
+    with open(os.path.join(ROOT, "results", "audit", f"claims__{fp}.md"), "w") as fh:
+        fh.write(markdown(res))
     c = res["contamination"]
     print(f"wrote {out}")
     print("test rows:", c["test_rows"], "groups straddling:", c["groups_straddling"])

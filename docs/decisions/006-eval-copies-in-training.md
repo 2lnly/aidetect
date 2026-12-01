@@ -14,7 +14,7 @@ documents sharing at least 3 shingles (REBUILD.md §8.3), so no reported number 
 should still not hold copies of report-only documents.
 
 A text-only scan of every training row against every document of the frozen evaluation sets (`eval_*_ids.json`,
-17 sets) found 29 training rows (all human) that have at least 50% of their 8-word shingles in one evaluation
+17 sets) found 27 training rows (all human) that have at least 50% of their 8-word shingles in one evaluation
 document:
 
 | training rows (source, subset) | rows | evaluation set |
