@@ -9,7 +9,7 @@ description = "AI-text detector for school essays and current chat models (rebui
 requires-python = ">=3.12"
 
 [tool.setuptools.packages.find]
-include = ["detector*"]
+include = ["detector*", "corpus*"]
 
 [tool.setuptools.package-data]
 detector = ["static/*"]

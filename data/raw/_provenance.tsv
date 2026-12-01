@@ -1,3 +1,52 @@
 directory	url	commit_or_version	licence	download_date	notes
 models/qwen3-0.6b	https://huggingface.co/Qwen/Qwen3-0.6B	c1899de289a04d12100db370d81485cdf75e47ca	Apache-2.0	2026-12-01	observer O; snapshot_download at the pinned revision (REBUILD.md 4.3); the first build used a Docker Hub ai/qwen3 copy of unknown tag
 models/qwen3-1.7b	https://huggingface.co/Qwen/Qwen3-1.7B	70d244cc86ccca08cf5af4e1e306ecf908b1ad5e	Apache-2.0	2026-12-01	performer P; snapshot_download at the pinned revision (REBUILD.md 4.3)
+data/raw/LLM-AI-Generated-Text-Detection	https://github.com/toshan07/LLM-AI-Generated-Text-Detection	a07c1eee0f6bcd1506d9f150b74f639c6702768c	none in repo; DAIGT v2 Kaggle terms UNVERIFIED	2026-12-01	DAIGT v2 copy; essays; today's HEAD
+data/raw/OUTFOX	https://github.com/ryuryukke/OUTFOX	8dd6bfdec8e24ff6aeecae3015ab663f257e0350	Apache-2.0 (repo LICENSE)	2026-12-01	essays; today's HEAD
+data/raw/ELLIPSE-Corpus	https://github.com/scrosseye/ELLIPSE-Corpus	710963bbf1acf23a28e40643d9f937d06f047dd4	CC BY 4.0 (README)	2026-12-01	essays; test zip password in README; today's HEAD
+data/raw/Assessing-LLM-Text-Detection-in-Educational-Contexts	https://github.com/lukasgehring/Assessing-LLM-Text-Detection-in-Educational-Contexts	fc84dfe33619eefbc3a6014c191ad9a43f8543cc	CC BY-NC-SA 4.0 (README)	2026-12-01	GEDE; essays; today's HEAD
+data/raw/truth-mirror	https://github.com/baoguangsheng/truth-mirror	3adce1bb596be8eada8b81c38e940cea8b21f8ae	MIT (repo LICENSE)	2026-12-01	HART; today's HEAD
+data/raw/ghostbuster-data	https://github.com/vivek3141/ghostbuster-data	86ebd72590556a81622986fab736ab9227a948af	CC BY 3.0 (repo LICENSE)	2026-12-01	today's HEAD
+data/raw/ArguGPT	https://github.com/huhailinguist/ArguGPT	cfbd00e75b63db44756375cfc1ee4278f8cd2bf1	none in repo; HF mirror card says 'cc'	2026-12-01	today's HEAD
+data/raw/ChatGPT-Detector-Bias	https://github.com/weixin-liang/ChatGPT-Detector-Bias	1d05ed8242d4694a0ed7b73a79c52be8864470f9	MIT (README badge)	2026-12-01	held-out; set bias; today's HEAD
+data/raw/human_detectors	https://github.com/jenna-russell/human_detectors	afcf03d14d2da4a038d8d0fafa5ec779dd858181	MIT (repo LICENSE)	2026-12-01	held-out; set humdet; today's HEAD
+data/raw/2026-AI-DETECTOR-BENCHMARK	https://github.com/mattc95/2026-AI-DETECTOR-BENCHMARK	f802ae0f346ebba38aea30cbc80f48dd4de30339	MIT (repo LICENSE)	2026-12-01	held-out; set bench2026; pinned f802ae0 (DATA_SOURCES §1)
+data/raw/ai-polished-text	https://github.com/ShoumikSaha/ai-polished-text	53b1d2619a633e025998d6c7d0a12b0228b589da	none found	2026-12-01	held-out; today's HEAD
+data/raw/chatgpt-student-essay-study	https://github.com/sherbold/chatgpt-student-essay-study	4cef7af330823961ee65c1a5ff49df17624a51ab	Apache-2.0 (repo LICENSE)	2026-12-01	held-out; today's HEAD
+data/raw/stylometric-ai-detection	https://github.com/rongzhichen/stylometric-ai-detection	f1135ae295d9cc7a84d15951f17ebbc31db0dfe1	code MIT; generated essays research use (README)	2026-12-01	today's HEAD
+data/raw/ArGPT	https://github.com/C4AI/ArGPT	b0ff1009a22dbfcf16bf8856d21b6c3f0f666de1	no licence; README asks for citation	2026-12-01	today's HEAD
+data/raw/BiScope	https://github.com/MarkGHX/BiScope	9e4057d8be54363a5c8f368882a646e96aaf70fa	CC BY-SA 4.0 (repo LICENSE)	2026-12-01	today's HEAD
+data/raw/AdaDetectGPT	https://github.com/Mamba413/AdaDetectGPT	ff83b52efd0d2f81afac1692d4ea0765658bb6e0	none found	2026-12-01	today's HEAD
+data/raw/Binoculars	https://github.com/ahans30/Binoculars	c8ae2f90d50ee696418bc71d8d9e5020e5f9d7b8	BSD-3-Clause (repo LICENSE)	2026-12-01	today's HEAD
+data/raw/CHEAT	https://github.com/botianzhe/CHEAT	99bdfc2842963a5f3ba8f0a8439b0e1c6df82059	MIT (repo LICENSE)	2026-12-01	today's HEAD
+data/raw/CheckGPT	https://github.com/liuzey/CheckGPT	a850036d0eb494f42940534e00547fcc8d9e6313	none found	2026-12-01	today's HEAD
+data/raw/DALD	https://github.com/cong-zeng/DALD	e221cc558dde4463dc73493ca51ff533c018136f	none found	2026-12-01	today's HEAD
+data/raw/DNA-GPT	https://github.com/Xianjun-Yang/DNA-GPT	4130c939f1e302c8bf6fd0c9fea0d939a46fdd40	MIT (repo LICENSE)	2026-12-01	today's HEAD
+data/raw/DetectRL	https://github.com/NLP2CT/DetectRL	3472f0ae3cc81133c821e901f6d5c8f79c60dd23	none found	2026-12-01	today's HEAD
+data/raw/ImBD	https://github.com/Jiaqi-Chen-00/ImBD	ef0ad54b84989c7a5ef7d119dd40d93ce0675db4	Apache-2.0 (repo LICENSE)	2026-12-01	today's HEAD
+data/raw/LLM-DetectAIve	https://github.com/mbzuai-nlp/LLM-DetectAIve	e92c588594c48c980d568244e67b99636f70bb58	none found	2026-12-01	today's HEAD
+data/raw/Lastde_Detector	https://github.com/TrustMedia-zju/Lastde_Detector	ead6939e0e9382f9ce5aa1b33b936ee6c4e0605d	none found	2026-12-01	today's HEAD
+data/raw/M4	https://github.com/mbzuai-nlp/M4	628bf0fcb2e8c6b7ffa71fd1af6be413aced8f7d	none found	2026-12-01	today's HEAD
+data/raw/MixSet	https://github.com/Dongping-Chen/MixSet	f37eea51fcb7fd490391431c52adf79848cb1e89	none found	2026-12-01	today's HEAD
+data/raw/RaidarLLMDetect	https://github.com/cvlab-columbia/RaidarLLMDetect	6bd9752078d480ba4ed6b87d82c205942ec1e867	none found	2026-12-01	today's HEAD
+data/raw/ReMoDetect	https://github.com/hyunseoklee-ai/ReMoDetect	4b3eb4aa0a4f51bfc8ff09a6e48fd2b6276c4487	none found	2026-12-01	today's HEAD
+data/raw/SeqXGPT	https://github.com/Jihuai-wpy/SeqXGPT	da2f264160c12a95c9573c4820fefaa75a68a0f9	Apache-2.0 (repo LICENSE)	2026-12-01	today's HEAD
+data/raw/TOCSIN	https://github.com/Shixuan-Ma/TOCSIN	643d99bc2770064b91005c42886e2580ed6d7498	MIT (repo LICENSE)	2026-12-01	today's HEAD
+data/raw/Text-Fluoroscopy	https://github.com/Fish-and-Sheep/Text-Fluoroscopy	2db37ec4acc30de17e41b50a36c3099ded0d068d	none found	2026-12-01	today's HEAD
+data/raw/chatgpt-comparison-detection-HC3-Plus	https://github.com/suu990901/chatgpt-comparison-detection-HC3-Plus	6ce4b6aedd5a209b90d8ee26b29bdba2c0909f8e	none found	2026-12-01	today's HEAD
+data/raw/fast-detect-gpt	https://github.com/baoguangsheng/fast-detect-gpt	971b05202bac2bb504d60c0ac0812fea7a8f7c82	MIT (repo LICENSE)	2026-12-01	today's HEAD
+data/raw/glimpse	https://github.com/baoguangsheng/glimpse	2bf1e72c0cc3cb10f2848e398a4aa07903e0bf65	MIT (repo LICENSE)	2026-12-01	today's HEAD
+data/raw/jfleg	https://github.com/keisks/jfleg	ee06ff806a208aba815ac45313f4e750a48330a5	CC BY-NC-SA 4.0 (README)	2026-12-01	today's HEAD
+data/raw/frontier/pablocaeg_sloptotal	https://github.com/pablocaeg/sloptotal	8b9f657f01f784c74c6a75c4d5a928659550f66d	MIT (repo LICENSE)	2026-12-01	SlopBench; held-out; set slop; pinned 8b9f657 (DATA_SOURCES §1)
+data/raw/frontier/pangramlabs_EditLens	https://github.com/pangramlabs/EditLens	05a588f15d792330ccaf91be8ee4fdb54ce26835	CC BY-NC-SA 4.0 (README)	2026-12-01	EditLens; held-out; also the Pangram TOEFL CSV; pinned 05a588f (DATA_SOURCES §1)
+data/raw/frontier/fjc2005_detectanyllm	https://github.com/fjc2005/detectanyllm	ea82e853b23077474b1fb82b498ae888c8e69ada	Pi-Lab License 1.0 (non-commercial)	2026-12-01	MIRAGE; held-out; today's HEAD
+data/raw/frontier/hsnmzhrr_ai-detector-benchmark	https://github.com/hsnmzhrr/ai-detector-benchmark	53233c2a42e500ac3de545b4e5a7cc537389ef9e	none found	2026-12-01	yt-script-benchmark; held-out; today's HEAD
+data/raw/frontier/HumanizerBench_humanizerbench	https://github.com/HumanizerBench/humanizerbench	ffafef4c45e5937e4eb755c419f79168c54d349f	code MIT; data CC BY 4.0	2026-12-01	split by humanizer tool; today's HEAD
+data/raw/frontier/Xiaoweizhu57_DNA-DetectLLM	https://github.com/Xiaoweizhu57/DNA-DetectLLM	b387375bae0a62cba16c786c612670691e6847e7	academic research purposes only (README)	2026-12-01	training; today's HEAD
+data/raw/frontier/EQ-bench_creative-writing-bench	https://github.com/EQ-bench/creative-writing-bench	c7c3ceef54c40a8ae02dc1c2e1a5e40970fe5c0b	none found	2026-12-01	training (folder UNVERIFIED); today's HEAD
+data/raw/frontier/lechmazur_writing	https://github.com/lechmazur/writing	37b5f00f72c3fd33b0bfdab2deed90291a74ba0c	none found	2026-12-01	training; today's HEAD
+data/raw/frontier/sam-paech_slop-forensics	https://github.com/sam-paech/slop-forensics	c313f042620f027d49101da3256bd306b628071a	MIT (repo LICENSE)	2026-12-01	training (folder UNVERIFIED); today's HEAD
+data/raw/AI-Detection-Student-Writing	https://github.com/scrosseye/AI-Detection-Student-Writing	c56894d08de2761c26b9ee792265b60728c16012	CC BY-NC-SA 4.0 (README)	2026-12-01	set kaggle; pinned c56894d (DATA_SOURCES §1)
+data/raw/ASAP	https://github.com/alex-karev/ASAP	f0e6d64956ba672f9d19183c3772479cbc33f141	Kaggle competition terms (UNVERIFIED)	2026-12-01	set asap (GitHub copy; first build's copy unknown); today's HEAD
+data/raw/flagged	https://github.com/Dek0rta/flagged	be26fd3b6abeb7b5057bd6348d2f2f05f532cfe1	code MIT; essays keep upstream licences	2026-12-01	comparison on ELLIPSE; pinned be26fd3 (DATA_SOURCES §1)
+data/raw/persuade_corpus_2.0	https://github.com/scrosseye/persuade_corpus_2.0	5bdbad1175d1d5adec082b3f1c4e3ce37b7bd1bf	CC BY 4.0 (README)	2026-12-01	README only (CSVs on Google Drive); today's HEAD
