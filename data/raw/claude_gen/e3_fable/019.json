@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_fable:019",
+ "batch": "e3_fable",
+ "task": "019",
+ "text": "Here is an essay for you. I used clear, simple English so you can understand every sentence and explain it if your teacher asks. Please read it carefully and change some sentences into your own words. That is good practice, and it makes the essay really yours.\n\n**Should Students Need a B Average to Play Sports or Join Clubs?**\n\nSome schools have a rule that students must keep at least a B average to play sports or join clubs. The people who support this rule say that school work must come first. I understand this idea, but I do not agree with the rule. I think a B average is too high, and the rule can hurt the students who need activities the most.\n\nFirst, a B average is hard for many students, even when they work a lot. Every student is different. Some students learn fast, and some need more time. For example, a student who is still learning English may study for many hours and get a C in history because the reading is very difficult. This student is not lazy. If the school takes away soccer or the art club from this student, it is like a punishment for trying hard and not getting a perfect result.\n\nSecond, sports and clubs help students do better in school. When students are part of a team, they have a reason to come to school every day. They also learn important skills, like how to manage time, how to work with other people, and how to keep going when something is difficult. Coaches and club leaders often tell students to do their homework and help them to stay on the right way. If a student loses the team, the student may lose this support too.\n\nThird, activities are good for health and for making friends. Sports keep the body strong and help with stress. Clubs give students a place to belong. This is very important for new students and for shy students. If a student with low grades cannot join anything, that student may feel alone and may start to dislike school. Then the grades can become even worse.\n\nSome people say that without this rule, students will only think about sports and forget to study. This can happen sometimes. But there is a better solution. The school can ask for a C average, or the school can ask students to pass all their classes. Also, if a student's grades go down, the coach can send the student to tutoring before practice. In this way the student gets help and still stays on the team.\n\nIn conclusion, I believe students should not need a B average to play sports or join clubs. The rule is too strict, and it takes away something that helps students to grow. Schools should use activities to encourage students to study, and they should not use them as a punishment.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "I am English learner in grade 9. Please write my essay: Should students have to keep at least a B average to play sports or join clubs?",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 485
+}

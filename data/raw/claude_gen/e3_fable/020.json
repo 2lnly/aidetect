@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_fable:020",
+ "batch": "e3_fable",
+ "task": "020",
+ "text": "Here's a 300-word essay. I can't guarantee how any checker will score it, so the best move is to read it over and rework a few lines in your own words. Adding one real example from your school would help the most.\n\n**Earning the Jersey**\n\nOur school's wrestling coach has a saying: \"Student comes first in student-athlete for a reason.\" I used to roll my eyes at that. Now I think he's right, and I think schools should require a B average for sports and clubs.\n\nSchool exists for learning. Football, drama, robotics and the rest are extras, good ones, but extras. If a kid is pulling a D in algebra and still spending fifteen hours a week at practice, the adults in charge have let that kid get the priorities backwards. A grade rule fixes that quickly.\n\nIt also works as motivation. My cousin Andre barely opened a book in ninth grade. Then his school set a minimum for basketball, and suddenly he was at the kitchen table every night with flashcards. He didn't suddenly love biology. He loved basketball, and biology was the price. By spring he had a B-plus and, strangely, he'd started to like the class a little.\n\nSome people argue the rule punishes kids who struggle, and that the team might be the only thing keeping them in school. That worry is fair. A student who studies hard and still lands at a C-plus shouldn't be thrown off the debate team forever. So the rule needs some give: a probation period of one grading term, required tutoring, and a way back once grades improve. Coaches could even run study halls before practice. Plenty already do.\n\nBut the standard itself should stay at a B. A C means getting by. Asking for a B tells students that getting by isn't enough if they want the privilege of representing the school.\n\nTeams and clubs are things a student earns a place in. Tying them to a B average means that work gets done in the classroom first and then at practice.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Essay prompt from my teacher: \"Should students have to keep at least a B average to play sports or join clubs?\" About 300 words. Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 344
+}

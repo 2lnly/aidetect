@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_fable:012",
+ "batch": "e3_fable",
+ "task": "012",
+ "text": "**Quality Over Quantity in Friendship**\n\nOn social media, a person can have a thousand \"friends\" and still have no one to call at midnight when something goes wrong. That gap shows why I believe it is better to have a few close friends than many casual ones.\n\nClose friendships are built on trust, and trust takes time. A person only has so many hours in a week. If those hours are divided among forty people, each relationship stays on the surface: small talk at lunch, a wave in the hallway, a comment on a photo. Spent with three or four people, the same hours allow for long conversations and shared experiences, and the friends come to really know one another.\n\nThat knowledge matters most in hard times. When my grandfather was in the hospital last year, plenty of classmates said, \"Sorry to hear that.\" Only two friends came over, sat with me, and let me talk. Their support meant more than all the kind but quick messages combined.\n\nClose friends are also more honest. An acquaintance will tell you what you want to hear. A real friend will tell you when you are being unfair or making a mistake, because they care more about you than about keeping things comfortable.\n\nOf course, knowing many people has benefits. A wide circle introduces you to new ideas and makes school more enjoyable. Still, these lighter connections cannot replace deep ones.\n\nIn the end, friendship should be measured by its depth, and a long list of names says little about that. A few people who truly understand and support you are worth more than a crowd.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Essay prompt from my teacher: \"Is it better to have a few close friends or many friends?\" About 250 words.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 273
+}

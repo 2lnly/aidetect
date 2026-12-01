@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_fable:027",
+ "batch": "e3_fable",
+ "task": "027",
+ "text": "**Working Together or Working Alone?**\n\nAlmost every student has heard the words \"find a partner\" or \"get into groups of four.\" Some students smile when they hear this, and others quietly groan. The question of whether it is better to work in a group or alone does not have one answer that fits every person or every task. Still, I believe that in most situations working in a group is better, because groups bring together different ideas, teach skills we need for the future, and make hard work easier to finish.\n\nThe biggest advantage of a group is that several minds can produce more ideas than one. When I work alone, I only have my own way of looking at a problem. In a group, someone else may notice something I missed or suggest an approach I never would have thought of. For a science project last year, my group had to build a bridge out of craft sticks. My first design collapsed, but a teammate suggested using triangles, and another figured out how to make the glue joints stronger. Our final bridge held more weight than any of us could have managed individually.\n\nGroup work also teaches skills that are useful long after school. Most jobs require people to cooperate with others. Doctors work with nurses, engineers work in teams, and even writers work with editors. In a group, students learn how to listen, explain their thinking, divide tasks fairly, and settle disagreements. These lessons can be frustrating, but they cannot be learned by sitting alone at a desk.\n\nIn addition, a group can share the workload and keep its members motivated. A large assignment feels less overwhelming when it is divided into parts. It is also harder to procrastinate when other people are counting on you. Knowing that my teammates need my section by Friday pushes me to finish it on time.\n\nOf course, working alone has real benefits. A person working alone can go at his or her own pace, make decisions quickly, and concentrate without distraction. There is also no risk that one person will end up doing all the work while others do very little, which is the most common complaint about group projects. Some tasks, such as studying for a test, writing a personal essay, or practicing an instrument, are simply done better alone.\n\nHowever, the problems with groups can usually be solved. Giving each member a clear role and holding everyone responsible for a part of the work makes it much harder for anyone to hide.\n\nIn the end, the best choice depends on the task, but working in a group has more to offer. It gives us new ideas and prepares us for the future, and it means we do not have to carry every difficult job alone. Learning to work well with others is one of the most valuable things school can teach.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Essay prompt from my teacher: \"Is it better to work in a group or alone?\" About 400 words.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 482
+}

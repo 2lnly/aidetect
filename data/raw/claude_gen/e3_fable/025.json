@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_fable:025",
+ "batch": "e3_fable",
+ "task": "025",
+ "text": "**Grades and Activities: Is the B Rule Fair?**\n\nIn many schools there is a discussion about one rule. The rule says that students must have at least B average if they want to play sports or join clubs. Some people think this is a good rule, and some people think it is not fair. In my opinion, the rule is a good idea, but the school must also help the students who have problems with their grades.\n\nThe first reason I agree with the rule is that education is the most important thing in school. We come to school to learn, and sports and clubs are the extra things. If a student plays basketball every day for three hours and then he is too tired to do homework, his grades will go down. Maybe he thinks he will be professional player in the future, but very few people can do this. If he doesn't have good education, he will have a big problem later. The B rule reminds students what is more important.\n\nThe second reason is that the rule gives motivation. In my country, I had a friend who loved football very much but he didn't like to study. His father told him, \"If you don't get good marks, no more football.\" After this, my friend started to study more, because he didn't want to lose football. His marks became better in one semester. I think the same thing can happen with this rule. When students really want something, they will work harder to get it.\n\nThe third reason is about time management. To keep B average and also be in a team, a student must plan the time very well. He needs to decide when to do homework, when to practice, and when to rest. This is difficult in the beginning, but it is a very useful skill for university and for a job. Students who learn it in high school will have advantage later.\n\nHowever, I also understand the other side. For some students, B is very hard to get. For example, I am learning English now, and sometimes I get C in a class not because I am lazy but because I don't understand all the words in the test. If the school took away my club because of this, I would feel very sad and alone. Clubs are the place where I make friends and practice my English. Because of this, I think the rule should have some flexibility. The school can give one semester to the student for improving the grades, and teachers can offer extra help after class. If the student is trying hard and his grades are going up, he should be able to stay in the team.\n\nTo sum up, I think students should keep a B average to play sports or join clubs, because studying must be first and the rule pushes students to work harder. But the school should not only punish. It should also support the students who struggle, so they can get better grades and stay in their activities too.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an essay like an ESL student in grade 11 would write it. Topic: Should students have to keep at least a B average to play sports or join clubs?",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 513
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_fable:021",
+ "batch": "e3_fable",
+ "task": "021",
+ "text": "**Too Much Screen Time**\n\nHave you ever picked up a tablet to watch one video and then looked up and found out two hours went by? This happens to kids and teenagers all the time. Today, young people use phones, tablets, computers, and TVs for many hours every day. I think young people spend too much time on screens because it is bad for their health, it takes away time from other activities, and it can hurt their schoolwork.\n\nTo begin with, too much screen time is bad for your body. When you are on a screen, you are usually sitting or lying down and not moving. Kids need exercise to stay strong and healthy. Staring at a screen for a long time can also make your eyes tired and give you headaches. On top of that, using screens at night makes it harder to fall asleep, and then you feel tired and grumpy the next day.\n\nNext, screens take time away from other important things. Every hour spent on a game or watching videos is an hour not spent playing outside, reading a book, drawing, or being with family. Some kids sit in the same room as their friends but they are all looking at their own phones and not talking. Things like riding bikes, building forts, and playing board games help us use our imaginations and make memories. It is hard to do those things if you are always looking down at a screen.\n\nFinally, too much screen time can hurt how kids do in school. It is tempting to play one more level or watch one more episode when you should be doing homework. Then the homework gets rushed or doesn't get done. Screens also make it harder to focus. When you get used to fast videos and games, sitting and listening to a lesson can feel slow and boring. Students who can't pay attention in class will have a harder time learning.\n\nIn conclusion, young people today do spend too much time on screens. Screens can be fun and even helpful sometimes, like when we use them to learn or to call our grandparents. However, too much screen time can harm our health, steal time from other activities, and make school harder. Kids should set limits, like one hour a day, and spend the rest of their free time doing other things.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Do young people today spend too much time on screens? Write a five-paragraph essay, I'm in 6th grade.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 396
+}

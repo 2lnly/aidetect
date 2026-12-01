@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_fable:014",
+ "batch": "e3_fable",
+ "task": "014",
+ "text": "No problem! Here is an essay with simple words and a relaxed style. I chose the \"yes\" side. If you want the \"no\" side, or shorter, just tell me.\n\n**Should Students Have to Do Community Service?**\n\nOkay, so here is the question: should schools make students do community service? Community service means you help people or your town for free. For example, you clean a park, help at an animal shelter, or give food to people who need it. I think yes, students should do it. Let me tell you why.\n\nFirst, you learn things that you can't learn in a classroom. In school we sit, we read, we take tests. That's fine, but real life is different. When you help at a food bank, you have to talk to new people, come on time, and work in a team. Nobody gives you a grade, but you still learn a lot.\n\nSecond, it helps you understand other people. Honestly, most of us only know our own little world: our family, our friends, our phone. When you visit old people in a care home or help kids with reading, you see that other people have different lives and different problems. It makes you a kinder person, I think.\n\nThird, it feels good! This sounds simple, but it's true. When you do something nice and somebody says \"thank you,\" you feel happy and useful. Many students feel stressed or bored. Helping others can really make your own day better.\n\nNow, some people don't agree. They say, \"If you have to do it, it's not real helping.\" I understand this idea. But think about it. A lot of students will never try volunteering if the school doesn't push them a little. After they try, many of them like it and keep going. Sometimes we need a small push to find good things.\n\nOther people say students are too busy. Yes, we have homework, sports, and some students have jobs. That's true. So the school should not ask for too much. Maybe 15 or 20 hours in one year is okay. That's not a lot. And students should choose what kind of service they want, so it doesn't feel like a punishment.\n\nSo, to finish: I think community service should be a part of school. It teaches real-life skills, it helps us understand others, and it makes us feel good too. It's a small amount of time, and it helps you and it helps your town.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "my english is not so good, write essay for class about: Should students be required to do community service? Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 412
+}
