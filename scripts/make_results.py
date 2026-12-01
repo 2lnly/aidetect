@@ -118,6 +118,9 @@ def main():
     L += per_subset_check(rB, args.shipped)
     # parity verdict
     L += ["", "## Parity verdict (decision 001)", ""]
+    if args.shipped != "B_r1":
+        L += ["The M5 verdict was given for B r1 ([docs/m5/RESULTS_B_r1.md](m5/RESULTS_B_r1.md)): parity not reached. "
+              f"Below, the same criteria applied to the current bundle ({args.shipped}), for information.", ""]
     crit = []
     ho = [reps[t]["views"]["held_out"]["auroc"] for t in reps if t.startswith("B_")]
     crit.append(("1. held-out chunk AUROC >= 0.99 (both B runs)", all(x >= 0.99 for x in ho),

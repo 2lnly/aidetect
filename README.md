@@ -20,33 +20,37 @@ was ever pushed. The plan is [REBUILD.md](REBUILD.md); what survived of the firs
 
 ## Results at a glance
 
-Current model: B r1 (`fe7f223ad4b900ac`), whole documents at the default thresholds. Full tables, Wilson intervals
-and results without documents that overlap training text: [docs/RESULTS.md](docs/RESULTS.md).
+Current model: B r3 (`4f854e83055de7b9`, trained after the data fixes of decisions 005 and 006), whole documents at
+the default thresholds. Full tables, Wilson intervals and results without documents that overlap training text:
+[docs/RESULTS.md](docs/RESULTS.md). The M5 model B r1 and its parity verdict: [docs/m5/](docs/m5/RESULTS_B_r1.md).
 
 | set | human texts flagged 'likely' | AI texts flagged 'likely' (detected) | AUROC |
 |---|---|---|---|
 | PERSUADE 2.0 essays, grades 6-12 | 0 of 1,000 | – | – |
 | ELLIPSE essays by English learners | 0 of 600 | – | – |
-| ASAP essays, grades 7-10 / Claude essays on the same prompts | 0 of 983 | 45.8% of 48 | – |
-| Kaggle competition test essays | 0 of 1,500 | 28.2% of 2,209 | 0.851 |
-| Few-shot student imitations by small open models (vs PERSUADE) | – | 22.6% of 186 | 0.979 |
+| ASAP essays, grades 7-10 / Claude essays on the same prompts | 0 of 983 | 66.7% of 48 | – |
+| Kaggle competition test essays | 0 of 1,500 | 30.4% of 2,209 | 0.880 |
+| Few-shot student imitations by small open models (vs PERSUADE) | – | 22.0% of 186 | 0.986 |
 | Pre-ChatGPT IB coursework (anonymised) / textbook chapters | 0 of 128 / 0 of 79 | – | – |
-| Liang et al. 2023 (TOEFL, US essays, abstracts vs ChatGPT) | 1 of 393 | 79.0% of 352 | 0.993 |
-| SlopBench essays vs six 2026 models | 1 of 249 | 97.8% of 361 | 0.999 |
-| Russell et al. 2025 news articles (GPT-4o, Claude, o1-pro) | 0 of 150 | 84.7% of 150 | 0.998 |
-| 2026 AI Detector Benchmark web texts (ten 2023-25 models) | 0 of 489 | 77.4% of 499 | 0.996 |
+| Liang et al. 2023 (TOEFL, US essays, abstracts vs ChatGPT) | 1 of 393 | 74.4% of 352 | 0.988 |
+| SlopBench essays vs six 2026 models | 1 of 249 | 99.7% of 361 | 1.000 |
+| Russell et al. 2025 news articles (GPT-4o, Claude, o1-pro) | 0 of 150 | 94.7% of 150 | 0.999 |
+| 2026 AI Detector Benchmark web texts (ten 2023-25 models) | 0 of 489 | 88.0% of 499 | 0.998 |
 
-- On held-out training-style chunks (dataset families no training row comes from): AUROC 0.9834, 71.4% of AI
-  chunks 'likely' at a 0.98% false-positive rate.
-- **Parity with the first build is not reached**: its held-out AUROC was 0.9949 and its Kaggle AUROC 0.919; the
-  rebuild misses all four criteria fixed in advance ([decision 001](docs/decisions/001-parity.md)), while it detects
-  more of Russell's AI articles, the Kaggle AI essays and the few-shot imitations at its thresholds.
+- On held-out training-style chunks (dataset families no training row comes from): AUROC 0.9862, 79.7% of AI
+  chunks 'likely' at a 0.84% false-positive rate.
+- **Parity with the first build is not reached**: its held-out AUROC was 0.9949 and its Kaggle AUROC 0.919. Of the
+  four criteria fixed in advance ([decision 001](docs/decisions/001-parity.md)), B r1 met none; B r3 meets the
+  fourth ('likely' on the 2026 benchmark and Russell's articles) and still misses the held-out AUROC, the human
+  'possibly' rates (Russell's human articles 10%, SlopBench and Liang 3-5%) and the Kaggle AUROC.
+- Kaggle overlaps training text (1,423 of 3,709 essays share 8-word sequences with training rows, mostly quotations of
+  the assignment's sources); without those essays our 'likely' rate on the AI essays is 18.5%.
 - Compared on the same documents ([docs/COMPARISON.md](docs/COMPARISON.md)): Desklib v1.01 separates the Kaggle
   essays better (AUROC 0.974) but flags 8.5% of their human essays, 52.7% of Liang et al.'s TOEFL essays and 63.3% of
-  Russell's human articles; the published GPTZero run flagged 51.6% of the TOEFL essays.
-- Known defects being fixed (M7): mislabelled training rows and training copies of evaluation documents
-  ([decisions 005](docs/decisions/005-raidar-news-labels.md) and [006](docs/decisions/006-eval-copies-in-training.md));
-  the 'very likely' tier is almost never reached by this model.
+  Russell's human articles; the published GPTZero run flagged 51.6% of the TOEFL essays. Ours flags none of them as
+  'likely' (9.9% of the TOEFL essays 'possibly').
+- Weakest: text written to imitate a student (few-shot imitations, base PaLM 2 / Gemini 1.0 Kaggle essays, complete
+  IB documents written by Claude). The audit of the M5 model: [docs/AUDIT.md](docs/AUDIT.md).
 
 ## Install
 

@@ -1,0 +1,120 @@
+{
+ "set": "textbook",
+ "fingerprint": "4f854e83055de7b9",
+ "n": 79,
+ "complete": true,
+ "all": {
+  "human": {
+   "n_scored": 79,
+   "n_abstained": 0,
+   "default_very_likely": {
+    "k": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.04637283683559951
+    ]
+   },
+   "default_likely": {
+    "k": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.04637283683559951
+    ]
+   },
+   "default_possibly": {
+    "k": 3,
+    "rate": 0.0379746835443038,
+    "wilson95": [
+     0.012997851302069409,
+     0.10580236501437063
+    ]
+   },
+   "school_essay_very_likely": {
+    "k": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.04637283683559951
+    ]
+   },
+   "school_essay_likely": {
+    "k": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.04637283683559951
+    ]
+   },
+   "school_essay_possibly": {
+    "k": 3,
+    "rate": 0.0379746835443038,
+    "wilson95": [
+     0.012997851302069409,
+     0.10580236501437063
+    ]
+   }
+  }
+ },
+ "contamination": {
+  "docs_ge3": 0,
+  "docs_ge10": 0,
+  "docs_share_ge30pct": 0
+ },
+ "clean": {
+  "human": {
+   "n_scored": 79,
+   "n_abstained": 0,
+   "default_very_likely": {
+    "k": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.04637283683559951
+    ]
+   },
+   "default_likely": {
+    "k": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.04637283683559951
+    ]
+   },
+   "default_possibly": {
+    "k": 3,
+    "rate": 0.0379746835443038,
+    "wilson95": [
+     0.012997851302069409,
+     0.10580236501437063
+    ]
+   },
+   "school_essay_very_likely": {
+    "k": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.04637283683559951
+    ]
+   },
+   "school_essay_likely": {
+    "k": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.04637283683559951
+    ]
+   },
+   "school_essay_possibly": {
+    "k": 3,
+    "rate": 0.0379746835443038,
+    "wilson95": [
+     0.012997851302069409,
+     0.10580236501437063
+    ]
+   }
+  }
+ },
+ "by_group": {}
+}

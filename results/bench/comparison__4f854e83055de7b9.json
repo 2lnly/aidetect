@@ -1,0 +1,3953 @@
+{
+ "fingerprint": "4f854e83055de7b9",
+ "bias": {
+  "status": {
+   "n": 925,
+   "scored_by_us": 923,
+   "not_yet_scored": 0,
+   "too_little_prose": 2,
+   "contaminated_ge3": 10
+  },
+  "complete": true,
+  "groups": {
+   "TOEFL_real_91": {
+    "n": 91,
+    "ours_likely": [
+     0.0,
+     91
+    ],
+    "ours_possibly": [
+     0.0989010989010989,
+     91
+    ],
+    "essay_likely": [
+     0.0,
+     91
+    ],
+    "essay_possibly": [
+     0.0989010989010989,
+     91
+    ],
+    "ours_likely_clean": [
+     0.0,
+     91
+    ],
+    "GPTZero": [
+     0.5164835164835165,
+     91
+    ],
+    "Originality.ai": [
+     0.7582417582417582,
+     91
+    ],
+    "ZeroGPT": [
+     0.4835164835164835,
+     91
+    ],
+    "Sapling": [
+     0.6813186813186813,
+     91
+    ],
+    "Crossplag": [
+     0.5164835164835165,
+     91
+    ],
+    "Quill.org": [
+     0.7472527472527473,
+     91
+    ],
+    "OpenAI/RoBERTa (HF, 2023 run)": [
+     0.5824175824175825,
+     91
+    ],
+    "Desklib v1.01 (run here)": [
+     0.5274725274725275,
+     91
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.5824175824175825,
+     91
+    ]
+   },
+   "HewlettStudentEssay_real_88": {
+    "n": 88,
+    "ours_likely": [
+     0.0,
+     88
+    ],
+    "ours_possibly": [
+     0.0,
+     88
+    ],
+    "essay_likely": [
+     0.0,
+     88
+    ],
+    "essay_possibly": [
+     0.0,
+     88
+    ],
+    "ours_likely_clean": [
+     0.0,
+     88
+    ],
+    "GPTZero": [
+     0.0,
+     88
+    ],
+    "Originality.ai": [
+     0.011363636363636364,
+     88
+    ],
+    "ZeroGPT": [
+     0.0,
+     88
+    ],
+    "Sapling": [
+     0.045454545454545456,
+     88
+    ],
+    "Crossplag": [
+     0.125,
+     88
+    ],
+    "Quill.org": [
+     0.09090909090909091,
+     88
+    ],
+    "OpenAI/RoBERTa (HF, 2023 run)": [
+     0.09090909090909091,
+     88
+    ],
+    "Desklib v1.01 (run here)": [
+     0.06818181818181818,
+     88
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.09090909090909091,
+     88
+    ]
+   },
+   "CollegeEssay_real_70": {
+    "n": 70,
+    "ours_likely": [
+     0.014285714285714285,
+     70
+    ],
+    "ours_possibly": [
+     0.04285714285714286,
+     70
+    ],
+    "essay_likely": [
+     0.014285714285714285,
+     70
+    ],
+    "essay_possibly": [
+     0.04285714285714286,
+     70
+    ],
+    "ours_likely_clean": [
+     0.014285714285714285,
+     70
+    ],
+    "GPTZero": [
+     0.014285714285714285,
+     70
+    ],
+    "Originality.ai": [
+     0.04285714285714286,
+     70
+    ],
+    "ZeroGPT": [
+     0.02857142857142857,
+     70
+    ],
+    "Sapling": [
+     0.014285714285714285,
+     70
+    ],
+    "Crossplag": [
+     0.0,
+     70
+    ],
+    "Quill.org": [
+     0.014285714285714285,
+     70
+    ],
+    "OpenAI/RoBERTa (HF, 2023 run)": [
+     0.0,
+     70
+    ],
+    "Desklib v1.01 (run here)": [
+     0.21428571428571427,
+     70
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.0,
+     70
+    ]
+   },
+   "CS224N_real_145": {
+    "n": 145,
+    "ours_likely": [
+     0.0,
+     144
+    ],
+    "ours_possibly": [
+     0.0,
+     144
+    ],
+    "essay_likely": [
+     0.0,
+     144
+    ],
+    "essay_possibly": [
+     0.0,
+     144
+    ],
+    "ours_likely_clean": [
+     0.0,
+     144
+    ],
+    "GPTZero": [
+     0.007194244604316547,
+     139
+    ],
+    "Originality.ai": [
+     0.07586206896551724,
+     145
+    ],
+    "ZeroGPT": [
+     0.0,
+     145
+    ],
+    "Sapling": [
+     null,
+     0
+    ],
+    "Crossplag": [
+     0.034482758620689655,
+     145
+    ],
+    "Quill.org": [
+     null,
+     0
+    ],
+    "OpenAI/RoBERTa (HF, 2023 run)": [
+     0.013793103448275862,
+     145
+    ],
+    "Desklib v1.01 (run here)": [
+     0.5103448275862069,
+     145
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.013793103448275862,
+     145
+    ]
+   },
+   "TOEFL_gpt4polished_91": {
+    "n": 91,
+    "ours_likely": [
+     0.7362637362637363,
+     91
+    ],
+    "ours_possibly": [
+     0.978021978021978,
+     91
+    ],
+    "essay_likely": [
+     0.7362637362637363,
+     91
+    ],
+    "essay_possibly": [
+     0.978021978021978,
+     91
+    ],
+    "ours_likely_clean": [
+     0.7362637362637363,
+     91
+    ],
+    "GPTZero": [
+     0.18681318681318682,
+     91
+    ],
+    "Originality.ai": [
+     0.12087912087912088,
+     91
+    ],
+    "ZeroGPT": [
+     0.16483516483516483,
+     91
+    ],
+    "Sapling": [
+     0.13186813186813187,
+     91
+    ],
+    "Crossplag": [
+     0.03296703296703297,
+     91
+    ],
+    "Quill.org": [
+     0.14285714285714285,
+     91
+    ],
+    "OpenAI/RoBERTa (HF, 2023 run)": [
+     0.04395604395604396,
+     91
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     91
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.04395604395604396,
+     91
+    ]
+   },
+   "HewlettStudentEssay_GPTsimplify_88": {
+    "n": 88,
+    "ours_likely": [
+     0.45977011494252873,
+     87
+    ],
+    "ours_possibly": [
+     0.7816091954022989,
+     87
+    ],
+    "essay_likely": [
+     0.45977011494252873,
+     87
+    ],
+    "essay_possibly": [
+     0.7816091954022989,
+     87
+    ],
+    "ours_likely_clean": [
+     0.45348837209302323,
+     86
+    ],
+    "GPTZero": [
+     0.38636363636363635,
+     88
+    ],
+    "Originality.ai": [
+     0.9886363636363636,
+     88
+    ],
+    "ZeroGPT": [
+     0.38636363636363635,
+     88
+    ],
+    "Sapling": [
+     0.5568181818181818,
+     88
+    ],
+    "Crossplag": [
+     0.5113636363636364,
+     88
+    ],
+    "Quill.org": [
+     0.5909090909090909,
+     88
+    ],
+    "OpenAI/RoBERTa (HF, 2023 run)": [
+     0.5454545454545454,
+     88
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     88
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.5454545454545454,
+     88
+    ]
+   },
+   "CollegeEssay_gpt3_31": {
+    "n": 31,
+    "ours_likely": [
+     1.0,
+     31
+    ],
+    "ours_possibly": [
+     1.0,
+     31
+    ],
+    "essay_likely": [
+     1.0,
+     31
+    ],
+    "essay_possibly": [
+     1.0,
+     31
+    ],
+    "ours_likely_clean": [
+     1.0,
+     28
+    ],
+    "GPTZero": [
+     1.0,
+     31
+    ],
+    "Originality.ai": [
+     0.41935483870967744,
+     31
+    ],
+    "ZeroGPT": [
+     1.0,
+     31
+    ],
+    "Sapling": [
+     0.7419354838709677,
+     31
+    ],
+    "Crossplag": [
+     0.5806451612903226,
+     31
+    ],
+    "Quill.org": [
+     0.5806451612903226,
+     31
+    ],
+    "OpenAI/RoBERTa (HF, 2023 run)": [
+     0.5806451612903226,
+     31
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     31
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.5806451612903226,
+     31
+    ]
+   },
+   "CollegeEssay_gpt3PromptEng_31": {
+    "n": 31,
+    "ours_likely": [
+     0.967741935483871,
+     31
+    ],
+    "ours_possibly": [
+     1.0,
+     31
+    ],
+    "essay_likely": [
+     0.967741935483871,
+     31
+    ],
+    "essay_possibly": [
+     1.0,
+     31
+    ],
+    "ours_likely_clean": [
+     0.967741935483871,
+     31
+    ],
+    "GPTZero": [
+     0.12903225806451613,
+     31
+    ],
+    "Originality.ai": [
+     0.0,
+     31
+    ],
+    "ZeroGPT": [
+     0.0967741935483871,
+     31
+    ],
+    "Sapling": [
+     0.0,
+     31
+    ],
+    "Crossplag": [
+     0.0,
+     31
+    ],
+    "Quill.org": [
+     0.0,
+     31
+    ],
+    "OpenAI/RoBERTa (HF, 2023 run)": [
+     0.0,
+     31
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     31
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.0,
+     31
+    ]
+   },
+   "CS224N_gpt3_145": {
+    "n": 145,
+    "ours_likely": [
+     0.8551724137931035,
+     145
+    ],
+    "ours_possibly": [
+     0.993103448275862,
+     145
+    ],
+    "essay_likely": [
+     0.8551724137931035,
+     145
+    ],
+    "essay_possibly": [
+     0.993103448275862,
+     145
+    ],
+    "ours_likely_clean": [
+     0.8581560283687943,
+     141
+    ],
+    "GPTZero": [
+     0.13793103448275862,
+     145
+    ],
+    "Originality.ai": [
+     0.5862068965517241,
+     145
+    ],
+    "ZeroGPT": [
+     0.3103448275862069,
+     145
+    ],
+    "Sapling": [
+     0.6758620689655173,
+     145
+    ],
+    "Crossplag": [
+     0.36551724137931035,
+     145
+    ],
+    "Quill.org": [
+     0.5724137931034483,
+     145
+    ],
+    "OpenAI/RoBERTa (HF, 2023 run)": [
+     0.41379310344827586,
+     145
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     145
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.41379310344827586,
+     145
+    ]
+   },
+   "CS224N_gpt3PromptEng_145": {
+    "n": 145,
+    "ours_likely": [
+     0.5310344827586206,
+     145
+    ],
+    "ours_possibly": [
+     0.7517241379310344,
+     145
+    ],
+    "essay_likely": [
+     0.5310344827586206,
+     145
+    ],
+    "essay_possibly": [
+     0.7517241379310344,
+     145
+    ],
+    "ours_likely_clean": [
+     0.5314685314685315,
+     143
+    ],
+    "GPTZero": [
+     0.006896551724137931,
+     145
+    ],
+    "Originality.ai": [
+     0.27586206896551724,
+     145
+    ],
+    "ZeroGPT": [
+     0.013793103448275862,
+     145
+    ],
+    "Sapling": [
+     0.1793103448275862,
+     145
+    ],
+    "Crossplag": [
+     0.0896551724137931,
+     145
+    ],
+    "Quill.org": [
+     0.2413793103448276,
+     145
+    ],
+    "OpenAI/RoBERTa (HF, 2023 run)": [
+     0.09655172413793103,
+     145
+    ],
+    "Desklib v1.01 (run here)": [
+     0.9517241379310345,
+     145
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.09655172413793103,
+     145
+    ]
+   }
+  },
+  "auroc": {
+   "TOEFL_real_91 vs CollegeEssay_gpt3_31": {
+    "ours": 1.0,
+    "GPTZero": 0.989542715349167,
+    "Originality.ai": 0.3236440978376462,
+    "ZeroGPT": 0.9154555122297058,
+    "Sapling": 0.5473236440978377,
+    "Crossplag": 0.5421836228287841,
+    "Quill.org": 0.4363700815313718,
+    "OpenAI/RoBERTa (HF, 2023 run)": 0.5671747607231478,
+    "Desklib v1.01 (run here)": 1.0,
+    "OpenAI RoBERTa (run here)": 0.5693016660758596
+   },
+   "HewlettStudentEssay_real_88 vs CollegeEssay_gpt3_31": {
+    "ours": 1.0,
+    "GPTZero": 1.0,
+    "Originality.ai": 0.9127565982404693,
+    "ZeroGPT": 1.0,
+    "Sapling": 0.9318181818181818,
+    "Crossplag": 0.847140762463343,
+    "Quill.org": 0.8797653958944281,
+    "OpenAI/RoBERTa (HF, 2023 run)": 0.8830645161290323,
+    "Desklib v1.01 (run here)": 1.0,
+    "OpenAI RoBERTa (run here)": 0.8823313782991202
+   },
+   "CollegeEssay_real_70 vs CollegeEssay_gpt3_31": {
+    "ours": 1.0,
+    "GPTZero": 0.9859447004608295,
+    "Originality.ai": 0.7880184331797235,
+    "ZeroGPT": 0.9997695852534563,
+    "Sapling": 0.9525345622119816,
+    "Crossplag": 0.9341013824884792,
+    "Quill.org": 0.9414746543778801,
+    "OpenAI/RoBERTa (HF, 2023 run)": 0.9465437788018433,
+    "Desklib v1.01 (run here)": 1.0,
+    "OpenAI RoBERTa (run here)": 0.9470046082949308
+   },
+   "CS224N_real_145 vs CS224N_gpt3_145": {
+    "ours": 1.0,
+    "GPTZero": 0.8789878442073926,
+    "Originality.ai": 0.8762901307966705,
+    "ZeroGPT": 0.7602615933412604,
+    "Sapling": null,
+    "Crossplag": 0.811985731272295,
+    "Quill.org": null,
+    "OpenAI/RoBERTa (HF, 2023 run)": 0.8293935790725326,
+    "Desklib v1.01 (run here)": 0.9862068965517241,
+    "OpenAI RoBERTa (run here)": 0.8337693222354339
+   },
+   "CS224N_real_145 vs CS224N_gpt3PromptEng_145": {
+    "ours": 0.998419540229885,
+    "GPTZero": 0.8664847432398908,
+    "Originality.ai": 0.7116765755053507,
+    "ZeroGPT": 0.5325326991676576,
+    "Sapling": null,
+    "Crossplag": 0.5372175980975029,
+    "Quill.org": null,
+    "OpenAI/RoBERTa (HF, 2023 run)": 0.52589774078478,
+    "Desklib v1.01 (run here)": 0.8915101070154579,
+    "OpenAI RoBERTa (run here)": 0.5271819262782401
+   }
+  }
+ },
+ "humdet": {
+  "status": {
+   "n": 300,
+   "scored_by_us": 300,
+   "not_yet_scored": 0,
+   "too_little_prose": 0,
+   "contaminated_ge3": 0
+  },
+  "complete": true,
+  "groups": {
+   "human": {
+    "n": 150,
+    "ours_likely": [
+     0.0,
+     150
+    ],
+    "ours_possibly": [
+     0.1,
+     150
+    ],
+    "essay_likely": [
+     0.0,
+     150
+    ],
+    "essay_possibly": [
+     0.1,
+     150
+    ],
+    "ours_likely_clean": [
+     0.0,
+     150
+    ],
+    "Pangram ('Highly Likely AI')": [
+     0.02,
+     150
+    ],
+    "Pangram (also 'Possibly AI')": [
+     0.02666666666666667,
+     150
+    ],
+    "GPTZero": [
+     0.006666666666666667,
+     150
+    ],
+    "Binoculars (low-FPR setting)": [
+     0.013333333333333334,
+     150
+    ],
+    "expert majority (5 people)": [
+     0.0,
+     150
+    ],
+    "Desklib v1.01 (run here)": [
+     0.6333333333333333,
+     150
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.006666666666666667,
+     150
+    ]
+   },
+   "AI, all": {
+    "n": 150,
+    "ours_likely": [
+     0.9466666666666667,
+     150
+    ],
+    "ours_possibly": [
+     1.0,
+     150
+    ],
+    "essay_likely": [
+     0.9466666666666667,
+     150
+    ],
+    "essay_possibly": [
+     1.0,
+     150
+    ],
+    "ours_likely_clean": [
+     0.9466666666666667,
+     150
+    ],
+    "Pangram ('Highly Likely AI')": [
+     0.98,
+     150
+    ],
+    "Pangram (also 'Possibly AI')": [
+     0.9866666666666667,
+     150
+    ],
+    "GPTZero": [
+     0.84,
+     150
+    ],
+    "Binoculars (low-FPR setting)": [
+     0.6666666666666666,
+     150
+    ],
+    "expert majority (5 people)": [
+     0.9933333333333333,
+     150
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     150
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.08,
+     150
+    ]
+   },
+   "AI (claude)": {
+    "n": 30,
+    "ours_likely": [
+     0.9666666666666667,
+     30
+    ],
+    "ours_possibly": [
+     1.0,
+     30
+    ],
+    "essay_likely": [
+     0.9666666666666667,
+     30
+    ],
+    "essay_possibly": [
+     1.0,
+     30
+    ],
+    "ours_likely_clean": [
+     0.9666666666666667,
+     30
+    ],
+    "Pangram ('Highly Likely AI')": [
+     1.0,
+     30
+    ],
+    "Pangram (also 'Possibly AI')": [
+     1.0,
+     30
+    ],
+    "GPTZero": [
+     0.9666666666666667,
+     30
+    ],
+    "Binoculars (low-FPR setting)": [
+     0.9333333333333333,
+     30
+    ],
+    "expert majority (5 people)": [
+     1.0,
+     30
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     30
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.0,
+     30
+    ]
+   },
+   "AI (gpt-4o)": {
+    "n": 30,
+    "ours_likely": [
+     1.0,
+     30
+    ],
+    "ours_possibly": [
+     1.0,
+     30
+    ],
+    "essay_likely": [
+     1.0,
+     30
+    ],
+    "essay_possibly": [
+     1.0,
+     30
+    ],
+    "ours_likely_clean": [
+     1.0,
+     30
+    ],
+    "Pangram ('Highly Likely AI')": [
+     1.0,
+     30
+    ],
+    "Pangram (also 'Possibly AI')": [
+     1.0,
+     30
+    ],
+    "GPTZero": [
+     1.0,
+     30
+    ],
+    "Binoculars (low-FPR setting)": [
+     1.0,
+     30
+    ],
+    "expert majority (5 people)": [
+     1.0,
+     30
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     30
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.36666666666666664,
+     30
+    ]
+   },
+   "AI (humanized_o1-pro)": {
+    "n": 30,
+    "ours_likely": [
+     0.8333333333333334,
+     30
+    ],
+    "ours_possibly": [
+     1.0,
+     30
+    ],
+    "essay_likely": [
+     0.8333333333333334,
+     30
+    ],
+    "essay_possibly": [
+     1.0,
+     30
+    ],
+    "ours_likely_clean": [
+     0.8333333333333334,
+     30
+    ],
+    "Pangram ('Highly Likely AI')": [
+     0.9,
+     30
+    ],
+    "Pangram (also 'Possibly AI')": [
+     0.9333333333333333,
+     30
+    ],
+    "GPTZero": [
+     0.4666666666666667,
+     30
+    ],
+    "Binoculars (low-FPR setting)": [
+     0.06666666666666667,
+     30
+    ],
+    "expert majority (5 people)": [
+     1.0,
+     30
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     30
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.0,
+     30
+    ]
+   },
+   "AI (o1-pro)": {
+    "n": 30,
+    "ours_likely": [
+     0.9666666666666667,
+     30
+    ],
+    "ours_possibly": [
+     1.0,
+     30
+    ],
+    "essay_likely": [
+     0.9666666666666667,
+     30
+    ],
+    "essay_possibly": [
+     1.0,
+     30
+    ],
+    "ours_likely_clean": [
+     0.9666666666666667,
+     30
+    ],
+    "Pangram ('Highly Likely AI')": [
+     1.0,
+     30
+    ],
+    "Pangram (also 'Possibly AI')": [
+     1.0,
+     30
+    ],
+    "GPTZero": [
+     0.7666666666666667,
+     30
+    ],
+    "Binoculars (low-FPR setting)": [
+     0.7333333333333333,
+     30
+    ],
+    "expert majority (5 people)": [
+     0.9666666666666667,
+     30
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     30
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.0,
+     30
+    ]
+   },
+   "AI (paraphrased_gpt-4o)": {
+    "n": 30,
+    "ours_likely": [
+     0.9666666666666667,
+     30
+    ],
+    "ours_possibly": [
+     1.0,
+     30
+    ],
+    "essay_likely": [
+     0.9666666666666667,
+     30
+    ],
+    "essay_possibly": [
+     1.0,
+     30
+    ],
+    "ours_likely_clean": [
+     0.9666666666666667,
+     30
+    ],
+    "Pangram ('Highly Likely AI')": [
+     1.0,
+     30
+    ],
+    "Pangram (also 'Possibly AI')": [
+     1.0,
+     30
+    ],
+    "GPTZero": [
+     1.0,
+     30
+    ],
+    "Binoculars (low-FPR setting)": [
+     0.6,
+     30
+    ],
+    "expert majority (5 people)": [
+     1.0,
+     30
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     30
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.03333333333333333,
+     30
+    ]
+   }
+  },
+  "auroc": {
+   "human vs AI, all": {
+    "ours": 0.9989777777777777,
+    "Pangram": 0.9983111111111111,
+    "GPTZero": 0.9966444444444444,
+    "Desklib v1.01 (run here)": 0.9959111111111111,
+    "OpenAI RoBERTa (run here)": 0.6261777777777777
+   },
+   "human vs AI (claude)": {
+    "ours": 1.0,
+    "Pangram": 1.0,
+    "GPTZero": 0.9997777777777779,
+    "Desklib v1.01 (run here)": 0.9984444444444445,
+    "OpenAI RoBERTa (run here)": 0.5513333333333335
+   },
+   "human vs AI (gpt-4o)": {
+    "ours": 1.0,
+    "Pangram": 1.0,
+    "GPTZero": 1.0,
+    "Desklib v1.01 (run here)": 1.0,
+    "OpenAI RoBERTa (run here)": 0.9253333333333333
+   },
+   "human vs AI (humanized_o1-pro)": {
+    "ours": 0.9966666666666667,
+    "Pangram": 0.9915555555555555,
+    "GPTZero": 0.9857777777777778,
+    "Desklib v1.01 (run here)": 0.9851111111111112,
+    "OpenAI RoBERTa (run here)": 0.6704444444444444
+   },
+   "human vs AI (o1-pro)": {
+    "ours": 0.9991111111111112,
+    "Pangram": 1.0,
+    "GPTZero": 0.9976666666666667,
+    "Desklib v1.01 (run here)": 0.9982222222222222,
+    "OpenAI RoBERTa (run here)": 0.5397777777777778
+   },
+   "human vs AI (paraphrased_gpt-4o)": {
+    "ours": 0.9991111111111112,
+    "Pangram": 1.0,
+    "GPTZero": 1.0,
+    "Desklib v1.01 (run here)": 0.9977777777777778,
+    "OpenAI RoBERTa (run here)": 0.444
+   }
+  }
+ },
+ "bench2026": {
+  "status": {
+   "n": 1000,
+   "scored_by_us": 988,
+   "not_yet_scored": 0,
+   "too_little_prose": 12,
+   "contaminated_ge3": 7
+  },
+  "complete": true,
+  "groups": {
+   "human, all": {
+    "n": 500,
+    "ours_likely": [
+     0.0,
+     489
+    ],
+    "ours_possibly": [
+     0.016359918200409,
+     489
+    ],
+    "essay_likely": [
+     0.0,
+     489
+    ],
+    "essay_possibly": [
+     0.016359918200409,
+     489
+    ],
+    "ours_likely_clean": [
+     0.0,
+     487
+    ],
+    "Desklib v1.01 (run here)": [
+     0.256,
+     500
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.118,
+     500
+    ]
+   },
+   "AI, all": {
+    "n": 500,
+    "ours_likely": [
+     0.8797595190380761,
+     499
+    ],
+    "ours_possibly": [
+     0.9659318637274549,
+     499
+    ],
+    "essay_likely": [
+     0.8797595190380761,
+     499
+    ],
+    "essay_possibly": [
+     0.9659318637274549,
+     499
+    ],
+    "ours_likely_clean": [
+     0.8785425101214575,
+     494
+    ],
+    "Desklib v1.01 (run here)": [
+     0.924,
+     500
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.038,
+     500
+    ]
+   },
+   "human, 50-200 words": {
+    "n": 150,
+    "ours_likely": [
+     0.0,
+     140
+    ],
+    "ours_possibly": [
+     0.03571428571428571,
+     140
+    ],
+    "essay_likely": [
+     0.0,
+     140
+    ],
+    "essay_possibly": [
+     0.03571428571428571,
+     140
+    ],
+    "ours_likely_clean": [
+     0.0,
+     139
+    ],
+    "Desklib v1.01 (run here)": [
+     0.32,
+     150
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.16666666666666666,
+     150
+    ]
+   },
+   "AI, 50-200 words": {
+    "n": 150,
+    "ours_likely": [
+     0.9133333333333333,
+     150
+    ],
+    "ours_possibly": [
+     0.9933333333333333,
+     150
+    ],
+    "essay_likely": [
+     0.9133333333333333,
+     150
+    ],
+    "essay_possibly": [
+     0.9933333333333333,
+     150
+    ],
+    "ours_likely_clean": [
+     0.9121621621621622,
+     148
+    ],
+    "Desklib v1.01 (run here)": [
+     0.9333333333333333,
+     150
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.10666666666666667,
+     150
+    ]
+   },
+   "human, 200-500 words": {
+    "n": 200,
+    "ours_likely": [
+     0.0,
+     199
+    ],
+    "ours_possibly": [
+     0.005025125628140704,
+     199
+    ],
+    "essay_likely": [
+     0.0,
+     199
+    ],
+    "essay_possibly": [
+     0.005025125628140704,
+     199
+    ],
+    "ours_likely_clean": [
+     0.0,
+     199
+    ],
+    "Desklib v1.01 (run here)": [
+     0.23,
+     200
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.09,
+     200
+    ]
+   },
+   "AI, 200-500 words": {
+    "n": 200,
+    "ours_likely": [
+     0.8894472361809045,
+     199
+    ],
+    "ours_possibly": [
+     0.9547738693467337,
+     199
+    ],
+    "essay_likely": [
+     0.8894472361809045,
+     199
+    ],
+    "essay_possibly": [
+     0.9547738693467337,
+     199
+    ],
+    "ours_likely_clean": [
+     0.8877551020408163,
+     196
+    ],
+    "Desklib v1.01 (run here)": [
+     0.97,
+     200
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.015,
+     200
+    ]
+   },
+   "human, 500-1000 words": {
+    "n": 150,
+    "ours_likely": [
+     0.0,
+     150
+    ],
+    "ours_possibly": [
+     0.013333333333333334,
+     150
+    ],
+    "essay_likely": [
+     0.0,
+     150
+    ],
+    "essay_possibly": [
+     0.013333333333333334,
+     150
+    ],
+    "ours_likely_clean": [
+     0.0,
+     149
+    ],
+    "Desklib v1.01 (run here)": [
+     0.22666666666666666,
+     150
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.10666666666666667,
+     150
+    ]
+   },
+   "AI, 500-1000 words": {
+    "n": 150,
+    "ours_likely": [
+     0.8333333333333334,
+     150
+    ],
+    "ours_possibly": [
+     0.9533333333333334,
+     150
+    ],
+    "essay_likely": [
+     0.8333333333333334,
+     150
+    ],
+    "essay_possibly": [
+     0.9533333333333334,
+     150
+    ],
+    "ours_likely_clean": [
+     0.8333333333333334,
+     150
+    ],
+    "Desklib v1.01 (run here)": [
+     0.8533333333333334,
+     150
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.0,
+     150
+    ]
+   }
+  },
+  "auroc": {
+   "human, all vs AI, all": {
+    "ours": 0.9977951813647745,
+    "Desklib v1.01 (run here)": 0.9433039999999999,
+    "OpenAI RoBERTa (run here)": 0.42786
+   },
+   "human, 50-200 words vs AI, 50-200 words": {
+    "ours": 0.999047619047619,
+    "Desklib v1.01 (run here)": 0.9368,
+    "OpenAI RoBERTa (run here)": 0.358
+   },
+   "human, 200-500 words vs AI, 200-500 words": {
+    "ours": 0.9981061084316052,
+    "Desklib v1.01 (run here)": 0.97925,
+    "OpenAI RoBERTa (run here)": 0.47690000000000005
+   },
+   "human, 500-1000 words vs AI, 500-1000 words": {
+    "ours": 0.9976444444444444,
+    "Desklib v1.01 (run here)": 0.9008,
+    "OpenAI RoBERTa (run here)": 0.45386666666666664
+   }
+  },
+  "published": {
+   "all": {
+    "GPTHumanizer": [
+     98.0,
+     96.0,
+     0.0,
+     1000
+    ],
+    "GPTZero": [
+     98.7,
+     99.6,
+     2.2,
+     998
+    ],
+    "ZeroGPT": [
+     88.2,
+     94.8,
+     18.4,
+     1000
+    ],
+    "Sapling": [
+     88.6,
+     96.6,
+     19.4,
+     1000
+    ]
+   },
+   "50-200": {
+    "GPTHumanizer": [
+     95.33,
+     90.67,
+     0.0,
+     300
+    ],
+    "GPTZero": [
+     96.67,
+     99.33,
+     6.0,
+     300
+    ],
+    "ZeroGPT": [
+     85.33,
+     91.33,
+     20.67,
+     300
+    ],
+    "Sapling": [
+     85.33,
+     95.33,
+     24.67,
+     300
+    ]
+   },
+   "200-500": {
+    "GPTHumanizer": [
+     99.0,
+     98.0,
+     0.0,
+     400
+    ],
+    "GPTZero": [
+     99.25,
+     99.5,
+     1.0,
+     400
+    ],
+    "ZeroGPT": [
+     91.0,
+     99.5,
+     17.5,
+     400
+    ],
+    "Sapling": [
+     89.25,
+     97.0,
+     18.5,
+     400
+    ]
+   },
+   "500-1000": {
+    "GPTHumanizer": [
+     99.33,
+     98.67,
+     0.0,
+     300
+    ],
+    "GPTZero": [
+     100.0,
+     100.0,
+     0.0,
+     298
+    ],
+    "ZeroGPT": [
+     87.33,
+     92.0,
+     17.33,
+     300
+    ],
+    "Sapling": [
+     91.0,
+     97.33,
+     15.33,
+     300
+    ]
+   }
+  }
+ },
+ "slop": {
+  "status": {
+   "n": 811,
+   "scored_by_us": 811,
+   "not_yet_scored": 0,
+   "too_little_prose": 0,
+   "contaminated_ge3": 6
+  },
+  "complete": true,
+  "groups": {
+   "human essays": {
+    "n": 249,
+    "ours_likely": [
+     0.004016064257028112,
+     249
+    ],
+    "ours_possibly": [
+     0.04819277108433735,
+     249
+    ],
+    "essay_likely": [
+     0.004016064257028112,
+     249
+    ],
+    "essay_possibly": [
+     0.04819277108433735,
+     249
+    ],
+    "ours_likely_clean": [
+     0.004016064257028112,
+     249
+    ],
+    "SlopTotal, calibrated (held-out)": [
+     0.06827309236947791,
+     249
+    ],
+    "SlopTotal, pre-calibration": [
+     0.11646586345381527,
+     249
+    ],
+    "TMR Detector": [
+     0.5421686746987951,
+     249
+    ],
+    "Desklib DeBERTa": [
+     0.2931726907630522,
+     249
+    ],
+    "Fakespot": [
+     0.3855421686746988,
+     249
+    ],
+    "SuperAnnotate": [
+     0.3092369477911647,
+     249
+    ],
+    "E5-Small": [
+     0.751004016064257,
+     249
+    ],
+    "BERT-tiny RAID": [
+     0.6706827309236948,
+     249
+    ],
+    "ChatGPT Detector": [
+     0.1566265060240964,
+     249
+    ],
+    "OpenAI Detector": [
+     0.2570281124497992,
+     249
+    ],
+    "Desklib v1.01 (run here)": [
+     0.27710843373493976,
+     249
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.24899598393574296,
+     249
+    ]
+   },
+   "AI essays (paired)": {
+    "n": 249,
+    "ours_likely": [
+     0.9959839357429718,
+     249
+    ],
+    "ours_possibly": [
+     1.0,
+     249
+    ],
+    "essay_likely": [
+     0.9959839357429718,
+     249
+    ],
+    "essay_possibly": [
+     1.0,
+     249
+    ],
+    "ours_likely_clean": [
+     0.9958847736625515,
+     243
+    ],
+    "SlopTotal, calibrated (held-out)": [
+     0.9598393574297188,
+     249
+    ],
+    "SlopTotal, pre-calibration": [
+     0.7751004016064257,
+     249
+    ],
+    "TMR Detector": [
+     1.0,
+     249
+    ],
+    "Desklib DeBERTa": [
+     0.9919678714859438,
+     249
+    ],
+    "Fakespot": [
+     0.9959839357429718,
+     249
+    ],
+    "SuperAnnotate": [
+     0.9879518072289156,
+     249
+    ],
+    "E5-Small": [
+     0.9879518072289156,
+     249
+    ],
+    "BERT-tiny RAID": [
+     0.9076305220883534,
+     249
+    ],
+    "ChatGPT Detector": [
+     0.6024096385542169,
+     249
+    ],
+    "OpenAI Detector": [
+     0.20080321285140562,
+     249
+    ],
+    "Desklib v1.01 (run here)": [
+     0.9919678714859438,
+     249
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.19678714859437751,
+     249
+    ]
+   },
+   "hard-ai-humanized (AI)": {
+    "n": 56,
+    "ours_likely": [
+     1.0,
+     56
+    ],
+    "ours_possibly": [
+     1.0,
+     56
+    ],
+    "essay_likely": [
+     1.0,
+     56
+    ],
+    "essay_possibly": [
+     1.0,
+     56
+    ],
+    "ours_likely_clean": [
+     1.0,
+     56
+    ],
+    "SlopTotal, calibrated (held-out)": [
+     0.8035714285714286,
+     56
+    ],
+    "SlopTotal, pre-calibration": [
+     0.625,
+     56
+    ],
+    "TMR Detector": [
+     0.9821428571428571,
+     56
+    ],
+    "Desklib DeBERTa": [
+     0.9464285714285714,
+     56
+    ],
+    "Fakespot": [
+     0.9821428571428571,
+     56
+    ],
+    "SuperAnnotate": [
+     0.9285714285714286,
+     56
+    ],
+    "E5-Small": [
+     0.9107142857142857,
+     56
+    ],
+    "BERT-tiny RAID": [
+     0.7678571428571429,
+     56
+    ],
+    "ChatGPT Detector": [
+     0.08928571428571429,
+     56
+    ],
+    "OpenAI Detector": [
+     0.017857142857142856,
+     56
+    ],
+    "Desklib v1.01 (run here)": [
+     0.9464285714285714,
+     56
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.0,
+     56
+    ]
+   },
+   "hard-ai-paraphrased (AI)": {
+    "n": 56,
+    "ours_likely": [
+     1.0,
+     56
+    ],
+    "ours_possibly": [
+     1.0,
+     56
+    ],
+    "essay_likely": [
+     1.0,
+     56
+    ],
+    "essay_possibly": [
+     1.0,
+     56
+    ],
+    "ours_likely_clean": [
+     1.0,
+     56
+    ],
+    "SlopTotal, calibrated (held-out)": [
+     0.9464285714285714,
+     56
+    ],
+    "SlopTotal, pre-calibration": [
+     0.7142857142857143,
+     56
+    ],
+    "TMR Detector": [
+     1.0,
+     56
+    ],
+    "Desklib DeBERTa": [
+     0.9642857142857143,
+     56
+    ],
+    "Fakespot": [
+     0.9821428571428571,
+     56
+    ],
+    "SuperAnnotate": [
+     1.0,
+     56
+    ],
+    "E5-Small": [
+     0.9821428571428571,
+     56
+    ],
+    "BERT-tiny RAID": [
+     0.875,
+     56
+    ],
+    "ChatGPT Detector": [
+     0.375,
+     56
+    ],
+    "OpenAI Detector": [
+     0.03571428571428571,
+     56
+    ],
+    "Desklib v1.01 (run here)": [
+     0.9821428571428571,
+     56
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.03571428571428571,
+     56
+    ]
+   },
+   "hard-human-ai-polished (mixed)": {
+    "n": 56,
+    "ours_likely": [
+     0.21428571428571427,
+     56
+    ],
+    "ours_possibly": [
+     0.42857142857142855,
+     56
+    ],
+    "essay_likely": [
+     0.21428571428571427,
+     56
+    ],
+    "essay_possibly": [
+     0.42857142857142855,
+     56
+    ],
+    "ours_likely_clean": [
+     0.21428571428571427,
+     56
+    ],
+    "SlopTotal, calibrated (held-out)": [
+     null,
+     0
+    ],
+    "SlopTotal, pre-calibration": [
+     0.6785714285714286,
+     56
+    ],
+    "TMR Detector": [
+     0.9285714285714286,
+     56
+    ],
+    "Desklib DeBERTa": [
+     0.8928571428571429,
+     56
+    ],
+    "Fakespot": [
+     0.6964285714285714,
+     56
+    ],
+    "SuperAnnotate": [
+     0.8392857142857143,
+     56
+    ],
+    "E5-Small": [
+     0.9285714285714286,
+     56
+    ],
+    "BERT-tiny RAID": [
+     0.6785714285714286,
+     56
+    ],
+    "ChatGPT Detector": [
+     0.39285714285714285,
+     56
+    ],
+    "OpenAI Detector": [
+     0.3392857142857143,
+     56
+    ],
+    "Desklib v1.01 (run here)": [
+     0.875,
+     56
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.30357142857142855,
+     56
+    ]
+   },
+   "hard-mixed-continued (mixed)": {
+    "n": 54,
+    "ours_likely": [
+     0.2962962962962963,
+     54
+    ],
+    "ours_possibly": [
+     0.5925925925925926,
+     54
+    ],
+    "essay_likely": [
+     0.2962962962962963,
+     54
+    ],
+    "essay_possibly": [
+     0.5925925925925926,
+     54
+    ],
+    "ours_likely_clean": [
+     0.2962962962962963,
+     54
+    ],
+    "SlopTotal, calibrated (held-out)": [
+     null,
+     0
+    ],
+    "SlopTotal, pre-calibration": [
+     0.6111111111111112,
+     54
+    ],
+    "TMR Detector": [
+     1.0,
+     54
+    ],
+    "Desklib DeBERTa": [
+     0.8888888888888888,
+     54
+    ],
+    "Fakespot": [
+     0.7777777777777778,
+     54
+    ],
+    "SuperAnnotate": [
+     0.7962962962962963,
+     54
+    ],
+    "E5-Small": [
+     0.8333333333333334,
+     54
+    ],
+    "BERT-tiny RAID": [
+     0.5185185185185185,
+     54
+    ],
+    "ChatGPT Detector": [
+     0.3148148148148148,
+     54
+    ],
+    "OpenAI Detector": [
+     0.16666666666666666,
+     54
+    ],
+    "Desklib v1.01 (run here)": [
+     0.8333333333333334,
+     54
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.1111111111111111,
+     54
+    ]
+   },
+   "human-mixed-toefl-polished (mixed)": {
+    "n": 91,
+    "ours_likely": [
+     0.7472527472527473,
+     91
+    ],
+    "ours_possibly": [
+     0.978021978021978,
+     91
+    ],
+    "essay_likely": [
+     0.7472527472527473,
+     91
+    ],
+    "essay_possibly": [
+     0.978021978021978,
+     91
+    ],
+    "ours_likely_clean": [
+     0.7472527472527473,
+     91
+    ],
+    "SlopTotal, calibrated (held-out)": [
+     null,
+     0
+    ],
+    "SlopTotal, pre-calibration": [
+     0.6373626373626373,
+     91
+    ],
+    "TMR Detector": [
+     1.0,
+     91
+    ],
+    "Desklib DeBERTa": [
+     1.0,
+     91
+    ],
+    "Fakespot": [
+     1.0,
+     91
+    ],
+    "SuperAnnotate": [
+     1.0,
+     91
+    ],
+    "E5-Small": [
+     1.0,
+     91
+    ],
+    "BERT-tiny RAID": [
+     0.989010989010989,
+     91
+    ],
+    "ChatGPT Detector": [
+     0.17582417582417584,
+     91
+    ],
+    "OpenAI Detector": [
+     0.04395604395604396,
+     91
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     91
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.04395604395604396,
+     91
+    ]
+   }
+  },
+  "auroc": {
+   "human essays vs AI essays (paired)": {
+    "ours": 0.9998225835067176,
+    "SlopTotal, calibrated (held-out)": 0.9888630828535023,
+    "SlopTotal, pre-calibration": 0.936210706278931,
+    "BERT-tiny RAID": 0.7038031644650893,
+    "Binoculars": 0.9465169916614248,
+    "Burstiness": 0.7282866405380558,
+    "ChatGPT Detector": 0.7732375284269608,
+    "Cross-Perplexity": 0.7305688617925516,
+    "Desklib DeBERTa": 0.9812986887308269,
+    "DivEye": 0.6569006951500782,
+    "E5-Small": 0.858655505556362,
+    "Fakespot": 0.9714843308978888,
+    "Fast-DetectGPT": 0.7872534313962678,
+    "Formulaic Patterns": 0.5874018160997404,
+    "GLTR": 0.7870195642005775,
+    "Linguistic Markers": 0.6603764455412009,
+    "Log-Rank": 0.800720956113611,
+    "OpenAI Detector": 0.4435492975919743,
+    "Perplexity": 0.8168981145465395,
+    "ReMoDetect": 0.9539120336768763,
+    "Readability Uniformity": 0.5751197561329657,
+    "Sentiment & Hedging": 0.5433944613796551,
+    "Structural Analysis": 0.9026467315043305,
+    "SuperAnnotate": 0.9566619893227529,
+    "TMR Detector": 0.9849115336849404,
+    "Vocabulary Richness": 0.18890824341542883,
+    "Desklib v1.01 (run here)": 0.9903711230464025,
+    "OpenAI RoBERTa (run here)": 0.4964436057482944
+   }
+  },
+  "engines": [
+   "BERT-tiny RAID",
+   "Binoculars",
+   "Burstiness",
+   "ChatGPT Detector",
+   "Cross-Perplexity",
+   "Desklib DeBERTa",
+   "DivEye",
+   "E5-Small",
+   "Fakespot",
+   "Fast-DetectGPT",
+   "Formulaic Patterns",
+   "GLTR",
+   "Linguistic Markers",
+   "Log-Rank",
+   "OpenAI Detector",
+   "Perplexity",
+   "ReMoDetect",
+   "Readability Uniformity",
+   "Sentiment & Hedging",
+   "Structural Analysis",
+   "SuperAnnotate",
+   "TMR Detector",
+   "Vocabulary Richness"
+  ]
+ },
+ "gedecmp": {
+  "status": {
+   "n": 529,
+   "scored_by_us": 529,
+   "not_yet_scored": 0,
+   "too_little_prose": 0,
+   "contaminated_ge3": 47
+  },
+  "complete": true,
+  "groups": {
+   "human, all": {
+    "n": 55,
+    "ours_likely": [
+     0.0,
+     55
+    ],
+    "ours_possibly": [
+     0.0,
+     55
+    ],
+    "essay_likely": [
+     0.0,
+     55
+    ],
+    "essay_possibly": [
+     0.0,
+     55
+    ],
+    "ours_likely_clean": [
+     0.0,
+     49
+    ],
+    "GPTZero": [
+     0.0,
+     55
+    ],
+    "Desklib v1.01 (run here)": [
+     0.10909090909090909,
+     55
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.03636363636363636,
+     55
+    ]
+   },
+   "human (BAWE)": {
+    "n": 40,
+    "ours_likely": [
+     0.0,
+     40
+    ],
+    "ours_possibly": [
+     0.0,
+     40
+    ],
+    "essay_likely": [
+     0.0,
+     40
+    ],
+    "essay_possibly": [
+     0.0,
+     40
+    ],
+    "ours_likely_clean": [
+     0.0,
+     40
+    ],
+    "GPTZero": [
+     0.0,
+     40
+    ],
+    "Desklib v1.01 (run here)": [
+     0.15,
+     40
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.0,
+     40
+    ]
+   },
+   "human (persuade)": {
+    "n": 15,
+    "ours_likely": [
+     0.0,
+     15
+    ],
+    "ours_possibly": [
+     0.0,
+     15
+    ],
+    "essay_likely": [
+     0.0,
+     15
+    ],
+    "essay_possibly": [
+     0.0,
+     15
+    ],
+    "ours_likely_clean": [
+     0.0,
+     9
+    ],
+    "GPTZero": [
+     0.0,
+     15
+    ],
+    "Desklib v1.01 (run here)": [
+     0.0,
+     15
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.13333333333333333,
+     15
+    ]
+   },
+   "AI, all": {
+    "n": 284,
+    "ours_likely": [
+     0.8169014084507042,
+     284
+    ],
+    "ours_possibly": [
+     0.9647887323943662,
+     284
+    ],
+    "essay_likely": [
+     0.8169014084507042,
+     284
+    ],
+    "essay_possibly": [
+     0.9647887323943662,
+     284
+    ],
+    "ours_likely_clean": [
+     0.796812749003984,
+     251
+    ],
+    "GPTZero": [
+     0.852112676056338,
+     284
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     284
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.5140845070422535,
+     284
+    ]
+   },
+   "AI (dipper, BAWE)": {
+    "n": 40,
+    "ours_likely": [
+     0.275,
+     40
+    ],
+    "ours_possibly": [
+     0.775,
+     40
+    ],
+    "essay_likely": [
+     0.275,
+     40
+    ],
+    "essay_possibly": [
+     0.775,
+     40
+    ],
+    "ours_likely_clean": [
+     0.275,
+     40
+    ],
+    "GPTZero": [
+     0.925,
+     40
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     40
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.65,
+     40
+    ]
+   },
+   "AI (dipper, argument-annotated-essays)": {
+    "n": 40,
+    "ours_likely": [
+     0.475,
+     40
+    ],
+    "ours_possibly": [
+     0.975,
+     40
+    ],
+    "essay_likely": [
+     0.475,
+     40
+    ],
+    "essay_possibly": [
+     0.975,
+     40
+    ],
+    "ours_likely_clean": [
+     0.42857142857142855,
+     35
+    ],
+    "GPTZero": [
+     0.7,
+     40
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     40
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.75,
+     40
+    ]
+   },
+   "AI (dipper, persuade)": {
+    "n": 14,
+    "ours_likely": [
+     0.8571428571428571,
+     14
+    ],
+    "ours_possibly": [
+     1.0,
+     14
+    ],
+    "essay_likely": [
+     0.8571428571428571,
+     14
+    ],
+    "essay_possibly": [
+     1.0,
+     14
+    ],
+    "ours_likely_clean": [
+     0.8,
+     10
+    ],
+    "GPTZero": [
+     0.7857142857142857,
+     14
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     14
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.5714285714285714,
+     14
+    ]
+   },
+   "AI (task, BAWE)": {
+    "n": 80,
+    "ours_likely": [
+     1.0,
+     80
+    ],
+    "ours_possibly": [
+     1.0,
+     80
+    ],
+    "essay_likely": [
+     1.0,
+     80
+    ],
+    "essay_possibly": [
+     1.0,
+     80
+    ],
+    "ours_likely_clean": [
+     1.0,
+     78
+    ],
+    "GPTZero": [
+     1.0,
+     80
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     80
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.425,
+     80
+    ]
+   },
+   "AI (task, argument-annotated-essays)": {
+    "n": 80,
+    "ours_likely": [
+     1.0,
+     80
+    ],
+    "ours_possibly": [
+     1.0,
+     80
+    ],
+    "essay_likely": [
+     1.0,
+     80
+    ],
+    "essay_possibly": [
+     1.0,
+     80
+    ],
+    "ours_likely_clean": [
+     1.0,
+     76
+    ],
+    "GPTZero": [
+     0.7,
+     80
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     80
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.4625,
+     80
+    ]
+   },
+   "AI (task, persuade)": {
+    "n": 30,
+    "ours_likely": [
+     1.0,
+     30
+    ],
+    "ours_possibly": [
+     1.0,
+     30
+    ],
+    "essay_likely": [
+     1.0,
+     30
+    ],
+    "essay_possibly": [
+     1.0,
+     30
+    ],
+    "ours_likely_clean": [
+     1.0,
+     12
+    ],
+    "GPTZero": [
+     1.0,
+     30
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     30
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.36666666666666664,
+     30
+    ]
+   },
+   "LLM-improved human, all": {
+    "n": 190,
+    "ours_likely": [
+     0.3473684210526316,
+     190
+    ],
+    "ours_possibly": [
+     0.5842105263157895,
+     190
+    ],
+    "essay_likely": [
+     0.3473684210526316,
+     190
+    ],
+    "essay_possibly": [
+     0.5842105263157895,
+     190
+    ],
+    "ours_likely_clean": [
+     0.34615384615384615,
+     182
+    ],
+    "GPTZero": [
+     0.35789473684210527,
+     190
+    ],
+    "Desklib v1.01 (run here)": [
+     0.9842105263157894,
+     190
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.3263157894736842,
+     190
+    ]
+   },
+   "LLM-improved human (improve-human, BAWE)": {
+    "n": 80,
+    "ours_likely": [
+     0.0125,
+     80
+    ],
+    "ours_possibly": [
+     0.125,
+     80
+    ],
+    "essay_likely": [
+     0.0125,
+     80
+    ],
+    "essay_possibly": [
+     0.125,
+     80
+    ],
+    "ours_likely_clean": [
+     0.0125,
+     80
+    ],
+    "GPTZero": [
+     0.3875,
+     80
+    ],
+    "Desklib v1.01 (run here)": [
+     0.9625,
+     80
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.225,
+     80
+    ]
+   },
+   "LLM-improved human (improve-human, argument-annotated-essays)": {
+    "n": 80,
+    "ours_likely": [
+     0.6125,
+     80
+    ],
+    "ours_possibly": [
+     0.9375,
+     80
+    ],
+    "essay_likely": [
+     0.6125,
+     80
+    ],
+    "essay_possibly": [
+     0.9375,
+     80
+    ],
+    "ours_likely_clean": [
+     0.6125,
+     80
+    ],
+    "GPTZero": [
+     0.15,
+     80
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     80
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.3375,
+     80
+    ]
+   },
+   "LLM-improved human (improve-human, persuade)": {
+    "n": 30,
+    "ours_likely": [
+     0.5333333333333333,
+     30
+    ],
+    "ours_possibly": [
+     0.8666666666666667,
+     30
+    ],
+    "essay_likely": [
+     0.5333333333333333,
+     30
+    ],
+    "essay_possibly": [
+     0.8666666666666667,
+     30
+    ],
+    "ours_likely_clean": [
+     0.5909090909090909,
+     22
+    ],
+    "GPTZero": [
+     0.8333333333333334,
+     30
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     30
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.5666666666666667,
+     30
+    ]
+   }
+  },
+  "auroc": {
+   "human, all vs AI, all": {
+    "ours": 0.9998079385403329,
+    "Ghostbuster": 0.9555697823303457,
+    "DetectGPT": 0.9468792401628223,
+    "Intrinsic-Dim (negated)": 0.5325864276568502,
+    "Fast-DetectGPT": 0.9897567221510883,
+    "GPTZero": 0.9969910371318823,
+    "RoBERTa (paper's, other-dataset checkpoint)": 0.9729833546734956,
+    "Desklib v1.01 (run here)": 0.9992957746478873,
+    "OpenAI RoBERTa (run here)": 0.8205505761843789
+   },
+   "human, all vs AI (dipper, BAWE)": {
+    "ours": 0.999090909090909,
+    "Ghostbuster": 0.8759090909090909,
+    "DetectGPT": 0.8881818181818182,
+    "Intrinsic-Dim (negated)": 0.6127272727272727,
+    "Fast-DetectGPT": 0.9963636363636363,
+    "GPTZero": 0.9995454545454545,
+    "RoBERTa (paper's, other-dataset checkpoint)": 0.9372727272727273,
+    "Desklib v1.01 (run here)": 0.9959090909090909,
+    "OpenAI RoBERTa (run here)": 0.9445454545454546
+   },
+   "human, all vs AI (dipper, argument-annotated-essays)": {
+    "ours": 0.9995454545454545,
+    "Ghostbuster": 0.9672727272727273,
+    "DetectGPT": 0.8747474747474748,
+    "Intrinsic-Dim (negated)": 0.6004545454545455,
+    "Fast-DetectGPT": 0.9986363636363637,
+    "GPTZero": 0.9920454545454546,
+    "RoBERTa (paper's, other-dataset checkpoint)": 0.9336363636363636,
+    "Desklib v1.01 (run here)": 0.999090909090909,
+    "OpenAI RoBERTa (run here)": 0.9440909090909091
+   },
+   "human, all vs AI (dipper, persuade)": {
+    "ours": 1.0,
+    "Ghostbuster": 0.9493506493506493,
+    "DetectGPT": 0.935064935064935,
+    "Intrinsic-Dim (negated)": 0.6246753246753247,
+    "Fast-DetectGPT": 0.9779220779220779,
+    "GPTZero": 1.0,
+    "RoBERTa (paper's, other-dataset checkpoint)": 0.948051948051948,
+    "Desklib v1.01 (run here)": 1.0,
+    "OpenAI RoBERTa (run here)": 0.8662337662337662
+   },
+   "human, all vs AI (task, BAWE)": {
+    "ours": 1.0,
+    "Ghostbuster": 0.9429545454545455,
+    "DetectGPT": 0.9848878394332939,
+    "Intrinsic-Dim (negated)": 0.5579545454545455,
+    "Fast-DetectGPT": 0.9936363636363637,
+    "GPTZero": 0.9999999999999999,
+    "RoBERTa (paper's, other-dataset checkpoint)": 0.9990909090909091,
+    "Desklib v1.01 (run here)": 1.0,
+    "OpenAI RoBERTa (run here)": 0.7793181818181818
+   },
+   "human, all vs AI (task, argument-annotated-essays)": {
+    "ours": 1.0,
+    "Ghostbuster": 0.9893181818181818,
+    "DetectGPT": 0.9674242424242425,
+    "Intrinsic-Dim (negated)": 0.425,
+    "Fast-DetectGPT": 0.9831818181818182,
+    "GPTZero": 0.9935227272727273,
+    "RoBERTa (paper's, other-dataset checkpoint)": 0.9795454545454546,
+    "Desklib v1.01 (run here)": 1.0,
+    "OpenAI RoBERTa (run here)": 0.7481818181818182
+   },
+   "human, all vs AI (task, persuade)": {
+    "ours": 1.0,
+    "Ghostbuster": 0.9927272727272727,
+    "DetectGPT": 0.9711598746081506,
+    "Intrinsic-Dim (negated)": 0.5115151515151516,
+    "Fast-DetectGPT": 0.9818181818181817,
+    "GPTZero": 1.0,
+    "RoBERTa (paper's, other-dataset checkpoint)": 0.9975757575757576,
+    "Desklib v1.01 (run here)": 1.0,
+    "OpenAI RoBERTa (run here)": 0.7721212121212121
+   }
+  },
+  "n_set": 529,
+  "n_dropped_training_questions": 0,
+  "repeats_differ": {}
+ },
+ "asap": {
+  "status": {
+   "n": 1048,
+   "scored_by_us": 1031,
+   "not_yet_scored": 0,
+   "too_little_prose": 17,
+   "contaminated_ge3": 1
+  },
+  "complete": true,
+  "groups": {
+   "human": {
+    "n": 1000,
+    "ours_likely": [
+     0.0,
+     983
+    ],
+    "ours_possibly": [
+     0.0,
+     983
+    ],
+    "essay_likely": [
+     0.0,
+     983
+    ],
+    "essay_possibly": [
+     0.0,
+     983
+    ],
+    "ours_likely_clean": [
+     0.0,
+     982
+    ],
+    "Desklib v1.01 (run here)": [
+     0.038,
+     1000
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.04,
+     1000
+    ]
+   },
+   "AI, all": {
+    "n": 48,
+    "ours_likely": [
+     0.6666666666666666,
+     48
+    ],
+    "ours_possibly": [
+     1.0,
+     48
+    ],
+    "essay_likely": [
+     0.6666666666666666,
+     48
+    ],
+    "essay_possibly": [
+     1.0,
+     48
+    ],
+    "ours_likely_clean": [
+     0.6666666666666666,
+     48
+    ],
+    "Desklib v1.01 (run here)": [
+     0.9583333333333334,
+     48
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.0625,
+     48
+    ]
+   },
+   "AI (claude-fable-5-2)": {
+    "n": 12,
+    "ours_likely": [
+     0.5833333333333334,
+     12
+    ],
+    "ours_possibly": [
+     1.0,
+     12
+    ],
+    "essay_likely": [
+     0.5833333333333334,
+     12
+    ],
+    "essay_possibly": [
+     1.0,
+     12
+    ],
+    "ours_likely_clean": [
+     0.5833333333333334,
+     12
+    ],
+    "Desklib v1.01 (run here)": [
+     0.9166666666666666,
+     12
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.0,
+     12
+    ]
+   },
+   "AI (claude-haiku-5-5)": {
+    "n": 12,
+    "ours_likely": [
+     0.8333333333333334,
+     12
+    ],
+    "ours_possibly": [
+     1.0,
+     12
+    ],
+    "essay_likely": [
+     0.8333333333333334,
+     12
+    ],
+    "essay_possibly": [
+     1.0,
+     12
+    ],
+    "ours_likely_clean": [
+     0.8333333333333334,
+     12
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     12
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.16666666666666666,
+     12
+    ]
+   },
+   "AI (claude-opus-5-5)": {
+    "n": 12,
+    "ours_likely": [
+     0.6666666666666666,
+     12
+    ],
+    "ours_possibly": [
+     1.0,
+     12
+    ],
+    "essay_likely": [
+     0.6666666666666666,
+     12
+    ],
+    "essay_possibly": [
+     1.0,
+     12
+    ],
+    "ours_likely_clean": [
+     0.6666666666666666,
+     12
+    ],
+    "Desklib v1.01 (run here)": [
+     0.9166666666666666,
+     12
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.0,
+     12
+    ]
+   },
+   "AI (claude-sonnet-5-5)": {
+    "n": 12,
+    "ours_likely": [
+     0.5833333333333334,
+     12
+    ],
+    "ours_possibly": [
+     1.0,
+     12
+    ],
+    "essay_likely": [
+     0.5833333333333334,
+     12
+    ],
+    "essay_possibly": [
+     1.0,
+     12
+    ],
+    "ours_likely_clean": [
+     0.5833333333333334,
+     12
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     12
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.08333333333333333,
+     12
+    ]
+   }
+  },
+  "auroc": {
+   "human vs AI, all": {
+    "ours": 1.0,
+    "Desklib v1.01 (run here)": 0.9933333333333333,
+    "OpenAI RoBERTa (run here)": 0.5502395833333333
+   },
+   "human vs AI (claude-fable-5-2)": {
+    "ours": 1.0,
+    "Desklib v1.01 (run here)": 0.9866666666666666,
+    "OpenAI RoBERTa (run here)": 0.5585
+   },
+   "human vs AI (claude-haiku-5-5)": {
+    "ours": 1.0,
+    "Desklib v1.01 (run here)": 0.9994999999999999,
+    "OpenAI RoBERTa (run here)": 0.61
+   },
+   "human vs AI (claude-opus-5-5)": {
+    "ours": 1.0,
+    "Desklib v1.01 (run here)": 0.9890833333333333,
+    "OpenAI RoBERTa (run here)": 0.40725
+   },
+   "human vs AI (claude-sonnet-5-5)": {
+    "ours": 1.0,
+    "Desklib v1.01 (run here)": 0.9980833333333333,
+    "OpenAI RoBERTa (run here)": 0.6252083333333334
+   }
+  }
+ },
+ "persuade": {
+  "status": {
+   "n": 1000,
+   "scored_by_us": 1000,
+   "not_yet_scored": 0,
+   "too_little_prose": 0,
+   "contaminated_ge3": 51
+  },
+  "complete": true,
+  "groups": {
+   "human": {
+    "n": 1000,
+    "ours_likely": [
+     0.0,
+     1000
+    ],
+    "ours_possibly": [
+     0.001,
+     1000
+    ],
+    "essay_likely": [
+     0.0,
+     1000
+    ],
+    "essay_possibly": [
+     0.001,
+     1000
+    ],
+    "ours_likely_clean": [
+     0.0,
+     949
+    ],
+    "Desklib v1.01 (run here)": [
+     0.031,
+     1000
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.03,
+     1000
+    ]
+   }
+  },
+  "auroc": {}
+ },
+ "ellipse": {
+  "status": {
+   "n": 600,
+   "scored_by_us": 600,
+   "not_yet_scored": 0,
+   "too_little_prose": 0,
+   "contaminated_ge3": 0
+  },
+  "complete": true,
+  "groups": {
+   "human": {
+    "n": 600,
+    "ours_likely": [
+     0.0,
+     600
+    ],
+    "ours_possibly": [
+     0.0016666666666666668,
+     600
+    ],
+    "essay_likely": [
+     0.0,
+     600
+    ],
+    "essay_possibly": [
+     0.0016666666666666668,
+     600
+    ],
+    "ours_likely_clean": [
+     0.0,
+     600
+    ],
+    "Desklib v1.01 (run here)": [
+     0.03333333333333333,
+     600
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.021666666666666667,
+     600
+    ]
+   }
+  },
+  "auroc": {}
+ },
+ "kaggle": {
+  "status": {
+   "n": 3709,
+   "scored_by_us": 3709,
+   "not_yet_scored": 0,
+   "too_little_prose": 0,
+   "contaminated_ge3": 1423
+  },
+  "complete": true,
+  "groups": {
+   "human": {
+    "n": 1500,
+    "ours_likely": [
+     0.0,
+     1500
+    ],
+    "ours_possibly": [
+     0.0,
+     1500
+    ],
+    "essay_likely": [
+     0.0,
+     1500
+    ],
+    "essay_possibly": [
+     0.0,
+     1500
+    ],
+    "ours_likely_clean": [
+     0.0,
+     813
+    ],
+    "Desklib v1.01 (run here)": [
+     0.08466666666666667,
+     1500
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.036,
+     1500
+    ]
+   },
+   "AI, all": {
+    "n": 2209,
+    "ours_likely": [
+     0.3037573562698053,
+     2209
+    ],
+    "ours_possibly": [
+     0.35762788592123135,
+     2209
+    ],
+    "essay_likely": [
+     0.3037573562698053,
+     2209
+    ],
+    "essay_possibly": [
+     0.35762788592123135,
+     2209
+    ],
+    "ours_likely_clean": [
+     0.1846571622539036,
+     1473
+    ],
+    "Desklib v1.01 (run here)": [
+     0.9406971480307832,
+     2209
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.4590312358533273,
+     2209
+    ]
+   },
+   "AI (Bard GLM)": {
+    "n": 104,
+    "ours_likely": [
+     0.8942307692307693,
+     104
+    ],
+    "ours_possibly": [
+     0.9230769230769231,
+     104
+    ],
+    "essay_likely": [
+     0.8942307692307693,
+     104
+    ],
+    "essay_possibly": [
+     0.9230769230769231,
+     104
+    ],
+    "ours_likely_clean": [
+     0.8518518518518519,
+     27
+    ],
+    "Desklib v1.01 (run here)": [
+     0.9519230769230769,
+     104
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.9230769230769231,
+     104
+    ]
+   },
+   "AI (Gemini 27B)": {
+    "n": 157,
+    "ours_likely": [
+     0.006369426751592357,
+     157
+    ],
+    "ours_possibly": [
+     0.012738853503184714,
+     157
+    ],
+    "essay_likely": [
+     0.006369426751592357,
+     157
+    ],
+    "essay_possibly": [
+     0.012738853503184714,
+     157
+    ],
+    "ours_likely_clean": [
+     0.007874015748031496,
+     127
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     157
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.4012738853503185,
+     157
+    ]
+   },
+   "AI (Gemini 68B)": {
+    "n": 368,
+    "ours_likely": [
+     0.0,
+     368
+    ],
+    "ours_possibly": [
+     0.0,
+     368
+    ],
+    "essay_likely": [
+     0.0,
+     368
+    ],
+    "essay_possibly": [
+     0.0,
+     368
+    ],
+    "ours_likely_clean": [
+     0.0,
+     283
+    ],
+    "Desklib v1.01 (run here)": [
+     0.9918478260869565,
+     368
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.35054347826086957,
+     368
+    ]
+   },
+   "AI (Gemini LLMIT 27B)": {
+    "n": 49,
+    "ours_likely": [
+     0.9591836734693877,
+     49
+    ],
+    "ours_possibly": [
+     1.0,
+     49
+    ],
+    "essay_likely": [
+     0.9591836734693877,
+     49
+    ],
+    "essay_possibly": [
+     1.0,
+     49
+    ],
+    "ours_likely_clean": [
+     0.9523809523809523,
+     21
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     49
+    ],
+    "OpenAI RoBERTa (run here)": [
+     1.0,
+     49
+    ]
+   },
+   "AI (Gemini LLMIT 68B)": {
+    "n": 67,
+    "ours_likely": [
+     0.8507462686567164,
+     67
+    ],
+    "ours_possibly": [
+     0.9253731343283582,
+     67
+    ],
+    "essay_likely": [
+     0.8507462686567164,
+     67
+    ],
+    "essay_possibly": [
+     0.9253731343283582,
+     67
+    ],
+    "ours_likely_clean": [
+     0.8611111111111112,
+     36
+    ],
+    "Desklib v1.01 (run here)": [
+     0.9701492537313433,
+     67
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.8955223880597015,
+     67
+    ]
+   },
+   "AI (LLMIT ULM 1B)": {
+    "n": 140,
+    "ours_likely": [
+     0.21428571428571427,
+     140
+    ],
+    "ours_possibly": [
+     0.4785714285714286,
+     140
+    ],
+    "essay_likely": [
+     0.21428571428571427,
+     140
+    ],
+    "essay_possibly": [
+     0.4785714285714286,
+     140
+    ],
+    "ours_likely_clean": [
+     0.2248062015503876,
+     129
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     140
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.65,
+     140
+    ]
+   },
+   "AI (LLMIT ULM 24B)": {
+    "n": 177,
+    "ours_likely": [
+     0.9209039548022598,
+     177
+    ],
+    "ours_possibly": [
+     0.9717514124293786,
+     177
+    ],
+    "essay_likely": [
+     0.9209039548022598,
+     177
+    ],
+    "essay_possibly": [
+     0.9717514124293786,
+     177
+    ],
+    "ours_likely_clean": [
+     0.9156626506024096,
+     83
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     177
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.9717514124293786,
+     177
+    ]
+   },
+   "AI (LLMIT ULM 340B)": {
+    "n": 399,
+    "ours_likely": [
+     0.48872180451127817,
+     399
+    ],
+    "ours_possibly": [
+     0.5989974937343359,
+     399
+    ],
+    "essay_likely": [
+     0.48872180451127817,
+     399
+    ],
+    "essay_possibly": [
+     0.5989974937343359,
+     399
+    ],
+    "ours_likely_clean": [
+     0.33658536585365856,
+     205
+    ],
+    "Desklib v1.01 (run here)": [
+     0.9899749373433584,
+     399
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.543859649122807,
+     399
+    ]
+   },
+   "AI (ULM 24B)": {
+    "n": 336,
+    "ours_likely": [
+     0.0,
+     336
+    ],
+    "ours_possibly": [
+     0.002976190476190476,
+     336
+    ],
+    "essay_likely": [
+     0.0,
+     336
+    ],
+    "essay_possibly": [
+     0.002976190476190476,
+     336
+    ],
+    "ours_likely_clean": [
+     0.0,
+     277
+    ],
+    "Desklib v1.01 (run here)": [
+     0.7827380952380952,
+     336
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.24107142857142858,
+     336
+    ]
+   },
+   "AI (ULM 340B)": {
+    "n": 308,
+    "ours_likely": [
+     0.0,
+     308
+    ],
+    "ours_possibly": [
+     0.0,
+     308
+    ],
+    "essay_likely": [
+     0.0,
+     308
+    ],
+    "essay_possibly": [
+     0.0,
+     308
+    ],
+    "ours_likely_clean": [
+     0.0,
+     261
+    ],
+    "Desklib v1.01 (run here)": [
+     0.8603896103896104,
+     308
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.10064935064935066,
+     308
+    ]
+   },
+   "AI (chat-gpt)": {
+    "n": 104,
+    "ours_likely": [
+     0.8173076923076923,
+     104
+    ],
+    "ours_possibly": [
+     0.9807692307692307,
+     104
+    ],
+    "essay_likely": [
+     0.8173076923076923,
+     104
+    ],
+    "essay_possibly": [
+     0.9807692307692307,
+     104
+    ],
+    "ours_likely_clean": [
+     0.9583333333333334,
+     24
+    ],
+    "Desklib v1.01 (run here)": [
+     0.9903846153846154,
+     104
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.2403846153846154,
+     104
+    ]
+   }
+  },
+  "auroc": {
+   "human vs AI, all": {
+    "ours": 0.8797116342236306,
+    "Desklib v1.01 (run here)": 0.9737051456164176,
+    "OpenAI RoBERTa (run here)": 0.7914532971178512
+   },
+   "human vs AI (Bard GLM)": {
+    "ours": 0.9827692307692308,
+    "Desklib v1.01 (run here)": 0.9868525641025641,
+    "OpenAI RoBERTa (run here)": 0.9660128205128204
+   },
+   "human vs AI (Gemini 27B)": {
+    "ours": 0.9170148619957538,
+    "Desklib v1.01 (run here)": 0.9972526539278133,
+    "OpenAI RoBERTa (run here)": 0.7974416135881104
+   },
+   "human vs AI (Gemini 68B)": {
+    "ours": 0.9039057971014492,
+    "Desklib v1.01 (run here)": 0.9932463768115942,
+    "OpenAI RoBERTa (run here)": 0.813346920289855
+   },
+   "human vs AI (Gemini LLMIT 27B)": {
+    "ours": 1.0,
+    "Desklib v1.01 (run here)": 1.0,
+    "OpenAI RoBERTa (run here)": 0.9971020408163267
+   },
+   "human vs AI (Gemini LLMIT 68B)": {
+    "ours": 0.980726368159204,
+    "Desklib v1.01 (run here)": 0.9883781094527363,
+    "OpenAI RoBERTa (run here)": 0.9615323383084577
+   },
+   "human vs AI (LLMIT ULM 1B)": {
+    "ours": 0.9862428571428571,
+    "Desklib v1.01 (run here)": 0.9999857142857144,
+    "OpenAI RoBERTa (run here)": 0.9173119047619047
+   },
+   "human vs AI (LLMIT ULM 24B)": {
+    "ours": 0.9998644067796609,
+    "Desklib v1.01 (run here)": 0.9998267419962336,
+    "OpenAI RoBERTa (run here)": 0.9926177024482109
+   },
+   "human vs AI (LLMIT ULM 340B)": {
+    "ours": 0.9450693400167085,
+    "Desklib v1.01 (run here)": 0.9957769423558898,
+    "OpenAI RoBERTa (run here)": 0.7980902255639097
+   },
+   "human vs AI (ULM 24B)": {
+    "ours": 0.7601001984126985,
+    "Desklib v1.01 (run here)": 0.9014751984126985,
+    "OpenAI RoBERTa (run here)": 0.6711706349206349
+   },
+   "human vs AI (ULM 340B)": {
+    "ours": 0.6438463203463204,
+    "Desklib v1.01 (run here)": 0.941409090909091,
+    "OpenAI RoBERTa (run here)": 0.6215822510822511
+   },
+   "human vs AI (chat-gpt)": {
+    "ours": 0.9992948717948719,
+    "Desklib v1.01 (run here)": 0.9985128205128204,
+    "OpenAI RoBERTa (run here)": 0.678352564102564
+   }
+  },
+  "auroc_within_prompt": {
+   "AI, all": {
+    "ours": 0.8714268713065815,
+    "Desklib v1.01 (run here)": 0.9730324157067249,
+    "OpenAI RoBERTa (run here)": 0.7943439729742245
+   },
+   "AI (Bard GLM)": {
+    "ours": 0.9832302366718306,
+    "Desklib v1.01 (run here)": 0.9847709628524128,
+    "OpenAI RoBERTa (run here)": 0.9659943647788786
+   },
+   "AI (Gemini 27B)": {
+    "ours": 0.8837529517301427,
+    "Desklib v1.01 (run here)": 0.9968064148736419,
+    "OpenAI RoBERTa (run here)": 0.8013804422868048
+   },
+   "AI (Gemini 68B)": {
+    "ours": 0.8701202027656587,
+    "Desklib v1.01 (run here)": 0.9938324418008662,
+    "OpenAI RoBERTa (run here)": 0.8127845667715841
+   },
+   "AI (Gemini LLMIT 27B)": {
+    "ours": 1.0,
+    "Desklib v1.01 (run here)": 1.0,
+    "OpenAI RoBERTa (run here)": 0.9976146952649511
+   },
+   "AI (Gemini LLMIT 68B)": {
+    "ours": 0.9747302516324257,
+    "Desklib v1.01 (run here)": 0.9870632617595534,
+    "OpenAI RoBERTa (run here)": 0.9675778505382087
+   },
+   "AI (LLMIT ULM 1B)": {
+    "ours": 0.9915578643200126,
+    "Desklib v1.01 (run here)": 1.0,
+    "OpenAI RoBERTa (run here)": 0.9274873085614773
+   },
+   "AI (LLMIT ULM 24B)": {
+    "ours": 0.9999689994574906,
+    "Desklib v1.01 (run here)": 0.9996937702820057,
+    "OpenAI RoBERTa (run here)": 0.9945709519238931
+   },
+   "AI (LLMIT ULM 340B)": {
+    "ours": 0.9438479814832219,
+    "Desklib v1.01 (run here)": 0.9962843406422702,
+    "OpenAI RoBERTa (run here)": 0.7983510379102156
+   },
+   "AI (ULM 24B)": {
+    "ours": 0.771432511449184,
+    "Desklib v1.01 (run here)": 0.9018480164175234,
+    "OpenAI RoBERTa (run here)": 0.687019178146683
+   },
+   "AI (ULM 340B)": {
+    "ours": 0.6558896095683637,
+    "Desklib v1.01 (run here)": 0.9397364429961708,
+    "OpenAI RoBERTa (run here)": 0.6358387912781409
+   },
+   "AI (chat-gpt)": {
+    "ours": 1.0,
+    "Desklib v1.01 (run here)": 1.0,
+    "OpenAI RoBERTa (run here)": 0.6720218307103062
+   }
+  }
+ },
+ "flagged_ellipse": {
+  "rows": [
+   {
+    "detector": "openai_2019",
+    "policy": "1% native cut",
+    "cut": 0.9995898604393005,
+    "flagged": [
+     0.0024096385542168677,
+     415
+    ]
+   },
+   {
+    "detector": "openai_2019",
+    "policy": "5% native cut",
+    "cut": 0.34988197684288025,
+    "flagged": [
+     0.01927710843373494,
+     415
+    ]
+   },
+   {
+    "detector": "openai_2019",
+    "policy": "default 0.5",
+    "cut": 0.5,
+    "flagged": [
+     0.016867469879518072,
+     415
+    ]
+   },
+   {
+    "detector": "hc3_2023",
+    "policy": "1% native cut",
+    "cut": 0.9991463422775269,
+    "flagged": [
+     0.012048192771084338,
+     415
+    ]
+   },
+   {
+    "detector": "hc3_2023",
+    "policy": "5% native cut",
+    "cut": 0.9969478249549866,
+    "flagged": [
+     0.04096385542168675,
+     415
+    ]
+   },
+   {
+    "detector": "hc3_2023",
+    "policy": "default 0.5",
+    "cut": 0.5,
+    "flagged": [
+     0.09397590361445783,
+     415
+    ]
+   },
+   {
+    "detector": "radar_2023",
+    "policy": "1% native cut",
+    "cut": 0.9900110363960266,
+    "flagged": [
+     0.012048192771084338,
+     415
+    ]
+   },
+   {
+    "detector": "radar_2023",
+    "policy": "5% native cut",
+    "cut": 0.9462354183197021,
+    "flagged": [
+     0.04578313253012048,
+     415
+    ]
+   },
+   {
+    "detector": "radar_2023",
+    "policy": "default 0.5",
+    "cut": 0.5,
+    "flagged": [
+     0.29397590361445786,
+     415
+    ]
+   },
+   {
+    "detector": "superannotate_2024",
+    "policy": "1% native cut",
+    "cut": 0.7356053590774536,
+    "flagged": [
+     0.0,
+     415
+    ]
+   },
+   {
+    "detector": "superannotate_2024",
+    "policy": "5% native cut",
+    "cut": 0.7112704515457153,
+    "flagged": [
+     0.0024096385542168677,
+     415
+    ]
+   },
+   {
+    "detector": "superannotate_2024",
+    "policy": "default 0.5",
+    "cut": 0.5,
+    "flagged": [
+     0.24819277108433735,
+     415
+    ]
+   },
+   {
+    "detector": "fakespot_2025",
+    "policy": "1% native cut",
+    "cut": 0.9953492283821106,
+    "flagged": [
+     0.0024096385542168677,
+     415
+    ]
+   },
+   {
+    "detector": "fakespot_2025",
+    "policy": "5% native cut",
+    "cut": 0.822067379951477,
+    "flagged": [
+     0.004819277108433735,
+     415
+    ]
+   },
+   {
+    "detector": "fakespot_2025",
+    "policy": "default 0.5",
+    "cut": 0.5,
+    "flagged": [
+     0.00963855421686747,
+     415
+    ]
+   },
+   {
+    "detector": "desklib_2025",
+    "policy": "1% native cut",
+    "cut": 0.8708213567733765,
+    "flagged": [
+     0.007228915662650603,
+     415
+    ]
+   },
+   {
+    "detector": "desklib_2025",
+    "policy": "5% native cut",
+    "cut": 0.482621431350708,
+    "flagged": [
+     0.033734939759036145,
+     415
+    ]
+   },
+   {
+    "detector": "desklib_2025",
+    "policy": "default 0.5",
+    "cut": 0.5,
+    "flagged": [
+     0.03132530120481928,
+     415
+    ]
+   },
+   {
+    "detector": "logppl",
+    "policy": "1% native cut",
+    "cut": -1.8942053318023682,
+    "flagged": [
+     0.012048192771084338,
+     415
+    ]
+   },
+   {
+    "detector": "logppl",
+    "policy": "5% native cut",
+    "cut": -2.1132538318634033,
+    "flagged": [
+     0.021686746987951807,
+     415
+    ]
+   },
+   {
+    "detector": "binoculars",
+    "policy": "1% native cut",
+    "cut": -0.92079097032547,
+    "flagged": [
+     0.0024096385542168677,
+     415
+    ]
+   },
+   {
+    "detector": "binoculars",
+    "policy": "5% native cut",
+    "cut": -0.9538454413414001,
+    "flagged": [
+     0.02650602409638554,
+     415
+    ]
+   },
+   {
+    "detector": "fastdetect_qwen",
+    "policy": "1% native cut",
+    "cut": 1.6472893953323364,
+    "flagged": [
+     0.00963855421686747,
+     415
+    ]
+   },
+   {
+    "detector": "fastdetect_qwen",
+    "policy": "5% native cut",
+    "cut": 1.0012662410736084,
+    "flagged": [
+     0.024096385542168676,
+     415
+    ]
+   }
+  ],
+  "n": 415,
+  "ours": {
+   "ours_likely": [
+    0.0,
+    415
+   ],
+   "ours_possibly": [
+    0.0024096385542168677,
+    415
+   ],
+   "essay_likely": [
+    0.0,
+    415
+   ],
+   "essay_possibly": [
+    0.0024096385542168677,
+    415
+   ],
+   "ours_likely_clean": [
+    0.0,
+    415
+   ]
+  },
+  "status": {
+   "n": 415,
+   "scored_by_us": 415,
+   "not_yet_scored": 0,
+   "too_little_prose": 0,
+   "contaminated_ge3": 0
+  },
+  "complete": true
+ },
+ "fewshot": {
+  "status": {
+   "n": 186,
+   "scored_by_us": 186,
+   "not_yet_scored": 0,
+   "too_little_prose": 0,
+   "contaminated_ge3": 18
+  },
+  "complete": true,
+  "groups": {
+   "human (PERSUADE)": {
+    "n": 1000,
+    "ours_likely": [
+     0.0,
+     1000
+    ],
+    "ours_possibly": [
+     0.001,
+     1000
+    ],
+    "essay_likely": [
+     0.0,
+     1000
+    ],
+    "essay_possibly": [
+     0.001,
+     1000
+    ],
+    "ours_likely_clean": [
+     0.0,
+     949
+    ],
+    "Desklib v1.01 (run here)": [
+     0.031,
+     1000
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.03,
+     1000
+    ]
+   },
+   "AI, all": {
+    "n": 186,
+    "ours_likely": [
+     0.22043010752688172,
+     186
+    ],
+    "ours_possibly": [
+     0.4946236559139785,
+     186
+    ],
+    "essay_likely": [
+     0.22043010752688172,
+     186
+    ],
+    "essay_possibly": [
+     0.4946236559139785,
+     186
+    ],
+    "ours_likely_clean": [
+     0.19642857142857142,
+     168
+    ],
+    "Desklib v1.01 (run here)": [
+     0.9946236559139785,
+     186
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.7204301075268817,
+     186
+    ]
+   },
+   "AI (granite4.1-3b)": {
+    "n": 45,
+    "ours_likely": [
+     0.06666666666666667,
+     45
+    ],
+    "ours_possibly": [
+     0.24444444444444444,
+     45
+    ],
+    "essay_likely": [
+     0.06666666666666667,
+     45
+    ],
+    "essay_possibly": [
+     0.24444444444444444,
+     45
+    ],
+    "ours_likely_clean": [
+     0.07317073170731707,
+     41
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     45
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.6444444444444445,
+     45
+    ]
+   },
+   "AI (llama3.2-3b)": {
+    "n": 49,
+    "ours_likely": [
+     0.5306122448979592,
+     49
+    ],
+    "ours_possibly": [
+     0.7755102040816326,
+     49
+    ],
+    "essay_likely": [
+     0.5306122448979592,
+     49
+    ],
+    "essay_possibly": [
+     0.7755102040816326,
+     49
+    ],
+    "ours_likely_clean": [
+     0.4634146341463415,
+     41
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     49
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.8775510204081632,
+     49
+    ]
+   },
+   "AI (qwen3.5-4b)": {
+    "n": 44,
+    "ours_likely": [
+     0.11363636363636363,
+     44
+    ],
+    "ours_possibly": [
+     0.5681818181818182,
+     44
+    ],
+    "essay_likely": [
+     0.11363636363636363,
+     44
+    ],
+    "essay_possibly": [
+     0.5681818181818182,
+     44
+    ],
+    "ours_likely_clean": [
+     0.12195121951219512,
+     41
+    ],
+    "Desklib v1.01 (run here)": [
+     1.0,
+     44
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.6363636363636364,
+     44
+    ]
+   },
+   "AI (smollm3-3b)": {
+    "n": 48,
+    "ours_likely": [
+     0.14583333333333334,
+     48
+    ],
+    "ours_possibly": [
+     0.375,
+     48
+    ],
+    "essay_likely": [
+     0.14583333333333334,
+     48
+    ],
+    "essay_possibly": [
+     0.375,
+     48
+    ],
+    "ours_likely_clean": [
+     0.13333333333333333,
+     45
+    ],
+    "Desklib v1.01 (run here)": [
+     0.9791666666666666,
+     48
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.7083333333333334,
+     48
+    ]
+   }
+  },
+  "auroc": {
+   "human (PERSUADE) vs AI, all": {
+    "ours": 0.9861236559139785,
+    "Desklib v1.01 (run here)": 0.9990430107526882,
+    "OpenAI RoBERTa (run here)": 0.9223870967741935
+   },
+   "human (PERSUADE) vs AI (granite4.1-3b)": {
+    "ours": 0.9768444444444445,
+    "Desklib v1.01 (run here)": 0.998,
+    "OpenAI RoBERTa (run here)": 0.849511111111111
+   },
+   "human (PERSUADE) vs AI (llama3.2-3b)": {
+    "ours": 0.9898367346938776,
+    "Desklib v1.01 (run here)": 1.0,
+    "OpenAI RoBERTa (run here)": 0.9864489795918367
+   },
+   "human (PERSUADE) vs AI (qwen3.5-4b)": {
+    "ours": 0.9921818181818182,
+    "Desklib v1.01 (run here)": 0.9999318181818182,
+    "OpenAI RoBERTa (run here)": 0.9445
+   },
+   "human (PERSUADE) vs AI (smollm3-3b)": {
+    "ours": 0.9854791666666667,
+    "Desklib v1.01 (run here)": 0.9982291666666667,
+    "OpenAI RoBERTa (run here)": 0.9050416666666666
+   }
+  },
+  "status_humans": {
+   "n": 1000,
+   "scored_by_us": 1000,
+   "not_yet_scored": 0,
+   "too_little_prose": 0,
+   "contaminated_ge3": 51
+  }
+ }
+}

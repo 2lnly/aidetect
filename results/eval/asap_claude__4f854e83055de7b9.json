@@ -1,0 +1,553 @@
+{
+ "set": "asap_claude",
+ "fingerprint": "4f854e83055de7b9",
+ "n": 48,
+ "complete": true,
+ "all": {
+  "ai": {
+   "n_scored": 48,
+   "n_abstained": 0,
+   "default_very_likely": {
+    "k": 2,
+    "rate": 0.041666666666666664,
+    "wilson95": [
+     0.011501652078965613,
+     0.13975911147771472
+    ]
+   },
+   "default_likely": {
+    "k": 32,
+    "rate": 0.6666666666666666,
+    "wilson95": [
+     0.5253984633247204,
+     0.783233986291032
+    ]
+   },
+   "default_possibly": {
+    "k": 48,
+    "rate": 1.0,
+    "wilson95": [
+     0.9258973488472576,
+     0.9999999999999999
+    ]
+   },
+   "school_essay_very_likely": {
+    "k": 6,
+    "rate": 0.125,
+    "wilson95": [
+     0.05856971750400844,
+     0.24700727086054822
+    ]
+   },
+   "school_essay_likely": {
+    "k": 32,
+    "rate": 0.6666666666666666,
+    "wilson95": [
+     0.5253984633247204,
+     0.783233986291032
+    ]
+   },
+   "school_essay_possibly": {
+    "k": 48,
+    "rate": 1.0,
+    "wilson95": [
+     0.9258973488472576,
+     0.9999999999999999
+    ]
+   }
+  }
+ },
+ "contamination": {
+  "docs_ge3": 0,
+  "docs_ge10": 0,
+  "docs_share_ge30pct": 0
+ },
+ "clean": {
+  "ai": {
+   "n_scored": 48,
+   "n_abstained": 0,
+   "default_very_likely": {
+    "k": 2,
+    "rate": 0.041666666666666664,
+    "wilson95": [
+     0.011501652078965613,
+     0.13975911147771472
+    ]
+   },
+   "default_likely": {
+    "k": 32,
+    "rate": 0.6666666666666666,
+    "wilson95": [
+     0.5253984633247204,
+     0.783233986291032
+    ]
+   },
+   "default_possibly": {
+    "k": 48,
+    "rate": 1.0,
+    "wilson95": [
+     0.9258973488472576,
+     0.9999999999999999
+    ]
+   },
+   "school_essay_very_likely": {
+    "k": 6,
+    "rate": 0.125,
+    "wilson95": [
+     0.05856971750400844,
+     0.24700727086054822
+    ]
+   },
+   "school_essay_likely": {
+    "k": 32,
+    "rate": 0.6666666666666666,
+    "wilson95": [
+     0.5253984633247204,
+     0.783233986291032
+    ]
+   },
+   "school_essay_possibly": {
+    "k": 48,
+    "rate": 1.0,
+    "wilson95": [
+     0.9258973488472576,
+     0.9999999999999999
+    ]
+   }
+  }
+ },
+ "by_group": {
+  "batch=asap_fable": {
+   "ai": {
+    "n_scored": 12,
+    "n_abstained": 0,
+    "default_very_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.2425007574992425
+     ]
+    },
+    "default_likely": {
+     "k": 7,
+     "rate": 0.5833333333333334,
+     "wilson95": [
+      0.3195073356553728,
+      0.8067425380947535
+     ]
+    },
+    "default_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    },
+    "school_essay_very_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.2425007574992425
+     ]
+    },
+    "school_essay_likely": {
+     "k": 7,
+     "rate": 0.5833333333333334,
+     "wilson95": [
+      0.3195073356553728,
+      0.8067425380947535
+     ]
+    },
+    "school_essay_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    }
+   }
+  },
+  "batch=asap_haiku": {
+   "ai": {
+    "n_scored": 12,
+    "n_abstained": 0,
+    "default_very_likely": {
+     "k": 2,
+     "rate": 0.16666666666666666,
+     "wilson95": [
+      0.04696414761482223,
+      0.44803635738467273
+     ]
+    },
+    "default_likely": {
+     "k": 10,
+     "rate": 0.8333333333333334,
+     "wilson95": [
+      0.5519636426153274,
+      0.9530358523851776
+     ]
+    },
+    "default_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    },
+    "school_essay_very_likely": {
+     "k": 3,
+     "rate": 0.25,
+     "wilson95": [
+      0.08894003962896138,
+      0.53231033912066
+     ]
+    },
+    "school_essay_likely": {
+     "k": 10,
+     "rate": 0.8333333333333334,
+     "wilson95": [
+      0.5519636426153274,
+      0.9530358523851776
+     ]
+    },
+    "school_essay_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    }
+   }
+  },
+  "batch=asap_opus": {
+   "ai": {
+    "n_scored": 12,
+    "n_abstained": 0,
+    "default_very_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.2425007574992425
+     ]
+    },
+    "default_likely": {
+     "k": 8,
+     "rate": 0.6666666666666666,
+     "wilson95": [
+      0.3906175873976139,
+      0.8618821601026385
+     ]
+    },
+    "default_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    },
+    "school_essay_very_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.2425007574992425
+     ]
+    },
+    "school_essay_likely": {
+     "k": 8,
+     "rate": 0.6666666666666666,
+     "wilson95": [
+      0.3906175873976139,
+      0.8618821601026385
+     ]
+    },
+    "school_essay_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    }
+   }
+  },
+  "batch=asap_sonnet": {
+   "ai": {
+    "n_scored": 12,
+    "n_abstained": 0,
+    "default_very_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.2425007574992425
+     ]
+    },
+    "default_likely": {
+     "k": 7,
+     "rate": 0.5833333333333334,
+     "wilson95": [
+      0.3195073356553728,
+      0.8067425380947535
+     ]
+    },
+    "default_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    },
+    "school_essay_very_likely": {
+     "k": 3,
+     "rate": 0.25,
+     "wilson95": [
+      0.08894003962896138,
+      0.53231033912066
+     ]
+    },
+    "school_essay_likely": {
+     "k": 7,
+     "rate": 0.5833333333333334,
+     "wilson95": [
+      0.3195073356553728,
+      0.8067425380947535
+     ]
+    },
+    "school_essay_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    }
+   }
+  },
+  "generator=claude-fable-5-2": {
+   "ai": {
+    "n_scored": 12,
+    "n_abstained": 0,
+    "default_very_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.2425007574992425
+     ]
+    },
+    "default_likely": {
+     "k": 7,
+     "rate": 0.5833333333333334,
+     "wilson95": [
+      0.3195073356553728,
+      0.8067425380947535
+     ]
+    },
+    "default_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    },
+    "school_essay_very_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.2425007574992425
+     ]
+    },
+    "school_essay_likely": {
+     "k": 7,
+     "rate": 0.5833333333333334,
+     "wilson95": [
+      0.3195073356553728,
+      0.8067425380947535
+     ]
+    },
+    "school_essay_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    }
+   }
+  },
+  "generator=claude-haiku-5-5": {
+   "ai": {
+    "n_scored": 12,
+    "n_abstained": 0,
+    "default_very_likely": {
+     "k": 2,
+     "rate": 0.16666666666666666,
+     "wilson95": [
+      0.04696414761482223,
+      0.44803635738467273
+     ]
+    },
+    "default_likely": {
+     "k": 10,
+     "rate": 0.8333333333333334,
+     "wilson95": [
+      0.5519636426153274,
+      0.9530358523851776
+     ]
+    },
+    "default_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    },
+    "school_essay_very_likely": {
+     "k": 3,
+     "rate": 0.25,
+     "wilson95": [
+      0.08894003962896138,
+      0.53231033912066
+     ]
+    },
+    "school_essay_likely": {
+     "k": 10,
+     "rate": 0.8333333333333334,
+     "wilson95": [
+      0.5519636426153274,
+      0.9530358523851776
+     ]
+    },
+    "school_essay_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    }
+   }
+  },
+  "generator=claude-opus-5-5": {
+   "ai": {
+    "n_scored": 12,
+    "n_abstained": 0,
+    "default_very_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.2425007574992425
+     ]
+    },
+    "default_likely": {
+     "k": 8,
+     "rate": 0.6666666666666666,
+     "wilson95": [
+      0.3906175873976139,
+      0.8618821601026385
+     ]
+    },
+    "default_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    },
+    "school_essay_very_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.2425007574992425
+     ]
+    },
+    "school_essay_likely": {
+     "k": 8,
+     "rate": 0.6666666666666666,
+     "wilson95": [
+      0.3906175873976139,
+      0.8618821601026385
+     ]
+    },
+    "school_essay_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    }
+   }
+  },
+  "generator=claude-sonnet-5-5": {
+   "ai": {
+    "n_scored": 12,
+    "n_abstained": 0,
+    "default_very_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.2425007574992425
+     ]
+    },
+    "default_likely": {
+     "k": 7,
+     "rate": 0.5833333333333334,
+     "wilson95": [
+      0.3195073356553728,
+      0.8067425380947535
+     ]
+    },
+    "default_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    },
+    "school_essay_very_likely": {
+     "k": 3,
+     "rate": 0.25,
+     "wilson95": [
+      0.08894003962896138,
+      0.53231033912066
+     ]
+    },
+    "school_essay_likely": {
+     "k": 7,
+     "rate": 0.5833333333333334,
+     "wilson95": [
+      0.3195073356553728,
+      0.8067425380947535
+     ]
+    },
+    "school_essay_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    }
+   }
+  }
+ }
+}
