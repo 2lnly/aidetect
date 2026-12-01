@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:asap_sonnet:003",
+ "batch": "asap_sonnet",
+ "task": "003",
+ "text": "Dear Editor,\n\nI think books and movies and stuff should not be taken off the library shelves just because somebody finds them offensive. A library is supposed to be for everybody, and what is offensive to one person might be really important to another one.\n\nLike, I remember in 8th grade when our class read a book that had some pretty rough language and a lot of sad things in it. A couple of parents complained and wanted it gone. But honestly, that was the book that made me actually want to keep reading. It was about real stuff that real people go through, and it made me think about things I never thought about before. If they took it out, I never would have found it.\n\nAnother reason is that who gets to decide what is offensive? If one person gets a book removed, then the next person can get another one removed, and then the next. Pretty soon there is nothing left on the shelves, because everybody is offended by something. Nobody agrees on everything, so it just doesn't work.\n\nI do get why some people are worried. Little kids shouldn't be checking out stuff that is not meant for them. But I think the answer is for parents to pay attention to what their own kids are reading, not for them to decide for everyone else's kids too. Libraries also already have different sections for kids and adults, so that helps.\n\nAlso, reading something you disagree with is not always a bad thing. It helps you figure out what you actually believe and why. If we only ever read things that make us comfortable, we are not really learning much.\n\nSo in conclusion, I think libraries should keep their books, music, and movies on the shelves. If you don't like something, you don't have to read it. But you shouldn't take away the choice from other people.\n\nSincerely,\nA High School Student",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Assignment (grade 10): Write a persuasive essay to a newspaper reflecting your views on censorship in libraries. Do you believe that certain materials, such as books, music, movies, magazines, etc., should be removed from the shelves if they are found offensive? Support your position with convincing arguments from your own experience, observations, and/or reading. Write it like a grade 10 student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "asap_set2",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 325
+}

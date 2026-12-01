@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_sonnet:008",
+ "batch": "e2_sonnet",
+ "task": "008",
+ "text": "**Should Junk Food Be Sold in School Cafeterias?**\n\nMany school cafeterias sell junk food like pizza, chips, candy, and soda. Some students like this food very much. But I think schools should not sell junk food, because it is bad for our health, it is bad for learning, and school should teach good habits.\n\nFirst, junk food is bad for health. It has too much sugar, salt, and fat. If students eat it every day, they can get sick or become overweight. I read that many children today have health problems because of this kind of food. Students spend many hours at school, so they eat there almost every day. If the school sells healthy food, students will have a better chance to be healthy.\n\nSecond, junk food is bad for learning. When I eat a lot of sweet food, I feel energy for a short time, and then I feel very tired. In class it is difficult to listen to the teacher when I am tired. Healthy food, like fruit, rice, vegetables, and chicken, gives the body energy for a longer time. So if the school wants students to do well, the school should give food that helps the brain.\n\nThird, school is a place to learn good habits. If the cafeteria sells candy and soda, students think it is okay to eat this every day. But if the cafeteria sells healthy food, students learn what is a good meal. In my country, we learn about nutrition in class, and I think this is useful. Schools in America can also teach this by the food they sell.\n\nSome people say that students should choose by themselves. I understand this idea, because everybody wants freedom. But many students are young, and they do not always know what is best for them. Also, if junk food is cheap and easy to buy, many students choose it. Another problem is that schools make money from selling junk food. But I think health is more important than money.\n\nIn conclusion, I believe schools should not sell junk food in the cafeteria. It is not good for health or for learning, and school should help students make good choices. The food can still taste good, and students will get used to it. I think this change is good for everybody.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "my english is not so good, write essay for class about: Should junk food be sold in school cafeterias? make it sound like a 9th-grade English-learner student wrote it",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 386
+}

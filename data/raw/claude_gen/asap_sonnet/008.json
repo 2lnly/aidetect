@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:asap_sonnet:008",
+ "batch": "asap_sonnet",
+ "task": "008",
+ "text": "Here's a story the way a regular 7th grader might write it:\n\n---\n\nThe Longest Line Ever\n\nOne time my family went to an amusement park and I wanted to ride the biggest roller coaster there. It was called The Thunder or something like that. When we got to the ride the line was SO long. The sign said the wait was 90 minutes. I was like no way, but my mom said we came all this way so we should do it.\n\nAt first I was really mad. I kept sighing and saying \"this is taking forever\" and my little brother was whining too. It was hot and my feet hurt and there was a guy behind us who kept coughing. I wanted to just leave and go get ice cream instead.\n\nBut then my mom said we could play a game to pass the time. We played I spy and 20 questions and she told us about the time she went on this ride when she was a kid. After a while I wasnt even thinking about the time anymore. We were laughing a lot. The line moved slow but it did move, and I could see the coaster getting closer.\n\nFinally it was our turn. I was kind of nervous but also happy because I waited so long. We got in the seats and the ride started going up the big hill really slowly. Then it dropped and I screamed so loud. It was over in like 2 minutes but it was the best ride ever.\n\nAfter that I thought about how if I had given up and left, I would have missed it. Being patient was hard, but it was worth it. Now when I have to wait for something I try not to complain so much.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Assignment (grade 7): Write about patience. Being patient means that you are understanding and tolerant. A patient person experience difficulties without complaining. Do only one of the following: write a story about a time when you were patient OR write a story about a time when someone you know was patient OR write a story in your own way about patience. Can you write it the way a normal grade 7 student would? Not perfect.",
+ "inputs": null,
+ "genre": "asap_set7",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 301
+}

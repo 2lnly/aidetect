@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_fable_test:023",
+ "batch": "g5_fable_test",
+ "task": "023",
+ "text": "I was terrible for this all through my first two years of uni, the \"start a 2,000 word essay at 11pm the night before\" kind of terrible. I'm not cured, but I hand things in without the panic now, so here's what changed.\n\nThe biggest thing was realising I wasn't lazy, I was avoiding feeling bad. A big assignment sits there making you feel anxious and a bit stupid, and your brain goes \"let's not look at that\" and opens YouTube. So \"try harder\" does nothing. What you need is to make starting feel less awful.\n\nStuff that works for me:\n\n**Make the first step embarrassingly small.** \"Write essay\" is too big to start. \"Open a doc and type the question at the top\" is something I can do. Then maybe \"write three bullet points of things I might say\". Nine times out of ten I keep going once I'm in, because the dread was all in the starting.\n\n**Ten minutes, then I'm allowed to stop.** I set a timer and tell myself I can quit when it goes off. Sometimes I do quit! But ten minutes of work is ten more than I'd have done otherwise, and usually I don't.\n\n**Write a bad version on purpose.** A lot of my procrastinating was perfectionism in disguise. I didn't want to write it until I could write it well. Now I do a rubbish draft with notes to myself like \"SOMETHING ABOUT THE ECONOMY HERE, find a source\" and fix it afterwards. Fixing a bad draft is so much easier than staring at a blank page.\n\n**Phone in another room.** Face down on the desk doesn't count, it has to be somewhere I'd have to get up and walk to. I hate that this works.\n\n**Work near other people.** I go to the library with a friend, we say what we're each going to get done in the next hour, then check at the end. Neither of us wants to be the one who says \"I did nothing\".\n\n**Fake deadlines with someone else involved.** A deadline I set for myself is worthless, I just move it. But if I've told my seminar tutor I'll send them a plan by Wednesday, or booked a slot with the writing centre, I'll do it.\n\nOne more thing, and I mean this kindly: don't spend the evening hating yourself when you slip. I used to waste a day, feel guilty about it, and then avoid the work even harder the next day because now it had guilt attached. Just start again with the ten minutes.\n\nAlso, if this is happening with every single assignment and none of the usual tricks make a dent, it might be worth talking to your uni's support services. For some people it's tied up with ADHD or anxiety and there's proper help for that.\n\nWhat's the assignment you're putting off right now? Go and type the title into a doc. I'll wait.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Someone on a forum asked: \"How do I stop procrastinating on assignments?\" Write a helpful reply. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 492
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:asap_sonnet:007",
+ "batch": "asap_sonnet",
+ "task": "007",
+ "text": "My Grandma and the Garden\n\nMy grandma is the most patient person I know. This is a story about something I saw her do last spring.\n\nEvery year Grandma plants a vegetable garden in her backyard. This year she let me help her. I thought it would be easy, you just put seeds in the dirt and then you get tomatoes, right? Wrong. We planted the seeds on a Saturday and I went back to check on them on Sunday and there was nothing. I was so confused. I asked Grandma if we did it wrong and she said no, it just takes time.\n\nSo every day after school I went over to look and every day it was just dirt. I got really annoyed. I told her maybe the seeds were broken or something. She just smiled and watered them like normal. She didnt get mad at me for complaining, even though I complained a lot.\n\nThen one morning, like two weeks later, there were tiny green sprouts coming out of the dirt. I couldnt believe it. Grandma said \"See? Good things take time.\" But it wasnt over, because the plants had to grow for a really long time before there was any fruit. There was also a bad storm one night that knocked over some of the plants. I thought the whole garden was ruined and I almost started crying. Grandma didnt even look upset. She just went outside and carefully fixed each plant, one by one, and said we would try again.\n\nBy the end of summer we had a ton of tomatoes and cucumbers. They tasted so much better than the ones from the store, probably because I helped grow them.\n\nI learned from my grandma that being patient doesnt mean you never get frustrated. It means you keep going and dont complain when things dont go your way. I want to be more like her.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write this for my grade 7 class: Write about patience. Being patient means that you are understanding and tolerant. A patient person experience difficulties without complaining. Do only one of the following: write a story about a time when you were patient OR write a story about a time when someone you know was patient OR write a story in your own way about patience. Write it like a grade 7 student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "asap_set7",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 320
+}

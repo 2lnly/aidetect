@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:asap_sonnet:001",
+ "batch": "asap_sonnet",
+ "task": "001",
+ "text": "Here's a letter you could use or adapt:\n\n---\n\nDear Editor,\n\nComputers are everywhere now, and people argue about whether they are good or bad for us. After thinking about it, I believe computers can be great, but only if we do not let them take over our lives.\n\nThere are real benefits. Computers let us look up information about places we have never been, from the rainforests of Brazil to the streets of Paris. They also let us talk to people who live far away. I video chat with my cousin overseas every month, and it helps us feel close even though we are thousands of miles apart. Some people also say computers teach hand-eye coordination, and anyone who has played a fast game or typed quickly knows there is some truth in that.\n\nBut there is a downside too. Lots of people, including kids at my school, spend hours every day on their computers. That is time they are not outside, not exercising, and not talking face to face with their families. Experts say that too little exercise causes health problems, and sitting all day is a big part of that. I also notice that when my friends and I hang out, some of us would rather look at a screen than at each other. That seems sad to me.\n\nBeing in nature matters too. Going for a hike or just walking around the neighborhood makes me feel calmer and happier than any website does. If we spend all our free time online, we miss out on that.\n\nMy opinion is that computers should be a tool, not a replacement for real life. Families can set time limits, keep meals screen-free, and plan activities outdoors. If we balance the two, we get the best of both worlds.\n\nI hope readers will agree and try spending a little less time on their computers this week. You might be surprised how much you enjoy what you find outside of the screen.\n\nSincerely,\nA Grade 8 Student\n\n---\n\nIf you want, I can make it shorter, change the tone, or add a personal example from your own life.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "More and more people use computers, but not everyone agrees that this benefits society. Those who support advances in technology believe that computers have a positive effect on people. They teach hand-eye coordination, give people the ability to learn about faraway places and people, and even allow people to talk online with other people. Others have different ideas. Some experts are concerned that people are spending too much time on their computers and less time exercising, enjoying nature, and interacting with family and friends. Write a letter to your local newspaper in which you state your opinion on the effects computers have on people. Persuade the readers to agree with you.\n\nI'm in grade 8.",
+ "inputs": null,
+ "genre": "asap_set1",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 357
+}

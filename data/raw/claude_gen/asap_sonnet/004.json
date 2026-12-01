@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:asap_sonnet:004",
+ "batch": "asap_sonnet",
+ "task": "004",
+ "text": "**Keep the Shelves Open: Why Libraries Should Not Censor**\n\nTo the Editor:\n\nEvery few years, someone in our community asks that a book, film, or album be removed from the library because they find it offensive. I understand the concern behind these requests, but I firmly believe that libraries should not remove materials simply because some people object to them. A library exists to serve everyone, and that mission cannot be met if the shelves reflect only one group's comfort.\n\nThe first problem with censorship is that offense is subjective. What one reader finds objectionable, another finds meaningful. When I was in middle school, my class read a novel that dealt with racism and violence in blunt language. Several parents objected. Yet for many students, including me, it was the first time a book made history feel real. If it had been pulled, we would have lost that opportunity, and the people who benefited most would never have known what they were missing.\n\nSecond, once we accept that offensive materials can be removed, we have to ask who decides. A single complaint could remove a title for thousands of patrons. History shows how this goes wrong: classics such as *To Kill a Mockingbird* and *The Catcher in the Rye* have been challenged again and again, and today they are widely taught. Opinions about what is acceptable change over time, and books that were once banned are often later celebrated.\n\nThird, there are better ways to address concerns than removal. Parents can guide what their own children read. Libraries already separate children's and adult collections and can offer reading recommendations. These measures protect young readers without taking away other people's freedom to choose.\n\nFinally, encountering ideas we disagree with is part of becoming an informed citizen. We cannot defend our beliefs well if we have never examined the opposing view.\n\nFor these reasons, I urge the community to keep our library's collection intact. If a book offends you, you are free to put it down. But no one should have the power to take it away from the rest of us.\n\nSincerely,\nA Concerned Student",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Assignment (grade 10): Write a persuasive essay to a newspaper reflecting your views on censorship in libraries. Do you believe that certain materials, such as books, music, movies, magazines, etc., should be removed from the shelves if they are found offensive? Support your position with convincing arguments from your own experience, observations, and/or reading.",
+ "inputs": null,
+ "genre": "asap_set2",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 354
+}

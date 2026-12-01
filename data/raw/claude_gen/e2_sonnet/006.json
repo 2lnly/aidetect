@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_sonnet:006",
+ "batch": "e2_sonnet",
+ "task": "006",
+ "text": "**Should Junk Food Be Sold in School Cafeterias?**\n\nI think schools should not sell junk food in their cafeterias, or at least they should sell a lot less of it. I know that's not a popular opinion with most people my age, because who doesn't like fries and cookies, but when I actually think about it, it makes sense.\n\nFirst of all, school is supposed to be a place where we learn how to take care of ourselves and get ready for life. If the school is selling pizza, chips, and soda every single day, it's kind of like they're saying that's fine to eat all the time. A lot of kids already eat junk food at home so they don't need the school adding to it. According to the CDC, about one in five kids in the US is obese, and food at school is part of the problem since we eat a lot of our meals there.\n\nAnother reason is that junk food honestly makes it harder to focus in class. I've noticed this myself. If I eat a bunch of sugary stuff at lunch I feel really tired during sixth period and I can't pay attention. I've seen other people fall asleep in class after lunch too. If the school wants us to do well on tests, it makes more sense to give us food that gives us energy instead of food that makes us crash.\n\nBut I get the other side too. Some people say students should be able to choose what they eat, and if you take away the junk food, kids will just bring it from home or go buy it at the gas station across the street. That's true, I know people who already do that. Also, schools make money from selling snacks and vending machines, and that money goes to things like clubs and sports. So it's not so simple.\n\nStill, I think the benefits are bigger. Some schools have switched to healthier options and it worked out okay. Plus if the healthy food actually tastes good, students will eat it. The problem is that a lot of school salads and veggies look sad and gross, so nobody wants them. If schools put in more effort to make good food, I think a lot of students would be fine with it.\n\nAlso, not everyone has a choice about where they eat. Some students only get a real meal at school, and if the options are mostly junk, then that's what they end up eating. That doesn't seem fair.\n\nSo overall, I think schools shouldn't sell junk food, or they should only sell it sometimes, like for special events. It might be annoying at first, but it would help students be healthier and do better in class. And honestly, I would still survive without the vending machine.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write an essay for my grade 11 English class. Prompt: Should junk food be sold in school cafeterias? Can you write it the way a normal 11th-grade student would? Not perfect.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 474
+}

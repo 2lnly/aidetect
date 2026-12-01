@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_sonnet:016",
+ "batch": "e1_sonnet",
+ "task": "016",
+ "text": "**Do You Really Need a B Average to Play?**\n\nSo some schools have this rule where you need at least a B average to be on a sports team or join a club. If your grades slip, you're benched. My honest take? I think it's mostly a good idea, but with a couple of changes.\n\nLet's start with why it makes sense. School is supposed to be the main thing, right? Sports and clubs are great, but they're extras. If someone is failing math because they're at practice every night, something's gotta give. A grade requirement is basically a reminder of what comes first. And it gives students a real reason to study. Plenty of kids who wouldn't care about a C suddenly care a lot when it means they can't play in the big game. That kind of motivation is hard to get any other way.\n\nThere's also the time thing. Practices, games, and meetings take up a lot of hours. Students who can't keep their grades up while doing all that might actually need to cut back. Better to figure that out early than to have a bad semester and have it follow you around.\n\nBut here's where I think the rule gets a little unfair. A B is a pretty high bar for some people. Some students have learning disabilities, or they're learning English, or they have a rough situation at home. For them, a C might take way more effort than an A takes for someone else. And honestly, for some of those kids, the team or the club is the only reason they even show up. Kicking them out could make everything worse, not better.\n\nSo what would I change? Maybe make the cutoff a C instead of a B. Or, even better, give students a warning period first. If your grades drop, you get a few weeks to bring them up, plus free tutoring, before you lose your spot. That way the rule actually helps instead of just punishing people.\n\nOverall, I think having some kind of grade requirement is reasonable. It keeps school as the priority and pushes kids to try harder. It just needs to be flexible enough that it doesn't shut out the students who could benefit the most from being involved.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Essay prompt from my teacher: \"Should students have to keep at least a B average to play sports or join clubs?\" About 300 words. keep it chill and informal",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 381
+}

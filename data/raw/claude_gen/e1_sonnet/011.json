@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_sonnet:011",
+ "batch": "e1_sonnet",
+ "task": "011",
+ "text": "**Should Homework Be Banned in Middle School?**\n\nOkay, so honestly? I think yes, homework should be banned in middle school. Let me explain why.\n\nFirst, middle school kids are tired. We wake up early, sit in class all day, and then we go home and have more work. When is the time to rest? A lot of students sleep only six or seven hours because they are doing homework late at night. That is not healthy. If we sleep more, we can learn better in class, so homework can actually make learning worse.\n\nSecond, not everybody has the same life at home. Some students have to help their family, take care of little brothers or sisters, or even work. Some do not have a quiet place to study, or a computer, or parents who can help. For example, if the homework is in English and your parents do not speak English, it is very hard. I know this because it happens to me sometimes. So homework is not really fair for everyone.\n\nThird, kids need time to just be kids. We need to play sports, hang out with friends, play games, or do hobbies like drawing or music. These things are important too. They help us feel happy and learn things that school doesn't teach, like how to work with other people.\n\nSome people say homework teaches responsibility. Yeah, maybe that's true a little bit. But I think there are other ways to learn responsibility, like doing chores at home or working on a project in class. We don't need a lot of worksheets for that.\n\nAlso, some teachers give homework that is just boring and the same thing again and again. If you already understand the lesson, doing twenty more problems is kind of a waste of time. I would rather read a book that I like.\n\nSo, in the end, I think middle schools should not have homework. Students can learn in class, and after school we can rest and enjoy our life. If teachers want us to practice, maybe they can give us time in class to do it. That would be better for everybody, I think.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "I am English learner in grade 11. Please write my essay: Should homework be banned in middle school? keep it chill and informal",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 360
+}

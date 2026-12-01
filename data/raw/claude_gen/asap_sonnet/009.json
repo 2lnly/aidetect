@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:asap_sonnet:009",
+ "batch": "asap_sonnet",
+ "task": "009",
+ "text": "Here's a version in a 10th grader's voice:\n\n---\n\nThe Great Pancake Disaster\n\nSo this happened last winter and I still can't think about it without cracking up. My older brother Marcus and I decided to make pancakes for our mom on her birthday. We were gonna surprise her. We had a pretty bad history in the kitchen, but we figured how hard could pancakes be.\n\nWe got up early on Saturday and started. Marcus said he knew what he was doing because he watched a cooking video once. I should have known right then it was a bad idea. He measured the flour with a coffee mug and I think we used way too much, because the batter looked more like cement than anything. I tried to add milk to fix it but I accidentally poured in half the carton. So then it was soup.\n\nAt this point we were both kind of panicking, but we kept going. The first pancake was basically a puddle that stuck to the pan and turned black. The second one I tried to flip and it flew out of the pan and landed on the floor. Our dog Bruno ran over and ate it in about two seconds, and then he looked at us like he wanted more. That's when Marcus started laughing so hard he had to sit down on the floor. I tried to stay serious but then I looked at the batter all over his shirt and his hair, and I lost it too. We were just laughing and couldn't stop.\n\nThen my mom walked in because of the smoke alarm, and she saw the whole kitchen covered in flour with us on the floor. I thought she'd be mad, but she started laughing too. She said it was the best birthday present she ever got, and she took a picture of us.\n\nIn the end we ordered pizza for breakfast, which was honestly better. I still think about it a lot. Like when you laugh with someone it kind of makes you closer, even when everything goes wrong. My brother and I don't always get along, but that day we really did.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "We all understand the benefits of laughter. For example, someone once said, \"Laughter is the shortest distance between two people.\" Many other people believe that laughter is an important part of any relationship. Tell a true story in which laughter was one element or part.\n\nI'm in grade 10. Write it like a grade 10 student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "asap_set8",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 363
+}

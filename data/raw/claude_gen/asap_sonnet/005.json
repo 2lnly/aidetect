@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:asap_sonnet:005",
+ "batch": "asap_sonnet",
+ "task": "005",
+ "text": "Sure, here's one written the way a regular 10th grader might do it:\n\n---\n\nDear Editor,\n\nI dont think libraries should take stuff off the shelves just because someone thinks its offensive. Thats my opinion and I have a few reasons for it.\n\nFirst of all, everybody finds different things offensive. My mom hates certain songs that I think are fine, and my friend's dad doesnt like some of the movies we watch. If the library had to remove everything that offended somebody, there would barely be anything left. Who even gets to pick what stays and what goes? It doesnt seem fair for one person to decide for the whole town.\n\nSecond, I read a book last year for English class that had some really intense parts in it. At first I was kind of uncomfortable, but then I realized it was actually teaching me about stuff that really happened. Some parents wanted it banned from our school library, but I'm glad it wasnt because I learned a lot from it. If it had been banned I probably wouldnt have even known about it.\n\nAlso, I think people should be allowed to make their own choices. If you dont like a book, then dont read it. Simple. Parents can also watch what their little kids check out, so they dont have to ban it for everyone. The library already has a kids section and a grown up section too.\n\nI know some people are worried that kids will read things that are bad for them, and that's a fair point. But taking books away doesnt really fix that. Kids can find stuff online anyway, so the library might actually be a safer place to learn about hard topics.\n\nSo yeah, thats why I think libraries should keep their books, music, movies and magazines on the shelves. People should be able to decide for themselves what they want to read.\n\nSincerely,\nA 10th Grade Student\n\n---\n\nI left in a few typical slips like missing apostrophes. Let me know if you'd like it more or less polished.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Assignment (grade 10): Write a persuasive essay to a newspaper reflecting your views on censorship in libraries. Do you believe that certain materials, such as books, music, movies, magazines, etc., should be removed from the shelves if they are found offensive? Support your position with convincing arguments from your own experience, observations, and/or reading. Can you write it the way a normal grade 10 student would? Not perfect.",
+ "inputs": null,
+ "genre": "asap_set2",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 347
+}

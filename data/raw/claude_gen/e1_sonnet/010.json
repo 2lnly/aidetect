@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_sonnet:010",
+ "batch": "e1_sonnet",
+ "task": "010",
+ "text": "Should Students Be Allowed to Use Phones at School?\n\nI think students should be allowed to use their phones at school, but only at certain times. Some teachers think phones are just a distraction, and I get why. But phones can also be really useful, and taking them away completely doesn't make sense to me.\n\nFirst of all, phones are good for emergencies. If something happens, like a fire drill or someone gets hurt, you want to be able to call your mom or dad right away. Some kids also have to tell their parents when practice ends or when they need a ride. If we can't have our phones, we have to go to the office and ask to use the phone, and that takes forever.\n\nPhones are also helpful for schoolwork. In my science class last month we used our phones to look up facts for a project. Also, a lot of us use the calculator, or the notes app to remember our homework. My teacher even lets us take pictures of the board sometimes so we don't have to copy everything down. So it's not like phones are only for games and TikTok.\n\nBut I do understand why teachers get mad. When kids are texting or playing games in class, they aren't paying attention, and then they fail the test and blame the teacher. It's also kind of distracting when someone's phone buzzes in the middle of a lesson. I've definitely looked at my phone when I should've been listening, so I know how easy it is.\n\nSo I think the best idea is to have some rules. Maybe phones have to stay in our backpacks during class unless the teacher says we can use them for an assignment. Then we could use them at lunch and in between classes. That way we can still use them, but they won't mess up our learning.\n\nIn conclusion, I believe phones should be allowed at school with rules. They help in emergencies and with schoolwork, but kids need to learn when it is okay to use them and when it's not. If we can learn that now, it will be good for when we are older.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Should students be allowed to use their phones during school? Write an argumentative essay, I'm in 7th grade. Write it like a 7th-grade student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 367
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:asap_sonnet:011",
+ "batch": "asap_sonnet",
+ "task": "011",
+ "text": "The Day Grandpa Lost His Teeth\n\nMy grandpa is kind of a quiet guy, so when he laughs it's a big deal. The loudest I ever heard him laugh was at my cousin's wedding last fall, and it's a story my whole family still brings up.\n\nIt was the reception and everyone was sitting at the big tables eating dinner. Grandpa was at ours, next to me. He had just started telling a joke he always tells, about a chicken and a farmer, and he was getting really into it. He's pretty dramatic when he tells jokes, he uses his hands a lot. Right at the funniest part, he laughed so hard that his dentures flew out of his mouth and landed in my mashed potatoes.\n\nFor like two seconds nobody said anything. We all just stared at the teeth sitting there in my plate. Then my cousin Dani snorted really loudly, and that set everybody off. I was laughing so hard that I couldn't even breathe right, and my dad had tears running down his face. Grandpa was the worst, because he was laughing so hard he couldn't even say sorry. He kept waving his hand and trying to talk but nothing came out.\n\nMy aunt tried to be polite and hand me a napkin, but she was shaking from laughing too. The waiter came over to see what was going on and when he saw the teeth he had to turn around and walk away. I'm not even sure he ever came back.\n\nI didn't eat the mashed potatoes after that, obviously. But I actually didn't care because it was one of the best nights I can remember. Even now, if somebody says \"mashed potatoes\" at our house, everybody just starts laughing again.\n\nI think that's what the quote means about laughter being the shortest distance between two people. Normally I dont know what to say to my grandpa, since we are so different, but that night we were just two people laughing at the same thing. It made me feel closer to him than any normal conversation could have.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write this for my grade 10 class: We all understand the benefits of laughter. For example, someone once said, \"Laughter is the shortest distance between two people.\" Many other people believe that laughter is an important part of any relationship. Tell a true story in which laughter was one element or part. Write it like a grade 10 student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "asap_set8",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 352
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:asap_sonnet:010",
+ "batch": "asap_sonnet",
+ "task": "010",
+ "text": "Sure, here's a story written the way a normal 10th grader might write it:\n\n---\n\nLaughing at Camp\n\nLast summer I went to a camp for a week where I didnt know anybody. I was really nervous, because I'm not that good at talking to new people. On the first day I just sat by myself at lunch and kind of looked at my food.\n\nThen on the second night we had to do this canoe trip with a group of five people we didnt know. Me and this girl named Jess ended up in the same canoe. We were both bad at it. We kept going in circles and bumping into the other boats. Jess said \"I think we are doing this wrong\" and I said \"ya think?\" and we both started laughing.\n\nIt got worse though. At one point I leaned over too far to grab a paddle and the whole canoe tipped over. We both fell into the lake. The water was freezing and I came up screaming. Jess popped up with a bunch of weeds on her head and I couldnt stop laughing. She looked like some kind of lake monster. She was laughing so hard she could barely swim. The counselors had to come get us in another boat and they were laughing too.\n\nAfter that Jess and I were friends. We sat together at every meal and did all the activities together. We even made up an inside joke about the lake monster that we still say to each other. We text almost every day now.\n\nI think laughter is really important because it kind of breaks the ice. Before that day, we were just two strangers who didnt know what to say. But after laughing together we werent strangers anymore. That one dumb moment made the whole week better, and I'm really glad it happened.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Assignment (grade 10): We all understand the benefits of laughter. For example, someone once said, \"Laughter is the shortest distance between two people.\" Many other people believe that laughter is an important part of any relationship. Tell a true story in which laughter was one element or part. Can you write it the way a normal grade 10 student would? Not perfect.",
+ "inputs": null,
+ "genre": "asap_set8",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 312
+}

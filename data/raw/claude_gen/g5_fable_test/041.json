@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_fable_test:041",
+ "batch": "g5_fable_test",
+ "task": "041",
+ "text": "[Your Name]\n[Your Address]\n[Email] | [Phone]\n[Date]\n\n[Hiring Manager's Name]\n[Library Name]\n[Library Address]\n\nDear [Hiring Manager's Name],\n\nI am writing to apply for the Library Assistant position at [Library Name]. As an English Literature student with two years of experience volunteering in my school library, I would love the chance to bring what I have learned to your team.\n\nDuring my time as a volunteer, I helped with the daily running of the library. This included shelving returned books, keeping sections in order, checking items in and out, and helping students find what they needed. The work taught me to be accurate and methodical, as a book put back in the wrong place is as good as lost. I enjoy this kind of organised work and take pride in leaving things tidier than I found them.\n\nA large part of my role involved working with younger pupils. I helped them choose books suited to their age and interests, and I assisted with reading sessions for the lower years. I found that I am patient and comfortable with children, and it was always rewarding to see a reluctant reader come back to ask for the next book in a series. I would welcome the opportunity to support children's activities or story times at your library.\n\nMy studies in English Literature have given me a wide knowledge of books and authors, which helps when recommending titles to readers of all ages. More than that, I care about reading, and I believe libraries play an important part in making it available to everyone.\n\nI am available to work on weekends and can be relied on to arrive on time and ready to help. I would be glad to discuss my application further at an interview.\n\nThank you for considering my application. I look forward to hearing from you.\n\nYours sincerely,\n\n[Your Name]",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Here are my notes. Write a cover letter from them, about 300 words.\n\n- applying: library assistant\n- 2 yrs volunteering at school library\n- organised, good with kids\n- available weekends\n- studying English lit",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 311
+}

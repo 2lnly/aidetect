@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_sonnet:018",
+ "batch": "e1_sonnet",
+ "task": "018",
+ "text": "**Asking Around Before You Decide**\n\nWhen faced with an important decision, such as which classes to take or whether to switch schools, most people want guidance. The real question is how many sources of advice are best. A single trusted voice is simple and comfortable, but I believe it is wiser to ask more than one person, because different perspectives reveal blind spots, reduce the influence of bias, and lead to choices that feel more confident.\n\nTo begin with, no person sees the whole picture. A parent might focus on safety and long-term plans, a friend on what is fun or familiar, and a teacher on academic goals. Each of these views contains something useful, but each is also limited. When I was deciding whether to try out for the school orchestra, my father told me to concentrate on schoolwork, while my music teacher told me that the experience would help me grow. Neither answer was wrong. Hearing both let me see what I would gain and what I might have to give up, which a single piece of advice could not have shown me.\n\nFurthermore, asking several people helps protect against bias. Advisors often have their own interests, even if they do not realize it. A friend might discourage you from moving to another school because they would miss you, and a coach might push you to stay on a team because the team needs you. When you compare answers from several people, patterns start to appear, and you can tell which pieces of advice are about your situation and which are really about the person giving it.\n\nFinally, gathering several opinions can build confidence in the choice you make. If three people with different backgrounds all suggest similar things, you have good reason to take that direction seriously. If they disagree, that disagreement is itself informative, because it tells you that the decision is complicated and deserves more thought.\n\nThere are, of course, drawbacks. Too many opinions can be overwhelming, and conflicting advice may leave a person more confused than before. Some people also use advice-seeking as a way to avoid deciding for themselves. For this reason, it is best to ask a small number of people whose judgment you trust, and to remember that the final decision belongs to you. Advice should inform your thinking, not replace it.\n\nIn conclusion, asking more than one person for advice is usually better than relying on only one. It widens your view, exposes bias, and strengthens your confidence. The goal is not to collect as many opinions as possible, but to hear enough that your own decision is thoughtful and well informed.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write an essay for my grade 10 English class. Prompt: Is it better to ask more than one person for advice when making a decision?",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 442
+}

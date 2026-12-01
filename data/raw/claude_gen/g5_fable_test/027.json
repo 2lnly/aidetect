@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_fable_test:027",
+ "batch": "g5_fable_test",
+ "task": "027",
+ "text": "Sure, here's one you can send:\n\n**Subject:** Missed class Tuesday – Chapter 5 homework\n\nDear Ms Patel,\n\nI'm sorry I missed class on Tuesday. I had a dentist appointment.\n\nCould you let me know what the homework is for Chapter 5 so I can get it done?\n\nI also had a question about the essay: what is the word count?\n\nThank you,\n[Your name]\n\nIf you tell me what your word count question is exactly (for example, whether quotes count towards the limit), I can make that line more specific.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "can you write an email from my notes?\n- to: Ms Patel\n- missed class Tuesday, dentist\n- need homework for ch. 5\n- also question about essay word count\n- thanks",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 90
+}

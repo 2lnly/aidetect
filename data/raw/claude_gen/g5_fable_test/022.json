@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_fable_test:022",
+ "batch": "g5_fable_test",
+ "task": "022",
+ "text": "The short answer is practice, but the kind of practice matters a lot. Here's what helped me go from dreading presentations to being reasonably comfortable with them.\n\n**1. Rehearse out loud, standing up.**\nReading your notes silently doesn't count. Sentences that look fine on paper turn out to be tongue-twisters when you say them. Run the whole talk aloud at least three times, and time it. Most people are surprised to find they run over.\n\n**2. Don't memorise a script.**\nIf you learn a talk word for word, one forgotten line can derail you. Learn the structure instead: your opening, your three or four main points and your ending. Know the first and last sentences cold, since those are the moments when nerves are worst, and talk through the middle from bullet points.\n\n**3. Record yourself.**\nIt's uncomfortable, but nothing else shows you so quickly what to fix. You'll spot the \"um\"s, the swaying, the habit of looking at the floor. Pick one thing to work on at a time.\n\n**4. Slow down and pause.**\nNervous speakers rush. A pause that feels endless to you feels like confidence to the audience, and it gives you a moment to breathe. If you lose your place, pause, look at your notes and carry on. Hardly anyone will notice.\n\n**5. Expect nerves and work with them.**\nThey don't fully go away, even for experienced speakers. A few slow breaths before you start helps, as does arriving early so you can get used to the room. It's also worth knowing that you look far calmer than you feel. The audience can't see your heart rate.\n\n**6. Look at people.**\nPick a few friendly faces in different parts of the room and speak to each for a sentence or two. It's easier than addressing a crowd, and it comes across as eye contact with everyone.\n\n**7. Get lots of low-stakes repetitions.**\nThis is the big one. Ask a question in a meeting, volunteer to give the update or make a toast at a family dinner. If you want structure, Toastmasters clubs exist for this purpose: you speak regularly in front of a supportive group and get feedback each time. Ten short talks will improve you more than one big one.\n\n**8. Ask for specific feedback.**\n\"How was it?\" gets you \"Good!\" Try \"Was any part confusing?\" or \"Did I speak too fast?\" instead.\n\nFinally, shift your focus from yourself to the audience. They aren't there to judge you; they want to get something useful out of the next ten minutes. If you concentrate on making it clear for them, there's less attention left over for worrying about how you're coming across.\n\nIs there a particular talk coming up, or a specific part that you struggle with? The advice differs a bit depending on whether the problem is nerves, structure or delivery.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Someone on a forum asked: \"How do I get better at public speaking?\" Write a helpful reply.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 476
+}

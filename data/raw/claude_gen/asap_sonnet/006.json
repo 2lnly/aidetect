@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:asap_sonnet:006",
+ "batch": "asap_sonnet",
+ "task": "006",
+ "text": "The Fishing Trip\n\nLast summer my dad took me fishing at the lake near our grandpa's house. I was so excited because I had never caught a real fish before, only the ones at the aquarium, and those dont count.\n\nWe woke up really early, like 5 in the morning, which I hate. Dad packed sandwiches and a thermos of hot chocolate for me. When we got to the dock the sun was barely coming up and everything was kind of foggy and quiet. Dad showed me how to put the worm on the hook which was gross, and then I threw my line in the water.\n\nThen we waited. And waited. I stared at the little red bobber for like twenty minutes and nothing happened. I was getting bored and my feet were cold. I said \"Dad, are there even any fish in here?\" and he just laughed and said \"Be patient, they will come.\"\n\nI wanted to give up. I started thinking about my video games at home. But Dad just sat there sipping his drink like he had all the time in the world. He told me that fishing isnt really about catching something right away, its about slowing down and waiting for the right moment. I didnt really get it at first, but I decided to try. I stopped looking at the time and just watched the water and the birds flying around.\n\nAfter what felt like forever, my bobber went under the water really fast. I yelled and Dad said \"Now! Pull!\" I pulled up and reeled as hard as I could and there was a fish on the end of my line! It was not a huge fish, only about as long as my hand, but I was so proud. Dad took a picture and then we let it go back into the lake.\n\nI learned that being patient is hard but it pays off. If I had quit when I was bored, I would have missed it. Now whenever I want to give up on something, I think about that bobber and I try to wait a little longer.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Assignment (grade 7): Write about patience. Being patient means that you are understanding and tolerant. A patient person experience difficulties without complaining. Do only one of the following: write a story about a time when you were patient OR write a story about a time when someone you know was patient OR write a story in your own way about patience. Write it like a grade 7 student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "asap_set7",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 356
+}

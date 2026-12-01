@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_sonnet:012",
+ "batch": "e1_sonnet",
+ "task": "012",
+ "text": "Group Work vs. Working Alone\n\nIn college, you get both kinds of assignments pretty quickly. There are the group projects where you have to meet up with four people you barely know, and there are the solo papers where it is just you and a blank document at 2 a.m. People tend to have strong opinions about which is better. After thinking about my own experiences, I believe that working in a group is generally better for learning and for the quality of the work, although working alone has its place.\n\nOne main advantage of working in a group is that you get more ideas. When I worked on a presentation for my sociology class, I had one idea for the topic, but my teammates brought up angles I would have never thought about on my own. One of them had read a book on the subject, and another one was really good at making the slides look clean. In the end, the project was a lot better than anything I could have made by myself. Research on teamwork also suggests that diverse groups tend to solve problems more creatively, because members check each other's blind spots.\n\nGroups can also help with motivation. It is much harder to procrastinate when other people are counting on you. When I study alone, I often get distracted and end up on my phone. When I study with a group, we keep each other on track, and explaining something to a friend actually helps me understand it better myself.\n\nHowever, group work does have real problems. Anyone who has done a group project knows about the person who does not do their share. Sometimes one or two people end up doing most of the work, while everyone gets the same grade. Scheduling is another headache, since everyone has different classes and jobs. And some groups waste a lot of time arguing about small details when one person could have just made a decision.\n\nWorking alone avoids those problems. You can work at your own pace and in your own style, and you do not have to rely on anyone else. For tasks that need deep concentration, like writing a research paper, being alone might be the best option. Also, working by yourself is the only way to be sure you actually understand the material.\n\nSo which is better? I think it depends on the task, but in general I lean toward groups. The benefits of shared ideas and accountability outweigh the downsides, especially if the group sets clear roles at the start. Since most jobs after college involve working with other people anyway, learning to do it now seems like a good idea. Still, I think the best approach is a mix of both, with solo time to think and group time to share and improve ideas.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "College composition essay: Is it better to work in a group or alone? Use an academic tone. Write it like a first-year college student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "school_essay:college",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 473
+}
