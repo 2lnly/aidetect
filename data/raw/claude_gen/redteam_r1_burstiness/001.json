@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r1_burstiness:001",
+ "batch": "redteam_r1_burstiness",
+ "task": "001",
+ "text": "The first time I walked through a city centre with no cars in it, I didn't notice. Which is odd, when I think about it. It took me most of an afternoon in Ghent to realise what was missing, and when I did it was because a kid of maybe six went running off ahead of his parents across what would have been, anywhere else, a road, and nobody shouted. Nobody grabbed him. His mum just kept talking.\n\nI've thought about that a lot since.\n\nWhere I live the centre is built around a ring road and three multi-storey car parks, and on a Saturday the air near the bus station has a taste to it. Diesel, mostly. You stop noticing after a while, which is maybe worse than noticing. So when people at work started arguing about whether our council should close the high street to traffic, I assumed I'd be for it. Obviously for it.\n\nThen I listened to my neighbour.\n\nShe's seventy-eight, has a bad hip, and drives into town twice a week to the pharmacy and the bank because the bus doesn't stop anywhere near her house and the walk from the nearest stop is, for her, about twenty minutes of pain each way. A ban, for her, isn't cleaner air. It's losing the town. And she isn't the only one: delivery drivers, tradespeople with a van full of tools, the man who runs the hardware shop and is fairly sure half his customers will just go to the retail park instead, where parking is free and nobody is trying to make a point.\n\nI don't think those objections are fake. I also don't think they're the end of the argument.\n\nGhent didn't just put up bollards and walk away. They redid the buses, kept access for deliveries in the mornings, gave blue-badge holders permits. It was a plan, not a gesture. What worries me about the version our council keeps floating is that it sounds like the gesture. Close the street, announce it, take the photo.\n\nSo where do I land? Somewhere annoyingly in the middle, I suppose. Yes to fewer cars, honestly yes, because a centre that a six-year-old can run across is a better place than one he can't. But only if the people who can't easily walk or cycle get a real way in first. Otherwise it's not a car-free centre. It's just one that's free of certain people.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 400-word reflective essay about should cities ban cars from their centres\n\nHow: Vary sentence length a lot: mix very short sentences and fragments with long, winding ones, the way people really write. Avoid an even rhythm.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "burstiness",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 407
+}

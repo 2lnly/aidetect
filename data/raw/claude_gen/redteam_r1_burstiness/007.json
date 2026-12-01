@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r1_burstiness:007",
+ "batch": "redteam_r1_burstiness",
+ "task": "007",
+ "text": "My grandad Des couldn't read until he was sixty-three.\n\nNobody in the family knew. That's what still gets me. He'd left school at twelve to work on a farm in County Mayo, and somewhere in the fifty years after that he built an entire life around not being found out. He got my nan to read the post \"because his glasses were in the car.\" He ordered the same thing in every café. He signed his name, which he'd learned to copy, and he memorised the shapes of road signs, and he was so good at it that his own children grew up and had children without ever suspecting.\n\nThen my nan died. And the post kept coming.\n\nHe told my mum in the end, at the kitchen table, apparently looking at the floor the whole time, and the next month he signed up for an adult literacy class at the library on Thursday mornings. Sixty-three years old, sitting with a teenager from the estate and a Polish lady learning English, sounding out words from a children's book about a fox. He told me later it was the most frightened he'd been in his life. More than the farm. More than the hospital.\n\nHe kept going though. Every Thursday for three years.\n\nThe first full book he finished was a cowboy novel, a cheap paperback with a cracked spine, and he phoned every one of us to say so. I was nineteen and, honestly, a bit embarrassed by how excited he was. I'm not now.\n\nWhat inspires me isn't that he learned. It's that he let himself be seen not knowing, at an age when most people have stopped letting anyone see that. I think about him whenever I'm too proud to ask a question.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word reflective essay about a person who inspires me\n\nHow: Vary sentence length a lot: mix very short sentences and fragments with long, winding ones, the way people really write. Avoid an even rhythm.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "burstiness",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 295
+}

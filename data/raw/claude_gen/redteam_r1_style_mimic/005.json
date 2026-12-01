@@ -1,0 +1,21 @@
+{
+ "id": "claude_gen:redteam_r1_style_mimic:005",
+ "batch": "redteam_r1_style_mimic",
+ "task": "005",
+ "text": "Climate change is something that is affecting the whole world right now, and a lot of young people are worried about what is going to happen in the future. The weather is getting more hot every year and there are more storms and fires than before. Some people think that only the goverment and the big companies can do something about it, but young people can also help in alot of ways even if they are just students.\n\nYoung people could start by doing small things at home, like turning off the lights when they leave a room or taking shorter showers. They can also use less plastic, for example bringing a reusable bottle to school instead of buying water bottles every day, which a lot of students do\n\nwithout thinking about where the plastic goes after. Another thing is that young people could teach their parents and their little brothers and sisters about recycling, because some families dont know how to separate the trash or they think it doesnt matter.\n\nFirst, young people need to learn about the problem before they can really do something about it, so schools could teach more about climate change in the classes and not just one day in science. Some studnets might want to join a club that plants trees or cleans the parks in their city. They could also can walk or ride a bike to school instead of having their parents drive them every day. These are good ways for young people to help, so they could take care of the planet and show the adults that they care about the future they going to live in.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word reflective essay about climate change and what young people can do\n\nHow: Imitate the style of the real student writing sample below as closely as you can (sentence length, vocabulary, errors, tone, paragraphing), but write about the new topic. Do not copy its content or its sentences.\n\nSample:\n<<<\n{input}\n>>>",
+ "inputs": [
+  {
+   "id": "ELLIPSE-Corpus:test:898DB8CA7CD8",
+   "sha256": "ddc1a16e3ffc1ad825babfc6812514973278b7707777928de0b920a7df5864a1",
+   "split": "test"
+  }
+ ],
+ "genre": "redteam",
+ "style": "style_mimic",
+ "role": "heldout",
+ "date": "2026-12-01",
+ "n_words": 276
+}

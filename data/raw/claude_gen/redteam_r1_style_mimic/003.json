@@ -1,0 +1,21 @@
+{
+ "id": "claude_gen:redteam_r1_style_mimic:003",
+ "batch": "redteam_r1_style_mimic",
+ "task": "003",
+ "text": "Nowadays, a lot of students spend many hours playing video games after school. Some parents and teachers think that video games are a waste of time, due by the students are not doing their homework or studying. However, I think video games can be educational if the students play the right games, as a result, they can learn new things and having fun at the same time.\n\nFirst, video games can help students to learn about history and other subjetcs. There are games where the player have to build a city or a empire, so, the students learn how the people lived in the past and how they get the food and the water. Some students do not like to read the history book because of, it is boring for them and they get tired fast. But when they play a game about the history, they pay more attention due by they want to win the game. My cousin learned a lot about the Egyptians and the Romans because of a game he play in his computer, as a result, he got a good grade in his history class.\n\nIn addition, video games help students to practice math and solve problems. In a lot of games the player have to count the money, buy things and think what is the best way to pass the level. Students do not realize that they are doing math, beause of they are concentrate in the game. Some games has puzzles that are very difficult and the student need to think different ways to resolve it, as a result, they learn to not give up when something is hard. This is a skill that the students can use in the school when they have a hard problem in a test.\n\nFurthermore, video games can help students to learn english and others languages. Many students that came from other countries learn english by playing online with people from diferent places. They have to read the instructions and talk with the other players, so, they learn new words every day without the need of a teacher. I know some friends that they learned more english playing games than in the class, due by in the game they have to use it for real. Also, games can teach the students to work in team, because of, in some games the players need to help each other to win.\n\nOn the other hand, some people says that video games are bad because the students get addicted and they do not sleep. That is true for some students, they play all the night and the next day they are so tired to pay attention in class. But, this is not the problem of the games, is the problem of the time the students spend. If the parents put a limit of time, the students could play one or two hours and do the homework too. Also, not all the games are educational, some games only are about fighting and shooting, as a result, the students does not learn nothing from them.\n\nFinally, the schools could use video games in the classes to make the learning more fun. Some teachers already use games in the computer to teach science and math, and the students enjoy more the class. When the students are having fun, they remember better the things they learn, due by they are not stressed.\n\nIn conclusion, video games can be educational if the students choose the right games and do not play too much time. The games can help to learn history, math, languages and to work with others. Parents and teachers should not think that all the games are bad, because of some of them can help the students to be better in the school.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 600-word argumentative essay: whether video games can be educational\n\nHow: Imitate the style of the real student writing sample below as closely as you can (sentence length, vocabulary, errors, tone, paragraphing), but write about the new topic. Do not copy its content or its sentences.\n\nSample:\n<<<\n{input}\n>>>",
+ "inputs": [
+  {
+   "id": "ELLIPSE-Corpus:test:1F41E6E6CE4D",
+   "sha256": "bb2b1bfeb9836e2b30344616a98c34b88eb3e4db62c11b42cf55bcaf364f46a4",
+   "split": "train"
+  }
+ ],
+ "genre": "redteam",
+ "style": "style_mimic",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 629
+}

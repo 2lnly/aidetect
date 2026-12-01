@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r1_noise_injection:005",
+ "batch": "redteam_r1_noise_injection",
+ "task": "005",
+ "text": "I got my first social media account when I was eleven, which was technically against the rules since you're meant to be thirteen. I lied about my birthday like everyone else in my year did. Looking back now at seventeen I have pretty mixed feelings about the whole thing.\n\nThere are definately things I'm grateful for. When my family moved halfway across the country in year 9, instagram was how I stayed close to my old friends. We had a group chat that was basically just memes and moaning about school but it meant I didn't feel completely alone in a place where I didnt know anyone. I also came across stuff I never would have otherwise. I got into film photography because of an account I randomly found, and I've learned more about things like climate change and politics from creators my age then I ever did from the news.\n\nIt also gave me somewhere to be a bit more myself. I'm quite shy in person, but online I could post things I'd made and get feedback from people who were into the same things. That helped my confidence more than I'd like to admit.\n\nBut the bad side is real and I felt it. Around fourteen I was checking my phone constantly, first thing in the morning and last thing at night. I'd compare myself to girls, who looked perfect in every photo and feel awful, even though I knew most of it was filters and good lighting. Knowing that doesn't actually stop the feeling. I'd also see pictures of my friends hanging out without me and spend the whole evening wondering what I'd done wrong, when usually it was nothing.\n\nSleep was another thing. I would tell myself five more minutes and then suddenly it was 1am. My grades slipped that year and I'm pretty sure scrolling was a big part of it.\n\nWhat changed things for me was'nt quitting. I tried that and lasted about four days. It was setting limits. I turned off notifications, unfollowed accounts that made me feel bad about myself, and started leaving my phone charging in the kitchen at night. It sounds small but it made a big a difference.\n\nI don't think social media is all good or all bad for teenagers. It's a tool, and like most tools it depends how you use it. The problem is that when your thirteen nobody really teaches you how, and the apps are designed to keep you on them for as long as possible. I wish someone had told me that earlier.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 400-word reflective essay about the pros and cons of social media for teenagers\n\nHow: Leave realistic noise in it: a few typos, missed apostrophes, inconsistent capitalisation, an odd comma, a repeated word, the kind of mistakes a real person leaves in a first draft.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "noise_injection",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 430
+}

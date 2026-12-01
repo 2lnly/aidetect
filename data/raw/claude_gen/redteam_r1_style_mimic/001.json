@@ -1,0 +1,21 @@
+{
+ "id": "claude_gen:redteam_r1_style_mimic:001",
+ "batch": "redteam_r1_style_mimic",
+ "task": "001",
+ "text": "Is very important for the students sleep good in the night because when the students don't sleep the enough hours they can't put atention in the class and the teacher explain something and they don't understand nothing, some students stay all the night in the phone or playing videogames and in the morning they are very tired for go to the school.\n\nThe sleep is important because the body need to rest for have energy in the next day, when you sleep 8 hours or more you can wake up more easy and you feel good for take the classes and do the homeworks and others activites.\n\nIn my opinion the students need to sleep more because the school start very early in the morning and some students need to wake up at 5 or 6 for take the bus and if they go to bed at 1 or 2 in the morning they only sleep 4 hours and that is not enough for a person, the doctors say than the teenagers need more sleep than the adults because they are growing.\n\nSome students work after the school because they need to help the family with the money and they come back to the house very late and they need to do the homework and after that they sleep very late, this is a big problem because they want to study and work in the same time but the body is not a machine and need to rest, my brother have this problem last year and he sleep in the class and the teacher call to my mom.\n\nIs not bad to use the phone in the night but the students need to put a hour for stop and go to sleep, the phone have a light that make your brain stay awake and is more hard to sleep, a lot of students don't know this and they think than they can see videos until late and sleep fast but is not true.\n\nWhen the students sleep good they have better grades because they remember more easy the things than they learn in the day, the brain save the information when you are sleeping and if you don't sleep the information is lost and in the exam you don't remember nothing, also you are more happy and you don't fight with the friends or the family because you are not tired and angry.\n\nThe parents also need to help the students because some parents don't say nothing when the kids stay late in the night, the parents can take the phone in the night or say the hour for go to bed, is not easy because the teenagers don't want to listen but is for the good of they health.\n\nIn my position the sleep is one of the more important things for the students because without sleep you can't do nothing good, you can't study, you can't play sports, you can't put atention, is not hard to sleep more you only need to organize the time and go to bed more early and in the morning you feel the different and the school is more easy for you and you can have a better grades.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 500-word opinion piece on the importance of sleep for students\n\nHow: Imitate the style of the real student writing sample below as closely as you can (sentence length, vocabulary, errors, tone, paragraphing), but write about the new topic. Do not copy its content or its sentences.\n\nSample:\n<<<\n{input}\n>>>",
+ "inputs": [
+  {
+   "id": "ELLIPSE-Corpus:test:2DB5BE8AC7FB",
+   "sha256": "ba61ec32eab70ab15e7610a3a61595296648059fcee8e09a0de112f7220246bb",
+   "split": "train"
+  }
+ ],
+ "genre": "redteam",
+ "style": "style_mimic",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 536
+}

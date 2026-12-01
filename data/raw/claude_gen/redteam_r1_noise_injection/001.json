@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r1_noise_injection:001",
+ "batch": "redteam_r1_noise_injection",
+ "task": "001",
+ "text": "Should Phones Be Banned in Class\n\nAt my school we have a rule that phones are supposed to stay in your bag during lessons, but honestly almost nobody follows it. Teachers say \"phones away\" like five times a period and people just put them under the desk instead. So whether phones should be banned in class is something I actually see every day, and my opinion is yes they should be, at least during actual lessons.\n\nThe biggest reason is distraction. Even if your not using your phone, just having it there makes you think about it. Every time it buzzes you want to check it. Last year in Math I sat next to a guy who was on snapchat the whole lesson and then at the end he asked me what the homework was. I'm not trying to be mean, I've done the same thing in other classes. It's really hard to concentrate on equations when there is something way more interesting literally in your hand.\n\nAnother reason is cheating. Its really easy to look up answers during a quiz or take a photo of a test and send it to someone who has the class later. Teachers can't watch thirty people at once.\n\nThere's also the social side. Some people get cyberbullied during school hours and it's worse when it happens in class because you cant leave or do anything about it. Plus people film each other without asking, which is really annoying and sometimes ends up getting posted.\n\nBut I do understand the other side. Some students say, they need their phone in case of a emergency or so there parents can reach them. That's fair, but the school office has a phone and if something serious happened they would call anyway. Other people say phones can be useful for learning, like using a calculator or looking something up for a project. I agree with that, but schools have laptops and calculators for that, and a teacher could just let people use phones for a specific activity when it makes sense.\n\nI think the best rule would be that phones go in a box at the start of class and you get it back at the end. That way nobody's tempted and it's the same for everyone, so teachers dont have to to keep arguing with people about it. Lunch and break can still be free.\n\nOverall I think banning phones in class would help most students focus better, even the ones who would complain about it at first. Which honestly would probably include me.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 400-word school essay on should phones be banned in class\n\nHow: Leave realistic noise in it: a few typos, missed apostrophes, inconsistent capitalisation, an odd comma, a repeated word, the kind of mistakes a real person leaves in a first draft.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "noise_injection",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 428
+}

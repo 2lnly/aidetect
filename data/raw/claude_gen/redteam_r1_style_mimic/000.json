@@ -1,0 +1,21 @@
+{
+ "id": "claude_gen:redteam_r1_style_mimic:000",
+ "batch": "redteam_r1_style_mimic",
+ "task": "000",
+ "text": "Some people think that the voting age should be lowered to 16 years old, but other people think that 16 is to young for vote. I think the voting age should be lowered to 16 because teenagers can understand what is happening in the country and they will be affect by the desicions that the goverment make.\n\nFirst reason, students that are 16 years old already learn about the goverment in school. In my school we take civics class and the teacher explain how the elections works and what the president and the congress do. Students that learning this things can choose a good person for vote. Some adults don't even know who is the candidates but they can vote because they are 18. If students know about the goverment they should can vote too.\n\nSecond reason, the desicions that the goverment make will affect the teenagers for many years. If the goverment make a law about the schools or about the money for college, the students are the ones who are going to live with that law. Teenagers that are 16 can work and pay taxes so they should vote for who is going to use that money. My cousin is 16 and she work in a restaurant and she pay taxes but she can't vote, that's not fair for her. When teenagers vote they will start to care more about they community and they will continue voting when they are adults.\n\nIn conclusion, the voting age should be lowered to 16 because teenagers learn about the goverment in school and the laws will affect them more longer than other people. Some people say teenagers are not mature enough but some adults are not mature too. I think if teenagers can work and pay taxes they can vote. That's why I think the goverment should let 16 years old to vote.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word argumentative essay: should the voting age be lowered to 16\n\nHow: Imitate the style of the real student writing sample below as closely as you can (sentence length, vocabulary, errors, tone, paragraphing), but write about the new topic. Do not copy its content or its sentences.\n\nSample:\n<<<\n{input}\n>>>",
+ "inputs": [
+  {
+   "id": "ELLIPSE-Corpus:test:E3F1E3B08625",
+   "sha256": "d44cec02b352775878314d4a1e4254ebbfeb6839ff0566979736621f5bcd329c",
+   "split": "train"
+  }
+ ],
+ "genre": "redteam",
+ "style": "style_mimic",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 312
+}

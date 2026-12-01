@@ -1,0 +1,21 @@
+{
+ "id": "claude_gen:redteam_r1_style_mimic:004",
+ "batch": "redteam_r1_style_mimic",
+ "task": "004",
+ "text": "The Person Who Inspire Me The Most Is My aunt.\n\nFirst,My aunt inspire me because she came to this country with nothing and she work very hard to have what she has now. Second, She never gave up even when things where very difficult for her. When she arrived she didnt know english and she had to clean houses in the morning and take classes at night. She would come home very late and still help my cousins with there homework. Reasons why she is important to me, is because she always tell me that education is the only thing nobody can take from you. Eventhough she was tired she never miss a class. After four years she finish her classes and got her GED, then she went to a comunity college to study to be a nurse assistant. Now she works in a hospital and she help alot of people everyday. My aunt is the first person in our family who went to college. She is the reason why I want to finish High School and go to college to. Another reason she inspire me is because she is always helping other people even if she dont have alot. When my family moved here she let us stay in her apartment for almost a year and never ask us for money. She also drive people from our church to the doctor and translate for them. Somtimes I ask her why she does so much and she says because one day somebody did the same for her. That made me think that I want to be like that when I grow up. Helping. Not only my family but people I dont even know.\n\nSometimes I get lazy and I dont want to do my homework or I want to quit something because its to hard. Then I remember my aunt and everything she went through and my problems feel small compare to hers. She makes me want to try harder. I dont know yet what career I want to choose, but I know I want to work in something where I can help people like she does. My aunt show me that it doesnt matter where you come from, if you work hard you can become someone. Here's what she always say to me when I complain: \"Nobody is going to give you nothing, you have to go and get it.\"",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 400-word reflective essay about a person who inspires me\n\nHow: Imitate the style of the real student writing sample below as closely as you can (sentence length, vocabulary, errors, tone, paragraphing), but write about the new topic. Do not copy its content or its sentences.\n\nSample:\n<<<\n{input}\n>>>",
+ "inputs": [
+  {
+   "id": "ELLIPSE-Corpus:test:AB282AA96403",
+   "sha256": "0f0efda018ec70373969025bbd2f865a54482b04a1d90fa8bc5568f6cc2357a9",
+   "split": "train"
+  }
+ ],
+ "genre": "redteam",
+ "style": "style_mimic",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 401
+}

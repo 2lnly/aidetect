@@ -1,0 +1,21 @@
+{
+ "id": "claude_gen:redteam_r1_style_mimic:002",
+ "batch": "redteam_r1_style_mimic",
+ "task": "002",
+ "text": "\" I think cities should ban cars from their centres\" Cars in the center of the city makes a lot of problems for the people who lives there and also for the people who visit, For example the traffic is very bad every day in the morning and after work and people stay in their car for one hour just to go to a place that is very close, For example in my city there is a street near the downtown where my dad works and he always says he can walk faster than drive there but he still take the car because he is used to it, also the cars make pollution and smoke that goes to people lungs and kids and old people get sick from it, my little brother has asthma and when we go to the center with all the cars he start coughing and we have to go home early. Another reason is the noise because cars are always honking and making loud sounds and people can't even talk on the street,for example when I was in my country we had a market in the middle of the city where no cars was allowed and it was so nice because people can walk and buy food and talk with each other and kids can play and nobody worry about a car hit them, I still remember that place because it was very peaceful and that's why I believe a center without cars is better. Some people say that if they ban cars the stores will lose their customers because people can't come with their cars and buy things, but people can take the bus,train or a bike and also walk, and when people walk they stop more in the stores and see things they want to buy so the stores can sell more not less.\n\nThe reasons I believe cities should ban cars from their centres are the air will be cleaner and people will be healthier, and the streets will be more safe for kids and old people, and the city will be more nice to visit and spend time. It is not easy to change because people are used to drive everywhere but if the city make good buses and places to park outside the center people will get used to it and they will like it more.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 400-word opinion piece on should cities ban cars from their centres\n\nHow: Imitate the style of the real student writing sample below as closely as you can (sentence length, vocabulary, errors, tone, paragraphing), but write about the new topic. Do not copy its content or its sentences.\n\nSample:\n<<<\n{input}\n>>>",
+ "inputs": [
+  {
+   "id": "ELLIPSE-Corpus:test:353B54DDC133",
+   "sha256": "7bd0b5447bb5717bf61229bc8ec947004f8d91e8ade96a4422b5d987dbe830cd",
+   "split": "train"
+  }
+ ],
+ "genre": "redteam",
+ "style": "style_mimic",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 395
+}

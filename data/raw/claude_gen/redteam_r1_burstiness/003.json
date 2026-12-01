@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r1_burstiness:003",
+ "batch": "redteam_r1_burstiness",
+ "task": "003",
+ "text": "Social media is not poison. It also isn't harmless. Most arguments about teenagers and their phones pick one of those positions and shout it, which is why they go nowhere.\n\nBegin with what's good, because it gets skipped. A fifteen-year-old who is the only gay kid in a small town, or the only one obsessed with medieval armour, or the only one whose dad is in prison, can find people like them online in about ten minutes. Before the internet that kid might have waited years. Social media also lets teenagers make things and put them out there, songs, videos, terrible fan fiction, and get a reaction, which is how most people learn to make things better.\n\nThen the bad. The platforms are built to keep you scrolling, and they are very, very good at it. Teenagers, whose impulse control is still under construction, are up against teams of engineers whose whole job is to win. Sleep goes first. Then attention. For some, especially girls, the endless comparison with filtered faces seems to drag down how they feel about their own bodies, and the evidence for that, while messy, keeps pointing the same way.\n\nSo which wins?\n\nNeither, on its own. The real question is how it's used and how much. An hour messaging friends and following a climbing channel is not the same as four hours of an algorithm feeding you whatever makes you anxious enough to keep watching. Lumping them together is lazy.\n\nMy position: teenagers should have social media, but later than most get it, with phones out of bedrooms at night, and with the companies forced by law to switch off the most addictive features for under-18s. Banning it outright would cut off the lonely kid in the small town. Leaving it as it is hands him to the algorithm.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word argumentative essay: the pros and cons of social media for teenagers\n\nHow: Vary sentence length a lot: mix very short sentences and fragments with long, winding ones, the way people really write. Avoid an even rhythm.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "burstiness",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 304
+}

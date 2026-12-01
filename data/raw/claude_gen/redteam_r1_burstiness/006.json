@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r1_burstiness:006",
+ "batch": "redteam_r1_burstiness",
+ "task": "006",
+ "text": "Yes. Ban them. Not from school entirely, and not forever, but from the classroom during lessons, and I say that as someone who would have hated this argument at fifteen.\n\nHere's the thing people underestimate: a phone on the desk doesn't have to be used to do damage. It just has to be there. Face down, on silent, it still pulls at you, because some part of your brain is waiting for it to buzz, wondering what's happening in the chat, whether that person has replied. There have been studies where students did worse on tests just because their phone was in the room, switched off. Switched off! If that's true even half the time, then \"I'll only use it when I need to\" is not really a defence.\n\nThen there's what actually happens when phones are allowed. Teachers spend the first five minutes of every lesson asking people to put them away. Someone films someone else. A clip goes up on TikTok by lunch. A kid who's already struggling to focus now has an endless, perfectly designed distraction in arm's reach for fifty minutes. It's not a fair fight.\n\nOpponents usually make three points. Fair enough, let's take them.\n\nFirst, emergencies. Parents want to be able to reach their kids. But schools have phones, and offices, and receptionists, and they managed this for decades. A locked pouch or a basket by the door means the phone is still there at the end of the lesson.\n\nSecond, phones are learning tools. Sometimes, yes, a calculator, a quick search, a camera to photograph the board. Teachers can allow them for that. A ban with sensible exceptions is still a ban on the default, which is the point.\n\nThird, students need to learn self-control, and banning phones takes away the chance. I find this one the most interesting, and it's not wrong exactly. But we don't teach kids to swim by throwing them in the deep end on day one. You learn self-control in stages, with some help, and a room of thirty teenagers and one teacher trying to explain moles is a strange place to stage that lesson every single hour.\n\nSo, a ban. Lessons only. Phones back at the bell. It's not dramatic. It would just give people fifty minutes at a time to think about one thing.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 400-word argumentative essay: should phones be banned in class\n\nHow: Vary sentence length a lot: mix very short sentences and fragments with long, winding ones, the way people really write. Avoid an even rhythm.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "burstiness",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 388
+}

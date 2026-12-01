@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r1_burstiness:004",
+ "batch": "redteam_r1_burstiness",
+ "task": "004",
+ "text": "When I was in Year 10 they took the vending machine out of the sports hall corridor. One Monday it was there, humming, full of Monster and Skittles. The next it wasn't. Just a clean rectangle on the floor where the dust hadn't reached.\n\nWe were furious. For about a week.\n\nThen something odd happened, or rather didn't. Nobody actually changed what they ate. The shop across the road from the back gate did very well that year, I'd guess, because at lunch a queue of us would troop over and come back with exactly the same stuff, plus a sausage roll. The ban moved the junk food about two hundred metres. That was it.\n\nI've gone back and forth on what to make of that. Part of me thinks it proves bans don't work. Teenagers are stubborn, and telling them they can't have something is the quickest way I know to make them want it.\n\nBut I also remember my friend Callum, whose family didn't have much, and who had free school meals and no money for the shop. For him the machine had been the only junk he could get during the day, with coins he'd scrounged, and once it went he just ate the canteen food. Which, to be fair, had got a lot better. Pasta that tasted of something. Actual fruit.\n\nSo maybe a ban works on some kids and not others, and maybe the ones it works on are the ones who most need it to.\n\nI don't think banning junk food in schools fixes how children eat. Home does more. Advertising does more. Money does more. What a school can do is decide what it puts in front of kids for seven hours a day, and it seems fair enough that it chooses something better than a wall of fizzy drinks. Just don't expect a miracle.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word reflective essay about should junk food be banned in schools\n\nHow: Vary sentence length a lot: mix very short sentences and fragments with long, winding ones, the way people really write. Avoid an even rhythm.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "burstiness",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 312
+}
