@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:asap_haiku:003",
+ "batch": "asap_haiku",
+ "task": "003",
+ "text": "Should Offensive Books Be Taken Off the Shelves?\n\nI know a lot of people think libraries should get rid of books and stuff that are offensive. Like if a book has bad language or talks about stuff that some parents dont like then they want it pulled. I get why people feel that way, but I dont agree. I think libraries should keep materials on the shelves and let people decide for themselves.\n\nWhen I was in middle school I read a book that a lot of adults said was too mature for kids. It had a lot of violence and some swearing. At first I was kind of uncomfortable but then I realized it was about a kid who was dealing with his dads drinking problem and how scared he was. It made me understand my friend who went through the same thing. If the book had been removed from the library I would of never found that out. So I think books can teach you things even when they are hard to read.\n\nAnother thing is that who gets to decide what is offensive? My grandma thinks some of the books I like are garbage and I think some of her romance novels are kind of silly. But she doesnt want me to stop reading them. If one person or one group could decide what goes on the shelves then everyone would have to read what they want us to read. That seems like a bad idea to me.\n\nNow I know some people say that certain stuff is really harmful to kids, and I agree that some content might not be right for every age. So my compromise is that libraries can have sections or age ratings so parents know what is in a book, but the books should still be there. Parents can talk to their kids about what they read. That is better than just pulling everything off the shelves.\n\nIn conclusion, I believe libraries should not remove materials just because someone finds them offensive. Libraries are supposed to be a place where you can explore ideas, even uncomfortable ones. If we lose that then we lose a big part of what makes a library important.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write this for my grade 10 class: Write a persuasive essay to a newspaper reflecting your views on censorship in libraries. Do you believe that certain materials, such as books, music, movies, magazines, etc., should be removed from the shelves if they are found offensive? Support your position with convincing arguments from your own experience, observations, and/or reading. make it sound like a grade 10 student wrote it",
+ "inputs": null,
+ "genre": "asap_set2",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 371
+}

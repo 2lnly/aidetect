@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:asap_haiku:002",
+ "batch": "asap_haiku",
+ "task": "002",
+ "text": "Dear Local Newspaper,\n\nI have been thinking about computers a lot lately because it seems like everybody has one. My opinion is that computers do have some good effects on people but they also take up too much of our lives and we should be more careful.\n\nThe people who like technology have some good points. Computers help with hand-eye coordination, which is useful for lots of sports and for drawing. I also think its awesome that you can learn about faraway places and people. Last year in my social studies class we did a project on Kenya and I talked to a girl there over video chat. That never would of happened without a computer. So computers can connect people in a good way.\n\nHowever, I think the experts are right to worry. My friends and I can spend hours on our phones and computers and then realize its already dark outside. We used to ride bikes to the lake every weekend but now we just sit on the couch. I think family time is important too, and it gets hard to talk at dinner when everyone is looking at a screen.\n\nSo please think about this. Computers are not all bad but we need to limit the time we spend on them. Maybe families can have a no-screen dinner or schools can make sure kids get outside every day. I hope people will agree with me because our health and our relationships are really important.\n\nThank you for listening,\nA grade 8 student who is trying to make a difference",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "More and more people use computers, but not everyone agrees that this benefits society. Those who support advances in technology believe that computers have a positive effect on people. They teach hand-eye coordination, give people the ability to learn about faraway places and people, and even allow people to talk online with other people. Others have different ideas. Some experts are concerned that people are spending too much time on their computers and less time exercising, enjoying nature, and interacting with family and friends. Write a letter to your local newspaper in which you state your opinion on the effects computers have on people. Persuade the readers to agree with you.\n\nI'm in grade 8. Write it like a grade 8 student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "asap_set1",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 262
+}

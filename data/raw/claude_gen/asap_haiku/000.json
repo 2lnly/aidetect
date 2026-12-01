@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:asap_haiku:000",
+ "batch": "asap_haiku",
+ "task": "000",
+ "text": "Dear Editor,\n\nI think computers are good for people but we also need to be careful about them. A lot of people say computers are bad because kids dont go outside anymore but I dont think thats fair. Computers can actually help you a lot. Like you can learn hand eye coordination from video games (my little brother is really good at them lol) and you can learn about places you will never go to like Japan or Brazil or Egypt. You can even talk to your friends from other countries which is cool.\n\nBut the experts are right about some things too. My cousin spends like 6 hours a day on the computer and she never goes outside or sees her grandma who lives down the street. When we had the power outage last summer she was so bored she didnt know what to do with herself and it was kind of sad. Nature is really important and so is family. Computers cant give you a hug or show you a bug you found in the backyard.\n\nSo my opinion is that computers should be used but people need to balance it. Parents should set a time limit and kids should go outside at least some every day. Schools could also have more recess and field trips so people remember that the real world is pretty awesome too. If we balance it right then everybody wins.\n\nThank you for reading this.\n\nSincerely,\nA concerned student from Maple Ridge Middle School",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write this for my grade 8 class: More and more people use computers, but not everyone agrees that this benefits society. Those who support advances in technology believe that computers have a positive effect on people. They teach hand-eye coordination, give people the ability to learn about faraway places and people, and even allow people to talk online with other people. Others have different ideas. Some experts are concerned that people are spending too much time on their computers and less time exercising, enjoying nature, and interacting with family and friends. Write a letter to your local newspaper in which you state your opinion on the effects computers have on people. Persuade the readers to agree with you. Can you write it the way a normal grade 8 student would? Not perfect.",
+ "inputs": null,
+ "genre": "asap_set1",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 251
+}

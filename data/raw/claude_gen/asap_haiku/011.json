@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:asap_haiku:011",
+ "batch": "asap_haiku",
+ "task": "011",
+ "text": "**The Night the Bus Broke Down**\n\nLast spring, my class went on a field trip to the science museum, and our bus broke down on the highway about forty minutes from school. We were stuck on the shoulder for almost two hours while the driver waited for a replacement. Nobody was really upset at first, but after the first hour the mood got pretty grim. People were hungry, bored, and tired of sitting in the same seats.\n\nThat was when Marcus Reid stood up in the front of the bus and announced that he was going to give a lecture on \"the physics of being stuck on a highway.\" He had no notes and no idea what he was talking about, which made it even funnier. He explained gravity using a granola bar and told us that the bus was actually a rocket that had lost its engine. By the time he got to the part about how the driver was secretly an alien, half the bus was laughing so hard that people were wiping tears off their faces.\n\nLaughter changed the whole atmosphere of that bus. People who had been sulking started cracking jokes back at Marcus, and our teacher, Ms. Gallo, joined in with her own made-up facts about the highway. The time seemed to fly by after that. When the replacement bus finally showed up, nobody wanted to leave our seats because we were having such a good time.\n\nI think about that trip whenever someone says laughter is not important. It taught me that laughter can turn a miserable situation into a memory people share for years. It also showed me that being stuck with other people is easier when someone is willing to make the group laugh. Marcus and I are still friends, and whenever we meet someone from that trip we still ask if they remember the physics lecture.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Assignment (grade 10): We all understand the benefits of laughter. For example, someone once said, \"Laughter is the shortest distance between two people.\" Many other people believe that laughter is an important part of any relationship. Tell a true story in which laughter was one element or part. make it sound like a grade 10 student wrote it",
+ "inputs": null,
+ "genre": "asap_set8",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 315
+}

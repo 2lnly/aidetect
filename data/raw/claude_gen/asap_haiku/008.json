@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:asap_haiku:008",
+ "batch": "asap_haiku",
+ "task": "008",
+ "text": "Patience at the Crosswalk\n\nPatience is the ability to stay calm and tolerant when things do not go your way. A patient person deals with delays and problems without complaining. I learned what this really means on a cold morning when I was walking my dog, Biscuit, to the park.\n\nBiscuit saw a squirrel on the other side of the street and decided that he needed to chase it right now. He pulled so hard on his leash that I nearly fell into a puddle. There was a long line of cars at the light, and the crossing signal took forever to change. Normally I would have been annoyed and tugged him along. Instead, I stood still and waited, even though my fingers were freezing and my shoes were getting wet.\n\nAn older woman standing next to me noticed how calm I was. She smiled and said, \"You have a lot of patience, dear.\" I did not feel very patient inside, but I think she was right that I had decided to be. Biscuit finally settled down and sat beside me, and when the light turned green we crossed together without any fuss.\n\nThat small moment taught me that patience is a choice. It does not mean you never feel frustrated. It means you decide not to let the frustration control what you do. I try to remember that crosswalk whenever I am stuck in a long line or waiting for a slow bus. It reminds me that waiting calmly is often easier than fighting the situation.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write this for my grade 7 class: Write about patience. Being patient means that you are understanding and tolerant. A patient person experience difficulties without complaining. Do only one of the following: write a story about a time when you were patient OR write a story about a time when someone you know was patient OR write a story in your own way about patience.",
+ "inputs": null,
+ "genre": "asap_set7",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 257
+}

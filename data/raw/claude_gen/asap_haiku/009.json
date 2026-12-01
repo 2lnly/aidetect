@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:asap_haiku:009",
+ "batch": "asap_haiku",
+ "task": "009",
+ "text": "The Time Mr. Dawson Lost His Wig\n\nEverybody says laughter brings people together, and I didnt really believe it until the day our chemistry lab almost burned down. Well, not literally burned down, but it was pretty close. Two weeks before finals, Mr. Dawson was demonstrating how to safely heat a test tube, and he got a little too excited. The solution bubbled over, a cloud of green smoke came out, and the fire alarm started going off.\n\nHalf the class screamed and the other half just stood there. Mr. Dawson waved his arms around trying to get everyone out the door, and in the middle of all that his wig slid right off his head and landed in the sink. For a second nobody moved. Then Jenna Park started laughing so hard she had to hold onto the lab bench. Within seconds the whole room was crying with laughter, even the kids who had been panicking about the smoke five seconds earlier.\n\nWe all filed out into the hallway together, still giggling, and waited for the fire department to clear us. Mr. Dawson stood there with his bald head shining under the lights and said, \"I suppose I should have checked the ventilation first.\" That made everybody laugh even harder. Some kids who never talked to each other started chatting about their weekend plans while we waited.\n\nI think about that day a lot. We had been strangers in that class for months, but that moment of shared laughter made us a group. Afterward, Jenna and I started eating lunch together, and I still talk to her almost every day. Sometimes the best thing that can happen in a stressful moment is somebody making everyone laugh at the same time.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write this for my grade 10 class: We all understand the benefits of laughter. For example, someone once said, \"Laughter is the shortest distance between two people.\" Many other people believe that laughter is an important part of any relationship. Tell a true story in which laughter was one element or part. make it sound like a grade 10 student wrote it",
+ "inputs": null,
+ "genre": "asap_set8",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 291
+}

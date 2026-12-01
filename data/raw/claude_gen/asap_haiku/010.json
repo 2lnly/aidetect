@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:asap_haiku:010",
+ "batch": "asap_haiku",
+ "task": "010",
+ "text": "so my best friend and i have this thing where we try to make each other laugh during the worst possible moments. last winter my dad got laid off and everything at home was super tense. nobody talked at dinner and my mom kept pretending she was fine when she clearly wasnt.\n\none night me and my little brother were doing the dishes and he dropped a whole plate and it shattered everywhere. he freaked out and said he was going to get in trouble. so i started doing this really dramatic voice like i was a news reporter and said \"breaking news, the dish has fallen and the kitchen is in chaos.\" he started giggling and then we were both laughing so hard we couldnt even pick up the pieces. my mom came in to see what was wrong and she ended up laughing too, which i hadnt heard in weeks.\n\ni know it sounds dumb but that moment kind of helped us all. we talked for a long time after that about how scared we were about money. my dad came in later and sat with us and told us it was going to be ok. i dont think we would have talked like that if we hadnt started laughing first.\n\nlaughter really is a way to connect with people, like that quote says about the shortest distance between two people. it doesnt fix everything but it makes it easier to get through the hard stuff together. i think about that night whenever things get tense and i try to find something funny to say.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "We all understand the benefits of laughter. For example, someone once said, \"Laughter is the shortest distance between two people.\" Many other people believe that laughter is an important part of any relationship. Tell a true story in which laughter was one element or part.\n\nI'm in grade 10. Write it like a grade 10 student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "asap_set8",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 267
+}

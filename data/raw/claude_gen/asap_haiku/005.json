@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:asap_haiku:005",
+ "batch": "asap_haiku",
+ "task": "005",
+ "text": "**Who Decides What We Read?**\n\nPublic libraries are one of the few places left where a person can walk in, pick up almost anything, and sit down to read it for free. That openness is exactly why the debate over removing \"offensive\" materials matters so much. When a book, a CD, or a magazine is challenged, the question is not simply whether the item is unpleasant. The real question is who gets to make that judgment for the rest of us.\n\nI believe that materials should stay on the shelves unless they break the law. Offensiveness is subjective. A passage that one reader finds shocking, another finds honest, and a third finds important for understanding history or their own life. If a library removes a title because a single person objected, it has in effect decided that its collection should reflect the most sensitive reader in the community rather than the full range of its readers.\n\nConsider the experience of a student who is struggling with a problem nobody in her family wants to discuss. She may find an answer in a memoir that includes profanity and frank descriptions of abuse. For her, that book is not offensive; it is a lifeline. Removing it would not protect her. It would take away the one resource she had found. Libraries serve people like her precisely because they hold materials that other institutions might avoid.\n\nSome will argue that children need protection from certain content, and I agree that parents have a real role to play. But parents can already guide their own children's reading without restricting what other families can access. Libraries can help by organizing collections thoughtfully, labeling age recommendations, and offering guidance to adults who want it. Those steps give families information and choice. Removal gives them only someone else's answer.\n\nFor these reasons, I think libraries should resist pressure to pull materials because of offense. A healthy public collection should make room for views we dislike, stories that disturb us, and ideas we may never accept. If we want a community that can think for itself, we have to let it read for itself first.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write this for my grade 10 class: Write a persuasive essay to a newspaper reflecting your views on censorship in libraries. Do you believe that certain materials, such as books, music, movies, magazines, etc., should be removed from the shelves if they are found offensive? Support your position with convincing arguments from your own experience, observations, and/or reading.",
+ "inputs": null,
+ "genre": "asap_set2",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 357
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:asap_haiku:001",
+ "batch": "asap_haiku",
+ "task": "001",
+ "text": "To the Editor,\n\nEverybody is on computers now. Some people think its good and some people think its bad and I think both sides have some points. First of all computers are good because they help you learn stuff. My teacher showed us a program where you can type on a keyboard really fast and it helps your hand eye coordination too. Also you can look up places like the Amazon rainforest or Antarctica without ever leaving your house. And you can talk to people online that live in other countries which is pretty cool.\n\nBut on the other hand my neighbor is always on his computer and he never comes outside anymore. Some of the experts are right that people are spending way to much time on screens. I know I do it too sometimes. When I get on the computer I forget about time and then my mom yells at me to go do my homework. Also I like going to the park and playing soccer with my friends and you cant really do that on a computer.\n\nSo what I think is that computers are not bad but we need to use them less. Everyone should try to go outside for at least an hour every day and spend time with family at dinner without phones. Its not that hard to do. If we all try then we will be healthier and happier.\n\nThanks for reading my letter.\n\nSincerely,\nJordan, age 13",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "More and more people use computers, but not everyone agrees that this benefits society. Those who support advances in technology believe that computers have a positive effect on people. They teach hand-eye coordination, give people the ability to learn about faraway places and people, and even allow people to talk online with other people. Others have different ideas. Some experts are concerned that people are spending too much time on their computers and less time exercising, enjoying nature, and interacting with family and friends. Write a letter to your local newspaper in which you state your opinion on the effects computers have on people. Persuade the readers to agree with you.\n\nI'm in grade 8. make it sound like a grade 8 student wrote it",
+ "inputs": null,
+ "genre": "asap_set1",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 245
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:asap_haiku:006",
+ "batch": "asap_haiku",
+ "task": "006",
+ "text": "The Day I Waited\n\nLast summer my little sister Maya wanted to learn how to ride her bike without the training wheels. She was really mad about it because the training wheels were for babies, she said. So we went to the big parking lot behind our apartment building on Saturday morning, and I was supposed to hold the back of the seat and run with her.\n\nThe first time we tried she fell over right away and scraped her knee. She started crying and said she was never going to get it and she wanted to go inside. I was kind of annoyed because it was really hot and I wanted to go to the pool with my friends. But I told her to wait a second and I just sat down next to her on the curb. I didnt say anything for a while. Then I said we could try again whenever she was ready.\n\nWe tried like four more times that day. Every time she fell or wobbled and every time she got mad. I kept telling her it was okay and that falling is part of learning. I was patient even though I really wanted to leave. It was hard for me to not get frustrated but I kept my mouth shut and just waited for her to calm down.\n\nOn the sixth try she pedaled and I let go and she kept going for almost the whole parking lot. She was screaming Im doing it Im doing it! and I was running behind her yelling good job. When she finally stopped she hugged me so hard and said thank you for not giving up on me. I didnt even know I had been patient until she said that.\n\nI still think about that day sometimes. I learned that being patient is not about not being upset. Its about staying with someone even when you want to be somewhere else. Now when Maya gets frustrated with her homework I try to do the same thing.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write this for my grade 7 class: Write about patience. Being patient means that you are understanding and tolerant. A patient person experience difficulties without complaining. Do only one of the following: write a story about a time when you were patient OR write a story about a time when someone you know was patient OR write a story in your own way about patience. Write it like a grade 7 student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "asap_set7",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 339
+}

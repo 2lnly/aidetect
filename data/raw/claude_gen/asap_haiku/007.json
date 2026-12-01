@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:asap_haiku:007",
+ "batch": "asap_haiku",
+ "task": "007",
+ "text": "## The Long Wait at Grandpa's Workshop\n\nPatience is something I have always struggled with. When I want something, I want it now. So when my grandfather promised to teach me how to build a birdhouse, I expected to be finished by lunch. Instead, I spent most of that first summer sanding the same piece of cedar over and over while he just nodded and said, \"Again.\"\n\nI was frustrated at first. My hands got blistered, and the wood never seemed to get smooth enough for him. I remember sitting on an overturned bucket one afternoon, sure that I would never finish. Grandpa did not lecture me. He just handed me a cup of lemonade and told me that his own father had made him sand a board until he could see his face in it. \"The wood is patient,\" he said, \"so you have to be too.\"\n\nSlowly I started to understand what he meant. Rushing made the cuts crooked and the joints loose. When I slowed down and paid attention to the grain, the pieces began to fit together. By the end of August I had a small cedar birdhouse with a sloped roof and a little perch. It was not perfect, but it was mine, and I had earned every splinter in it.\n\nLooking back, that summer taught me that patience is not just waiting. It is staying focused and trying again without giving up, even when you can see no progress. Grandpa still keeps that birdhouse on his porch, and every time I walk past it I remember the lesson he taught me while I was too impatient to see it.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Assignment (grade 7): Write about patience. Being patient means that you are understanding and tolerant. A patient person experience difficulties without complaining. Do only one of the following: write a story about a time when you were patient OR write a story about a time when someone you know was patient OR write a story in your own way about patience.",
+ "inputs": null,
+ "genre": "asap_set7",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 275
+}
