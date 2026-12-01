@@ -72,7 +72,9 @@ keeps the raw reply; the corpus builder (`corpus.gen.document_text`) makes the d
 - drops a first paragraph of at most 40 words that ends with ":" or starts with an assistant opener (Here's,
   Here is, Sure, Certainly, Of course, Absolutely, Great, Below is, I've ...), and a last paragraph of at most 50
   words that offers more help (Let me know, If you'd like, If you want, Want me to, I can also, Feel free, Would you
-  like, Hope this helps, Happy to ...);
+  like, Hope this helps, Happy to ...) or is a note about the reply ("A few notes: ...", "Replace the ...", "Fill in
+  the ...", "I assumed ..."), up to three such trailing paragraphs (patterns widened during generation, after a
+  writer reported such notes, before any generated text was used);
 - fills known placeholders with `corpus.essays.fill_placeholders` (seed h(id)), as for the human essays;
 - records both steps in the row's meta.
 The same rule applies to every Claude batch, training and test alike.

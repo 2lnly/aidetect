@@ -16,9 +16,12 @@ from detector.textutil import h
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GEN = os.path.join(ROOT, "data", "raw", "claude_gen")
 _OPENER = re.compile(r"^(here'?s|here is|here are|sure|certainly|of course|absolutely|great|okay|ok|below is|below are|"
-                     r"i'?ve |i have |happy to|no problem)\b", re.IGNORECASE)
+                     r"i'?ve |i have |happy to|no problem|(a )?(quick )?note\b|good question)\b", re.IGNORECASE)
 _CLOSER = re.compile(r"^(let me know|if you'?d like|if you want|if you need|want me to|i can also|feel free|"
-                     r"would you like|hope this helps|happy to|good luck|i hope this|do you want|should i )", re.IGNORECASE)
+                     r"would you like|hope this helps|happy to|good luck|i hope this|do you want|should i |"
+                     r"(a |one |quick |a quick |a few |some )?(notes?|tips?|things to)( on| about| for)?\b[^.]{0,40}:|"
+                     r"(before you (submit|hand))|replace the |fill in the |i('ve| have) (assumed|invented|made up|"
+                     r"kept|used|reworded|written)|i assumed |word count:)", re.IGNORECASE)
 _RULE = re.compile(r"^\s*(-{3,}|\*{3,}|_{3,})\s*$")
 
 
@@ -36,13 +39,16 @@ def document_text(raw, rid):
             steps.append("opener")
             if pars and _RULE.match(pars[0]):
                 pars = pars[1:]
-    if len(pars) > 1:
+    for _ in range(3):  # up to three trailing wrapper paragraphs (notes, offers)
+        if len(pars) <= 1:
+            break
         last = pars[-1].strip().strip("*_ ")
-        if len(last.split()) <= 50 and _CLOSER.match(last):
+        if not (len(last.split()) <= 50 and _CLOSER.match(last)):
+            break
+        pars = pars[:-1]
+        steps.append("closing_offer")
+        if pars and _RULE.match(pars[-1]):
             pars = pars[:-1]
-            steps.append("closing_offer")
-            if pars and _RULE.match(pars[-1]):
-                pars = pars[:-1]
     text = "\n\n".join(pars)
     text, n = fill_placeholders(text, h(rid))
     if n:
