@@ -74,6 +74,8 @@ def _value(kind, rng):
         return rng.choice(STORES)
     if k == "language_name":
         return rng.choice(LANGS)
+    if k == "job title":
+        return rng.choice(JOB_TITLES)
     if k in ("your grade", "grade"):
         return f"{rng.choice(('7th', '8th', '9th', '10th', '11th'))} grade"
     if k == "time":
@@ -98,6 +100,14 @@ _BRACKET = re.compile(r"\[((?:Your|Senator's|State Senator's|Principal's|School'
                       r"(?:Name|name|Address|Email Address|Email|Phone Number|Date|Grade|School|School Name|City|State|"
                       r"City, State,? ZIP(?: Code)?|Office Address|Title)|State Senator|Senator|Principal|"
                       r"Today's Date)\]")
+# any other short bracketed placeholder naming a slot ("[Landlord's name]", "[Title]", "[Your grade/role]")
+_GENERIC = re.compile(r"\[((?:[A-Z][A-Za-z'/&-]*|of|the|your|or|and)(?:[ /][A-Za-z'/&-]+){0,4})\]")
+_SLOT = [("email", "email"), ("phone", "phone_number"), ("address", "address"), ("date", "date"),
+         ("company", "organization"), ("organi", "organization"), ("school", "school"), ("university", "school"),
+         ("city", "city"), ("state", "state"), ("grade", "grade"), ("title", "job title"), ("role", "job title"),
+         ("position", "job title"), ("number", "num"), ("amount", "money"), ("name", "full name")]
+JOB_TITLES = ("Project Coordinator", "Operations Manager", "Student Representative", "Research Assistant",
+              "Team Lead", "Program Officer")
 # ASAP tags: @PERSON1, @CAPS12, @LOCATION3, ...
 _ASAP = re.compile(r"@(PERSON|ORGANIZATION|LOCATION|DATE|TIME|MONEY|PERCENT|MONTH|NUM|CAPS|DR|CITY|STATE|EMAIL)(\d+)")
 
@@ -137,7 +147,17 @@ def fill_placeholders(text, seed):
                                          "person": "person"}.get(kind, kind))
         return m.group(0) if v is None else v
 
+    def generic(m):
+        inner = m.group(1)
+        low = inner.lower()
+        kind = next((k for key, k in _SLOT if key in low), None)
+        if kind is None:
+            return m.group(0)
+        v = pick(low, kind)
+        return m.group(0) if v is None else v
+
     text = _TOKEN.sub(tok, text)
     text = _BRACKET.sub(bracket, text)
+    text = _GENERIC.sub(generic, text)
     text = _ASAP.sub(asap, text)
     return text, n[0]
