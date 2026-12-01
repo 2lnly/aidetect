@@ -45,4 +45,21 @@ thresholds and which reference set fixes them, and the per-subset check.
 ## Trigger for a further decision (written now)
 
 If after this fix the 'very likely' tier still has an OOF TPR under 5% (B r1: 0.04%), the meta-model's resolution at
-the top of its range is a defect of its own: open decision 006 with OOF-only criteria before trying any change.
+the top of its range is a defect of its own: open a new decision with OOF-only criteria before trying any change.
+
+## Outcome (recorded 2026-12-01, after retraining; OOF data only)
+
+Retrained with decisions 005 and 006 (audit: 122 exclusions): B r3 and B r4 (separate processes) have identical
+metrics; A r2 is the matching model A.
+
+| | B r1 | B r3 |
+|---|---|---|
+| training rows (human / AI) | 9,282 / 12,104 | 9,218 / 12,104 |
+| meta-model rounds (per-fold early stopping) | 62 (229, 45, 52, 156, 62) | 104 (204, 169, 56, 104, 49) |
+| thresholds 0.1% / 1% / 5% (set by) | 3.563 / 2.888 / 1.512 (all humans / student / student) | 5.054 / 3.632 / 1.824 (student / school essays / school essays) |
+| OOF 'very likely' TPR / FPR | 0.04% / 0.011% | 29.4% / 0.043% |
+| OOF 'likely' TPR / FPR | 51.0% / 0.62% | 59.1% / 0.54% |
+| OOF AUROC | 0.9366 | 0.9410 |
+
+The trigger is not met (OOF 'very likely' TPR 29.4%, above 5%): the score ceiling went with the mislabelled rows, and
+no further decision is opened for it. B r3 becomes the shipped bundle once the M6 verification of B r1 is finished.
