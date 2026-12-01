@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:041",
+ "batch": "g2_sonnet",
+ "task": "041",
+ "text": "Here's an introduction written the way a first-year student might write it. Change the details to match your own essay.\n\n---\n\n## Introduction\n\nOsmosis is something that happens in every living cell, and it is one of the first things we learn about in biology. It is the movement of water across a partially permeable membrane from a region of higher water potential to a region of lower water potential. Plant cells are especially affected by osmosis, because they take in water and become turgid, which helps support the plant. If they lose too much water, they become flaccid and in the end plasmolysed, which can damage the plant.\n\nI chose this topic because I have always found it interesting how something as simple as a potato can be used to show a big biological idea. I also remember doing a basic version of this experiment at school and thinking that the results could be a lot more detailed if I did it properly. This led me to my research question: *How does sucrose concentration affect osmosis in potato cylinders?*\n\nThe reason I use sucrose solutions is that they let me change the water potential of the surroundings in a controlled way. When the sucrose concentration outside the potato cells is lower than the concentration inside them, water should move into the cells and the potato cylinder should gain mass. When the concentration outside is higher, water should move out of the cells and the cylinder should lose mass. At some point in between, the two concentrations should be about equal, and there should be no overall change in mass. This is called the isotonic point, and it is a useful way of estimating the water potential of the potato tissue itself.\n\nMy hypothesis is that as the concentration of sucrose increases, the percentage change in mass of the potato cylinders will decrease, going from a gain in mass at low concentrations to a loss in mass at high concentrations. I also expect the relationship to be roughly linear around the isotonic point.\n\nIn this essay I will describe how I tested this by placing potato cylinders in a range of sucrose solutions and measuring their mass before and after. I will then analyse the results, estimate the isotonic point, and evaluate how reliable my method was. The aim is to find out whether the experimental evidence supports the theory of osmosis, and what this says about the water potential of potato cells.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write the introduction to my Extended Essay in Biology. RQ: How does sucrose concentration affect osmosis in potato cylinders? Can you write it the way a normal first-year university student would? Not perfect.",
+ "inputs": null,
+ "genre": "ib_ee",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 413
+}

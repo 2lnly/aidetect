@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:011",
+ "batch": "g2_sonnet",
+ "task": "011",
+ "text": "Here's a summary you can use for your class.\n\n## Summary: Effects of the 2024 Minimum Wage Increase\n\n**Overview**\n\nA 10% rise in the minimum wage in 2024 has produced mixed results so far. The policy raised pay for the lowest earners, but there are also signs of costs elsewhere in the labour market.\n\n**Key findings**\n\n- **Higher earnings for low-paid workers.** Those at the bottom of the pay scale saw their wages rise, which was the main intention of the policy.\n- **Adjustments by small firms.** Some small businesses reduced their employees' hours to offset higher labour costs. This means that some workers may be earning more per hour but working fewer hours.\n- **Teen employment.** Employment among teenagers fell slightly, which is consistent with firms hiring fewer young, less experienced workers when they become more expensive.\n\n**The theoretical debate**\n\nThese findings connect to a key disagreement among economists:\n\n- In the **competitive market model**, a minimum wage above the market rate creates a surplus of labour, so employment should fall. The cut in hours and fewer teen jobs support this.\n- In the **monopsony model**, a few employers hold wage-setting power and keep wages below the competitive level. A minimum wage can then raise pay without reducing jobs. The gains for low earners fit with this.\n\n**Conclusion**\n\nThe evidence supports both sides to some degree, so it cannot settle the debate. The overall impact appears to depend on how much power employers have in a particular market, as well as on the size of the increase. Further data over a longer period would be needed to judge whether the benefits to low earners outweigh the reductions in hours and youth employment.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Turn these notes into a summary for my economics class:\n\n- minimum wage up 10% in 2024\n- some small firms cut hours\n- teen employment slightly down\n- but wages up for low earners\n- debate: monopsony vs competitive markets",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 283
+}

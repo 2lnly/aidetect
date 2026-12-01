@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:030",
+ "batch": "g2_sonnet",
+ "task": "030",
+ "text": "Here's a conclusion in a relaxed tone. Swap in your own numbers where I've put placeholder values.\n\n## Conclusion\n\nSo, what did I find out? Basically, the longer the alcohol's carbon chain, the more energy it gives off when it burns. My results showed the enthalpy of combustion getting more negative as I went from methanol up to butanol (and pentanol, if you did it), which is what I predicted in my hypothesis.\n\nHere's roughly how it went. Methanol came out at about -420 kJ/mol, ethanol at -750, propan-1-ol at -1,050 and butan-1-ol at around -1,350. Each extra CH₂ added roughly 300 kJ/mol, which is a pretty steady jump and made a nice straight-ish line on my graph. The literature values are a lot bigger (methanol is about -726 kJ/mol and butan-1-ol is about -2,676 kJ/mol), so my numbers are clearly lower than they should be. I'll get to why in a sec.\n\nThe reason longer chains release more energy is that each extra CH₂ group adds more C-H and C-C bonds. When the alcohol burns, all of these get broken and new, very stable bonds form in CO₂ and H₂O. More carbons means more CO₂ and H₂O molecules formed per mole of fuel, so more energy is released overall. That fits with what I found, so the trend backs up the theory.\n\nNow, about the gap between my values and the data book. Mine were only around 50-60% of the real ones, and that's a big difference. The main cause was heat loss. The flame heated the air and the sides of the can, not just the water, so a lot of the energy never got measured. The combustion was also incomplete, because I could see soot on the bottom of the calorimeter, especially with the longer chains. That means some of the fuel didn't burn fully to CO₂, so less energy came out. Because heat loss and incomplete combustion happen every time, they're systematic errors, so they made all my values too low rather than just scattering them randomly. The nice thing is that they probably affected every alcohol in a similar way, which is why the trend still holds up even though the absolute numbers don't.\n\nOverall, I'd say my conclusion is supported: chain length and enthalpy of combustion have a strong relationship. The data are good enough to show the pattern, but not good enough to trust the exact values. The percentage errors were big, and with only three repeats I can't claim a lot of precision. To get closer, I'd use a draught shield and a lid on the calorimeter, bring the flame closer to the can, and stir the water more, which I cover in my evaluation.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "I'm doing my IB Chemistry internal assessment on \"How does the chain length of an alcohol affect its enthalpy of combustion?\". Can you write the conclusion? Around 400 words. Casual tone please.",
+ "inputs": null,
+ "genre": "ib_ia",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 453
+}

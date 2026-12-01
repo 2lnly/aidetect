@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:048",
+ "batch": "g2_sonnet",
+ "task": "048",
+ "text": "**The role of the immune system in fighting infection**\n\nBasically, the immune system's job is to spot anything that doesn't belong in your body (like bacteria and viruses) and get rid of it. It does this in a few different ways, and I'll go through the main ones.\n\n**1. Barriers (first line of defence)**\n\nBefore anything even gets inside, your body has some non-specific defences like skin, which acts as a physical barrier, and stomach acid, which kills a lot of germs you swallow. Mucus and hairs in your nose and airways also trap microbes. If a pathogen gets past these, the immune system kicks in.\n\n**2. Phagocytes (non-specific response)**\n\nPhagocytes are white blood cells that engulf pathogens. They recognise something as foreign, wrap around it, and take it into a vesicle called a phagosome. Then lysosomes fuse with it and release enzymes that break the pathogen down. This is called phagocytosis, and it happens quickly and doesn't depend on which pathogen it is.\n\n**3. Specific response (lymphocytes)**\n\nThis is the clever bit. Each pathogen has antigens on its surface, which are proteins that the body sees as \"foreign\". After a phagocyte has digested a pathogen, it puts the antigens on its own surface and becomes an antigen-presenting cell. Then the following things happen:\n\n- **T helper cells** with a matching receptor bind to the antigen and get activated. They release chemicals (cytokines) that stimulate other immune cells.\n- **B cells** with the right receptor also bind to the antigen. With help from the T cells, they divide by mitosis (clonal selection and expansion) and turn into **plasma cells**, which release lots of **antibodies**.\n- Antibodies are specific to that antigen. They stick to the pathogens, which makes it easier for phagocytes to find them and destroy them, and they can also clump pathogens together (agglutination).\n- **T killer cells** (cytotoxic T cells) attack and destroy body cells that have been infected, like cells with a virus inside.\n\n**4. Memory cells**\n\nSome of the B and T cells become **memory cells**, which stick around in the body for a long time. If the same pathogen comes back, the memory cells recognise it straight away and the secondary response is much faster and stronger. This is why you usually don't get chickenpox twice, and it's also the basis of how vaccines work.\n\n**Summary**\n\nSo overall, the immune system defends you by blocking pathogens, engulfing them with phagocytes, and then making a targeted response with antibodies and T cells, and then remembering the pathogen for next time. All of this is what makes it possible to fight off infection, and without it even small infections could be fatal.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Answer this exam question: Explain the role of the immune system in fighting infection. (8 marks) keep it chill and informal",
+ "inputs": null,
+ "genre": "exam",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 446
+}

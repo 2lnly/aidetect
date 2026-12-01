@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:008",
+ "batch": "g2_sonnet",
+ "task": "008",
+ "text": "**MEMO**\n\n**To:** Leadership Team\n**From:** [Your name]\n**Date:** [Date]\n**Re:** Where we land on remote work\n\n---\n\n**The short version**\n\nWe need a clear remote work policy, and I think a hybrid model is the best bet. Right now different teams are doing different things, people are confused about what's allowed, and it's starting to feel unfair. Here's what I'd suggest.\n\n**What's going on**\n\nSince the pandemic, most of our staff have gotten used to working from home at least some of the time. When we ask people what they want, the answer is pretty consistent: flexibility. But managers also tell us collaboration and onboarding feel harder when no one's in the building. Both things are true, and we should plan around that.\n\n**Options**\n\n1. **Fully in-office.** Simple to run and good for team culture, but we'd likely lose people to competitors who offer flexibility, and we'd have to keep paying for the space.\n2. **Fully remote.** Saves on office costs and widens our hiring pool. The downside is weaker connection between teams and a harder time for new starters.\n3. **Hybrid (my pick).** Set a core number of in-office days, say two or three a week, with the rest remote. Teams pick which days so they overlap.\n\n**Why hybrid**\n\n- It keeps most of the flexibility people want.\n- We still get face-to-face time for brainstorming, mentoring and building relationships.\n- It's a middle path that most of our peers are already adopting, so it shouldn't hurt recruiting.\n- We could probably downsize some office space over time.\n\n**Things to watch out for**\n\n- **Fairness.** Some roles (reception, facilities, lab or customer-facing work) can't go remote. We should be upfront about this and think about other perks for those staff.\n- **Remote staff getting overlooked.** Managers need to make sure promotions and good projects don't only go to whoever's in the room.\n- **Equipment and costs.** Do we help with home office setup or internet? I'd suggest a one-off allowance.\n- **Security.** We should recheck our VPN and device rules.\n\n**Next steps**\n\n- Agree on the broad approach at our next meeting.\n- Run a quick staff survey to check we're not missing anything.\n- Trial for three months, then review and adjust.\n\nLet me know your thoughts, and I'm happy to put together costs if it'd help.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a policy memo on remote work options for staff for a company's leadership team. Casual tone please.",
+ "inputs": null,
+ "genre": "memo",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 389
+}

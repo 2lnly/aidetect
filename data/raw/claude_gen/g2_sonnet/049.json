@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:049",
+ "batch": "g2_sonnet",
+ "task": "049",
+ "text": "**Cars out: Old Town goes pedestrian, to cheers and some grumbling**\n\nOn Monday morning, the first without traffic, a delivery driver named Tomasz Wrobel sat in his van at the edge of the old town's cobbled quarter and stared at a bollard that had not been there on Friday.\n\n\"Nobody asked me,\" he said. \"I've delivered here for eleven years.\"\n\nBehind him, a few streets inside the new restricted zone, a group of schoolchildren walked to class down the middle of a road where, a week earlier, they would have had to wait on the pavement for buses.\n\nThe city council voted in March to close the old town to private cars, with limited exceptions for residents with permits, emergency vehicles and deliveries between 6 and 10 a.m. The ban covers roughly 40 streets and about 12,000 residents. Councillors approved it by 28 votes to 19.\n\nOfficials say the aim is to cut air pollution and noise in a district whose narrow streets were never designed for traffic. Nitrogen dioxide readings in the area have exceeded the legal limit in five of the past seven years, according to the city's own monitoring. Mayor Elena Marković said at the launch that the district \"belongs to the people who walk in it, not to the people who drive through it.\"\n\nShop owners are split. Katarina Novak, who runs a small bakery on Kirchgasse, said her sales rose on the first day. \"People stayed longer. They looked in the window. Before, they just hurried past,\" she said. Across the square, a jeweller who gave only his first name, Anton, said he worries about older customers who cannot manage the walk from the nearest car park. \"A seventy-year-old doesn't want to haul a bag half a kilometre,\" he said.\n\nThe council says it will run a shuttle minibus every ten minutes from two car parks on the edge of the zone, and disabled badge holders will be allowed to drive in. Critics say the shuttle schedule is too thin for the first month, and that parking charges on the outskirts have gone up.\n\nSimilar schemes elsewhere offer mixed lessons. Studies of pedestrian zones in several European cities have generally found falls in pollution and traffic injuries, although the effect on retail has varied depending on how easy it is to reach the area by other means. The council has promised a review after twelve months, with figures on air quality, footfall and business takings.\n\nFor now, the old town sounds different. On Tuesday afternoon, the loudest thing on Kirchgasse was a busker with an accordion. A cyclist rang her bell twice, though no one seemed to be in her way.\n\nWrobel, the delivery driver, was unconvinced. \"It's quiet, sure,\" he said, reversing out of the zone. \"But somebody still has to bring the bread.\"",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a news article about a city banning cars from its old town. Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "news",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 470
+}

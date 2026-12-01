@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:034",
+ "batch": "g2_sonnet",
+ "task": "034",
+ "text": "# I Gave Up Sugar for 30 Days. Here's What Actually Happened.\n\nA month ago I decided to see what would happen if I cut sugar out completely. Not for any big health reason, just curiosity. I'd been snacking my way through every afternoon and wondered how much of that was habit and how much was real hunger. So for 30 days I skipped the obvious stuff: sweets, biscuits, fizzy drinks, desserts and anything with added sugar in the ingredients.\n\n## Week one: not fun\n\nI'll be honest, the first week was rough. By day two I had a headache that wouldn't go away, and it came back on and off for the next few days. The cravings were the worst part. I kept thinking about chocolate at about 3 pm every day, almost like clockwork. Apparently this is pretty common when you cut sugar suddenly, because your body has to adjust. I drank a lot of water, ate more protein, and got through it, but I won't pretend I was cheerful.\n\n## Week two: things get better\n\nSomewhere around the start of week two, something shifted. The headaches stopped, the cravings got quieter, and I realised I had more energy than usual. The mid-afternoon slump that I'd just accepted as normal was mostly gone. I'm not saying this is a miracle cure, and it could be partly because I was also eating more real food and fewer processed snacks, but the difference was noticeable.\n\n## The rest of the month\n\nBy weeks three and four it had become easier. Fruit started tasting sweeter, which was kind of a surprise. I also thought my skin looked a bit better, with fewer spots than usual, though I can't say for sure that it was the sugar. It could easily have been the extra water or just luck, so I'd take that one with a pinch of salt.\n\n## Would I do it again?\n\nYes, but not so strictly. Having zero sugar for a month was a useful experiment, but it also made social things tricky, like birthdays, meals out and trying to read labels in the supermarket. If I did it again I'd aim for cutting down rather than cutting out, maybe keeping treats for weekends or special occasions.\n\nThe biggest thing I took away is how much of my sugar habit was automatic. Once I stopped, I noticed how often I'd been reaching for something sweet without really wanting it. That alone made it worth trying.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Turn these notes into a blog post:\n\n- tried no sugar for 30 days\n- first week headaches, cravings\n- week 2 more energy\n- skin better?\n- would do again but not so strict",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 416
+}

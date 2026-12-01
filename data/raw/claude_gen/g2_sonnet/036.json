@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:036",
+ "batch": "g2_sonnet",
+ "task": "036",
+ "text": "# Your tap water probably has tiny bits of plastic in it, new study says\n\nSo, here's something to think about next time you pour a glass of water: scientists have found microplastics in tap water samples from a whole bunch of places, and it's pretty hard to avoid.\n\nThe study, published this week by a team of university researchers, tested 150 tap water samples collected from households across 12 cities. Microplastics, which are plastic fragments smaller than 5 millimetres, turned up in 83 percent of them. On average, the researchers counted around 4 particles per litre, although some samples had far more than that.\n\n\"We weren't expecting it to be quite so widespread,\" said lead author Dr Hannah Reyes. \"These particles are so small that standard water treatment doesn't catch all of them. They get through the filters and end up coming out of your tap.\"\n\nMost of what they found were tiny fibres and fragments. The team thinks these come from a mix of sources, including clothing that sheds synthetic fibres in the wash, tyre dust, worn-down packaging and even the pipes themselves. Once they're in rivers and reservoirs, they're hard to get back out.\n\nNow, before you start panicking and buying a lorry-load of bottled water, there are a few things worth knowing. First, bottled water isn't automatically better. Earlier research has found microplastics in plenty of bottled brands too, sometimes at higher levels. Second, scientists still don't really know what these particles do to our bodies. Some lab studies suggest they could cause inflammation, but there isn't solid evidence yet that the amounts in drinking water are harmful to people.\n\n\"I don't want people to be scared,\" Reyes said. \"What we want is for water companies and governments to take it seriously and fund more research, so we can actually figure out whether there's a risk.\"\n\nA spokesperson for the national water industry body said that tap water remains safe to drink and meets all current standards, but added that the industry is \"keeping a close eye\" on the research and is open to updating treatment methods if needed.\n\nIn the meantime, researchers say there are small things people can do, like washing synthetic clothes less often or using a filter on the washing machine, which can reduce how many fibres get washed into the water system in the first place.\n\nThe team plans to carry on with the work next year, looking at how microplastic levels change through the seasons and whether certain types of home water filters actually make a difference.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a news article about a study finding microplastics in tap water. Casual tone please.",
+ "inputs": null,
+ "genre": "news",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 427
+}

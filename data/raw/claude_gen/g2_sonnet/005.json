@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:005",
+ "batch": "g2_sonnet",
+ "task": "005",
+ "text": "# Report: Sleep and Phone Use Among Students\n\n## Introduction\nThis report presents the results of a survey on sleep habits among 120 students, with a focus on how much sleep they get on school nights and what affects it.\n\n## Findings\nSixty-four percent of respondents (around 77 students) said they sleep for fewer than seven hours on school nights. This is below the amount generally recommended for teenagers, which is eight to ten hours.\n\nThe most common reason given was phone use in bed. Many students reported scrolling, messaging or watching videos before sleeping, which delays the time they fall asleep.\n\nThere are also signs that tiredness may be affecting school performance. Students appeared to get lower grades in morning classes, although the data here is not conclusive. The survey was not designed to prove that lack of sleep caused the lower grades, and other factors could be involved.\n\n## Conclusion\nThe survey suggests that lack of sleep is common among students and that phones are a major contributor. While the link to morning grades needs further investigation, the overall results indicate a problem worth addressing.\n\n## Recommendation\nIt is recommended that students stop using their phones after 10 pm. This would give more time to wind down and could help students reach a healthier amount of sleep. A follow-up survey after a few months could show whether the change has made a difference.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "can you write a short report from my notes?\n- survey of 120 students\n- 64% sleep under 7 hours on school nights\n- phones in bed main reason\n- lower grades in morning classes?\n- recommend: no phones after 10",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 235
+}

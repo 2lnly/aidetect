@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:000",
+ "batch": "g2_sonnet",
+ "task": "000",
+ "text": "**Summary: The 2024 Minimum Wage Increase**\n\nIn 2024, the minimum wage rose by 10%, and the early evidence shows a mixed picture. Some small firms responded to higher labour costs by cutting their employees' hours rather than laying anyone off, and teen employment fell slightly. At the same time, low earners saw their wages go up, so the policy did deliver gains for many of the workers it was meant to help.\n\nThese results feed into a long-running debate about how labour markets actually work. In a perfectly competitive market, a wage floor set above the equilibrium wage should reduce employment, because firms hire fewer workers when each one costs more. The small drop in teen employment and the cut in hours fit this prediction. In a monopsony model, however, employers have wage-setting power and pay workers less than the value of what they produce. In that case a higher minimum wage can raise pay without reducing employment, and may even increase it. The rise in earnings for low-paid workers is consistent with this view.\n\nOverall, the 2024 evidence does not settle the argument. Hours cuts and weaker teen employment support the competitive model, while higher wages for low earners support the monopsony one. The key point for our class is that the effect depends on how much market power employers have, which is why economists continue to disagree about the right level for a minimum wage.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Turn these notes into a summary for my economics class:\n\n- minimum wage up 10% in 2024\n- some small firms cut hours\n- teen employment slightly down\n- but wages up for low earners\n- debate: monopsony vs competitive markets",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 237
+}

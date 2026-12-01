@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:051",
+ "batch": "g2_sonnet",
+ "task": "051",
+ "text": "Honestly the \"little money\" part matters less than people think. What matters is getting in the habit early. A few things that helped me:\n\n**Sort out the boring stuff first.** Before you buy anything, make sure you've got a small emergency fund (even a month's worth of basic costs) and that you're not carrying credit card debt. If you've got a card at 22% interest, paying that off is a guaranteed 22% return, and no investment will reliably beat that.\n\n**Check your workplace pension or employer match.** If your job offers to match contributions, that's free money. Take it before anything else.\n\n**Use a low-cost index fund.** I know it sounds dull, but for most people a broad index fund (something that tracks the whole stock market) is the way to go. You don't have to pick winning stocks, and the fees are tiny. Look at the fee, usually called the expense ratio or OCF, and try to stay under about 0.2%. High fees eat you alive over decades.\n\n**Start small and automate it.** Lots of brokers now let you invest with £/$25 or even less per month, and some let you buy fractions of a share. Set up a standing order for the day after payday so you never see the money. I started with $50 a month and bumped it up whenever I got a raise.\n\n**Don't try to time the market.** The market will drop at some point, and that will feel horrible. If you're investing for 10+ years, just keep going. Investing a fixed amount every month means you buy more when prices are low and less when they're high.\n\n**Things I'd avoid when starting out:**\n- Day trading and anything where someone's promising big returns\n- Crypto or individual stocks as your main thing (fine as a tiny side bet if you really want, but not the core)\n- Paying for \"advice\" from someone who earns commission on what they sell you\n\nAlso, look into whether your country has a tax-advantaged account (like an ISA in the UK, or a Roth IRA/401k in the US). They can save you a lot over time, and the rules are different depending on where you live, so it's worth reading up on it.\n\nLastly, I'm not a financial adviser, and your situation might be different, so take this as general stuff. But if you do just those few things (clear debt, small buffer, cheap index fund, automate it), you're already ahead of most people. Good luck!",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Someone on a forum asked: \"How do I start investing with little money?\" Write a helpful reply. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 418
+}

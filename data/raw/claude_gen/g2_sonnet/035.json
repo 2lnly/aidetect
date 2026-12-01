@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:035",
+ "batch": "g2_sonnet",
+ "task": "035",
+ "text": "Here's a paragraph you can use or adapt:\n\nFootfall counts were collected at eight sites across the town, with each count lasting ten minutes. The highest pedestrian flow was recorded at Market Square, with 412 people passing in ten minutes, and the numbers generally fell as the distance from the town centre increased. This pattern partly supports the Burgess concentric zone model, which predicts that activity and land value are highest in the central business district and decline outwards. However, the results were not fully consistent with the model. Site 6, located near the station, was a clear anomaly, as its footfall was higher than its distance from the centre would suggest. This is likely because the station acts as a transport hub that brings a steady flow of commuters regardless of the surrounding land use, which the Burgess model does not take into account. Overall, the data suggest that the model gives a useful general description of how pedestrian activity changes with distance, but that local factors such as transport links can disrupt the expected pattern.\n\nSince you only counted for ten minutes at each site, you might also want to mention the time of day and the limited sample size as limitations in your evaluation.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Turn these notes into a paragraph for my geography IA:\n\n- footfall counts at 8 sites\n- highest at market square (412/10min)\n- drops with distance from centre\n- anomaly site 6 near station\n- supports Burgess model partly",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 207
+}

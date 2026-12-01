@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:014",
+ "batch": "g2_sonnet",
+ "task": "014",
+ "text": "Since I don't know which phone you bought, here is a review written around a typical budget phone. Edit the details so they match yours, since your own experience is what makes a review useful.\n\n---\n\n**Budget smartphone review after a few months: good enough, and then some**\n\n**Rating: 4/5**\n\nI picked up this phone mainly because I didn't want to spend flagship money on something I might drop on a pavement. After a few months of daily use, I'm pleasantly surprised by how much I get for the price.\n\n**Performance**\n\nDay to day, it's smooth enough. Messaging, browsing, maps, music and video all run without trouble. Where you notice the budget processor is in heavier tasks: large games take longer to load and sometimes stutter, and switching between lots of apps can cause a brief pause as things reload. If you mostly use social media and streaming, you will probably never notice.\n\n**Battery**\n\nThis is the highlight. I get comfortably through a full day and often into the next morning with normal use. Charging is slower than on pricier phones, taking about two hours from empty, but I charge overnight so it hasn't bothered me.\n\n**Screen**\n\nThe display is bright enough indoors and fine for video. Outdoors in direct sunlight it can be hard to read, and the colours aren't as rich as on an OLED flagship. For the price, though, I have no real complaints.\n\n**Camera**\n\nGood in daylight, mediocre in low light. Photos taken at night tend to be grainy and soft. The main camera is perfectly decent for social media and everyday snaps; the secondary lenses feel like they are there to fill out the spec sheet.\n\n**Software**\n\nIt runs a fairly clean version of Android with a few pre-installed apps I deleted. The big question with budget phones is updates, and the manufacturer promises only a couple of years of support, so I wouldn't count on keeping it for five years.\n\n**Pros**\n- Excellent battery life\n- Great value\n- Headphone jack and expandable storage\n\n**Cons**\n- Weak in low light\n- Slow charging\n- Limited update support\n\n**Verdict**\n\nIf you need a reliable phone without spending a lot, this is an easy recommendation. You give up some speed and camera quality, but you keep what matters for everyday use.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a review of a budget smartphone I bought a few months ago.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 385
+}

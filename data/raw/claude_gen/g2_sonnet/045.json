@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:045",
+ "batch": "g2_sonnet",
+ "task": "045",
+ "text": "**Review: my reusable water bottle (a few months in)**\n\nOk so I bought this water bottle at the start of term and I've been using it basically every day since, so I feel like I can say something about it now.\n\nIt's a 750ml stainless steel one, in dark green, and it cost around £22, which felt like a lot at the time for a bottle but I'd been told by my flatmate that the cheap ones are rubbish. I've mostly taken it to lectures, the gym and the library.\n\n**What's good**\n\nThe insulation is actually really good. I put ice in it in the morning and it's still cold by the evening, which is pretty useful because I hate lukewarm water. I've also put tea in it a couple of times when it was freezing and it stayed warm for hours. It doesn't leak either, even when I throw it in my bag with my laptop, which was my main worry. I've had a couple of bags get soaked from other bottles before so this was a big deal for me.\n\nIt's also pretty tough. I've dropped it down the stairs in halls twice and it's got a dent on the bottom but still works fine.\n\n**What's not so good**\n\nThe lid is annoying to clean. There's a little rubber ring inside it that gets grimy and you have to pull it out to wash it properly, and I'll be honest, I didn't do that for the first month. When I finally did there was some gross stuff in there. So that's partly my fault, but a simpler lid would help.\n\nThe mouth is also a bit narrow, so it's hard to get ice cubes in, and I can't fit my hand in to clean the bottom. I ended up buying a bottle brush for about £3.\n\nAlso the paint on the outside has started to chip a bit near the bottom. It doesn't affect anything, it just looks a bit worse than when I got it.\n\n**Overall**\n\nI'd give it 4 out of 5. It does what it's supposed to, and I definitely drink more water now than I used to, which I guess is the point. It's saved me from buying plastic bottles too, which is nice, since I was getting through one every day at one point. If you're a student and you're thinking about getting one, I'd say it's worth it, just look for one with a wider opening and a lid that's easy to take apart.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a review of a reusable water bottle I bought a few months ago. Write it like a first-year university student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 422
+}

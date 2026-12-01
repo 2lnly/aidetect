@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:022",
+ "batch": "g2_sonnet",
+ "task": "022",
+ "text": "**Subject:** Day off request - Friday [date]\n\nHi [Manager's name],\n\nI'd like to request a day of annual leave next Friday, [date]. I have a personal commitment that day.\n\nI'll make sure everything urgent is wrapped up before I go, and I'm happy to hand over anything that needs attention while I'm out. If there's a deadline or meeting that day that I should know about, please let me know and I can plan around it.\n\nLet me know if that works for you.\n\nThanks,\n[Your name]",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write an email to my manager about requesting a day off next Friday.",
+ "inputs": null,
+ "genre": "email",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 87
+}

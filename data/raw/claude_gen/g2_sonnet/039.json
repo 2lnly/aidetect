@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:039",
+ "batch": "g2_sonnet",
+ "task": "039",
+ "text": "**CAS Reflection: Beach Clean-Up**\n\nFor my CAS project this term I helped organise a beach clean-up with a group from my halls. To be honest, I only signed up at first because my friend Jess was going and I needed some service hours, but it ended up being one of the more memorable things I've done this year.\n\nWe went on a Saturday morning in March. It was freezing, and I made the mistake of wearing trainers that I didn't mind getting dirty, which turned out to mean soaking wet by about ten minutes in. There were around fifteen of us, and we got given gloves and bin bags by a local conservation group. We split into pairs and each took a section of the beach.\n\nI thought we'd mostly be picking up the odd crisp packet or bottle. What we actually found was way more than that. There was a lot of tiny plastic, like bits of rope, bottle caps and these little pellets I later found out are called nurdles. We also found a shopping trolley half buried in the sand, which took four of us to pull out. In the end we collected about 38 bags of rubbish in three hours. At the end one of the volunteers weighed it and it came to over 120 kg. I was properly shocked by that, because the beach looked fairly clean from far away.\n\nWhat I took from this is that the problem is bigger and more hidden than I'd realised. I've always sort of known plastic pollution was a thing, but seeing it in person is different from reading about it in lectures. It also made me think about my own habits, like how many single-use things I use without thinking, especially takeaway coffee cups. I've started carrying a reusable cup since then, although I have forgotten it a few times.\n\nI think I met some of the CAS learning outcomes through this. I showed commitment by turning up on a cold morning when I could have stayed in bed, and I worked with other people, including some I'd never met before. I also thought about the ethical side of the issue, like whether companies or individuals should be responsible for the waste. Honestly I'm still not sure, but I think it's both.\n\nSomething I could have done better is the planning. I only helped with the organising near the end, so I didn't contribute much to things like getting permission or advertising it. Next time I'd get involved earlier and try to get more people to come, as we only had about fifteen and I think more would have shown up if we had put posters up around campus.\n\nOverall it was tiring but worth it. I'd like to do another one in the summer, maybe a monthly one, and I'm going to ask the society if they can run it regularly.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a CAS reflection about a beach clean-up project. Write it like a college student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "cas",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 485
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:002",
+ "batch": "g2_sonnet",
+ "task": "002",
+ "text": "When I was eleven I broke my mother's radio. I wanted to know where the voices came from, so I unscrewed the back with a butter knife and found a small green board covered in tiny parts that obviously did something. I couldn't put it back together. She wasn't angry, which surprised me. She just handed me a screwdriver that actually fit and said, \"Next time, use the right one.\"\n\nThat is more or less how I got into computing, although it took me years to see it that way. For a long time I thought of myself as someone who liked taking things apart. Then at fourteen I borrowed a Python book from the library, mostly because it had a snake on the cover, and discovered that you could take apart problems too. My first real program was a tool to work out the cheapest way to split a restaurant bill among friends with different orders. It was ugly and it had bugs, and my friends refused to use it. I was thrilled anyway.\n\nWhat I enjoy is the moment when something that confused me for an hour suddenly makes sense. Last year I spent three evenings trying to find out why my school's timetable app crashed whenever two classes shared a room. The fix was a single misplaced comparison, one character long. I laughed out loud at my desk. I've learned that debugging is mostly patience and being willing to be wrong in small, specific ways until you are right.\n\nI volunteer on Saturdays at a community centre where older residents bring in phones and tablets they can't make work. Teaching helps me more than I expected. When a seventy-year-old asks why the screen keeps rotating, I can't answer with jargon. I have to understand the thing well enough to explain it with a tea tray. Mrs. Okafor, one of my regulars, told me last month that I was the first person who hadn't made her feel stupid about it. I think about that comment more than I think about my exam results.\n\nI'm not interested in computer science because I want to build the next big app. I'm interested because I keep finding questions I can't answer yet. How does a search engine decide what matters? Why do some programs scale and others collapse? Who gets left out when software is designed for the average user? I want four years of people who can show me where to look.\n\nI still have the radio, by the way. It sits on my shelf with the back off. I never did fix it, and I've decided that's fine.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a personal statement for a computer science degree. Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "personal_statement",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 439
+}

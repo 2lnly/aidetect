@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:018",
+ "batch": "g2_sonnet",
+ "task": "018",
+ "text": "[Your Name]\n[Your Address]\n[City, Postcode]\n[Phone Number] | [Email Address]\n\n[Date]\n\n[Hiring Manager's Name]\n[Store Name]\n[Store Address]\n\nDear [Hiring Manager's Name],\n\nI am writing to apply for the Retail Sales Associate position at [Store Name], as advertised on [where you found the listing]. I enjoy helping people find what they need, and I would be glad to bring my energy and reliability to your team.\n\nIn my previous role as [previous job, e.g. a customer service assistant at XYZ], I worked directly with customers every day, handling enquiries, operating the till and keeping the shop floor tidy and well stocked. I learned how to stay calm during busy periods, how to listen carefully to what a customer is asking for, and how to recommend products without being pushy. [If relevant: I regularly met or exceeded my sales targets, and I was complimented by my manager for my friendly manner.]\n\nI believe the following qualities would make me a good fit for the role:\n\n- **Customer focus.** I take pride in making every customer feel welcome, whether they are browsing or have a problem to solve.\n- **Teamwork.** I am happy to help colleagues with restocking, cleaning or covering a shift when needed.\n- **Reliability.** I am punctual and organised, and I take care with cash handling and stock checks.\n- **Willingness to learn.** I pick up new systems and product information quickly, and I welcome feedback.\n\nI am familiar with [your store] and admire [something specific, e.g. its range, its approach to customer service or its community involvement]. I would be excited to contribute to that reputation.\n\nI am available to work flexible hours, including evenings and weekends. Thank you for considering my application. I have attached my CV and would welcome the chance to discuss my application in an interview.\n\nYours sincerely,\n\n[Your Name]",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a cover letter for a retail sales associate position.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 307
+}

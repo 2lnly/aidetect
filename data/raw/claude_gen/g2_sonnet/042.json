@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:042",
+ "batch": "g2_sonnet",
+ "task": "042",
+ "text": "Subject: Day off next Friday?\n\nHey [Manager's name],\n\nHope your week's going okay. I wanted to ask if I could take next Friday off. I've got a personal thing to take care of and it'd be great to have the full day.\n\nI'll make sure everything on my plate is wrapped up before I go, and I can hand off anything urgent to [colleague] so nothing gets stuck. Happy to be flexible if there's a deadline that day, so just let me know.\n\nLet me know if that works for you!\n\nThanks,\n[Your name]",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write an email to my manager about requesting a day off next Friday. keep it chill and informal",
+ "inputs": null,
+ "genre": "email",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 94
+}

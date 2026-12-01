@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:019",
+ "batch": "g2_sonnet",
+ "task": "019",
+ "text": "I'll be straight with you: I can't guarantee any text will pass as human. Detection tools are hit and miss, and they flag real students' work all the time. What I can do is write it plainly and specifically, which is what makes reflections read like a person. You should swap my details for yours. The real moments, the names, what really went wrong, are what will make it yours (and CAS reflections are supposed to be personal anyway).\n\n---\n\n**CAS Reflection: Starting the School Podcast**\n\nThe idea started as a joke. My friend Leo and I were complaining in the cafeteria that nobody knew what was going on at school, and he said, \"We should just make a podcast.\" I laughed. Two weeks later we were sitting in the music practice room with a borrowed microphone and a laptop, trying to record our first episode.\n\nIt was awful. I said \"um\" about forty times. Leo's laugh kept cracking, and we had to start over because a door slammed in the corridor. When I played it back I wanted to delete the whole thing. But we posted it anyway, mostly because we'd already told people we would.\n\nThe next few weeks were a lot messier than I expected. I'd assumed the hard part would be the talking. In fact, it was everything around it: getting teachers to agree to be interviewed, finding a time that worked, working out how to edit out the background hum. I spent one entire Sunday trying to fix a recording where the audio was out of sync, and it turned out I'd saved it in the wrong format. I nearly gave up that day.\n\nWhat kept me going was the first time someone I didn't know said they'd listened. A year 9 student stopped me near the lockers and told me she liked the episode about exam stress. That sounds small, but it surprised me. I'd been so focused on the equipment that I had forgotten people would actually hear it.\n\nI also learned something about working with a team. By episode five we had four people, and we disagreed constantly about what to cover. I wanted serious topics, and Mina wanted funny ones. We eventually settled on alternating, which taught me that compromise doesn't mean you lose. Some of our best episodes came out of that tension.\n\nLooking back, I think the biggest change has been in how I handle being bad at something. In the beginning, I was embarrassed by every mistake. Now I can listen to an old episode and just smile at how clumsy it was. I want to carry that into other things, since I tend to avoid whatever I'm not immediately good at.\n\nNext term I'd like to bring in more voices, like younger students and maybe some staff, and to get better at planning ahead rather than recording the night before. We have ten episodes out. I'm proud of that, even if the first one is still horrible.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a CAS reflection about starting a school podcast. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "cas",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 500
+}

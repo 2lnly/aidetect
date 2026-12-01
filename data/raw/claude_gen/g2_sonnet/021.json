@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:021",
+ "batch": "g2_sonnet",
+ "task": "021",
+ "text": "I can write this, but I don't know which desk you have, so I've written it around a typical electric standing desk. Change the details to match yours.\n\n---\n\n**Standing desk review after a few months: the best thing I've bought for my home office**\n\n**Rating: 4.5 out of 5**\n\nI bought this desk after a few too many days of sitting hunched at a dining chair, and I have to admit it has changed how I work. Here's how it has held up.\n\n**Setup**\n\nAssembly took me roughly 45 minutes with the included tools. The instructions were clear, though the frame is heavy, so having a second person to help flip the desk over made life much easier. The cable tray under the desktop was a nice touch.\n\n**Build and stability**\n\nThe desk feels solid. Even at standing height, there is only a slight wobble when I type hard, and I only notice it at the very top of the height range. The desktop has a smooth finish that has resisted scratches and coffee rings so far.\n\n**Height adjustment**\n\nAn electric motor raises and lowers the desk at the press of a button, and it takes about 15 seconds to go from sitting to standing. It's quiet enough that I can change position during a call without anyone noticing. The memory presets are great: one for sitting, one for standing. I use them every day.\n\n**Does it help?**\n\nHonestly, yes, though not in the way I expected. I don't stand all day. I alternate, usually standing for about an hour at a time. My lower back feels better, and I feel less sluggish in the afternoons. The change I didn't predict is that I'm more likely to stand up and move around, because the desk makes changing position so easy.\n\n**Downsides**\n\n- It's heavy and hard to move around.\n- Cables need managing, since they can tangle or get pulled when the desk goes up.\n- A standing mat is almost a must, as your feet get sore on hard floors after a while.\n- The price is higher than a normal desk.\n\n**Verdict**\n\nIf you spend a lot of the day at a computer, a standing desk is a worthwhile investment. This one is sturdy, smooth and easy to use, and I'd buy it again.\n\n---\n\nIf you share the brand, size and what you liked or disliked, I can make it more specific.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a review of a standing desk I bought a few months ago.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 406
+}

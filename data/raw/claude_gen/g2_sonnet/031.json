@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:031",
+ "batch": "g2_sonnet",
+ "task": "031",
+ "text": "**Local startup wants your old phone, and they're not gonna let it go to waste**\n\nA small tech startup called ReLoop launched a new recycling scheme this week that lets people send in their old phones, and the company says it hopes to keep thousands of devices out of landfill in the first year.\n\nThe scheme, which started on Monday, works pretty simply. You order a free postage bag from the ReLoop website, put your old phone in it, and post it back. The company then checks if the phone can be fixed and resold. If not, it gets taken apart so the metals inside, like gold, cobalt and copper, can be reused.\n\nFounder Maya Okafor said she got the idea after finding four broken phones in her own kitchen drawer. \"I realised I wasn't the only one,\" she said. \"Everyone has a drawer like that. People just don't know what to do with the phones, so they keep them or throw them in the bin.\"\n\nAccording to UN estimates, around 5.3 billion phones were expected to be thrown away globally in a single year, and only a small share of them are properly recycled. Phones contain materials that are hard to mine and can be harmful if they end up in the ground, so recycling is a pretty big deal for the environment.\n\nPeople who send in a phone get a small payment, depending on the model and its condition, or can choose to have the money donated to a charity. ReLoop is also giving a data wipe for every phone, which the company says follows industry standards, so personal information isn't an issue.\n\nNot everyone is totally sold, though. One environmental group said that recycling is good but that it is better for people to just keep their phones longer in the first place. \"The greenest phone is the one you already own,\" a spokesperson said. Okafor said she agrees and that the company also sells refurbished phones for people who want a cheaper option.\n\nReLoop is starting out in the UK but plans to expand to other European countries next year if the first few months go well. Okafor said the team is still small, with only six employees, but they are \"really excited\" about the response so far. Over 800 people had already signed up by Wednesday afternoon.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a news article about a startup launching a recycling scheme for old phones. Can you write it the way a normal first-year university student would? Not perfect.",
+ "inputs": null,
+ "genre": "news",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 392
+}

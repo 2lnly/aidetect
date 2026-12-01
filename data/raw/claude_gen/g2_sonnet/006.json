@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:006",
+ "batch": "g2_sonnet",
+ "task": "006",
+ "text": "I'd be happy to help, but I don't know which grinder you bought, so here is a review for a generic burr grinder that you can adapt. Swap in your model's name and the details that match your experience.\n\n---\n\n**Four months with my burr grinder: worth it, with a few caveats**\n\n**Rating: 4 out of 5**\n\nI bought this grinder after getting tired of pre-ground coffee going stale within a week. A few months in, it has become the most-used thing on my kitchen counter, and I don't regret the purchase.\n\n**What I like**\n\n- **Grind consistency.** This was the main reason for upgrading, and it makes a clear difference. My pour-over is sweeter and less bitter than it was with the blade grinder I used before. Espresso is harder to dial in, but the stepped settings are fine enough for a decent shot.\n- **Build quality.** It feels solid. The hopper locks in place and nothing rattles.\n- **Ease of use.** One dial for grind size and a timer for the dose. I had it working within five minutes of unboxing.\n\n**What could be better**\n\n- **Noise.** It is loud. Not unbearable, but if anyone in the house is asleep, they will know.\n- **Static and mess.** Grounds cling to the catch container and spill over the counter. A few drops of water on the beans before grinding helps a lot, but I'd have liked the design to deal with it.\n- **Cleaning.** The burrs need a regular brush-out, and getting to them takes a little fiddling. I do it about once a week.\n\n**Value**\n\nFor the price it offers a lot. You can spend much more and get more precision, but for a home setup I doubt most people would notice.\n\n**Verdict**\n\nIf you are still using pre-ground coffee or a blade grinder, a good burr grinder is probably the best upgrade you can make to your coffee. This one does the job well, and I'd recommend it as long as you can live with the noise.\n\n---\n\nIf you tell me the brand and model, what you brew with (espresso, French press, pour-over) and what you most liked or disliked, I can tailor it.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a review of a coffee grinder I bought a few months ago.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 368
+}

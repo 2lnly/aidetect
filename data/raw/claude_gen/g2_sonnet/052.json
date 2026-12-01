@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:052",
+ "batch": "g2_sonnet",
+ "task": "052",
+ "text": "Here's a cover letter you can adapt. Replace the bracketed parts with your own details.\n\n---\n\n[Your Name]\n[Your Address]\n[Email] | [Phone] | [GitHub / Portfolio link]\n\n[Date]\n\n[Hiring Manager's Name]\n[Company Name]\n[Company Address]\n\nDear [Hiring Manager's Name],\n\nI am writing to apply for the Junior Software Developer position at [Company Name]. I recently completed my [degree/bootcamp] in [subject] at [institution], and I am keen to start my career in a team that builds [type of product, e.g. web applications for healthcare], which is why your company stood out to me.\n\nDuring my studies and personal projects, I have built a strong foundation in [languages, e.g. Python, JavaScript and SQL] and in working with tools such as Git, REST APIs and [framework, e.g. React or Django]. For my final-year project, I designed and built [project description], which [result, e.g. allowed users to track their expenses and was used by 50 classmates]. This taught me how to take an idea from initial planning through to a tested, working product, and how to respond to feedback along the way.\n\nI have also gained experience of working in a team. During [internship/group project], I collaborated with [number] other developers using Agile methods, took part in code reviews and wrote unit tests for my contributions. I learned how important clear communication and readable code are, and I enjoy explaining technical ideas to people who do not have a technical background.\n\nWhat attracts me to [Company Name] is [specific reason, e.g. your focus on accessible design, or your open-source contributions]. I am eager to learn from experienced colleagues, take on new challenges and contribute to the quality of your products from the start.\n\nThank you for considering my application. I have attached my CV and would welcome the opportunity to discuss how my skills could benefit your team.\n\nYours sincerely,\n[Your Name]",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a cover letter for a junior software developer position.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 309
+}

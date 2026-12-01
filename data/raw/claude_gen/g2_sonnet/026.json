@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:026",
+ "batch": "g2_sonnet",
+ "task": "026",
+ "text": "**Subject:** Broken heater at [address], urgent repair needed\n\nDear [Landlord's name],\n\nI am writing about the heater in my flat at [address], which stopped working on [date], over two weeks ago. I first reported the problem on [date] by [phone/email/text], and I followed up on [date], but it has still not been repaired.\n\nWith temperatures dropping, the lack of heating is making the flat cold and uncomfortable, and it is affecting my health and my ability to work from home. [Add any specifics, such as damp or mould, if relevant.] I have been using a small electric heater in the meantime, which is increasing my energy costs.\n\nAs my landlord, you are responsible for keeping the heating in working order, so I would be grateful if you could arrange for a qualified engineer to visit as soon as possible. I am available [days/times] and can provide access to the property.\n\nCould you please confirm by [date, e.g. within three working days] when the repair will be carried out? If I do not hear from you by then, I may need to report the matter to [the local council's housing or environmental health team / a tenants' advice service] and consider other steps available to me as a tenant.\n\nI would much prefer to resolve this quickly and directly, and I appreciate your help.\n\nKind regards,\n[Your name]\n[Phone number]",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write an email to my landlord about a broken heater that hasn't been fixed for two weeks.",
+ "inputs": null,
+ "genre": "email",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 229
+}

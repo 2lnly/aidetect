@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:038",
+ "batch": "g2_sonnet",
+ "task": "038",
+ "text": "Here's a casual cover letter you can tweak. Just fill in the bracketed bits.\n\n---\n\nHi [Hiring Manager's name],\n\nI'm writing to apply for the Retail Sales Associate job at [Store Name]. I've shopped at your store for years, so the chance to actually work there sounds pretty great to me.\n\nI've got [X months/years] of experience working with customers, most recently at [Previous Job], where I helped people find what they needed, ran the till and kept the shop floor tidy. I like talking to people, and I'm good at figuring out what someone's looking for even when they aren't totally sure themselves. I've also learned that a friendly attitude goes a long way when things get busy or a customer is having a bad day.\n\nA few things I'd bring to the team:\n\n- **I'm reliable.** I show up on time, I'm happy to work weekends and holidays, and I don't mind picking up an extra shift when someone needs cover.\n- **I'm comfortable with the basics.** Cash handling, card payments, restocking, and keeping displays looking good are all things I've done before.\n- **I learn fast.** If there's a new product line or system to learn, I'll get on top of it quickly.\n\nI'd love to talk about how I could help your team, and I'm happy to come in for a chat whenever suits you. Thanks a lot for taking the time to look at my application.\n\nBest wishes,\n[Your Name]\n[Phone number] | [Email]",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a cover letter for a retail sales associate position. Casual tone please.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 249
+}

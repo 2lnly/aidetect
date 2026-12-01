@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:053",
+ "batch": "g2_sonnet",
+ "task": "053",
+ "text": "ok so I had the same problem with my old laptop last year (it was so slow I could make tea while waiting for chrome to open). Here's what actually worked for me, roughly in order of how much difference it made:\n\n**1. Check what's eating your resources**\nOpen Task Manager (Ctrl+Shift+Esc on Windows) and look at the CPU, memory and disk columns. If something's using loads of memory or the disk is stuck at 100%, you've found the problem. For me it was a bunch of stuff running at startup that I never even used.\n\n**2. Turn off startup programs**\nIn Task Manager there's a \"Startup\" tab. Disable anything you don't need to have open straight away (Spotify, Steam, random updaters, etc). This made booting up way faster.\n\n**3. Uninstall stuff you don't use**\nOld programs take up space and sometimes run things in the background. I got rid of about 15 things I forgot I had.\n\n**4. Upgrade to an SSD (this is the big one)**\nIf your laptop still has an old hard drive (HDD), changing it to a solid-state drive makes a massive difference. They cost around £30-40 for a basic one, and there are loads of YouTube videos showing how to swap it. It was honestly like getting a new laptop. You'll need to reinstall Windows or clone the old drive, so back up your files first.\n\n**5. Add more RAM**\nIf you only have 4GB, going up to 8GB helps a lot, especially if you have lots of browser tabs open. You need to check whether your laptop actually lets you upgrade it, as some have the RAM soldered in.\n\n**6. Clean it up and keep it cool**\nDust blocks the fans and makes the laptop overheat, which makes it slow down on purpose (thermal throttling). Blowing the vents out with compressed air can help. Also don't use it on a bed or sofa, because that blocks the airflow.\n\n**7. Try a lighter browser setup**\nToo many extensions can slow Chrome down. I got rid of most of mine and it helped.\n\n**8. Last resort: reinstall the OS or use Linux**\nIf nothing else works, a fresh install of Windows gets rid of years of junk. Or you could try a lightweight Linux version like Linux Mint or Xubuntu, which runs well on old hardware. That's a bit more work though.\n\nHope that helps! If you tell us how old the laptop is and how much RAM it has, people can say what's worth upgrading.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Someone on a forum asked: \"How can I make my old laptop run faster?\" Write a helpful reply. Can you write it the way a normal IB Diploma student would? Not perfect.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 421
+}

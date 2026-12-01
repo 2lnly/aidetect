@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:017",
+ "batch": "g2_sonnet",
+ "task": "017",
+ "text": "**Got an old phone in a drawer? This startup wants it**\n\nEveryone has one. That cracked, outdated phone sitting in a drawer or a shoebox, too old to use and too fiddly to bin. A new startup says it has a plan for it.\n\nLoopback, a company founded just over a year ago, launched its phone recycling scheme this week. The idea is simple: drop off your old phone at one of its collection points, post it for free, or have it picked up from your door, and the company will either refurbish it or break it down for parts.\n\n\"We figured out that most people aren't against recycling, they just can't be bothered,\" said co-founder Maya Ellison. \"If it takes more than five minutes, it doesn't happen. So we made it take less than five minutes.\"\n\nAccording to figures often cited by recycling groups, there are millions of unused phones lying around in homes across the country. They contain valuable materials such as gold, copper and cobalt, as well as toxic substances that can leak into the soil if the phones end up in landfill.\n\nHere's how it works. You pack your phone into a pre-paid envelope, or drop it off at a participating shop. The team checks whether it can be fixed up and resold. If it can, it goes into the refurbished market. If not, it's taken apart and the metals and parts are recovered. Anything with personal data is wiped to a certified standard, the company says, and customers get a confirmation.\n\nUsers are also paid a small amount, depending on the age and condition of the device, or they can donate the money to charity. Ellison said that the average payout is expected to be around 15 pounds, though newer models could fetch much more.\n\nNot everyone is convinced yet. Some environmental campaigners say recycling is only part of the answer. \"The best thing is to keep a phone for longer in the first place,\" said one sustainability consultant. \"But if a phone has reached the end of its life, collecting it responsibly is definitely better than leaving it in a drawer.\"\n\nThere are also worries about data. Anyone dropping off an old phone is advised to do a factory reset and remove any SIM or memory cards themselves, just to be safe.\n\nLoopback says it has already partnered with a handful of local shops and universities, and it hopes to roll out collection points nationwide by the end of next year. The company is also in talks with a few phone retailers about offering the service when people buy a new device.\n\nSo, if there's a dusty handset somewhere in your house, it might be time to dig it out.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a news article about a startup launching a recycling scheme for old phones. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "news",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 456
+}

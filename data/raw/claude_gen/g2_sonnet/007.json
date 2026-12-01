@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_sonnet:007",
+ "batch": "g2_sonnet",
+ "task": "007",
+ "text": "I should say up front that I can't promise this will get past a detector. Those tools are unreliable and flag plenty of honestly written work, and the best protection is that the piece really is yours. So treat this as a draft in a plain, personal voice, and please change it so it matches what actually happened to you: the real dates, the real places, the real things you remember. Your own details are what will make it sound like you.\n\n---\n\n**Thirteen Point One**\n\nIn January I signed up for a half marathon in April. I told nobody, because I figured that if I quit, I'd rather do it quietly.\n\nMy first training run lasted eleven minutes. I know because I checked my watch about forty times. My lungs burned, my shins hurt, and a man walking a very old dog overtook me. I went home, ate toast standing up, and thought: this is a terrible idea.\n\nWhat surprised me was that the running itself got easier faster than the rest of it. The hard part was getting out of the door. Mornings in February were dark and wet, and my bed was warm. I developed an elaborate system of bargaining. Just put your shoes on. Just go to the end of the road. Usually, once I was at the end of the road, I kept going.\n\nAround week six I hit a wall that had nothing to do with fitness. I'd had a bad week, a bad grade and a bad argument with a friend, and I ran eight kilometres in a kind of furious silence. Somewhere around the fifth, something loosened. I wasn't happy exactly, but I wasn't carrying it in the same way. That's when I understood why people go on about running. I'd always thought it was a bit smug. I still think a little of it is.\n\nI also learned about my own stubbornness, which is less flattering. In March I ignored a sore knee for two weeks because I didn't want to lose the schedule, and I ended up resting for ten days anyway. My mum, who has never run in her life, said it was the most predictable thing I'd ever done. She was right.\n\nOn the day itself it rained, which seemed fair. The first ten kilometres felt fine, even fun, with strangers handing out jelly babies and a brass band outside a pub. The last three were something else. I remember counting lampposts. I remember a woman holding a sign that said \"You are not a potato,\" which for some reason made me cry. I crossed the line in 2 hours 11 minutes, which is not fast, and I didn't care.\n\nWhat strikes me now, writing this, is how much of it was about ordinary small decisions made repeatedly. I didn't become a different person. I just kept turning up, one cold morning after another, until the thing I'd been afraid of was something I had already mostly done. I'm not sure that applies only to running.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a reflection for my English literature portfolio about training for a half marathon. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "reflection",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 508
+}
