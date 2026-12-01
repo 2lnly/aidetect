@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_sonnet_test:011",
+ "batch": "g5_sonnet_test",
+ "task": "011",
+ "text": "Subject: Missed class on Tuesday and chapter 5 homework\n\nDear Ms Patel,\n\nI'm sorry I missed your class on Tuesday. I had a dentist appointment that I couldn't move.\n\nCould you let me know what homework was set for chapter 5? I'd like to catch up as soon as possible so I don't fall behind.\n\nI also had a quick question about the essay: could you confirm the word count, please?\n\nThank you very much for your help.\n\nKind regards,\n[Your name]",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Turn these notes into an email:\n\n- to: Ms Patel\n- missed class Tuesday, dentist\n- need homework for ch. 5\n- also question about essay word count\n- thanks",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 82
+}

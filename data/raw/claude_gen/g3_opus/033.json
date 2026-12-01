@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_opus:033",
+ "batch": "g3_opus",
+ "task": "033",
+ "text": "**Subject:** Heater still not working\n\nHi [Landlord's name],\n\nHope you're doing well! Just checking in about the heater. It's been about two weeks since it stopped working and it's still out, so I wanted to see where things are at.\n\nI know stuff comes up, but it's getting pretty cold in here now, especially at night, so I'd really like to get it sorted soon. Is someone lined up to come take a look?\n\nI'm around most evenings and weekends if you need me to let someone in, or I'm fine with them coming by while I'm out as long as I get a heads-up.\n\nLet me know when you get a chance. Thanks!\n\nCheers,\n[Your name]\n[Apartment/unit number]\n\n---\n\nIf this one doesn't get a reply in a few days, it's worth sending something a bit firmer and keeping a copy. In a lot of places landlords are legally required to fix heating within a set timeframe, so having it in writing helps.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write an email to my landlord about a broken heater that hasn't been fixed for two weeks. keep it chill and informal",
+ "inputs": null,
+ "genre": "email",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 164
+}

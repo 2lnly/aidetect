@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_sonnet_test:013",
+ "batch": "g5_sonnet_test",
+ "task": "013",
+ "text": "# Council Approves 32-Mile Cycle Lane Network After Heated Debate\n\nCouncillors have voted to approve a new network of protected cycle lanes across the city, ending months of argument over road space, parking and cost.\n\nThe scheme, passed by 11 votes to 6 at a full council meeting on Tuesday evening, will create around 32 miles of segregated lanes linking the city centre with the university, the hospital and several residential districts. Work is due to begin in spring and finish within three years.\n\nThe plan is expected to cost £18.4 million, of which £12 million will come from a government active travel grant. The remainder will be funded from the council's capital budget.\n\nSpeaking after the vote, council leader Helen Brandt said the network would make streets safer for everyone. \"Too many people in this city feel they cannot cycle because they are frightened of the traffic,\" she said. \"This is about giving residents a real choice.\"\n\nRoad safety figures presented to the meeting showed 214 collisions involving cyclists in the past five years, including 19 that resulted in serious injury.\n\nThe proposal drew strong opposition from some traders and residents. Around 140 parking spaces will be removed along the main routes, and a number of shop owners on Mill Road warned that customers would stay away. \"People don't arrive on bikes with their weekly shop,\" said Ahmed Rahman, who runs a hardware store on the street. \"We have been told there will be help, but nobody has said what.\"\n\nThe council has promised a £500,000 fund to support affected businesses and says it will review loading arrangements for deliveries before work starts. Councillor Paul Whitby, who voted against, said the consultation had not gone far enough. \"The people who will live with this every day were not listened to,\" he said.\n\nCycling campaigners welcomed the decision. Joanna Reeve, of the local group Pedal Together, said it was \"a big step\" but cautioned that the quality of the finished lanes would matter. \"Painted lines are no good. They have to be properly separated,\" she said.\n\nA progress report on the first phase is due to come before the council next autumn.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a news article about a local council approving a new cycle lane network.",
+ "inputs": null,
+ "genre": "news",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 362
+}

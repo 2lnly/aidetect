@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_sonnet_test:027",
+ "batch": "g5_sonnet_test",
+ "task": "027",
+ "text": "Okay. Can everyone hear me? Good.\n\nI want to start with a number. Seventy-one. That's the percentage of global emissions since 1988 that come from just a hundred companies. I didn't make that up and I'm not a scientist, I just read it off a report on my phone on the bus this morning. And I thought: that's a hundred companies. We are a school of eleven hundred people, and we're the ones being told to turn off the lights.\n\nDon't get me wrong, turn off the lights. Recycle. All of it helps a bit. But we are being given the small jobs while the big decisions get made somewhere else, by people who won't be here when the consequences arrive. We will.\n\nI'm sixteen. When I'm fifty, I'll be living in a world that's two or three degrees hotter than it is now, unless things change fast. That's not a joke or an exaggeration, that's what the scientists keep saying. My little brother is nine. He's going to grow up with summers we haven't imagined yet.\n\nSo why are we standing in a car park instead of sitting in a lesson? Because we tried the polite way. We wrote letters. We signed petitions. We were told to be patient, that it was complicated, that adults were working on it. And meanwhile, emissions went up again.\n\nSome people say we should be in school, and honestly, I get that. I like school, mostly. But there's no point learning about the future if there won't be one worth having. A day off lessons is a small price compared to that.\n\nHere's what we want. First, our council to publish a real plan to be carbon neutral, with dates attached to it. Not words, dates. Second, solar panels on every public building, including this one. Third, proper bus routes so nobody in this town needs a car just to get to work. These aren't impossible. Other towns have done them.\n\nAnd to everyone who thinks one person can't change anything: look around. There are hundreds of us. Hundreds. Last year there were thirty.\n\nSo here's what I'm asking you. Go home tonight and talk to your family about it. Write to your MP. Come back next month and bring two friends. Be loud, and be annoying, and be hopeful, because being hopeful is the only thing that's ever actually worked.\n\nThank you. Now let's make some noise.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a speech for a school climate strike. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "speech",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 405
+}

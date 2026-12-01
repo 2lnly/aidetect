@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_opus:032",
+ "batch": "g3_opus",
+ "task": "032",
+ "text": "**★★★★☆ Huge upgrade, a couple of annoying quirks**\n\nSo I've had this burr grinder for about four months now and figured I should finally write something up, since I read a ridiculous number of reviews before buying it and they genuinely helped.\n\nQuick background: before this, I was using a cheap blade grinder that basically just smashed the beans into random-sized bits. Some of it would be powder, some would be chunks, and my coffee tasted different every morning. I make pour-over most days and French press on weekends, so I wanted something more consistent without spending a fortune.\n\n**What I love**\n\nThe consistency is the big one. The grounds come out pretty even, and the difference in the cup was obvious from the first brew. My pour-overs stopped tasting bitter and muddy, and I can actually pick up the fruity notes in lighter roasts now, which I thought was just something coffee snobs made up. Turns out it's not.\n\nThere are loads of grind settings, and once you find your sweet spot for each brew method it's easy to switch back and forth. I stuck a bit of tape on the side with my settings marked so I don't have to remember them.\n\nIt's also way quieter than my old one. Not silent, but I can grind at 6:30am without waking up my housemate, which is a win.\n\nSuper easy to use too. Fill the hopper, turn the timer dial, done.\n\n**What bugs me**\n\nStatic. Oh my god, the static. Grounds cling to the inside of the catch bin and some always end up scattered on the counter when I pull it out. A tiny splash of water on the beans before grinding helps a lot (look up \"RDT\" if you haven't heard of it), but I shouldn't have to do that.\n\nIt holds onto some coffee inside the chute too, so the first bit of a fresh dose is partly yesterday's grounds. Not a huge deal for me, but if you're switching between different beans a lot it might annoy you.\n\nThe plastic hopper feels a bit cheap compared to the rest of the machine. Nothing's broken yet, it just doesn't feel premium.\n\nAnd if you're into espresso, this probably isn't the one. The finest setting is fine for a moka pot, but it's not really fine enough (or adjustable enough) to dial in proper espresso shots.\n\n**Cleaning**\n\nThe top burr pops out easily, and I give it a brush every couple of weeks. Takes maybe five minutes. Not bad at all.\n\n**Overall**\n\nFor pour-over, French press, drip or AeroPress, I'd recommend it without thinking twice. It made a bigger difference to my coffee than switching to fancier beans did, honestly. Knocking one star off for the static mess and the slightly flimsy hopper, but I'd still buy it again.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a review of a coffee grinder I bought a few months ago. Casual tone please.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 472
+}

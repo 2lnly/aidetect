@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_sonnet_test:029",
+ "batch": "g5_sonnet_test",
+ "task": "029",
+ "text": "**Reflection: Our Climate Group Project**\n\nWhen I was put in a group for the climate project, I assumed it would be a fairly ordinary experience. Instead it turned into a lesson about teamwork, and mostly about what happens when a team does not work well.\n\nThe biggest challenge was that one member never replied. We messaged her several times in the group chat and individually, and the silence continued for weeks. At first I was irritated, then worried that something might be wrong, and eventually I just accepted that we would have to manage without her. That in itself was uncomfortable. I did not want to report her, but I also did not want her absence to ruin our work. In the end, the remaining members divided up her part of the research, and I ended up taking on the slides as well, since nobody else had the time. It took a lot of evenings, and I felt resentful at points, which I think was understandable but not very productive.\n\nLooking back, though, I see that the problem was not only her. We never agreed on clear deadlines at the start, and we never set up a consistent way to check in. Because everything was left vague, it was easy for a person to drift away without anybody noticing until it was late. I had assumed that people would simply do their part, and that assumption was not realistic.\n\nThe main thing I learned is the importance of setting deadlines early. Having specific dates, even small ones, makes it harder for work to be postponed and makes it clear much sooner when someone is struggling. I also learned that doing a lot of the work alone is not the same as leading, and that I need to speak up about problems sooner instead of hoping they will resolve themselves.\n\nNext time, I plan to do things differently. We will use a shared document so everyone can see what has been done, and we will hold a short weekly check-in, even if it is only ten minutes. That way, any problem becomes visible quickly and can be dealt with while there is still time. I think these simple steps would have saved us a good deal of stress, and I hope to use them in every group project that follows.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Turn these notes into a reflection:\n\n- group project on climate\n- one member never replied\n- I ended up doing slides\n- learned to set deadlines early\n- next time: shared doc + weekly check-in",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 389
+}

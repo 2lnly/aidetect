@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_sonnet_test:004",
+ "batch": "g5_sonnet_test",
+ "task": "004",
+ "text": "Hi everyone, and thank you for coming.\n\nMy name is Jamie Okafor, and I'm running for Student Council President.\n\nLet me start with a confession. Two years ago, I didn't think student council did anything. I thought it was a group of people who organised the end-of-year disco and put up posters. And honestly, if that's all it does, then maybe that's a fair criticism.\n\nBut I've changed my mind, and here's why. Last year, a group of Year 9s asked for a quiet space at lunch for people who find the canteen overwhelming. It took one proposal, two meetings and a bit of persistence, and now Room 14 is open every day. That's not a poster. That's a real change in someone's school day.\n\nThat's what I want to do more of.\n\nIf you elect me, I'll focus on three things.\n\nFirst, listening. I'll run a suggestion box, a real one, that I check every week and report back on at every assembly. If an idea can't happen, I'll tell you why. You deserve an answer, not silence.\n\nSecond, the little things that make a big difference. Water fountains that work. More bike racks. A proper plan for the toilets, because we all know the situation there.\n\nThird, making council open to everyone. Not just the people who are already confident speaking up. I want every year group represented, and I want meetings at times when people who take the late bus can actually come.\n\nI'm not going to promise you things I can't deliver. I can't abolish homework, and I can't make the uniform optional, as much as I'd like to. But I can promise to show up, to work hard, and to be honest with you.\n\nThis school belongs to all of us. Let's make it work better for everyone in it.\n\nSo on Friday, vote Jamie. Thank you.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a speech for a student council election.",
+ "inputs": null,
+ "genre": "speech",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 312
+}

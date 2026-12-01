@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_opus:004",
+ "batch": "g3_opus",
+ "task": "004",
+ "text": "Depends a bit on how old we're talking, but I've brought a few ancient laptops back from the dead and it's pretty much always the same handful of things that make the difference. Roughly in order of bang for your buck:\n\n**1. Swap the hard drive for an SSD.** If it still has a spinning hard drive, this is the single biggest upgrade you can make. Not even close. A 500GB SATA SSD is cheap now, and boot times, opening apps, basically everything will feel like a different machine. You can clone your old drive over with Clonezilla or Macrium Reflect, or just do a fresh install while you're in there (see #5).\n\n**2. Check what's launching at startup.** Hit Ctrl+Shift+Esc to open Task Manager and look at the Startup tab (\"Startup apps\" on newer Windows). You'll probably find a dozen things you never asked for: Spotify, some printer updater, a \"helper\" for a program you uninstalled years ago. Disable anything you don't need running the second you log in.\n\n**3. Get rid of the bloat.** Uninstall the trial antivirus it came with, the manufacturer's \"support assistant,\" the games you've never opened. Windows Defender is honestly fine on its own.\n\n**4. More RAM if you're stuck on 4GB.** 4GB is rough with a modern browser. Going to 8GB is usually cheap if there's a free slot or a removable stick. Look up your exact model first though, because a lot of thin laptops have the RAM soldered to the board.\n\n**5. Fresh install.** Years of junk pile up. Back up your stuff and reinstall Windows clean. It's kind of amazing how much this helps by itself.\n\n**6. Clean out the dust.** If the fan is loud and the bottom gets hot, the CPU is probably throttling itself to stay cool, which kills performance. A can of compressed air through the vents helps. If you're comfortable opening it up, fresh thermal paste on a laptop that's 6+ years old can make a noticeable difference.\n\n**7. Your browser might be the real problem.** 30 tabs and 10 extensions will bring any older machine to its knees. Trim the extensions, add an ad blocker like uBlock Origin, and close the tabs you're \"saving for later.\" (You're not going to read them. None of us are.)\n\nAlso: if it's too old for Windows 11 and is stuck on Windows 10, which doesn't get security updates anymore, it's worth trying Linux Mint or Zorin OS. Both run really well on older hardware, and you can try them off a USB stick before committing to anything.\n\nWhat I'd skip: registry cleaners, \"PC booster\" apps, anything promising to speed up your computer in one click. Best case they do nothing, worst case they're part of the reason it's slow.\n\nIf you post the make and model I can tell you whether the RAM and drive are upgradeable.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Someone on a forum asked: \"How can I make my old laptop run faster?\" Write a helpful reply. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 480
+}

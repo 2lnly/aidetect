@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_fable:011",
+ "batch": "g4_fable",
+ "task": "011",
+ "text": "Here's a summary built from your notes:\n\n**Effects of the 2024 Minimum Wage Increase**\n\nIn 2024 the minimum wage rose by 10%. The evidence on its effects is mixed. On the cost side, some small firms responded by cutting workers' hours, and teen employment fell slightly. This fits the idea that when labour becomes more expensive, firms use less of it, and that the workers most affected are those with the least experience. On the benefit side, wages rose for low earners, which was the aim of the policy. The overall result therefore depends on whether the gains in hourly pay outweighed the losses in hours and jobs.\n\nThese outcomes connect to a wider debate between two models of the labour market. In the competitive model, there are many employers and workers are paid a wage equal to the value of what they produce. A minimum wage set above the market wage acts as a price floor, so firms demand less labour and unemployment rises. The cuts in hours and the fall in teen employment support this view.\n\nIn the monopsony model, employers have market power because workers have few alternative places to work. This lets firms pay less than a competitive wage and hire fewer workers than they otherwise would. In that situation, a minimum wage can raise pay without reducing employment, and may even increase it. The fact that low earners' wages rose while job losses were only slight supports this view.\n\nOverall, the 2024 evidence doesn't fully match either model. The small negative effects on hours and teen jobs suggest some competitive pressure, while the modest size of those effects alongside clear wage gains suggests employers have some monopsony power. The real labour market probably sits somewhere between the two.\n\nA note: your notes don't say which country or region this is, or give exact figures for the changes in hours and teen employment. If you have those, adding them would make the summary stronger. I can also shorten or lengthen it if your class has a word limit.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "can you write a summary for my economics class from my notes?\n- minimum wage up 10% in 2024\n- some small firms cut hours\n- teen employment slightly down\n- but wages up for low earners\n- debate: monopsony vs competitive markets",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 342
+}

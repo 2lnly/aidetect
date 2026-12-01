@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_sonnet_test:025",
+ "batch": "g5_sonnet_test",
+ "task": "025",
+ "text": "**What I wish someone had told me when I started playing chess**\n\nI started playing seriously at fifteen, lost about two hundred games in a row (it felt like it), and learned most of what I know by being checkmated in embarrassing ways. So here's what I'd say to a beginner, in roughly the order it would have helped me.\n\n**Stop worrying about openings.** Everyone wants to memorise lines. Don't. At your level the game is decided by who blunders first, not who remembers more theory. Learn three things instead: control the centre with e4 or d4, get your knights and bishops out, and castle early. That's it. Move the same piece twice in the opening and you're usually losing time.\n\n**Check before every move.** This sounds boring but it's the single biggest improvement you can make. Before you move, ask: what does this move leave undefended? What can my opponent capture, or threaten, now? Most games below 1000 rating end because someone hung a piece. I hung my queen in a tournament once and had to sit there for another twenty minutes pretending I hadn't.\n\n**Learn the basic tactics.** Forks, pins, skewers, discovered attacks. A fork is when one piece attacks two things at once (knights are brilliant at it). Spend ten minutes a day on puzzles, on Lichess or chess.com, and you'll start spotting them in your own games within a couple of weeks. It's honestly more useful than reading any book.\n\n**Play longer games.** Blitz is fun, and addictive, but if you only play three-minute games you never get time to think. Try 15+10 or longer. Then, and this is the bit that matters, look at your losses afterwards. Find the moment where it went wrong. Usually it's one move.\n\n**Learn basic endgames.** King and pawn versus king. How to checkmate with a king and rook. It feels dull, but knowing them means you won't throw away a won position, and that happens constantly.\n\n**Don't chase your rating.** It will go up and down, and watching it makes you play scared. Focus on whether you're making fewer silly mistakes than last month.\n\nOne last thing. Play people who are a bit better than you when you can. You lose more, but you'll learn faster. And be kind to yourself when you blunder. Everyone does, even grandmasters. The only difference is how often.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a blog post about beginner tips for chess. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "blog",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 395
+}

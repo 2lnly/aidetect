@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_sonnet_test:006",
+ "batch": "g5_sonnet_test",
+ "task": "006",
+ "text": "So I'll go with \"Exposure\" by Wilfred Owen, because it's a good one for conflict, and it's not the obvious kind of conflict either.\n\nThe first thing that jumps out is that the poem isn't really about fighting. Owen writes about soldiers sitting in a trench in freezing weather, waiting for something to happen. The conflict is more with nature than the enemy. Right at the start he says \"Our brains ache, in the merciless iced east winds that knive us\". \"Knive\" is a great choice of word because he turns the wind into a weapon, so the weather is basically attacking them. It's pretty clever, because you'd expect a war poem to talk about bullets but the thing that's hurting them is the cold.\n\nThen there's the repeated line \"But nothing happens.\" It comes at the end of a few stanzas and it kind of sums up the whole thing. The soldiers are tense and waiting for a battle, and nothing comes. So the conflict is almost boring and exhausting, which is probably Owen's point: war is mostly misery and waiting, not heroic charges. The repetition makes you feel stuck in the same place as them.\n\nAnother bit I like is the way he writes about the soldiers' thoughts of home. In the middle there's the image of \"crickets jingle\" and the \"fires\" back home, and then they get dragged back to reality. So there's a conflict between what they want (to be safe at home) and what they've actually got. And near the end he says they were \"love of God seems dying\", which suggests they're even losing faith, so there's an inner conflict too, not just an outer one.\n\nThe structure helps as well. Each stanza is made up of lines that don't flow very smoothly, and the last line of every stanza is shorter and sort of drops off. That makes it feel like energy draining away, like they're giving up bit by bit.\n\nOverall I'd say Owen presents conflict as something that wears people down more than something exciting. He's angry about it too, I think, and wants readers to see that the soldiers are victims of the situation, and that the real enemy is nearly the conditions and the pointlessness of it all. That's why the poem sticks with you.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Answer this exam question: Analyse how the poet presents conflict in a poem you have studied. (20 marks) Casual tone please.",
+ "inputs": null,
+ "genre": "exam",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 386
+}

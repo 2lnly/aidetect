@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_sonnet_test:005",
+ "batch": "g5_sonnet_test",
+ "task": "005",
+ "text": "**To:** City Education Committee\n**From:** Policy Analyst\n**Re:** Should we expand free school meals? (Short answer: yes)\n\nHi all,\n\nQuick, friendly memo on why I think we should extend free school meals to more kids in the city, and what it'd take.\n\n**Where we are now**\n\nRight now free meals mostly go to families who meet the income threshold. The problem is that threshold leaves out a lot of households who are still struggling: working parents on low wages, families who just miss the cutoff. Plus there's paperwork, and some families skip applying because of stigma or because they never heard about it. Kids who need a meal often don't get one.\n\n**Why expand**\n\n- Hungry kids don't learn well. Teachers know this. It's hard to concentrate on fractions when you haven't eaten since yesterday.\n- Universal (or near-universal) programmes get rid of the stigma. Nobody's singled out at the till.\n- Less admin. If everyone's covered, schools don't have to chase forms and track who qualifies, and that saves staff time.\n- Other places have done it. Several cities that moved to universal primary meals reported better attendance and a small bump in test scores, though the evidence is mixed on how big the effect is, so I wouldn't oversell it.\n- It helps family budgets right away, which matters with food prices where they are.\n\n**The catch: money**\n\nIt's not cheap. Rough estimate, extending free meals to all primary pupils would cost somewhere around £4-5 million a year, depending on uptake and food costs. Kitchen capacity is also a problem at a few schools, which would need equipment upgrades.\n\n**Options**\n\n1. *Go universal for primary schools* - biggest impact, biggest cost.\n2. *Raise the income threshold* - cheaper, still helps the families just above the line, but keeps some of the paperwork.\n3. *Pilot in a few schools first* - lets us test costs and results before committing.\n\n**My suggestion**\n\nStart with option 3 as a one-year pilot in 10-12 schools, picked from higher-need areas, with a plan to roll out to all primary schools if the numbers look good. Meanwhile, raise the threshold a bit so we're not leaving anyone stuck in the gap.\n\nHappy to chat through the numbers before the meeting if that's useful.\n\nThanks!",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a policy memo on expanding free school meals for the city education committee. keep it chill and informal",
+ "inputs": null,
+ "genre": "memo",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 380
+}

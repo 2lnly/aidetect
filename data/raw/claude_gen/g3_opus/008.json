@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_opus:008",
+ "batch": "g3_opus",
+ "task": "008",
+ "text": "The Treaty of Versailles, signed in June 1919, left a deep sense of grievance in Germany that Hitler was later able to exploit. Article 231, the so-called \"war guilt clause\", forced Germany to accept responsibility for causing the war, and this provided the justification for reparations, which were eventually set in 1921 at £6.6 billion. Many Germans regarded the treaty as a \"diktat\", a dictated peace, because their representatives had been excluded from the negotiations and were simply presented with terms to sign. This sense of national humiliation was deepened by economic hardship. Germany's economy had already been badly weakened by four years of war, and when it fell behind on reparations payments, French and Belgian troops occupied the Ruhr in 1923. The government responded by printing money to support striking workers, triggering hyperinflation that wiped out savings and ruined many middle-class families. Although reparations were not the only cause of this crisis, many Germans blamed Versailles for their suffering. Hitler skilfully played on these feelings in his speeches, attacking the \"November Criminals\" who had accepted defeat and promising to tear up the treaty and restore Germany's pride. In this way, the Treaty of Versailles did more than weaken Germany in the short term; it handed extremists a powerful grievance that they could use to undermine the Weimar Republic.\n\n---\n\nI added the occupation of the Ruhr to link reparations to the hyperinflation, since that connection is what makes the argument flow. If you haven't covered it in class, you could cut that sentence and just say the economic strain of reparations contributed to the crisis.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Turn these notes into a paragraph for my history essay:\n\n- Treaty of Versailles 1919\n- war guilt clause, reparations £6.6bn\n- Germans felt humiliated (\"diktat\")\n- economy weak, hyperinflation 1923\n- Hitler used it in speeches",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 266
+}

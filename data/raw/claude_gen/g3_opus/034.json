@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_opus:034",
+ "batch": "g3_opus",
+ "task": "034",
+ "text": "**Summary: Effects of the 2024 Minimum Wage Increase**\n\nIn 2024 the minimum wage was raised by 10%, and the results so far have been mixed.\n\n**Negative effects**\n- Some small firms responded by cutting their workers' hours to keep labour costs under control.\n- Teen employment fell slightly. Young workers tend to be among the lowest paid and least experienced, so they are often the first to be affected when hiring becomes more expensive.\n\n**Positive effects**\n- Wages rose for low earners, so workers who kept their jobs and hours were better off.\n\n**The economic debate**\n\nThese outcomes connect to a wider disagreement about how labour markets work:\n\n- **Competitive market model:** Wages are set by the supply of and demand for labour. A minimum wage set above the equilibrium wage leads to a surplus of labour, meaning unemployment, because firms demand fewer workers at the higher price. The reduction in hours and the dip in teen employment support this view.\n- **Monopsony model:** When one employer, or a small number of employers, dominates a local labour market, it can pay workers less than the value of what they produce. In this case a minimum wage can raise pay *without* reducing employment, and may even increase it, because the employer no longer gains from holding wages down by hiring fewer people. The rise in low earners' pay without large job losses fits this model.\n\n**Conclusion**\n\nThe evidence gives some support to both sides. Employment fell only slightly, which suggests the labour market is not perfectly competitive, but the cuts to hours at small firms show that a higher wage floor still has costs. The overall effect probably depends on how big the increase is and how much market power employers have in each industry.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Turn these notes into a summary for my economics class:\n\n- minimum wage up 10% in 2024\n- some small firms cut hours\n- teen employment slightly down\n- but wages up for low earners\n- debate: monopsony vs competitive markets",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 294
+}

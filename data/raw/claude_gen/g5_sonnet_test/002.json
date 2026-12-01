@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_sonnet_test:002",
+ "batch": "g5_sonnet_test",
+ "task": "002",
+ "text": "Tomas had kept the light at Skerry Point for thirty-one years, and on the last night he found he didn't know what to do with his hands.\n\nThe relief keeper wasn't due until the morning boat. The automated lamp, a grey box bolted to the gallery rail in March, was already blinking away like it had been there forever. The council had said he could leave it to run itself tonight. He'd said that was fine. Then he'd climbed the hundred and twelve steps anyway, because his knees knew the way better than he knew how to stop.\n\nAt the top he polished the brass. It didn't need it. He'd done it that morning.\n\nWind was coming in from the north-west, the kind that made the glass hum. Down on the rocks the sea was doing its usual business. He could hear it even through the door. He had stopped noticing it years ago, the way you stop noticing your own pulse, and now it was loud again, which seemed unfair, tonight of all nights.\n\nHe made tea in the little kitchen and drank half of it. Marta used to bring him sandwiches up here, back when she could manage the stairs, and she'd stand at the window and name the ships. That one's a Dane. That's the ferry, she's late. He had never asked how she knew. Eleven years since she died, and he still said the names under his breath when something passed.\n\nA cargo ship went by around ten, long and low and lit up like a street. He didn't know whose it was. \"Evening,\" he said to it, feeling daft.\n\nAround midnight he sat on the top step with the logbook open on his knee. Thirty-one years of entries, and most of them said the same thing: weather, visibility, lamp serviced. He turned back through them without really reading. Then a page from 1998 with a coffee ring on it and, in the margin in Marta's round handwriting, *Tomas is a grump today.* He laughed, a short ugly sound in the empty room, and had to wipe his face with his sleeve.\n\nHe wrote the last entry slowly. *Wind NW 6. Visibility good. Lamp on at 18:40.* He stopped. Then he added, *All well,* and looked at it. It was what the old keepers used to write. He didn't cross it out.\n\nAt some point past three the new lamp flicked, steady and white, sweeping out over the black water. It didn't need him. It would be there doing exactly this long after he'd stopped coming up to check.\n\nTomas stayed anyway until the sky went grey, and watched the beam get paler and paler until you couldn't tell it was on.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a short story about a lighthouse keeper's final night. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "story",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 456
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_sonnet_test:021",
+ "batch": "g5_sonnet_test",
+ "task": "021",
+ "text": "**Five meals, and you'll never panic at 6pm again**\n\nFor about three years of my adult life, dinner was whatever I could eat standing up. Toast. Cereal. A very sad bowl of microwaved rice with soy sauce on it. I told myself I was too busy to cook, which was a lie, because I had plenty of time to scroll my phone for forty minutes while hungry.\n\nWhat changed it wasn't a big decision. A friend came round, looked into my fridge, and said, \"You have eggs, an onion and half a tin of tomatoes. That's dinner.\" Then she made it, in about fifteen minutes, and it was better than anything I'd had out that month.\n\nThat's the thing nobody tells you. Cooking isn't about recipes. It's about having a few meals so familiar you could make them half asleep. Here are the five I'd teach anyone.\n\n**1. Scrambled eggs, done properly.** Low heat, a knob of butter, and stir slowly. Take them off the heat while they still look a bit wet, because they keep cooking in the pan. That one tip makes them taste like something from a café. Eat with toast.\n\n**2. Pasta with a simple tomato sauce.** Soften a chopped onion and a couple of garlic cloves in oil, add a tin of tomatoes, simmer for twenty minutes, salt it properly. Done. Add chilli, olives or leftover vegetables when you feel brave.\n\n**3. A tray bake.** Chop whatever vegetables you have, toss with oil and salt, put chicken thighs or a tin of chickpeas on top, and roast at 200°C for about 35 minutes. One tray, almost no washing up, and you learn how heat changes food.\n\n**4. Fried rice.** This is secretly the best way to use leftovers. Day-old rice, an egg, frozen peas, whatever's lurking in the fridge, soy sauce. High heat, keep it moving.\n\n**5. A basic soup.** Onion, a chopped vegetable (carrot, leek, butternut squash), stock, simmer until soft, blend. It freezes well, which means a future version of you will thank you.\n\nWhy these five? Because between them you learn the stuff that actually matters: how to season, how to control heat, how to cook things until they're done rather than until you're bored. After that, every other recipe is just a variation.\n\nYou'll burn something. I burned garlic so badly last year the flat smelled for two days. It's fine. Open a window and move on.\n\nStart with the eggs this week. Then pick one more. By the end of the month you'll have a handful of meals you can make without looking anything up, and the 6pm panic will mostly disappear.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a blog post about why you should learn to cook five basic meals. Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "blog",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 442
+}

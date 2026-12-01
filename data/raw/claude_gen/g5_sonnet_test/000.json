@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_sonnet_test:000",
+ "batch": "g5_sonnet_test",
+ "task": "000",
+ "text": "ok so i did my a-levels last year and for french vocab what worked for me was basically just not reading the list over and over, cos that does nothing. you feel like you know it but you dont.\n\nwhat actually helped:\n\n- flashcards but the proper way. i used anki (its free on android, costs on iphone but ask if your school has a deal). it shows you words just before you'd forget them so you spend less time overall. 15 mins a day beats 2 hours the night before, i promise\n- test yourself instead of re-reading. cover the french side and try to say it, even if you get it wrong. getting it wrong is actually part of how it sticks\n- put words into sentences. i used to write a silly sentence for each hard word, the weirder the better. \"Il a mangé le fromage de la reine\" is stupid but i still remember fromage lol\n- group them by topic (environment, health etc) because the exam usually asks about themes anyway\n- say them out loud when your walking to school or whatever. sounds odd but it helps with the speaking part too\n- sticky notes on stuff in your room if its object words\n\nalso dont try to learn like 100 words at once. i did 10-15 new ones a day and went back over the old ones. and sleep properly, the night before the exam cramming doesnt really work as well as it feels like it does.\n\ngood luck!! if its a specific language i can say more, some have annoying stuff like gender that you need to learn with the word (learn \"la maison\" not just \"maison\").",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Someone on a forum asked: \"What's the best way to memorise vocabulary for a language exam?\" Write a helpful reply. Can you write it the way a normal sixth-form student would? Not perfect.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 285
+}

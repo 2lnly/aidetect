@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_opus:002",
+ "batch": "g3_opus",
+ "task": "002",
+ "text": "Hi [Hiring Manager's Name],\n\nI'm writing about the Junior Data Analyst role at [Company]. I'll try to keep this short and not too stiff.\n\nI recently graduated from [University] with a degree in [field], and the part of my coursework I liked most was the part most people dreaded: taking a messy dataset and wrangling it until it actually made sense. I'm comfortable with SQL, Excel (pivot tables, XLOOKUP, the usual suspects) and Python with pandas, and I've built dashboards in [Tableau / Power BI] that real people have used to make decisions.\n\nThe project I'm proudest of was for [a part-time job / internship / campus organization]. They were tracking [sales / sign-ups / inventory] across three spreadsheets that never quite agreed with each other. I pulled everything into one clean dataset, wrote a few queries to find where things were slipping through the cracks, and set up a simple weekly dashboard. It turned out that [specific finding, e.g. \"most of our no-shows came from people who signed up more than two weeks in advance\"], and the team changed [the process] because of it. Nothing fancy, but it was the first time I saw a chart change how people actually worked, and I was hooked.\n\nWhat draws me to [Company] specifically is [something real: a product you use, a project you read about, the way the team talks about data]. I'm early in my career, so I won't pretend I know everything. What I can promise is that I pick things up quickly, I ask a lot of questions, and I genuinely enjoy the detective work of figuring out why a number looks off.\n\nMy resume is attached, and I'd love to chat if you think I could be a good fit. Thanks for reading!\n\nBest,\n[Your Name]\n[Phone] | [Email] | [LinkedIn or GitHub]\n\n---\n\nFill in your real project and one specific reason you want to work at this company. That single detail usually does more for a cover letter than anything else in it. Happy to tweak it once you have the specifics.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a cover letter for a junior data analyst position. Casual tone please.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 347
+}

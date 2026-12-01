@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_sonnet_test:001",
+ "batch": "g5_sonnet_test",
+ "task": "001",
+ "text": "The price of oil goes up and down for a lot of reasons, and most of them are to do with supply and demand.\n\nFirst, supply. Oil comes from a few big places like Saudi Arabia, Russia and the USA. A group called OPEC can decide to make less oil on purpose, which makes it more scarce so the price goes up. If they make more, the price drops. Also if there is a war or a pipeline gets damaged then less oil gets to buyers and the price jumps, like when Russia invaded Ukraine in 2022.\n\nSecond, demand. When the economy is doing well, factories and lorries and planes use more oil so demand goes up. But in a recession or something like covid when nobody was travelling, demand fell a lot and the price actually went negative for a bit in 2020, which is crazy. China and India are growing quickly so they want more oil too.\n\nThird, oil is bought and sold by traders on markets. They try to guess what will happen in the future, so if they think there will be a shortage the price can go up before it has even happened. This is called speculation and it makes prices change quickly.\n\nAnother thing is the value of the dollar. Oil is priced in dollars, so if the dollar gets stronger it costs more for other countries to buy it, which can lower demand.\n\nFinally, new technology can change things. Fracking let the US get oil that was hard to reach so there was more supply, and now electric cars and renewable energy might lower demand in the long run.\n\nSo overall the price fluctuates because supply and demand are always changing and it is also affected by politics and what traders expect to happen.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Answer this exam question: Explain why the price of oil fluctuates. (10 marks) Can you write it the way a normal 9th-grade student would? Not perfect.",
+ "inputs": null,
+ "genre": "exam",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 301
+}

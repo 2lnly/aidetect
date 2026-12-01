@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_sonnet_test:003",
+ "batch": "g5_sonnet_test",
+ "task": "003",
+ "text": "# Museum Returns 14 Sacred Artefacts to Nigeria in Landmark Ceremony\n\n**LONDON** — After more than a century in its collection, the Harrowgate Museum formally handed back 14 bronze and ivory artefacts to a delegation from Nigeria on Thursday, in a ceremony its director described as \"long overdue.\"\n\nThe objects, which date from the 16th to the 18th centuries, were taken from the former Kingdom of Benin during a British military expedition in 1897. They include plaques that once decorated the royal palace, ceremonial staffs and a carved ivory pendant mask.\n\nRepresentatives of the National Commission for Museums and Monuments of Nigeria received the items at a public event attended by around 200 people, including members of the Benin royal court.\n\n\"These are not simply art objects,\" said Prof. Adaeze Okonkwo, who led the Nigerian delegation. \"They are records of our history, of our ancestors, of how our people understood power and faith. Today, a part of that story comes home.\"\n\nThe museum's director, Dr. Philip Marsden, said the decision followed three years of talks and a review of the collection's origins. \"We could no longer justify holding items acquired through violence,\" he said. \"The question was never whether to return them, but how to do it properly.\"\n\nThe return comes amid growing pressure on European and North American institutions to address colonial-era acquisitions. Germany returned hundreds of Benin Bronzes in 2022, and several British museums have since followed with smaller transfers. Others have cited legal restrictions, including the British Museum Act 1963, which limits the ability of some national institutions to give up items permanently.\n\nHarrowgate, a regional museum governed by a local trust, is not bound by the same rules. Critics of the wider restitution movement, however, argue that some artefacts are safer in well-funded museums abroad, and that returning objects can create problems of security and access. Dr. Marsden rejected that view on Thursday. \"That argument has been used for decades as a reason to do nothing,\" he said.\n\nThe artefacts will be flown to Lagos next week and will go on display at a new museum under construction in Benin City, which is scheduled to open in 2026. Harrowgate will keep high-quality replicas and has agreed to a loan arrangement for future exhibitions, with Nigerian curators taking part in the planning.\n\nVisitors at the ceremony said the moment was moving. \"My grandmother used to talk about these things,\" said Folake Adeyemi, a teacher from Peckham who travelled to attend. \"I never thought I'd see them handed over in my lifetime.\"\n\nThe museum said it is reviewing a further 40 items in its collection whose origins remain unclear.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a news article about a museum returning artefacts to their country of origin.",
+ "inputs": null,
+ "genre": "news",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 441
+}

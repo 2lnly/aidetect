@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_opus:024",
+ "batch": "g3_opus",
+ "task": "024",
+ "text": "Sure! Here's one that sounds like an actual college student wrote it: friendly, a little informal in spots, and not overly polished.\n\n---\n\n[Your Name]\n[Email] | [Phone]\n[Date]\n\nHiring Manager\n[Store Name]\n[Store Address]\n\nDear Hiring Manager,\n\nI'm writing to apply for the Sales Associate position at [Store Name] that I saw posted on [where you saw it]. I'm currently a sophomore at [College] studying [major], and I'm looking for a part-time job that I can work around my class schedule. I've shopped at your store for a while now and I've always liked how friendly and helpful the staff are, so it would be really great to be part of that.\n\nI don't have a ton of retail experience yet, but I have worked with customers before. Last summer I worked at [Ice Cream Shop / Café Name], where I took orders, ran the register, and dealt with some pretty long lines on hot weekends. I learned how to stay calm when it gets busy and how to keep a good attitude even when customers are frustrated. I also got used to counting my drawer at the end of each shift and making sure everything added up, so I'm comfortable handling cash and card payments.\n\nAt school I'm involved in [club or activity], which has helped me get better at talking to new people and working as part of a team. I'm pretty organized (I kind of have to be, between classes and everything else) and I'm a fast learner, so I think I could pick up things like your register system, restocking and product info without too much trouble.\n\nI'm available to work weekday evenings after 4pm and most weekends, and I'm flexible during holidays and school breaks, which I know is a busy time for retail.\n\nThank you for taking the time to read my letter. I would really appreciate the chance to talk more about the position and I hope to hear from you soon!\n\nSincerely,\n[Your Name]\n\n---\n\nSwap in your real details, especially the past job and the club, since specifics make it more believable. If you haven't had a job before, things like babysitting, volunteering or helping out at school events work fine as customer-facing experience too.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a cover letter for a retail sales associate position. Can you write it the way a normal college student would? Not perfect.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 375
+}

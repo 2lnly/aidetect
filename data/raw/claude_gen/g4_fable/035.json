@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_fable:035",
+ "batch": "g4_fable",
+ "task": "035",
+ "text": "Here's a reply in a 9th grader's voice. I had to invent the personal details (the mowing money, the dad), so change those to whatever's true for you.\n\n---\n\nok so I'm only in 9th grade so take this with a grain of salt lol, but I started investing last year with money from mowing lawns so I can tell you what I did.\n\nfirst thing, you don't need a lot. I thought you needed like thousands of dollars but a lot of apps let you buy fractional shares now, which means you can buy a tiny piece of a stock for like $5. I started with $50.\n\nif you're under 18 like me you can't open your own account, your parent has to open a custodial account for you. my dad did it on Fidelity and it took maybe 15 min. if you're an adult you can just open a normal one, most of them have no minimum.\n\nwhat I actually buy is an index fund, the S&P 500 one. basically instead of picking one company you're buying a little bit of 500 big companies at once. so if one of them tanks it doesn't wreck you. my dad explained it like, you don't have to find the needle if you just buy the whole haystack. I thought that was kinda corny but it makes sense.\n\nstuff I learned the hard way:\n\n- don't put all your money in one stock because some guy on tiktok said it's going to the moon. I put $20 in one of those and it's worth like $6 now. that hurt\n- don't check it every day. it goes up and down constantly and it'll stress you out for no reason. I check like once a month now\n- put in a little bit regularly, even $10 or $20 a month. it adds up more than you'd think. mine's at around $340 now and some of that is money I didn't even put in, it just grew\n- only use money you don't need soon. if you need it for something in a few months keep it in savings, cause the market could be down right when you need it\n\nalso if anyone promises you'll double your money fast it's probably a scam. real investing is honestly kind of boring, you just wait a long time.\n\noh and watch out for fees. some apps charge monthly fees which is dumb when you only have like $50 in there, it eats everything. the fund I have charges almost nothing.\n\nanyway that's what worked for me. I'm not an expert obviously so maybe ask someone who knows more too, but don't wait until you have \"enough\" money. I almost did that and I'm glad I just started.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Someone on a forum asked: \"How do I start investing with little money?\" Write a helpful reply. Write it like a 9th-grade student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 462
+}

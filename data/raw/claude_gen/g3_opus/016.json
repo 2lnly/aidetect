@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_opus:016",
+ "batch": "g3_opus",
+ "task": "016",
+ "text": "Here's a paragraph you can drop into your analysis section:\n\nFootfall counts were carried out at eight sites at increasing distances from the town centre, and the results show a clear overall pattern. The highest footfall was recorded at the market square, with 412 pedestrians counted in ten minutes, and counts generally decreased as distance from the centre increased. This supports the Burgess concentric zone model, which places the Central Business District (CBD) at the core of the urban area. As the most accessible point in the town, the CBD attracts the highest concentration of shops and services and therefore the greatest number of pedestrians, with activity declining outwards through the surrounding zones. However, Site 6 did not fit this trend, recording a higher footfall than would be expected for its distance from the centre. This anomaly is most likely explained by its location near the railway station, which acts as a secondary focal point and generates its own pedestrian flows as commuters and visitors travel to and from trains. The Burgess model does not account for this, as it assumes a single centre and treats accessibility as decreasing evenly in all directions, ignoring the influence of transport routes and hubs. Therefore, while the general decline in footfall with distance provides support for the Burgess model, the anomaly at Site 6 shows that it only partly explains pedestrian movement in [town name], since real urban areas often have more than one point of high accessibility.\n\n**Tip:** If you have the actual count for Site 6, add it in brackets after \"expected for its distance from the centre\", because the number makes the anomaly much more convincing. A Spearman's rank correlation between distance and footfall would also strengthen the claim that footfall drops with distance, and you could point to your graph directly (e.g. \"as shown in Figure 4\").",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Turn these notes into a paragraph for my geography IA:\n\n- footfall counts at 8 sites\n- highest at market square (412/10min)\n- drops with distance from centre\n- anomaly site 6 near station\n- supports Burgess model partly",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 308
+}

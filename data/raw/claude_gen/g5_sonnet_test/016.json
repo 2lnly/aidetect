@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_sonnet_test:016",
+ "batch": "g5_sonnet_test",
+ "task": "016",
+ "text": "Subject: Extension request for my essay\n\nDear Professor Whitfield,\n\nI'm writing to ask whether I could have an extension on the essay due this Friday. I came down with flu on Sunday night and have spent most of the week in bed. I saw a doctor on Tuesday, and I can send the note if you'd like it.\n\nBefore I got ill I had finished my research and drafted about half of the argument, so I'm not starting from nothing. But I haven't been able to concentrate for more than twenty minutes at a time, and I'd rather hand in something I'm happy with than rush a weaker version.\n\nWould it be possible to submit by the following Wednesday? If that doesn't work, I'm happy to go with whatever date suits you better.\n\nThank you for considering it, and sorry for the short notice.\n\nBest wishes,\nDaniel Reyes",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write an email to my professor about asking for an extension on my essay because I was ill. Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "email",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 148
+}

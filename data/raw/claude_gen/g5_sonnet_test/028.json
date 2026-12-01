@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_sonnet_test:028",
+ "batch": "g5_sonnet_test",
+ "task": "028",
+ "text": "Inflation is basically just prices going up over time. A coffee that cost you £2 a few years ago now costs £3, and your wages haven't gone up by the same amount, so your money doesn't stretch as far. That's it. When people say \"inflation is 5%,\" they mean that on average, things cost 5% more than they did a year ago.\n\nSo why does it happen? There are a few main reasons, and they often overlap.\n\n**Too much demand, not enough stuff.** If everyone suddenly has more money to spend (say the government hands out support, or interest rates are really low so borrowing is cheap), people try to buy more things. But shops and factories can only make so much. When lots of people are chasing the same limited supply of goods, sellers realise they can charge more. Economists call this \"demand-pull\" inflation.\n\n**It costs more to make things.** Imagine oil prices jump. Now it costs more to run lorries, power factories and heat shops. Businesses have to pay those costs somehow, so they pass them on to customers. Same thing if wages rise or if a key ingredient gets scarce. This is \"cost-push\" inflation, and it's what a lot of the world saw after 2021, with energy prices and supply chain problems.\n\n**Expectations.** This one is sneaky. If people expect prices to keep rising, they act like it. Workers ask for bigger pay rises, businesses raise prices early to be safe, and that can actually cause the inflation they were worried about. It becomes a bit of a self-fulfilling loop.\n\n**Money supply.** If a country basically prints loads more money without producing more stuff, each unit of money is worth less. The extreme version is hyperinflation, like Germany in the 1920s or Zimbabwe in the 2000s, when prices doubled in days.\n\nNow, is a bit of inflation bad? Not necessarily. Most central banks actually aim for around 2% a year, because a small, steady rise in prices usually goes with a healthy, growing economy. The trouble starts when it gets high or unpredictable, because then people can't plan, savings lose value and it hits poorer people hardest since they spend more of their income on essentials.\n\nTo control it, central banks like the Bank of England usually raise interest rates. That makes borrowing more expensive and saving more attractive, so people spend less, demand cools down and prices stop climbing so fast. The downside is it can slow the economy and cost jobs, so it's a bit of a balancing act.\n\nSo in short: inflation is what happens when money chases too few goods, when costs go up, or when everybody expects it to. A little is normal, a lot is a headache.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Explain what inflation is and why it happens. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "explainer",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 456
+}

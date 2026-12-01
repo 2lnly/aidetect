@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_fable:013",
+ "batch": "g4_fable",
+ "task": "013",
+ "text": "Here's an email you can send. It's firm but polite, and it asks for a specific date, which makes it harder to ignore.\n\n---\n\n**Subject:** Heater still not working after two weeks – [Your Address, Unit Number]\n\nDear [Landlord's Name],\n\nI am writing to follow up on the broken heater in my apartment at [address, unit number]. I first reported the problem on [date], and two weeks later it has still not been repaired.\n\nThe heater [does not turn on at all / blows only cold air / shuts off after a few minutes], and the apartment has been without proper heating since then. With the current temperatures, it has become very uncomfortable, and at night the apartment is too cold to live in normally.\n\nSince heating is an essential service, I would ask that you arrange for the repair as soon as possible. Could you please let me know by [date, e.g. this Friday] when a technician will be coming? I can be flexible about access: [I am home most evenings after 6 p.m. / you are welcome to enter with the spare key if you let me know beforehand].\n\nIf there is a reason for the delay, such as a part on order, please tell me so that I know what to expect. In the meantime, I would appreciate a temporary solution, such as a space heater.\n\nThank you for your attention to this. You can reach me at [phone number] or at this email address.\n\nSincerely,\n[Your Name]\n[Address, Unit Number]\n\n---\n\nA couple of practical tips:\n\n- **Keep a record.** Save this email and any earlier messages. If you reported the problem by phone the first time, mention the date of that call in the email so it's in writing.\n- **Check your local rules.** In many places, landlords are legally required to provide heat and to fix it within a set time. If you don't get a response, your local tenants' association or housing authority can tell you what your options are.\n\nIf you'd like a stronger version that refers to your legal rights, tell me where you live and I can adjust it.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an email to my landlord about a broken heater that hasn't been fixed for two weeks.",
+ "inputs": null,
+ "genre": "email",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 359
+}

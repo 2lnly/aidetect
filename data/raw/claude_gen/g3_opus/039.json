@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_opus:039",
+ "batch": "g3_opus",
+ "task": "039",
+ "text": "# Report: Student Sleep Habits on School Nights\n\n## Purpose\n\nThis report summarises the findings of a survey on how much sleep students get on school nights, what affects their sleep, and what could be done to improve it.\n\n## Method\n\nA survey was completed by 120 students. It asked how many hours they usually sleep on school nights and what most often keeps them awake.\n\n## Findings\n\n- **Most students are not getting enough sleep.** 64% of respondents (about 77 students) reported sleeping less than 7 hours on a typical school night. Teenagers are generally advised to get 8–10 hours, so a large majority of students are falling well short.\n- **Phones are the main cause.** Using phones in bed was the most common reason students gave for not getting enough sleep. This includes scrolling social media, messaging and watching videos after going to bed.\n- **There may be a link with performance in morning classes.** Some evidence suggests that students who sleep less may be getting lower grades in morning lessons. However, this was not measured directly in the survey, so it should be treated as a possible connection rather than a confirmed result.\n\n## Discussion\n\nThe results suggest that lack of sleep is a widespread problem among students, and that it is largely linked to habits that could be changed. Phone use late at night can delay sleep in several ways: it keeps the brain active, notifications interrupt rest, and the light from screens can make it harder to fall asleep.\n\nIf the possible link with morning grades is confirmed, the problem would affect learning as well as wellbeing. A follow-up study comparing sleep hours with actual grades in morning and afternoon classes would help to show whether this link is real.\n\n## Recommendation\n\nStudents should be encouraged to **stop using their phones after 10pm** on school nights. This could be supported by:\n\n- raising awareness through assemblies or form time about how phone use affects sleep\n- suggesting practical steps, such as charging phones outside the bedroom or using \"do not disturb\" settings\n- sharing the survey results with parents so they can support the change at home\n\nFollowing up with a second survey after a few months would show whether these steps lead to more sleep.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "can you write a short report from my notes?\n- survey of 120 students\n- 64% sleep under 7 hours on school nights\n- phones in bed main reason\n- lower grades in morning classes?\n- recommend: no phones after 10",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 381
+}

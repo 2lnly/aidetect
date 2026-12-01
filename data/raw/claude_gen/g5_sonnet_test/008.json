@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_sonnet_test:008",
+ "batch": "g5_sonnet_test",
+ "task": "008",
+ "text": "Protein synthesis is the process by which cells make proteins using the information in DNA. It has two main stages: transcription and translation.\n\n**Transcription (in the nucleus)**\n1. The enzyme RNA polymerase attaches to the gene on the DNA, and the DNA double helix unwinds and the hydrogen bonds between the bases break.\n2. One strand acts as the template. RNA polymerase moves along it and joins complementary RNA nucleotides together (A pairs with U, C pairs with G) to form messenger RNA (mRNA).\n3. The mRNA detaches, and the DNA rewinds. In eukaryotes, the pre-mRNA is spliced to remove introns, leaving only the exons.\n4. The mRNA leaves the nucleus through a nuclear pore.\n\n**Translation (at the ribosome)**\n1. The mRNA attaches to a ribosome in the cytoplasm.\n2. Transfer RNA (tRNA) molecules carry specific amino acids. Each tRNA has an anticodon that is complementary to a codon (a triplet of bases) on the mRNA.\n3. The tRNA with the anticodon matching the first codon (usually the start codon AUG) binds to the mRNA, and a second tRNA binds next to it.\n4. A peptide bond forms between the two amino acids, catalysed by the ribosome. The first tRNA is released and the ribosome moves along the mRNA by one codon.\n5. This repeats, building a polypeptide chain, until a stop codon is reached and the polypeptide is released.\n\nThe polypeptide then folds into its three-dimensional shape to form a functional protein.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Answer this exam question: Describe the process of protein synthesis. (6 marks)",
+ "inputs": null,
+ "genre": "exam",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 243
+}

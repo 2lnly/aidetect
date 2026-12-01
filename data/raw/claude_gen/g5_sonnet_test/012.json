@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_sonnet_test:012",
+ "batch": "g5_sonnet_test",
+ "task": "012",
+ "text": "Enzymes are biological catalysts: proteins that speed up chemical reactions in living cells without being used up themselves. One well-known example is catalase, which breaks down hydrogen peroxide (H2O2), a harmful by-product of metabolism, into water and oxygen. The rate at which an enzyme works depends on several factors, and temperature is one of the most important. As temperature rises, molecules gain kinetic energy and collide more often, so enzyme and substrate meet more frequently and the reaction speeds up. However, above a certain point the enzyme's structure begins to break down. The bonds that hold its three-dimensional shape are disrupted, the active site changes shape, and the substrate can no longer bind. This is called denaturation. For many human enzymes the optimum temperature is around 37°C, which is normal body temperature. This experiment investigates how temperature affects the rate of catalase activity. It was hypothesised that the rate of reaction would increase with temperature up to about 40°C, after which it would fall as the enzyme became denatured.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Turn these notes into an intro for my bio lab report:\n\n- enzymes = biological catalysts\n- catalase breaks down H2O2\n- temp affects rate - collisions, denaturation\n- optimum around 37C\n- hypothesis: rate up to 40C then falls",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 169
+}

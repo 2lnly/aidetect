@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_opus:014",
+ "batch": "g3_opus",
+ "task": "014",
+ "text": "Here's a summary you can use for class:\n\n---\n\n**The 2024 Minimum Wage Rise: Effects and Debate**\n\nIn 2024, the minimum wage went up by 10%. The main goal of the policy, raising pay for the lowest-paid workers, seems to have been achieved: wages for low earners increased. But there were some downsides. A number of small firms responded to the higher labour costs by cutting their workers' hours, and employment among teenagers fell slightly. Young people are often hit hardest by minimum wage rises because they tend to have less experience and are more likely to be paid at or close to the minimum.\n\nThese results connect to a bigger debate in economics about how labour markets actually work:\n\n- **Competitive labour market view:** Wages are set by the supply of and demand for labour. If the government sets a minimum wage above the market equilibrium, labour becomes more expensive and firms demand less of it. The result is unemployment or fewer hours worked. The cuts at small firms and the drop in teen employment are what this model would predict.\n- **Monopsony view:** If one employer (or a small number of employers) dominates the local job market, it has the power to keep wages below what workers are really worth to the firm, and it hires fewer people than a competitive market would. In this case, a well-set minimum wage can raise wages *without* reducing employment, and might even increase it.\n\n**Conclusion:** The 2024 rise involved a trade-off. Low earners gained from higher pay, but some workers lost hours and teen employment dipped a little. Which side of the debate the evidence supports depends on how much power employers have in a given market, and that probably varies between industries and areas.\n\n---\n\nWant me to add a short explanation of the monopsony diagram, or cut this down to a single paragraph?",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "can you write a summary for my economics class from my notes?\n- minimum wage up 10% in 2024\n- some small firms cut hours\n- teen employment slightly down\n- but wages up for low earners\n- debate: monopsony vs competitive markets",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 314
+}

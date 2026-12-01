@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_fable:037",
+ "batch": "g4_fable",
+ "task": "037",
+ "text": "**I Quit Sugar for 30 Days. Here's What Actually Happened.**\n\nA month ago I decided to cut out sugar completely for 30 days. No sweets, no fizzy drinks, no sneaky biscuit with my afternoon tea. I'd read plenty of dramatic claims about what quitting sugar does for you and wanted to see for myself how much of it was true.\n\nHere's how it went.\n\n**Week one: headaches and cravings**\n\nThe first week was rough. I had headaches most days, and the cravings were far stronger than I'd expected. I hadn't realised how often I reached for something sweet without thinking until I wasn't allowed to. Mid-afternoon was the worst. More than once I caught myself standing in front of the cupboard with no memory of deciding to walk there.\n\nIf you try this yourself, be ready for that first week. It passes, but it's unpleasant while it lasts.\n\n**Week two: the energy kicks in**\n\nSomewhere in the second week, things turned around. The headaches stopped and I noticed I had more energy, especially in the afternoons, when I'd normally hit a slump and go looking for a snack. I felt more even through the day, without the ups and downs I was used to. This was the point where the experiment started to feel worth it.\n\n**Did my skin get better?**\n\nMaybe. I think my skin looked a bit clearer by the end of the month, but I can't say for sure that sugar was the reason. It could have been the extra water I was drinking, or I may simply have been looking for an improvement because I wanted one. I'm putting this one down as a \"possibly.\"\n\n**Would I do it again?**\n\nYes, though not as strictly. Thirty days with zero sugar taught me a lot about my habits, and the extra energy was real. But going all-or-nothing made things like eating out and birthdays harder than they needed to be, and I don't think a slice of cake at a party would have undone the benefits.\n\nNext time I'd aim to cut back a long way and still leave room for the occasional treat. That feels like something I could keep up for longer than a month.\n\nHave you ever tried giving up sugar? I'd love to hear how it went for you.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Turn these notes into a blog post:\n\n- tried no sugar for 30 days\n- first week headaches, cravings\n- week 2 more energy\n- skin better?\n- would do again but not so strict",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 386
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_sonnet_test:018",
+ "batch": "g5_sonnet_test",
+ "task": "018",
+ "text": "# Rye Bread Brings Regional Award to Neighbourhood Bakery\n\nA local bakery best known for its rye loaves has been named the best in the region, capping nearly a decade of steady growth and Saturday queues that stretch down the street.\n\nMaria's Bakehouse, which owner Maria opened in 2015 with a single oven and a handful of recipes, took the top prize at this year's regional food awards. Judges singled out its dark rye, a dense, slightly sour loaf that has become something of a neighbourhood landmark.\n\n\"I honestly didn't think we'd win,\" Maria said. \"I'd been up since four that morning, and I was covered in flour when they called.\" She said the recognition belonged to her small team as much as to her.\n\nThe bakery has built its reputation largely by word of mouth. On Saturday mornings, customers begin lining up before the doors open, and the rye often sells out before noon. Regulars say the wait is part of the ritual. \"You get to know the people in the queue,\" said one customer, who has been coming every week for years. \"It's a bit of a community thing now.\"\n\nMaria said she started baking rye because it reminded her of the bread she grew up with. She spent months adjusting the recipe, and still uses a starter that she began when the shop opened.\n\nThe award is likely to bring even more attention, and Maria says she is ready for it. She plans to open a second shop next year, though she is still deciding on a location. She said she wants to keep the same standards. \"The worry is that you grow and lose what made people like you in the first place,\" she said. \"I want to avoid that.\"\n\nFor now, though, she is focused on the weekend rush. The next Saturday queue, she expects, will be longer than usual.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Here are my notes. Write a news article from them, about 400 words.\n\n- local bakery wins regional award\n- owner Maria, opened 2015\n- famous for rye bread\n- queues every Saturday\n- plans second shop next year",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 315
+}
