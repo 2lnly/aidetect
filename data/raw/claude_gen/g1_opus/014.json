@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_opus:014",
+ "batch": "g1_opus",
+ "task": "014",
+ "text": "**Standing desk review (after about 4 months) — 4/5**\n\nSo I bought this electric standing desk back in August before moving into my uni accommodation, mostly because I'd convinced myself I was going to become one of those super productive people who stands while they work. Spoiler, I'm not that person, but the desk is still pretty good.\n\nFor context it's one of the cheaper electric ones online, I paid about £180 for it on sale. Single motor, 120 x 60 cm top, and it has four memory buttons for heights.\n\n**Setting it up**\n\nThis took me way longer than it should have. The instructions are basically just pictures and some of the screws look almost identical, so I put one of the legs on the wrong way round and had to take it apart again. Took me around 2 hours total, with my flatmate holding stuff. The box is also really heavy so if you live on a top floor with no lift (me) good luck. Once it's together though it feels solid.\n\n**The good stuff**\n\n- The motor is smooth and goes up and down in maybe 15 seconds. It's not silent but it's not loud either, more of a hum. I've raised it at like midnight and nobody complained.\n- The memory presets are honestly the best feature. I have one for sitting and one for standing and I just press a button. If I had to hold the button down every time to find the right height I would've stopped using it in a week.\n- My lower back is genuinely better. Before, I'd get this ache after long essay sessions, and switching between sitting and standing every hour or so has helped a lot. Not a miracle but a noticable difference.\n- The top is big enough for my laptop, a monitor, and all the random stuff I keep on my desk.\n\n**The not so good stuff**\n\n- At full standing height it wobbles a bit when I type. Not dramatically, but if you're on a video call people can probably see your camera shaking a little. Apparently the more expensive dual motor ones are more stable, so you kind of get what you pay for.\n- The cable situation is messy. There's nothing to manage cables so I bought one of those cable trays separately, which was another £15.\n- Standing for long periods is actually hard?? I thought I'd stand for hours but after like 40 min my feet hurt. I got an anti-fatigue mat and that helped a lot, so I'd say budget for one if you get a standing desk.\n\n**Would I recommend it?**\n\nYeah, mostly. If you spend a lot of time studying at your desk it's worth it, especially for your back. Just don't expect to stand all day, it's more about being able to switch. If you can afford a bit more I'd probably go for a dual motor one for less wobble, but for the price this has been a solid buy and I use it every day.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a review of a standing desk I bought a few months ago. Write it like a first-year university student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 511
+}

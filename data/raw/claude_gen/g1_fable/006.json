@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_fable:006",
+ "batch": "g1_fable",
+ "task": "006",
+ "text": "Here's one that's short and plain, the way most students write to a teacher:\n\n---\n\n**Subject:** Question about my test from last week\n\nHi Ms. [Name],\n\nI got my test back on [day] and I was a bit surprised by my mark, I thought I'd done better than that. Could I come by sometime this week so you can show me where I went wrong? I mostly want to know about [question 4 / the long answer part], because I thought I understood that topic when I was revising.\n\nI can do lunch any day, or after school on [day]. Whatever works for you.\n\nThanks,\n[Your name]\n\n---\n\nWhat will make it sound like you more than anything is the specific detail, so fill in the brackets with the real question and the real reason you're confused. If you normally write \"Hey\" or sign off differently with this teacher, change that too.\n\nOne thing worth knowing: AI detectors are unreliable and I can't promise how any particular one will score this. The safest version is one you've reworded yourself, and for an email this short that only takes a minute.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an email to a teacher about asking for feedback on my last test. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "email",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 190
+}

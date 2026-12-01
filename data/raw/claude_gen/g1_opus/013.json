@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_opus:013",
+ "batch": "g1_opus",
+ "task": "013",
+ "text": "The Treaty of Versailles, signed in 1919, left a deep and lasting sense of grievance in Germany that would later be exploited by the Nazis. Article 231, the so-called \"war guilt clause\", forced Germany to accept responsibility for the war, and this provided the legal basis for reparations, eventually fixed in 1921 at £6.6 billion. Because the German delegation had been excluded from the negotiations and given little choice but to sign, many Germans regarded the treaty as a \"Diktat\", a dictated peace that humiliated the nation. This resentment was deepened by economic hardship. The weak post-war economy struggled under the burden of reparations, and when Germany fell behind on payments and French and Belgian troops occupied the Ruhr in 1923, the government's decision to print money to support striking workers helped trigger hyperinflation, which wiped out the savings of much of the middle class. Although historians debate how far reparations themselves caused this collapse, the treaty became a powerful symbol of Germany's suffering. Hitler exploited this in his speeches, denouncing the \"November criminals\" he blamed for Germany's defeat and the peace that followed, and promising to tear up the settlement. In doing so, he was able to link national humiliation and economic misery to a single, easily understood cause.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Turn these notes into a paragraph for my history essay:\n\n- Treaty of Versailles 1919\n- war guilt clause, reparations £6.6bn\n- Germans felt humiliated (\"diktat\")\n- economy weak, hyperinflation 1923\n- Hitler used it in speeches",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 210
+}

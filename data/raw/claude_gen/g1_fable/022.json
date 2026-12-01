@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_fable:022",
+ "batch": "g1_fable",
+ "task": "022",
+ "text": "Yes, here you go:\n\n**Sleep and Phone Use Among Students: Survey Report**\n\nWe surveyed 120 students about their sleep on school nights. The results show that 64% of them get under 7 hours of sleep, which works out at around 77 students. Only 36% reach 7 hours or more.\n\nWhen asked why, the main reason students gave was being on their phones in bed. Other reasons were mentioned less often.\n\nWe also wondered whether students who sleep less get lower grades in morning classes. It would make sense, because it is harder to focus in early lessons after a short night. Our survey did not measure this, though, so at the moment it is only a possibility that we would like to look into.\n\nOur recommendation is that students put their phones away after 10 pm on school nights. Since phones in bed were the biggest cause of lost sleep, this one change could help a lot of students get closer to the sleep they need.\n\nA couple of things you might want to add if you have them: the date of the survey, which year groups took part, and how the survey was carried out (online form, paper, in class). Those details make a report look more complete.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "can you write a short report from my notes?\n- survey of 120 students\n- 64% sleep under 7 hours on school nights\n- phones in bed main reason\n- lower grades in morning classes?\n- recommend: no phones after 10",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 209
+}

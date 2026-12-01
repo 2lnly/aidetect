@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_fable:039",
+ "batch": "g1_fable",
+ "task": "039",
+ "text": "**New Startup Wants Your Old Phone (Yes, Even the Cracked One)**\n\nA new company called LoopCell started a recycling program last week that lets people drop off their old phones instead of leaving them in a drawer forever. The startup was founded by three college graduates, and they say their goal is to keep phones out of landfills.\n\nThe way it works is pretty simple. LoopCell has put bright green collection boxes in places like grocery stores, libraries and a few schools around the city. You put your old phone in the box, and the company picks it up. If the phone still works, they fix it up and sell it for a lower price. If it's totally dead, they take it apart and recycle the metals inside, like gold, copper and cobalt.\n\n\"Most people have at least one old phone at home that they're never going to use again,\" said co-founder Maya Torres at the launch event on Tuesday. \"We wanted to make getting rid of it as easy as mailing a letter.\"\n\nA lot of people don't know this, but phones are a big problem for the environment. Electronic waste is one of the fastest growing kinds of trash in the world, and only a small part of it gets recycled the right way. When phones end up in landfills, the chemicals in the batteries can leak into the ground. Also, the metals inside them have to be mined, which uses a lot of energy and damages the land.\n\nLoopCell is also giving people a reason to recycle besides just helping the planet. Everyone who drops off a phone can scan a code on the box and get points, which can be used for discounts at local stores. Some phones that are in good shape can even earn you a gift card.\n\nNot everyone is sure about it though. Some people are worried about their personal information, like photos and passwords, still being on the phone. The company says it wipes every phone completely before doing anything else with it, but they also recommend that people do a factory reset before dropping it off.\n\n\"I have like three old phones in my room,\" said Jordan Lee, a freshman who saw one of the boxes at the library. \"I didn't know what to do with them, so I'll probably bring them in. I just want to make sure my stuff is deleted first.\"\n\nSo far, the company says it collected over 500 phones in its first week, which was more than they expected. They are hoping to add more collection boxes in other cities by next year, and they also want to start taking tablets and laptops.\n\nIn my opinion this seems like a good idea, because it's easy and it actually gives you something back. If it works, maybe fewer phones will end up in the trash. Anyone who wants to find a collection box near them can look on the company's website.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write a news article about a startup launching a recycling scheme for old phones. Write it like a 9th-grade student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "news",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 495
+}

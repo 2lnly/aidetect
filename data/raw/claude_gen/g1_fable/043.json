@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_fable:043",
+ "batch": "g1_fable",
+ "task": "043",
+ "text": "Here's a paragraph of about 200 words:\n\nThe Treaty of Versailles of 1919 was a major cause of German resentment after the First World War and played an important part in Hitler's rise to power. The war guilt clause forced Germany to accept the blame for starting the war, and on this basis the Allies demanded reparations of £6.6 billion. As the German government had been given no opportunity to negotiate, most Germans regarded the treaty as a \"diktat\", a peace that had been dictated to them, and they felt humiliated by its terms. The reparations also placed a heavy strain on an economy that had already been weakened by the war. By 1923 Germany was suffering from hyperinflation, which made the currency worthless, wiped out people's savings and caused many to lose faith in the Weimar government. Hitler took advantage of this anger. In his speeches he repeatedly attacked the treaty, blamed the politicians who had signed it for betraying the country, and promised to restore German pride. This message was popular with many Germans, who still saw the treaty as unjust. Therefore, although the Treaty of Versailles did not bring Hitler to power on its own, it gave him a grievance that he could use to win support.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Here are my notes. Write a paragraph for my history essay from them, about 200 words.\n\n- Treaty of Versailles 1919\n- war guilt clause, reparations £6.6bn\n- Germans felt humiliated (\"diktat\")\n- economy weak, hyperinflation 1923\n- Hitler used it in speeches",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 210
+}

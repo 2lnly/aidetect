@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_fable:029",
+ "batch": "g1_fable",
+ "task": "029",
+ "text": "Happy to write this. Since I don't know which bottle you have, I've written it for a typical insulated stainless steel bottle and put the details you'll want to swap in square brackets.\n\n**Solid everyday bottle with one or two small annoyances (4/5)**\n\nI bought the [brand and model, e.g. 750 ml insulated steel bottle] about [four] months ago, mainly because I was tired of buying plastic bottles at work and the gym. I've used it almost every day since, so this is a review after real use rather than first impressions.\n\n**What I like**\n\n- **It keeps drinks cold for a long time.** Water with ice in the morning is still cold when I get home in the evening. In a hot car it holds up well too. I've only used it for hot drinks a couple of times, but tea stayed properly hot for around [six] hours.\n- **No leaks.** It has been upside down in my backpack next to a laptop more than once and I've never found a drop. The lid seals with about one and a half turns, and the thread still feels as smooth as on day one.\n- **It's tough.** I have dropped it on concrete twice. There's a small dent near the base and a scratch in the coating, but nothing that affects how it works.\n- **No taste or smell.** Water tastes like water, even after I left a sports drink in it over a weekend. A rinse with warm water and a little baking soda sorted it out.\n\n**What could be better**\n\n- **It's heavy when full.** Empty it's fine, but full it adds real weight to a bag. If you walk or cycle a lot, a smaller size may suit you better.\n- **It doesn't fit my car's cup holder.** The [750 ml] size is slightly too wide, so it ends up rolling around on the passenger seat.\n- **The narrow mouth is awkward to clean.** You need a bottle brush to do it properly, and ice cubes from a standard tray only just fit.\n- **The paint chips.** The finish near the base has started to wear where it sits on my desk. It's cosmetic, but worth knowing if looks matter to you.\n\n**Would I buy it again?**\n\nYes. At [price] it cost more than a basic bottle, but I've used it close to every day for months and it has already replaced a lot of single-use plastic. If you want a dependable bottle for work, school or the gym, I'd recommend it. If you want something light for running or hiking, look for a smaller or non-insulated version.\n\nIf you tell me the brand, the size and anything specific you've noticed, good or bad, I can tailor this so it reads like your own experience.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write a review of a reusable water bottle I bought a few months ago.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 468
+}

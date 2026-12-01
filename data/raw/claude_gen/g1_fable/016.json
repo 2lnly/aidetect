@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_fable:016",
+ "batch": "g1_fable",
+ "task": "016",
+ "text": "**Report: Sleep Habits of Students on School Nights**\n\n**Purpose**\n\nThis report summarises the results of a survey into how much sleep students get on school nights and what affects it.\n\n**Method**\n\n120 students were surveyed about their sleep on school nights.\n\n**Results**\n\n- 64% of respondents sleep less than 7 hours on school nights. That is roughly 77 students out of 120, or nearly two in every three.\n- The most common reason given was phone use in bed.\n\n**Discussion**\n\nThe majority of students surveyed are getting less sleep than they need, and the leading cause is something they can control. Phone use delays the time students fall asleep, and it is likely that messages and notifications keep them awake longer than they intend.\n\nOne question arising from the survey is whether short sleep is connected to lower grades in morning classes. This seems plausible, as students who have slept less than 7 hours are likely to be less alert early in the day. However, the survey does not provide evidence for this, and it should be treated as a point for further study.\n\n**Recommendation**\n\nStudents should not use their phones after 10 pm on school nights.\n\n**Conclusion**\n\nThe survey shows that insufficient sleep is common among students and that phones in bed are the main cause. Setting a 10 pm cut-off for phone use is a practical first step. A follow-up survey could check whether sleep improves and whether there is any change in performance in morning classes.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Turn these notes into a short report:\n\n- survey of 120 students\n- 64% sleep under 7 hours on school nights\n- phones in bed main reason\n- lower grades in morning classes?\n- recommend: no phones after 10",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 249
+}

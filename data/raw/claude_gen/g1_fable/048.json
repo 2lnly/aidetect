@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_fable:048",
+ "batch": "g1_fable",
+ "task": "048",
+ "text": "Sure, here's a paragraph based on your notes:\n\nOne of the most important long-term causes of Hitler's popularity was the anger created by the Treaty of Versailles in 1919. The treaty contained the war guilt clause, which made Germany take sole responsibility for the war, and it required Germany to pay reparations of £6.6 billion to the Allies. Germans had expected a fair settlement, but they were not invited to negotiate and were simply told to sign. For this reason the treaty became known in Germany as the \"diktat\", and it left a strong feeling of humiliation across the country. The economic effects made matters worse. Germany's economy was already fragile after the war, and the pressure of reparations contributed to the hyperinflation of 1923, when prices rose so quickly that money lost almost all of its value. Ordinary people saw their savings disappear, and many blamed both the treaty and the Weimar politicians who had accepted it. Hitler understood how powerful these feelings were. He made the treaty a regular theme of his speeches, describing it as an injustice that had been forced on Germany and promising that he would tear it up. This shows that the Treaty of Versailles weakened support for democracy in Germany and gave Hitler a simple message that large numbers of Germans were ready to hear.\n\nIf your essay question is about something more specific, like why the Weimar Republic was unstable or how Hitler gained support, let me know and I'll adjust the opening and closing sentences so the paragraph links back to it.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Turn these notes into a paragraph for my history essay:\n\n- Treaty of Versailles 1919\n- war guilt clause, reparations £6.6bn\n- Germans felt humiliated (\"diktat\")\n- economy weak, hyperinflation 1923\n- Hitler used it in speeches",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 261
+}

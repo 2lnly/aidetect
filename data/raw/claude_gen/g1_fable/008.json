@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_fable:008",
+ "batch": "g1_fable",
+ "task": "008",
+ "text": "Sure! Here's a short report based on your notes:\n\n---\n\n# Student Sleep Survey Report\n\n## Introduction\n\nThis report presents the findings of a survey on students' sleep habits on school nights. A total of 120 students took part.\n\n## Findings\n\nThe survey found that 64% of students (about 77 of the 120) sleep for less than seven hours on school nights. This is below the eight to ten hours generally recommended for teenagers.\n\nThe main reason students gave for not getting enough sleep was using their phones in bed.\n\n## Possible effect on schoolwork\n\nThe results raise the question of whether lack of sleep is linked to lower grades in morning classes. Tired students may find it harder to concentrate in the first lessons of the day. However, the survey did not collect data on grades, so this link has not been confirmed and would need further investigation, for example by comparing students' sleep hours with their results in morning and afternoon subjects.\n\n## Recommendation\n\nBased on these findings, it is recommended that students stop using their phones after 10 pm on school nights. This should reduce late-night screen time, which was the main cause of short sleep identified in the survey.\n\n## Conclusion\n\nAlmost two thirds of the students surveyed are not getting enough sleep on school nights, and phone use in bed is the main reason. A \"no phones after 10\" rule is a simple step that could help students sleep longer and may improve their performance in morning classes.\n\n---\n\nI treated \"lower grades in morning classes?\" as an open question since you had a question mark there. If you do have data on it, let me know and I can rewrite that section as a finding.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "can you write a short report from my notes?\n- survey of 120 students\n- 64% sleep under 7 hours on school nights\n- phones in bed main reason\n- lower grades in morning classes?\n- recommend: no phones after 10",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 291
+}

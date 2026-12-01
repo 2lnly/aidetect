@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_fable:035",
+ "batch": "g1_fable",
+ "task": "035",
+ "text": "Here's a cover letter you can adapt. Replace the bracketed parts with your own details, and adjust the experience paragraph to match your background.\n\n---\n\n[Your Name]\n[Your Address]\n[City, Postcode]\n[Phone Number] | [Email Address]\n\n[Date]\n\n[Hiring Manager's Name]\n[Store Name]\n[Store Address]\n\nDear [Hiring Manager's Name],\n\nI am writing to apply for the Retail Sales Associate position at [Store Name], as advertised on [where you saw the job]. I have [number] years of experience in customer-facing roles and I enjoy helping people find what they need, so I believe I would be a strong addition to your team.\n\nIn my most recent role at [Previous Employer], I served customers on the shop floor and at the till, restocked and arranged displays, and handled returns and exchanges. I regularly met or exceeded my sales targets, and I was often asked to help train new starters on the till system. That job taught me to stay calm and friendly during busy periods, and it showed me how much a helpful conversation can change a customer's visit.\n\nI am reliable, quick to learn and comfortable working as part of a team. I take the time to learn about the products I sell so that I can give honest and useful recommendations. I am also flexible with my hours and available to work evenings, weekends and holidays.\n\nI am particularly interested in working at [Store Name] because [a specific reason, e.g. I have been a customer for years and admire the quality of your products and the friendly service in your stores]. I would welcome the chance to bring the same standard of service to your customers.\n\nThank you for considering my application. I have attached my CV, and I would be glad to discuss at an interview how I could contribute to your store. I can be reached at [phone number] or [email address].\n\nYours sincerely,\n\n[Your Name]\n\n---\n\nA few tips for tailoring it:\n\n- **No retail experience?** Replace the second paragraph with examples from school, volunteering, sport or other jobs that show you are dependable and good with people.\n- **Use numbers if you have them**, for example \"exceeded my monthly sales target by 15%\" or \"served around 100 customers per shift\".\n- **Echo the job advert.** If it mentions skills such as stock management or visual merchandising, name them in your letter.\n\nIf you share the job description and a little about your experience, I can write a version tailored to you.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write a cover letter for a retail sales associate position.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 414
+}

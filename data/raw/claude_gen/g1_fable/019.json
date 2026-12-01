@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_fable:019",
+ "batch": "g1_fable",
+ "task": "019",
+ "text": "Good morning, everyone!\n\nCan you hear me at the back? Give me a wave if you can. Brilliant. And the people who didn't wave, I'll assume you're saving your energy for the 100 metres.\n\nWelcome to Sports Day! Look at this. The sun is out, more or less, the track is marked, and somebody has already lost a water bottle. We are officially under way.\n\nI want to start with some thank-yous, because a day like this doesn't just happen. Thank you to the PE department, who have been out here since about seven this morning measuring things and putting out cones. Thank you to the site team for getting the field looking this good. Thank you to our parent volunteers running the refreshments, and yes, there is cake, and no, you can't have it before your race. And thank you to all the families who've come to cheer. It means a lot to the students to see you here, even the ones who are pretending they don't know you.\n\nNow, to our competitors.\n\nSome of you have been waiting for this day all year. You've been training, you know your event, and you've got your eye on a record. Go for it. We can't wait to watch.\n\nAnd some of you, let's be honest, signed up for the egg and spoon race because your tutor made you, and your main goal today is to not fall over in front of everyone. That's fine too. You're just as much a part of today as anyone else.\n\nBecause here's the thing about Sports Day. In ten years, nobody is going to remember who came third in the Year 8 long jump. What you'll remember is your friends screaming your name on the final bend. You'll remember the relay where the baton got dropped and everybody kept running anyway. You'll remember that one teacher who took the staff race far too seriously. You know who you are.\n\nSo I've only got three things to ask of you today.\n\nOne: have a go. Whatever you're in, give it what you've got. Nobody here is going to laugh at somebody who's trying.\n\nTwo: make some noise. If you're not competing, you're cheering. For your house, obviously, but also for whoever comes in last. The person at the back who keeps going deserves the biggest cheer of the lot, and I want to hear it.\n\nThree: look after yourselves. Drink water. Put sun cream on. Listen to the marshals. If you feel unwell, tell someone.\n\nA quick word on the house competition. As it stands, it is very, very close, which means every single point matters today. That includes the tug of war. That includes the sack race. So if you were thinking your event doesn't count, it does.\n\nRight. I've talked for long enough, and I can see the Year 7 sprinters bouncing on the spot over there.\n\nGood luck, enjoy every minute, and be kind to each other.\n\nI declare Sports Day open. Let's go!",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write a speech for the opening of a sports day. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "speech",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 502
+}

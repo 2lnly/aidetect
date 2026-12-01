@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_fable:005",
+ "batch": "g1_fable",
+ "task": "005",
+ "text": "**Subject:** Feedback on my [subject] test\n\nDear [Mr./Ms. Last Name],\n\nI hope you're having a good week. I'm writing to ask whether you could give me some feedback on the [subject] test we took on [date].\n\nI received my mark, but I'd like to understand where I lost points and what I should work on before the next assessment. In particular, I wasn't sure what went wrong in [section or question type, e.g. the essay question / the last two problems].\n\nWould it be possible to go over the test with you? I'm free during [lunch / after school on Tuesday and Thursday], but I'm happy to come at whatever time suits you. If it's easier, written comments would also be very helpful.\n\nThank you for your time.\n\nBest regards,\n[Your name]\n[Class / period]",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an email to a teacher about asking for feedback on my last test.",
+ "inputs": null,
+ "genre": "email",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 135
+}

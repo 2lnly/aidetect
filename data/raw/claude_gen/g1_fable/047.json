@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_fable:047",
+ "batch": "g1_fable",
+ "task": "047",
+ "text": "Good morning, everyone, and welcome to Sports Day!\n\nIt is wonderful to see so many of you here: students, teachers, parents, grandparents, and friends. Thank you all for coming. The sun is out, the track is marked, and judging by the noise, the houses are ready.\n\nToday is one of my favourite days in the school year. For one day we swap our classrooms for the field, our pens for batons, and our quiet voices for the loudest cheering we can manage. And I do expect it to be loud.\n\nTo our athletes: some of you have trained for weeks for this. Some of you signed up yesterday because your house needed one more runner. Both of you matter today. Sports Day has never been only about who crosses the line first. It is about the student who has never run 800 metres before and decides to try. It is about the relay team that drops the baton, picks it up, and keeps going. And it is about the crowd that cheers the last runner home as loudly as the first.\n\nOf course, I know you all want to win, and so you should. Run hard, jump high, and throw far. Give everything you have for your house. But compete fairly. Respect the officials, respect your opponents, and shake hands when it is over. Win with humility, and if it is not your day, lose with grace. People will remember how you behaved today long after they have forgotten the scores.\n\nSport teaches us things that are hard to learn at a desk. It teaches us to keep going when we are tired, to depend on our teammates, and to recover from disappointment. Those lessons will stay with you long after the medals have been put in a drawer.\n\nBefore we begin, I would like to say some thank-yous. Thank you to our PE department, who have spent weeks planning today's events. Thank you to the staff and student volunteers who will be timing, measuring, and scoring, and to the grounds team for preparing the field. And thank you to our parents and families. Your support means a great deal to our students, even if they pretend not to see you waving.\n\nA few quick reminders: drink plenty of water, wear your hats and sunscreen, listen for your events, and look after one another.\n\nSo, athletes, are you ready? Supporters, are you ready?\n\nThen it gives me great pleasure to declare this year's Sports Day officially open. Good luck to everyone, and let the games begin!",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write a speech for the opening of a sports day.",
+ "inputs": null,
+ "genre": "speech",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 426
+}

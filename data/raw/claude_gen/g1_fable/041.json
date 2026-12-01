@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_fable:041",
+ "batch": "g1_fable",
+ "task": "041",
+ "text": "Here's a methodology of about 300 words. I've assumed a standard 330 ml can and that \"optimal\" means using the least material. Adjust these if your IA takes a different approach.\n\n**Methodology**\n\nThe aim of this investigation is to find the dimensions of a cylindrical drink can that minimise the amount of aluminium used for a fixed volume. The can is modelled as a closed cylinder with radius *r* and height *h*, and the volume is fixed at 330 cm³, the capacity of a standard can.\n\nFirst, the surface area is written as a function of two variables:\n\n*A* = 2π*r*² + 2π*rh*\n\nThe volume constraint, *V* = π*r*²*h* = 330, is then rearranged to give *h* = 330/(π*r*²). Substituting this into the surface area formula produces a function of a single variable:\n\n*A*(*r*) = 2π*r*² + 660/*r*\n\nTo find the minimum, I will differentiate *A* with respect to *r* and solve d*A*/d*r* = 0 for the stationary point. The second derivative test will be used to confirm that this point is a minimum and not a maximum. The corresponding height is then found from the constraint, and the ratio *h* : *r* is calculated. The result will be checked graphically by plotting *A*(*r*) using graphing software.\n\nNext, I will measure the radius and height of a real 330 ml can with a ruler and a piece of string, and compare them with the theoretical values. I expect there to be a difference, as real cans are taller and narrower than the simple model predicts.\n\nTo explain this difference, the model will be refined. The top and bottom of a real can are thicker than the side wall, so the function will be rewritten as a cost function in which the ends are weighted by a factor *k*:\n\n*C*(*r*) = 2*k*π*r*² + 660/*r*\n\nThe optimisation will be repeated for different values of *k* to see which value best matches the real can. Finally, the assumptions and limitations of each model will be evaluated.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "I'm doing my IB Mathematics internal assessment on \"Using calculus to find the optimal shape of a drink can\". Can you write the methodology? Around 300 words.",
+ "inputs": null,
+ "genre": "ib_ia",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 333
+}

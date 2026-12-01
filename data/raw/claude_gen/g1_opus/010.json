@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_opus:010",
+ "batch": "g1_opus",
+ "task": "010",
+ "text": "ok so I haven't had my own apartment yet but I went with my older sister to look at like 6 places last summer when she was moving out so I picked up some stuff lol. heres what we learned (some of it the hard way)\n\n- **turn on the shower and the faucets.** seriously. one place looked super nice but the water pressure was basically a sad drizzle and it took forever to get hot. my sister wouldnt have noticed if our mom didnt tell her to check\n\n- **look under the sink and in the cabinets** for droppings or dead bugs. if theres roach stuff in there just walk away honestly. the landlord will say \"oh we spray every month\" but thats not a good sign either\n\n- **check if your phone gets signal** inside. sounds dumb but one of the basement units had like zero bars and she works from her phone a lot\n\n- **ask whats included in the rent.** some places include water and trash, some include nothing and then your actual monthly cost is way higher than the number on the listing. also ask how much the electric bill usually is, people will usually tell you a rough number\n\n- **go back at night if you can.** the place she almost picked was right by a bar and on a friday it was LOUD. you can't tell that at 2pm on a tuesday\n\n- **take pictures of everything when you move in**, like every scratch and stain. my sister didnt do this at her first place and they tried to take money out of her deposit for a carpet stain that was already there. she had no proof so she lost like $150\n\n- **read the lease** even tho its boring. look for stuff about breaking the lease early, if you can have pets, and who fixes stuff when it breaks\n\n- think about how far it is from work/school/grocery store. cheaper rent isnt worth it if your spending a bunch on gas or the bus takes an hour\n\nalso if the landlord is super pushy about you signing that same day thats kind of a red flag. a good place might go fast but you should still get time to read stuff.\n\nhope this helps!! good luck with the search",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Someone on a forum asked: \"What should I look for in a first apartment?\" Write a helpful reply. Can you write it the way a normal high school student would? Not perfect.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 387
+}

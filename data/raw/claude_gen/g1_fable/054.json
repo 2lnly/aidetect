@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_fable:054",
+ "batch": "g1_fable",
+ "task": "054",
+ "text": "Sure! Here's a short report based on your notes:\n\n**Report: Sleep Habits of Students on School Nights**\n\n**Purpose**\n\nThis report summarises a survey carried out among 120 students to find out whether they are getting enough sleep during the school week, and what might be preventing it.\n\n**Results**\n\nAlmost two thirds of the students who responded (64%) said that they sleep for fewer than seven hours on school nights. Teenagers are usually advised to get at least eight hours, so a majority of the students surveyed are falling short.\n\nThe reason given most often was phone use in bed. Many students continue to message, scroll or watch videos after they have gone to bed, which delays the time they actually fall asleep.\n\n**Discussion**\n\nA lack of sleep may be affecting how students perform at school. It is possible that students who sleep less get lower grades in their morning classes, when tiredness is hardest to overcome. This is only a suggestion at this stage, because the survey did not measure grades. Further research would be needed, for example by comparing students' sleep times with their marks in morning and afternoon lessons.\n\n**Recommendation**\n\nStudents should avoid using their phones after 10 pm on school nights. Keeping the phone out of reach of the bed, or switching on a \"do not disturb\" setting at that time, would help make this a habit.\n\n**Conclusion**\n\nThe survey shows that most students are not sleeping enough on school nights and that phones are the main cause. A 10 pm limit on phone use is a simple step that could improve students' sleep, and possibly their results in morning classes too.\n\nLet me know if you'd like it shorter, more formal, or with a different layout.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "can you write a short report from my notes?\n- survey of 120 students\n- 64% sleep under 7 hours on school nights\n- phones in bed main reason\n- lower grades in morning classes?\n- recommend: no phones after 10",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 290
+}
