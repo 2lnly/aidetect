@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_opus_test:057",
+ "batch": "g5_opus_test",
+ "task": "057",
+ "text": "**Reflection: Climate Group Project**\n\nWhen our group was assigned the climate project, I assumed the workload would be shared fairly evenly. That isn't how it turned out, and looking back, I think the way things went taught me more about teamwork than a smoother project would have.\n\nFrom early on, one member of the group never replied to our messages. At first I gave them the benefit of the doubt, assuming they were busy or hadn't seen the group chat. But as the days went by with no response, it became clear we couldn't rely on their part being done. Because we hadn't set any firm deadlines at the start, we didn't realise how far behind we were until the presentation was close. In the end, I took on the slides myself, on top of my own section, so that we would have something finished to present.\n\nMaking the slides at the last minute was stressful, and I'll admit I felt frustrated, both with the group member who had gone silent and with myself for not raising the problem sooner. Still, the experience showed me that waiting and hoping a problem will sort itself out rarely works. If we had agreed on deadlines in our first meeting, we would have noticed the missing work within days rather than weeks, and could have shared it out while there was still time to do it calmly.\n\nThe biggest lesson I'm taking from this is to set deadlines early, even for small pieces of work. Deadlines aren't only about putting pressure on people. They make it obvious when something is falling behind, which makes it easier to have an honest conversation before it turns into a crisis.\n\nNext time, I want our group to work from a shared document from day one, so everyone can see each other's progress instead of relying on updates in a chat. I'd also suggest a short weekly check-in, even just ten minutes, where each person says what they've done and what they're stuck on. That would make it harder for anyone to disappear, and easier for anyone who is struggling to ask for help, which may well have been what was really going on with our missing group member.\n\nThe project didn't go the way I hoped, but I came away with a much clearer idea of how I want to organise group work in the future.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Turn these notes into a reflection:\n\n- group project on climate\n- one member never replied\n- I ended up doing slides\n- learned to set deadlines early\n- next time: shared doc + weekly check-in",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 400
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_opus:003",
+ "batch": "e3_opus",
+ "task": "003",
+ "text": "**One Activity, That's All I'm Asking**\n\nOkay, so here's the question: should schools make every student join at least one extracurricular activity? Honestly, I think yes. Not because school needs more rules, but because clubs and teams give you things that regular classes just can't.\n\nA normal school day is mostly sitting, listening, and taking notes. That's fine, but it's not the whole picture of who you are. Maybe you're great at drawing, or you love cooking, or you can't stop talking about soccer. Extracurriculars are where that side of you gets to show up. If nobody pushes you to try one, you might never find out what you're good at outside of tests.\n\nAnother big thing is making friends. For students who are new to a country or still learning English (like me), the classroom can feel kind of lonely. Everyone already has their group, and it's hard to jump into conversations. But in a club, you have a reason to talk to people. You're all working on the same thing, like getting ready for a game or planning a school event, so the conversation kind of happens by itself. Plus, you practice English a lot without even noticing, which is a nice bonus.\n\nThere's also the future stuff. Colleges and jobs like to see that you did something besides homework. Being on a team or in a club shows you can show up, work with other people, and stick with something. You need those skills anyway, so why not start now?\n\nNow, I get the other side. Some students have jobs after school. Some are the ones cooking dinner for the family while their parents work late. Some are just really tired and need time to rest. Forcing them to join the chess club at 4 p.m. doesn't make sense. So if schools make this rule, they have to be smart about it. They could have clubs during lunch or during a special period in the school day. They could also count things like a part-time job, helping at a family business, or volunteering as your \"activity.\" The goal isn't to stress people out. The goal is to make sure nobody misses out.\n\nSo yeah, I think one activity is a pretty fair ask. It's not like making you join five things. It's just one. And who knows, the thing you joined only because school made you might end up being your favorite part of the week.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "I am English learner in grade 12. Please write my essay: Should schools require students to take part in at least one extracurricular activity? keep it chill and informal",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 409
+}

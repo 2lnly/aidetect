@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_opus:005",
+ "batch": "e3_opus",
+ "task": "005",
+ "text": "**Eyes on the Road, Not on the Phone**\n\nImagine riding in a car when the driver looks down to read a text. For a few seconds, nobody is really watching the road. A dog could run out, the car ahead could stop suddenly, or a kid could step into the street. Those few seconds could change everything. That is why I believe drivers should not be allowed to use their phones while driving.\n\nThe biggest reason is safety. Driving takes all of your attention. You have to watch the road, check your mirrors, notice signs, and pay attention to other drivers. When someone looks at a phone, their eyes leave the road, their hands leave the wheel, and their mind is thinking about something else. Safety experts say that reading or sending a text takes your eyes off the road for about five seconds. If you are going 55 miles per hour, that is like driving the length of a whole football field with your eyes closed! A lot can happen in that distance.\n\nAnother reason is that phones cause a lot of crashes. Distracted driving hurts and kills thousands of people every year in the United States. Many of these crashes happen because drivers were texting, scrolling, or talking on their phones. And these crashes don't just hurt the driver. They can hurt passengers, people in other cars, people on bikes, and people walking down the sidewalk. One driver's choice can hurt someone who did nothing wrong.\n\nSome people say they need their phones for directions or for emergencies. That is a fair point. But there are safer ways to handle these things. Drivers can set up their GPS before they start driving and listen to the spoken directions. If there is an emergency, they can pull over somewhere safe and then make a call. Nothing on a phone is more important than someone's life.\n\nOther people say they are good at doing two things at once. But even skilled drivers can't react quickly enough when they are distracted. Our brains are not built to focus on two hard things at the same time.\n\nIn conclusion, using a phone while driving is dangerous for everyone on the road. Drivers should put their phones away, turn on \"Do Not Disturb,\" and keep their eyes where they belong: on the road. A text can always wait, but a life cannot be replaced.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write an essay for my grade 6 English class. Prompt: Should drivers be allowed to use their phones while driving?",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 401
+}

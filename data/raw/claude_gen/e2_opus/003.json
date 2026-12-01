@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_opus:003",
+ "batch": "e2_opus",
+ "task": "003",
+ "text": "**Money Lessons Belong in the Classroom**\n\nEvery year, thousands of teenagers graduate knowing how to factor a polynomial but not how to read a pay stub. That gap is a real problem, and schools should fix it by teaching personal finance.\n\nFirst, financial decisions start early. By eighteen, many students are opening their first credit card, working a part-time job, or agreeing to student loans that can follow them for decades. If no one has explained interest rates or minimum payments, a small balance on a card charging 25 percent interest can quietly grow into serious debt. Learning the basics before the mistakes happen is far better than learning them afterward.\n\nSecond, not every family can teach these lessons at home. Some parents are comfortable talking about budgets and savings accounts, but many never learned these skills themselves or feel awkward discussing money. A school course gives every student the same starting knowledge, no matter their background.\n\nSome people argue that the school day is already full and that core subjects like math and science should come first. However, personal finance can actually strengthen those subjects. Calculating how savings grow over time is real math, and understanding taxes connects directly to civics. A single semester, or a few units built into existing classes, would not crowd out other learning.\n\nMoney shapes almost every adult decision, from where people live to when they can retire. Schools exist to prepare students for adult life, and teaching them how to manage money is one of the most practical ways to do exactly that.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Essay prompt from my teacher: \"Should students learn about personal finance in school?\" About 250 words.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 260
+}

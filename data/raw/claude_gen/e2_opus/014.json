@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_opus:014",
+ "batch": "e2_opus",
+ "task": "014",
+ "text": "Here is an essay in clear, simple English. You can change any part so it sounds more like you.\n\n**Should Students Choose Their Own Classes?**\n\nIn many schools, students do not have much choice about what they study. The school decides the classes, and students must follow the plan. Some people think this is the best way. I believe students should be allowed to choose many of their own classes, but with some rules so they still learn the important basics.\n\nThe first reason is that students learn better when they are interested. If a student loves art, music, or computers, they will work harder in those classes. They will pay more attention, finish their homework, and feel happy to come to school. When students must sit in a class they do not care about, they often feel bored and stop trying.\n\nThe second reason is that choosing classes helps students plan for the future. Every person has different dreams. If a student wants to be a nurse, biology and chemistry are very useful. If another student wants to be an engineer, extra math and physics classes are important. When students can choose, they can start preparing for their future job early.\n\nThe third reason is that making choices teaches responsibility. In life, adults must make many decisions. When students choose their classes, they learn to think carefully, understand their strengths, and accept the results of their decisions. This is an important skill for life after school.\n\nHowever, some people say that students are too young to choose. They worry that students will pick only easy classes or the same classes as their friends. This is a fair point, and that is why there should be some rules. All students should take important subjects like math, English, and science. After that, students can choose the rest of their classes. Teachers and school counselors can also help students make good choices.\n\nIn conclusion, students should be allowed to choose many of their own classes. It makes them more interested in learning, helps them prepare for the future, and teaches them responsibility. With some required subjects and help from teachers, students can make smart choices about their education.\n\n---\n\nIf you want, I can make it shorter, longer, or even simpler.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "my english is not so good, write essay for class about: Should students be allowed to choose their own classes?",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 379
+}

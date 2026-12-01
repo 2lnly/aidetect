@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_opus:008",
+ "batch": "e3_opus",
+ "task": "008",
+ "text": "**Learning From Home: A Helpful Option, a Poor Replacement**\n\nDistance learning went from an emergency measure to a normal part of education almost overnight in 2020. Now that schools have reopened, many people wonder whether students should keep attending classes from home. Although online learning works well in certain situations, it is not a good idea for most students as their main way of going to school.\n\nThe biggest problem is that learning is social. In a classroom, students can ask a quick question, hear their classmates' ideas, and get help the moment they are confused. Over video, these small moments disappear. Cameras stay off, microphones stay muted, and students who are struggling can easily slip through the cracks. Teachers also lose the ability to read the room and notice who looks lost.\n\nDistance learning also demands a level of self-discipline that many teenagers are still developing. At home, the bed, the phone, and the refrigerator are always within reach. Without a bell schedule or a teacher walking around the room, it is easy to fall behind without anyone noticing until grades drop. In addition, not every student has a quiet place to work or a reliable internet connection, which makes online school unfair to families with fewer resources.\n\nStill, distance learning has real strengths. It can help students who are sick for long periods, who live far from a school, or who want advanced courses their own school does not offer. For these students, learning from home opens doors rather than closing them.\n\nFor that reason, distance learning should be an option, not the default. Schools should keep in-person classes at the center of education while offering online courses to the students who truly benefit from them. That way, everyone gets the support of a real classroom, and students with special circumstances still have a path forward.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Essay prompt from my teacher: \"Is it a good idea for students to attend classes from home through distance learning?\" About 300 words.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 308
+}

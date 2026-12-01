@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_opus:004",
+ "batch": "e3_opus",
+ "task": "004",
+ "text": "**Me, Myself, and the Group Project**\n\nEvery student knows this moment. The teacher says, \"Find a partner,\" or \"Get into groups of four,\" and the whole class makes a noise. Some people are happy. Some people are scared. I'm usually somewhere in the middle. So which is better, working in a group or working alone? My answer: it depends on the job, but the best way is a mix of both.\n\nFirst, I want to talk about working alone, because I think people don't give it enough credit. When I work by myself, I can go at my own speed. Nobody is waiting for me, and I'm not waiting for anybody. If I need to, I can think in my first language for a minute and then write it in English, and nobody sees how messy my process is. For things like studying vocabulary, writing a first draft, or doing math practice, being alone just works better for me. It's quiet, and my brain can focus.\n\nBut working alone has one big problem: you only have your own ideas. If you're stuck, you stay stuck. In a group, someone else might see the answer right away. Say you're doing a science project and you think the experiment is finished. Then someone in your group asks one simple question, and suddenly you realize you forgot to measure something important. Alone, you would have turned it in wrong. Groups catch mistakes. They also bring different ideas, especially in classes like mine where people come from lots of different countries.\n\nOf course, groups aren't always great. We all know that one person who disappears for two weeks and then puts their name on the final project. Also, in groups, the loudest people usually make the decisions, and quiet people (or people who are still learning English) might not share their ideas, even when the ideas are good. That's not fair, and it's not good for the project either.\n\nSo here's what I think works best: do both. Start alone, so everyone has time to think and come up with their own ideas. Then get together as a group to share, argue a little, and make the final product better. That way, the quiet people already have something ready to say, and the group still gets the benefit of a bunch of brains.\n\nIn the end, I don't think one way wins every time. Working alone is good for focus, and working in a group is good for new ideas and catching mistakes. Smart students (and smart teachers) know when to use each one. The real skill isn't picking a side. It's knowing which one the job needs.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "I am English learner in grade 12. Please write my essay: Is it better to work in a group or alone? Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 444
+}

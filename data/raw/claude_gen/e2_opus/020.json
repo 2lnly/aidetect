@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_opus:020",
+ "batch": "e2_opus",
+ "task": "020",
+ "text": "**Phones Down, Eyes Up**\n\nEvery day, people get into their cars, start driving, and then pick up their phones. Some send a quick text, some check a map, and some even watch videos. A lot of drivers think they can handle it. I believe drivers should not be allowed to use their phones while driving because it takes their attention off the road, it puts other people in danger, and it teaches kids bad habits. On top of that, there are easy ways to avoid it.\n\nFirst, using a phone while driving pulls a driver's attention away from the road. Driving might look easy, but drivers have to watch for stop signs, traffic lights, other cars, people crossing the street, and animals that run out suddenly. A car going 60 miles per hour travels about 88 feet every second. That means if a driver looks down at their phone for just three seconds, the car goes more than 250 feet without anyone really watching where it's going. A lot can happen in 250 feet, like the car in front stopping short or a kid running into the street after a ball.\n\nSecond, when drivers use their phones, they are not only putting themselves in danger. They are putting everyone around them in danger too. A driver who crashes because of a text message might hit another car, a person on a bike, or someone walking on the sidewalk. Those people didn't do anything wrong. It isn't fair that they could get hurt because someone else couldn't wait to answer a message.\n\nThird, kids learn by watching adults. If kids see their parents texting while they drive, they will probably think it's okay and do the same thing when they get their licenses. But if adults put their phones away, kids will learn that safe driving is just normal.\n\nSome people might say they need their phones in the car for directions or in case of an emergency. That's true, but there are safe ways to do both. Drivers can type in the address before they start driving and let the phone say the directions out loud. If there is an emergency, they can pull over somewhere safe before making a call. Many phones also have a setting that blocks texts and notifications while the car is moving. My mom puts her phone in the glove box whenever she drives so she won't even be tempted. If she needs to call someone, she waits until we stop.\n\nIn conclusion, drivers should not be allowed to use their phones while driving. It distracts them from the road, it puts innocent people at risk, and it sets a bad example for kids, especially when there are simple ways to stay off the phone. No text message is more important than someone's life. The next time you're in the car with someone who picks up their phone, it's okay to remind them to put it down.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Should drivers be allowed to use their phones while driving? Write an argumentative essay, I'm in 7th grade.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 492
+}

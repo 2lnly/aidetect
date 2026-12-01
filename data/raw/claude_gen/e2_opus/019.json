@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_opus:019",
+ "batch": "e2_opus",
+ "task": "019",
+ "text": "**Few Close Friends Is Better For Me**\n\nWhen I was in my country, I had many friends. Maybe thirty or forty, because I live in same neighborhood my whole life and everybody know each other. But when my family move here two years ago, I lose almost all of them, and I have to start again from zero. Now I have only three good friends. So I think about this question a lot: is it better to have few close friends or many friends? For me, I think few close friends is better, even if many friends is more fun sometimes.\n\nFirst reason is trust. With close friends you can tell them anything. My friend Jasmine, she is the first person who talk to me in this school. I was sitting alone at lunch and she just sit next to me and ask where I'm from. Now if I have problem with my parents or with school, I tell her and she don't tell to other people. With many friends, it is hard to trust everybody. Some of them maybe talk behind you. In my old school this happen to me one time and it was really bad feeling.\n\nSecond reason is time. Everybody have only 24 hours in the day, right? If you have like fifty friends, you can't spend real time with all of them. You just say \"hi\" in the hallway and like their posts and that's it. That is not really friendship, I think it's more like knowing people. But with three or four friends you can actually hang out, go to eat, help each other with homework. Me and my friends we do math homework together on video call almost every night lol. My math grade go up because of this.\n\nBut I want to be fair, having many friends also have good things. When you know a lot of people, you never feel alone in school, and you can learn about many different kind of people and cultures. Also if one friend is busy, you have other one to talk. My cousin is very popular and he always have somewhere to go on weekend. Sometimes I am a little jealous honestly.\n\nBut in the end, I think quality is more important than quantity. When my grandmother was sick last year and I was very sad, it was not fifty people who help me. It was Jasmine and my two other friends, who come to my house and bring food and just stay with me. That is when you know who is real friend.\n\nSo my opinion is, it's ok to know many people and be nice to everybody. But the friends who really matter is the few who stay with you when it's hard. I rather have three real friends than one hundred fake ones.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write an essay like an ESL student in grade 10 would write it. Topic: Is it better to have a few close friends or many friends? Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 471
+}

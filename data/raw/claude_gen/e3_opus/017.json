@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_opus:017",
+ "batch": "e3_opus",
+ "task": "017",
+ "text": "**Letting Students Pick (Most of) Their Classes**\n\nWhen I look at my schedule, about half of it feels like it was chosen by someone who has never met me. That's not entirely a bad thing. Still, I think students should get a lot more say in which classes they take, as long as a few basics stay required.\n\nThe main reason is motivation. People work harder at things they picked themselves. A student who signs up for photography or computer science because she's curious will usually put in more effort than one who got dropped into a class to fill a hole in the schedule. Teachers notice this too. A room full of kids who want to be there feels completely different from a room full of kids watching the clock.\n\nChoice also helps students figure out who they are. High school is supposed to get you ready for whatever comes next, but it's hard to know what you want to study in college, or whether you want college at all, if you've never tried anything outside the standard lineup. One semester of engineering or psychology can spark an interest that lasts for years. Or it can show you that something isn't for you, which is just as useful to find out.\n\nThere is a reason schools require certain courses, though. Teenagers don't always know what they'll need later on, and some things really are worth learning whether you like them or not, like how to write a decent paragraph or figure out a percentage. If students could choose everything, some would probably just load up on the easiest classes they could find.\n\nSo the answer isn't total freedom. Schools should keep a solid core of required subjects and then open up the rest of the schedule to real choices, with more electives than most schools offer right now.\n\nWe spend four years in these classrooms. Having some say in how that time gets used doesn't seem like too much to ask.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Essay prompt from my teacher: \"Should students be allowed to choose their own classes?\" About 300 words. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 332
+}

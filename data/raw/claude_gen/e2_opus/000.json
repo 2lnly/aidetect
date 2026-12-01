@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_opus:000",
+ "batch": "e2_opus",
+ "task": "000",
+ "text": "**Beyond the Final Bell: Why Every Student Should Join Something**\n\nMost of what students remember from high school doesn't happen in a classroom. It happens on a muddy practice field, backstage before opening night, or in a cramped room where the robotics team is trying to figure out why their machine keeps turning left. For that reason, schools should require every student to take part in at least one extracurricular activity.\n\nThe strongest argument for a requirement is that activities teach skills that classes rarely do. A student on the debate team learns to think on their feet. A member of the school newspaper learns to meet deadlines and accept criticism. Employers and colleges value these abilities, and many students would never discover them without a push.\n\nA requirement also helps students find a place where they belong. Shy or new students often hesitate to join anything on their own. If everyone has to pick something, joining stops feeling like a risk and becomes normal, which makes it easier for friendships to form.\n\nCritics argue that some students already have jobs, family responsibilities, or heavy course loads, and that a requirement would only add stress. This is a fair concern, but flexibility can solve it. Schools could count a part-time job, caring for younger siblings, or a low-commitment club that meets once a week. The goal isn't to overload students but to make sure no one misses out entirely.\n\nExtracurricular activities build confidence, friendships, and direction for the future. Requiring just one is a small ask with a big payoff.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Essay prompt from my teacher: \"Should schools require students to take part in at least one extracurricular activity?\" About 250 words.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 260
+}

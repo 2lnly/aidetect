@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_opus:023",
+ "batch": "e2_opus",
+ "task": "023",
+ "text": "**Why I Think the B Rule Is Fair**\n\nOkay, I know a lot of kids are going to be mad at me for this one, but I actually think students should have to keep a B average to play sports or join clubs. Here's why.\n\nFirst of all, school is kind of our job right now. My dad always says his boss wouldn't let him leave early for his softball games if he wasn't getting his work done, and school is the same way. Sports and clubs are super fun, but they're supposed to be extra. If your grades are falling apart, you probably need that time to study more than you need to go to practice.\n\nSecond, it gives kids a reason to try harder. My older brother Marcus is on the basketball team, and he used to totally slack on his science homework. Then his coach told him that if his grade dropped any lower, he couldn't play in the next game. Guess who started doing his homework every single night? Marcus. He ended up with a B+ and he was actually kind of proud of it. Sometimes you need something you care about to help you care about school too.\n\nThird, being on a team or in a club is about being responsible. If you can't keep up with your homework, how are you going to keep up with practices, games, and showing up to meetings on time? Having good grades shows you can handle a lot of stuff at once.\n\nI get that some people think a B is too hard, and that some kids try really hard and still get C's. That's fair. So I think schools should help those kids instead of just kicking them out. Like, they could have tutoring right before practice, or give kids a couple of weeks to bring their grade back up before they have to sit out.\n\nBut overall, I think the B rule is a good idea. School comes first, and then the fun stuff. And honestly, when you know you have to keep your grades up to play, you just kind of do it.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Should students have to keep at least a B average to play sports or join clubs? Write a persuasive essay, I'm in 6th grade. keep it chill and informal",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 358
+}

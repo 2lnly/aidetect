@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_opus:016",
+ "batch": "e3_opus",
+ "task": "016",
+ "text": "**It's Not the Screen, It's What It Replaces**\n\nAdults love to say that teenagers are \"always on their phones,\" usually while holding a phone themselves. That doesn't make them wrong, though. I think most young people do spend too much time on screens, but the real problem isn't the number of hours. It's what those hours push out.\n\nThink about what a screen actually is for a teenager now. It's where homework gets turned in, where group chats happen, where you find out the bus is running late. Some of that time can't be avoided, and lumping it in with scrolling TikTok at 1 a.m. doesn't make much sense. Even so, the entertainment part alone is huge. Common Sense Media has found that teens average more than eight hours a day of screen time just for fun, not counting school.\n\nEight hours is a full workday. And those hours have to come from somewhere, usually sleep, exercise, or just being bored. Boredom sounds like a bad thing, but it's often when people come up with their own ideas. When every quiet minute gets filled with a video, there's no room left to think.\n\nSleep is the clearest example. Phones keep people up because there's always one more thing to check, and the light from the screen makes it harder to fall asleep afterward. Tired students do worse in class and feel worse in general, so the damage spreads into everything else.\n\nI don't think the answer is guilt-tripping teenagers or taking their phones away. That usually just makes people sneakier. What helps more is noticing which screen time is actually worth it. A video call with a friend who moved across the country isn't the same as two hours of autoplay.\n\nSo yes, we spend too much time on screens. But cutting back starts with asking what we'd rather be doing instead.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Essay prompt from my teacher: \"Do young people today spend too much time on screens?\" About 300 words. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 312
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_opus_test:054",
+ "batch": "g5_opus_test",
+ "task": "054",
+ "text": "# [Bakery Name] wins regional award for its famous rye bread\n\n**A [Town] bakery known for its Saturday-morning queues has been named [award title] at this year's [name of regional awards], with judges singling out its signature rye loaf.**\n\n[Bakery Name], run by owner Maria [Surname], collected the award at a ceremony in [location] on [date].\n\nMaria opened the bakery in 2015 and has since built up a loyal following, particularly for her rye bread, which regulars say is the reason they're happy to wait in line. On Saturdays, the queue often stretches out of the door and along the street well before the shop opens.\n\n\"I still can't quite believe it,\" Maria said. \"When I started, it was just me, one oven and a lot of very early mornings. To be recognised like this more than ten years on means so much, not just to me but to my team and to the customers who've stuck with us from the beginning.\"\n\nShe puts the rye's success down to patience rather than any secret ingredient. \"Good rye can't be rushed. We give the dough the time it needs, and I think people can taste the difference.\"\n\nFor many locals, the Saturday queue has become part of the weekend routine. [Customer name], who has been buying bread there for several years, said: \"You see the same faces every week. People chat while they wait. By the time you get to the counter, you've usually made a new friend, and you leave with the best bread in town.\"\n\nThe award comes as the bakery prepares for its next chapter. Maria confirmed plans to open a second shop next year, though she said details, including the location, are still being finalised.\n\n\"We've been asked for years whether we'd ever open somewhere else,\" she said. \"Now feels like the right time. Hopefully it'll mean slightly shorter queues on Saturdays, too.\"\n\n---\n\nI've left square-bracket placeholders for details your notes didn't include (the bakery's name, the town, the award and the date). The quotes are illustrative, so if this is going to be published, replace them with real quotes from Maria and a customer.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "can you write a news article from my notes?\n- local bakery wins regional award\n- owner Maria, opened 2015\n- famous for rye bread\n- queues every Saturday\n- plans second shop next year",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 359
+}

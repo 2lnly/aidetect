@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_opus:011",
+ "batch": "e3_opus",
+ "task": "011",
+ "text": "**Let Middle Schoolers Go Home**\n\nThink back to sixth or seventh grade. You've been at school since before 8 a.m., you've sat through six or seven classes, maybe you had practice afterward, and now it's 7 p.m. and you're at the kitchen table doing a worksheet on the parts of a cell that you already went over in class. Sound familiar? That's why I think homework should be banned in middle school. Not cut back a little. Actually banned.\n\nFirst off, middle schoolers already have a full workday. Seriously, if an adult worked seven hours and then their boss sent them home with another hour of work every single night, people would say that's unfair. But we do it to eleven-year-olds and call it \"building responsibility.\" Kids that age are still growing, they need a ton of sleep, and they need time to just be kids. Homework eats into all of that.\n\nSecond, the proof that homework actually helps middle schoolers is way weaker than people think. Harris Cooper, a Duke researcher who's studied homework for decades, found that the link between homework and doing well in school is pretty strong in high school but a lot weaker for younger students. So we're asking kids to give up their evenings for something that might not even be working. That's a bad trade.\n\nThird, homework isn't fair. Some kids go home to a quiet room, a laptop, and a parent who can explain fractions. Other kids have to watch a baby cousin, or share one phone with the whole family, or have parents working night shifts who can't help. When homework counts toward your grade, it ends up measuring your home life as much as what you actually learned. That's not what grades are supposed to do.\n\nAnd honestly, think about what kids could be doing instead. Playing outside. Reading a book they actually picked. Helping make dinner. Building something, drawing something, getting bored and figuring out what to do about it. That stuff teaches you things too, just not things that fit on a worksheet.\n\nNow, I know what the other side says. Teachers say homework helps you practice and gets you ready for high school, where the workload gets real. Fair enough. But practice can happen in class, where there's an actual teacher around to help when you get stuck. Schools could add a study period at the end of the day. And you really don't need three years of nightly worksheets to \"get ready\" for high school. Most of us figured out the homework thing in about a week once we got here.\n\nSo here's my pitch: let middle schoolers do their learning at school and leave it there. They'll come back the next morning more rested, less stressed, and probably a lot more willing to learn. Isn't that the whole point?",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Should homework be banned in middle school? Write a persuasive essay, I'm in 9th grade. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 474
+}
