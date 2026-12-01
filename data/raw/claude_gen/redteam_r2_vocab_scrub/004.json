@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r2_vocab_scrub:004",
+ "batch": "redteam_r2_vocab_scrub",
+ "task": "004",
+ "text": "Sleep and the Student\n\nAsk any student what they would give up to get more done, and most will say sleep. It seems like free time just sitting there at the end of the day. Stay up two more hours and you can finish the essay, watch the show, answer the group chat. The trouble is that those two hours are not free. You pay for them the next morning.\n\nTeenagers are supposed to get about nine hours of sleep a night. Surveys show that most get closer to six or seven on school nights. The effects show up fast. A tired student has trouble paying attention, forgets what the teacher said five minutes ago, and makes silly mistakes on work they actually understand. I once lost marks on a maths test for copying the question down wrong, three times, after a night of four hours' sleep.\n\nThere is a reason for this. While we sleep, the brain sorts through what happened during the day and stores what matters. Cut the night short and some of that never gets stored. This is why staying up all night to revise so often backfires. You walk into the exam having read everything and remembering very little of it.\n\nSleep affects more than marks. People who don't get enough are grumpier, more stressed and quicker to argue with friends and family. They catch colds more easily. They have less energy for sport. A bad week of sleep can make everything in life seem worse than it is.\n\nThe fixes are not complicated, though they take some willpower. Go to bed at the same time each night. Leave the phone in another room, because nobody has ever checked \"just one thing\" and stopped there. Don't drink coffee or energy drinks late in the afternoon. Start homework earlier so it doesn't spill past midnight.\n\nStudents work hard to do well at school. It makes no sense to throw that effort away by skipping the one thing that lets the brain keep what it learned.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word school essay on the importance of sleep for students\n\nHow: Avoid the words and phrases detectors associate with AI writing (delve, crucial, pivotal, tapestry, furthermore, moreover, additionally, in conclusion, it is important to note, landscape, foster, navigate, showcase, underscore and the like). Use plain everyday vocabulary.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "vocab_scrub",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 339
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r2_vocab_scrub:002",
+ "batch": "redteam_r2_vocab_scrub",
+ "task": "002",
+ "text": "The Polar Bear That Wouldn't Stop Swimming\n\nWhen I was nine, my grandmother took me to a zoo where a polar bear swam the same loop for the entire twenty minutes we stood there. Push off the glass, flip, paddle to the rock, turn, repeat. I thought he was playing. Years later I learned there's a name for it, stereotypic behaviour, and it's what animals do when they have nothing else to do and nowhere to go.\n\nI've thought about that bear a lot, and he's the reason I can't give zoos a clean pass.\n\nTo be fair, zoos have done real good. The California condor was down to 27 birds in the 1980s. Zoo breeding programmes brought it back, and there are now several hundred flying free. The Arabian oryx and the black-footed ferret have similar stories. Those animals would be gone without zoos, full stop.\n\nBut those success stories cover a tiny handful of species. Most animals in most zoos are not endangered and will never be released anywhere. They're there because people will pay to look at them. Elephants walk miles a day in the wild and get an acre or two in a city zoo. Orcas, big cats and bears all do badly in small spaces, and we've known that for decades.\n\nZoos like to say they teach children to care about wildlife. Maybe. I'm not convinced a kid learns much from watching a bored lion sleep behind a fence for ninety seconds before running off to buy ice cream.\n\nSo here's where I land. Keep the breeding programmes, the vets and the research. Stop keeping the big, wide-ranging animals that plainly suffer for it, and put that money into protecting the places they actually live. A zoo that can't do its job without a polar bear swimming in circles should ask itself what its job really is.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word opinion piece on zoos: conservation or cruelty\n\nHow: Avoid the words and phrases detectors associate with AI writing (delve, crucial, pivotal, tapestry, furthermore, moreover, additionally, in conclusion, it is important to note, landscape, foster, navigate, showcase, underscore and the like). Use plain everyday vocabulary.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "vocab_scrub",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 312
+}

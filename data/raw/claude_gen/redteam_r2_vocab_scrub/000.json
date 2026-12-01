@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r2_vocab_scrub:000",
+ "batch": "redteam_r2_vocab_scrub",
+ "task": "000",
+ "text": "Why Students Need More Sleep\n\nLast year I had a habit of staying up until one in the morning, mostly on my phone and sometimes finishing homework I should have started earlier. I told myself I was fine. Then I fell asleep in second period chemistry with my head on the lab bench, and my teacher had to tap my shoulder in front of everybody. That was pretty much the day I started taking sleep seriously.\n\nMost doctors say teenagers need between eight and ten hours a night. Hardly anyone I know gets that. Ask around any classroom and you'll hear six hours, five hours, sometimes less before a big test. We treat being tired like it's normal, almost like a badge. But it costs us more than we think.\n\nThe first thing sleep does is help you remember. When you study something, your brain doesn't lock it in right away. A lot of that work happens at night while you're asleep. So if you stay up until 3 a.m. cramming for a history test, you are basically pouring water into a bucket with a hole in it. I've done it both ways, and the tests where I studied a bit less but slept properly went better almost every time.\n\nSleep also changes how you feel. When I'm short on it I get annoyed at tiny things, like my brother chewing too loud or a friend replying late to a text. Small problems feel huge. Studies have linked poor sleep in teenagers to higher rates of anxiety and depression, and honestly that doesn't surprise me at all. It's hard to feel okay about anything when your whole body just wants to lie down.\n\nThen there's health and safety. Tired students get sick more often because the body does its repair work at night. Athletes who don't sleep enough get hurt more. And for older students who drive, being sleepy behind the wheel is dangerous in the same way that drinking is.\n\nSo what can be done about it? Some of it is on us. Putting the phone across the room, starting homework before dinner, going to bed at roughly the same time each night. None of that is exciting, but it works. Some of it is on schools too. Starting class at 7:30 goes against how teenage bodies are built, and schools that pushed their start times later have seen better attendance and grades.\n\nSleep isn't wasted time. It's the thing that makes the rest of the day worth anything. I learned that the embarrassing way, face down on a lab bench.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 400-word school essay on the importance of sleep for students\n\nHow: Avoid the words and phrases detectors associate with AI writing (delve, crucial, pivotal, tapestry, furthermore, moreover, additionally, in conclusion, it is important to note, landscape, foster, navigate, showcase, underscore and the like). Use plain everyday vocabulary.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "vocab_scrub",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 432
+}
