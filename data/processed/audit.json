@@ -1,0 +1,461 @@
+{
+ "exclude": [
+  "BiScope:Dataset/Code/Code_claude-3-opus.json:100",
+  "BiScope:Dataset/Code/Code_claude-3-opus.json:33",
+  "BiScope:Dataset/Code/Code_claude-3-opus.json:84",
+  "BiScope:Dataset/Code/Code_claude-3-opus.json:88",
+  "BiScope:Dataset/Code/Code_claude-3-sonnet.json:119",
+  "BiScope:Dataset/Code/Code_claude-3-sonnet.json:124",
+  "BiScope:Dataset/Code/Code_claude-3-sonnet.json:149",
+  "BiScope:Dataset/Code/Code_gemini-1.0-pro.json:124",
+  "BiScope:Dataset/Code/Code_gemini-1.0-pro.json:89",
+  "BiScope:Dataset/Code/Code_gemini-1.0-pro.json:95",
+  "BiScope:Dataset/Code/Code_gpt-4-turbo-preview.json:149",
+  "BiScope:Dataset/Code/Code_human.json:100",
+  "BiScope:Dataset/Code/Code_human.json:109",
+  "BiScope:Dataset/Code/Code_human.json:89",
+  "ChatGPT-Detector-Bias:CollegeEssay_real_70:13",
+  "ChatGPT-Detector-Bias:CollegeEssay_real_70:27",
+  "ChatGPT-Detector-Bias:CollegeEssay_real_70:42",
+  "ChatGPT-Detector-Bias:CollegeEssay_real_70:46",
+  "ChatGPT-Detector-Bias:CollegeEssay_real_70:52",
+  "ChatGPT-Detector-Bias:HewlettStudentEssay_real_88:25",
+  "ChatGPT-Detector-Bias:HewlettStudentEssay_real_88:54",
+  "ChatGPT-Detector-Bias:HewlettStudentEssay_real_88:68",
+  "ChatGPT-Detector-Bias:TOEFL_real_91:17",
+  "ChatGPT-Detector-Bias:TOEFL_real_91:42",
+  "ChatGPT-Detector-Bias:TOEFL_real_91:57",
+  "ChatGPT-Detector-Bias:TOEFL_real_91:63",
+  "ChatGPT-Detector-Bias:TOEFL_real_91:74",
+  "RaidarLLMDetect:Code/fake_gen_by_diff_model/ada_code_GPT-v2.json:124:description",
+  "RaidarLLMDetect:Code/fake_gen_by_diff_model/ada_code_GPT-v2.json:124:output",
+  "RaidarLLMDetect:Code/fake_gen_by_diff_model/text-davinci-002_code_GPT-v2.json:100:description",
+  "RaidarLLMDetect:Code/fake_gen_by_diff_model/text-davinci-002_code_GPT-v2.json:110:output",
+  "RaidarLLMDetect:Code/fake_gen_by_diff_model/text-davinci-002_code_GPT-v2.json:149:description",
+  "RaidarLLMDetect:Code/fake_gen_by_diff_model/text-davinci-002_code_GPT-v2.json:17:output",
+  "RaidarLLMDetect:Yelp/fake_gen_by_diff_model/llama2_7b_chat_yelp_concise_400test_only.json:292",
+  "RaidarLLMDetect:Yelp/fake_gen_by_diff_model/text-davinci-002_yelp_GPT_concise_400test_only.json:120",
+  "claude_gen:e4_fable_test:008",
+  "claude_gen:e4_fable_test:018:x0",
+  "claude_gen:g5_fable_test:003:x0",
+  "claude_gen:g5_opus_test:018:x0",
+  "claude_gen:g5_opus_test:028:x1",
+  "claude_gen:g5_opus_test:040:x0",
+  "claude_gen:opus_paraphrase:019:x0",
+  "claude_gen:polish_opus:004",
+  "claude_gen:redteam_r2_outline_expand:009:x0",
+  "fast-detect-gpt:exp_gpt3to4/data/pubmed_gpt-4.raw_data.json:42:sampled",
+  "frontier:humanizerbench:sample:d9d8b8e1-bbb8-4846-8efe-299a1448b6fb",
+  "frontier:slopbench:encyclopedia-wikipedia-0013",
+  "frontier:slopbench:human-ai-polished-essay-toefl-0040",
+  "frontier:slopbench:human-ai-polished-essay-toefl-0044",
+  "frontier:slopbench:human-ai-polished-essay-toefl-0048",
+  "frontier:slopbench:mixed-continued-essay-toefl-0040",
+  "frontier:slopbench:mixed-continued-essay-toefl-0044",
+  "frontier:slopbench:mixed-continued-essay-toefl-0048",
+  "frontier:slopbench:mixed-continued-essay-toefl-0058",
+  "frontier:slopbench:news-ccnews-0032",
+  "glimpse:exp_main/data/pubmed_gpt-4.raw_data.json:85:sampled",
+  "truth-mirror:essay.dev:essay-AAAOPP13416000105968",
+  "truth-mirror:essay.test:essay-AAAOPP13416000136714"
+ ],
+ "exclude_reasons": {
+  "BiScope:Dataset/Code/Code_claude-3-opus.json:100": "shares 67/67 shingles with human row BiScope:Dataset/Code/Code_human.json:100",
+  "BiScope:Dataset/Code/Code_claude-3-opus.json:33": "shares 23/44 shingles with human row BiScope:Dataset/Code/Code_human.json:33",
+  "BiScope:Dataset/Code/Code_claude-3-opus.json:84": "shares 56/56 shingles with human row BiScope:Dataset/Code/Code_human.json:84",
+  "BiScope:Dataset/Code/Code_claude-3-opus.json:88": "shares 50/50 shingles with human row BiScope:Dataset/Code/Code_human.json:88",
+  "BiScope:Dataset/Code/Code_claude-3-sonnet.json:119": "shares 62/62 shingles with human row BiScope:Dataset/Code/Code_human.json:119",
+  "BiScope:Dataset/Code/Code_claude-3-sonnet.json:124": "shares 112/112 shingles with human row BiScope:Dataset/Code/Code_human.json:124",
+  "BiScope:Dataset/Code/Code_claude-3-sonnet.json:149": "shares 100/100 shingles with human row BiScope:Dataset/Code/Code_human.json:149",
+  "BiScope:Dataset/Code/Code_gemini-1.0-pro.json:124": "shares 112/112 shingles with human row BiScope:Dataset/Code/Code_human.json:124",
+  "BiScope:Dataset/Code/Code_gemini-1.0-pro.json:89": "shares 52/55 shingles with human row BiScope:Dataset/Code/Code_human.json:89",
+  "BiScope:Dataset/Code/Code_gemini-1.0-pro.json:95": "shares 75/75 shingles with human row BiScope:Dataset/Code/Code_human.json:95",
+  "BiScope:Dataset/Code/Code_gpt-4-turbo-preview.json:149": "shares 87/93 shingles with human row BiScope:Dataset/Code/Code_human.json:149",
+  "BiScope:Dataset/Code/Code_human.json:100": "duplicate of BiScope:Dataset/Code/Code_claude-3-sonnet.json:100 with another label",
+  "BiScope:Dataset/Code/Code_human.json:109": "duplicate of BiScope:Dataset/Code/Code_claude-3-sonnet.json:109 with another label",
+  "BiScope:Dataset/Code/Code_human.json:89": "duplicate of BiScope:Dataset/Code/Code_claude-3-sonnet.json:89 with another label",
+  "ChatGPT-Detector-Bias:CollegeEssay_real_70:13": "duplicate of frontier:slopbench:mixed-continued-essay-college-0013 with another label",
+  "ChatGPT-Detector-Bias:CollegeEssay_real_70:27": "duplicate of frontier:slopbench:mixed-continued-essay-college-0027 with another label",
+  "ChatGPT-Detector-Bias:CollegeEssay_real_70:42": "duplicate of frontier:slopbench:mixed-continued-essay-college-0042 with another label",
+  "ChatGPT-Detector-Bias:CollegeEssay_real_70:46": "duplicate of frontier:slopbench:mixed-continued-essay-college-0046 with another label",
+  "ChatGPT-Detector-Bias:CollegeEssay_real_70:52": "duplicate of frontier:slopbench:mixed-continued-essay-college-0052 with another label",
+  "ChatGPT-Detector-Bias:HewlettStudentEssay_real_88:25": "duplicate of frontier:slopbench:mixed-continued-essay-hewlett-0025 with another label",
+  "ChatGPT-Detector-Bias:HewlettStudentEssay_real_88:54": "duplicate of frontier:slopbench:mixed-continued-essay-hewlett-0054 with another label",
+  "ChatGPT-Detector-Bias:HewlettStudentEssay_real_88:68": "duplicate of frontier:slopbench:mixed-continued-essay-hewlett-0068 with another label",
+  "ChatGPT-Detector-Bias:TOEFL_real_91:17": "test row shares 62/89 shingles with training row truth-mirror:nonnative.test:TOEFL-19",
+  "ChatGPT-Detector-Bias:TOEFL_real_91:42": "test row shares 61/95 shingles with training row truth-mirror:nonnative.test:TOEFL-19",
+  "ChatGPT-Detector-Bias:TOEFL_real_91:57": "test row shares 95/104 shingles with training row truth-mirror:nonnative.test:TOEFL-4",
+  "ChatGPT-Detector-Bias:TOEFL_real_91:63": "test row shares 26/87 shingles with training row truth-mirror:nonnative.test:TOEFL-15",
+  "ChatGPT-Detector-Bias:TOEFL_real_91:74": "test row shares 20/103 shingles with training row truth-mirror:nonnative.test:TOEFL-54",
+  "RaidarLLMDetect:Code/fake_gen_by_diff_model/ada_code_GPT-v2.json:124:description": "shares 112/112 shingles with human row BiScope:Dataset/Code/Code_human.json:124",
+  "RaidarLLMDetect:Code/fake_gen_by_diff_model/ada_code_GPT-v2.json:124:output": "shares 112/112 shingles with human row BiScope:Dataset/Code/Code_human.json:124",
+  "RaidarLLMDetect:Code/fake_gen_by_diff_model/text-davinci-002_code_GPT-v2.json:100:description": "shares 57/60 shingles with human row BiScope:Dataset/Code/Code_human.json:100",
+  "RaidarLLMDetect:Code/fake_gen_by_diff_model/text-davinci-002_code_GPT-v2.json:110:output": "shares 73/73 shingles with human row BiScope:Dataset/Code/Code_human.json:110",
+  "RaidarLLMDetect:Code/fake_gen_by_diff_model/text-davinci-002_code_GPT-v2.json:149:description": "shares 44/81 shingles with human row BiScope:Dataset/Code/Code_human.json:149",
+  "RaidarLLMDetect:Code/fake_gen_by_diff_model/text-davinci-002_code_GPT-v2.json:17:output": "shares 50/50 shingles with human row BiScope:Dataset/Code/Code_human.json:17",
+  "RaidarLLMDetect:Yelp/fake_gen_by_diff_model/llama2_7b_chat_yelp_concise_400test_only.json:292": "shares 104/121 shingles with human row RaidarLLMDetect:Yelp/yelp_human.json:292",
+  "RaidarLLMDetect:Yelp/fake_gen_by_diff_model/text-davinci-002_yelp_GPT_concise_400test_only.json:120": "shares 72/128 shingles with human row BiScope:Dataset/Yelp/Yelp_human.json:120",
+  "claude_gen:e4_fable_test:008": "test row shares 10/191 shingles with training row claude_gen:e2_fable:020",
+  "claude_gen:e4_fable_test:018:x0": "test row shares 26/173 shingles with training row claude_gen:e3_fable:005:x0",
+  "claude_gen:g5_fable_test:003:x0": "test row shares 15/169 shingles with training row claude_gen:g2_sonnet:041:x0",
+  "claude_gen:g5_opus_test:018:x0": "test row shares 10/75 shingles with training row claude_gen:g2_sonnet:018:x0",
+  "claude_gen:g5_opus_test:028:x1": "test row shares 19/154 shingles with training row claude_gen:g2_opus:007",
+  "claude_gen:g5_opus_test:040:x0": "test row shares 10/174 shingles with training row claude_gen:g4_haiku:005",
+  "claude_gen:opus_paraphrase:019:x0": "test row shares 10/127 shingles with training row Binoculars:open_orca:flan.1111500:response",
+  "claude_gen:polish_opus:004": "mixed row shares 13/175 shingles with training row LLM-AI-Generated-Text-Detection:v2:37036",
+  "claude_gen:redteam_r2_outline_expand:009:x0": "test row shares 11/142 shingles with training row claude_gen:e2_haiku:017:x1",
+  "fast-detect-gpt:exp_gpt3to4/data/pubmed_gpt-4.raw_data.json:42:sampled": "shares 19/31 shingles with human row ImBD:data/polish/gpt-3.5-turbo/pubmed_polish_gpt-3.5-turbo.raw_data.json:117:original",
+  "frontier:humanizerbench:sample:d9d8b8e1-bbb8-4846-8efe-299a1448b6fb": "test row shares 16/178 shingles with training row frontier:humanizerbench:sample:7efcf0b5-55fb-4869-86d8-576ad9a55b30",
+  "frontier:slopbench:encyclopedia-wikipedia-0013": "duplicate of frontier:slopbench:mixed-continued-encyclopedia-wikipedia-0013 with another label",
+  "frontier:slopbench:human-ai-polished-essay-toefl-0040": "mixed row shares 117/133 shingles with training row truth-mirror:nonnative.test:TOEFL-40",
+  "frontier:slopbench:human-ai-polished-essay-toefl-0044": "mixed row shares 72/108 shingles with training row truth-mirror:nonnative.test:TOEFL-44",
+  "frontier:slopbench:human-ai-polished-essay-toefl-0048": "mixed row shares 85/128 shingles with training row truth-mirror:nonnative.test:TOEFL-48",
+  "frontier:slopbench:mixed-continued-essay-toefl-0040": "mixed row shares 32/136 shingles with training row truth-mirror:nonnative.test:TOEFL-40",
+  "frontier:slopbench:mixed-continued-essay-toefl-0044": "mixed row shares 32/94 shingles with training row truth-mirror:nonnative.test:TOEFL-44",
+  "frontier:slopbench:mixed-continued-essay-toefl-0048": "mixed row shares 44/135 shingles with training row truth-mirror:nonnative.test:TOEFL-48",
+  "frontier:slopbench:mixed-continued-essay-toefl-0058": "mixed row shares 39/118 shingles with training row truth-mirror:nonnative.test:TOEFL-58",
+  "frontier:slopbench:news-ccnews-0032": "duplicate of frontier:slopbench:human-ai-polished-news-ccnews-0032 with another label",
+  "glimpse:exp_main/data/pubmed_gpt-4.raw_data.json:85:sampled": "shares 23/42 shingles with human row TOCSIN:exp_API-based_model/data/pubmed_gpt-3.5-turbo.raw_data.json:85:original",
+  "truth-mirror:essay.dev:essay-AAAOPP13416000105968": "test row shares 12/144 shingles with training row truth-mirror:essay.test:essay-AAAOPP13416000081171",
+  "truth-mirror:essay.test:essay-AAAOPP13416000136714": "test row shares 13/199 shingles with training row truth-mirror:essay.dev:essay-AAAOPP13416000070659"
+ },
+ "cv_merges": {
+  "DALD": "AdaDetectGPT",
+  "ImBD": "AdaDetectGPT",
+  "Lastde_Detector": "AdaDetectGPT",
+  "ReMoDetect": "AdaDetectGPT",
+  "TOCSIN": "AdaDetectGPT",
+  "Text-Fluoroscopy": "AdaDetectGPT",
+  "fast-detect-gpt": "AdaDetectGPT",
+  "glimpse": "AdaDetectGPT"
+ },
+ "merge_evidence": [
+  [
+   "AdaDetectGPT",
+   "DALD",
+   110,
+   200
+  ],
+  [
+   "AdaDetectGPT",
+   "ImBD",
+   20,
+   200
+  ],
+  [
+   "AdaDetectGPT",
+   "ReMoDetect",
+   67,
+   200
+  ],
+  [
+   "AdaDetectGPT",
+   "Text-Fluoroscopy",
+   13,
+   200
+  ],
+  [
+   "AdaDetectGPT",
+   "glimpse",
+   15,
+   200
+  ],
+  [
+   "DALD",
+   "AdaDetectGPT",
+   89,
+   200
+  ],
+  [
+   "DALD",
+   "ImBD",
+   34,
+   200
+  ],
+  [
+   "DALD",
+   "ReMoDetect",
+   128,
+   200
+  ],
+  [
+   "DALD",
+   "Text-Fluoroscopy",
+   29,
+   200
+  ],
+  [
+   "DALD",
+   "fast-detect-gpt",
+   24,
+   200
+  ],
+  [
+   "DALD",
+   "glimpse",
+   40,
+   200
+  ],
+  [
+   "ImBD",
+   "DALD",
+   13,
+   200
+  ],
+  [
+   "ImBD",
+   "ReMoDetect",
+   15,
+   200
+  ],
+  [
+   "ImBD",
+   "TOCSIN",
+   15,
+   200
+  ],
+  [
+   "ImBD",
+   "Text-Fluoroscopy",
+   20,
+   200
+  ],
+  [
+   "ImBD",
+   "fast-detect-gpt",
+   20,
+   200
+  ],
+  [
+   "ImBD",
+   "glimpse",
+   18,
+   200
+  ],
+  [
+   "Lastde_Detector",
+   "ImBD",
+   18,
+   200
+  ],
+  [
+   "Lastde_Detector",
+   "TOCSIN",
+   36,
+   200
+  ],
+  [
+   "ReMoDetect",
+   "AdaDetectGPT",
+   57,
+   200
+  ],
+  [
+   "ReMoDetect",
+   "DALD",
+   121,
+   200
+  ],
+  [
+   "ReMoDetect",
+   "ImBD",
+   25,
+   200
+  ],
+  [
+   "ReMoDetect",
+   "Text-Fluoroscopy",
+   16,
+   200
+  ],
+  [
+   "ReMoDetect",
+   "fast-detect-gpt",
+   19,
+   200
+  ],
+  [
+   "ReMoDetect",
+   "glimpse",
+   32,
+   200
+  ],
+  [
+   "TOCSIN",
+   "ImBD",
+   33,
+   200
+  ],
+  [
+   "TOCSIN",
+   "Lastde_Detector",
+   15,
+   200
+  ],
+  [
+   "TOCSIN",
+   "ReMoDetect",
+   12,
+   200
+  ],
+  [
+   "TOCSIN",
+   "Text-Fluoroscopy",
+   13,
+   200
+  ],
+  [
+   "TOCSIN",
+   "fast-detect-gpt",
+   47,
+   200
+  ],
+  [
+   "TOCSIN",
+   "glimpse",
+   80,
+   200
+  ],
+  [
+   "Text-Fluoroscopy",
+   "DALD",
+   10,
+   200
+  ],
+  [
+   "Text-Fluoroscopy",
+   "ImBD",
+   27,
+   200
+  ],
+  [
+   "Text-Fluoroscopy",
+   "TOCSIN",
+   13,
+   200
+  ],
+  [
+   "Text-Fluoroscopy",
+   "fast-detect-gpt",
+   23,
+   200
+  ],
+  [
+   "Text-Fluoroscopy",
+   "glimpse",
+   25,
+   200
+  ],
+  [
+   "fast-detect-gpt",
+   "DALD",
+   11,
+   200
+  ],
+  [
+   "fast-detect-gpt",
+   "ImBD",
+   39,
+   200
+  ],
+  [
+   "fast-detect-gpt",
+   "ReMoDetect",
+   22,
+   200
+  ],
+  [
+   "fast-detect-gpt",
+   "TOCSIN",
+   51,
+   200
+  ],
+  [
+   "fast-detect-gpt",
+   "Text-Fluoroscopy",
+   24,
+   200
+  ],
+  [
+   "fast-detect-gpt",
+   "glimpse",
+   51,
+   200
+  ],
+  [
+   "glimpse",
+   "AdaDetectGPT",
+   13,
+   200
+  ],
+  [
+   "glimpse",
+   "DALD",
+   33,
+   200
+  ],
+  [
+   "glimpse",
+   "ImBD",
+   30,
+   200
+  ],
+  [
+   "glimpse",
+   "ReMoDetect",
+   36,
+   200
+  ],
+  [
+   "glimpse",
+   "TOCSIN",
+   97,
+   200
+  ],
+  [
+   "glimpse",
+   "Text-Fluoroscopy",
+   35,
+   200
+  ],
+  [
+   "glimpse",
+   "fast-detect-gpt",
+   65,
+   200
+  ]
+ ],
+ "stats": {
+  "test_train_overlap": 24,
+  "verbatim_human_ai": 21,
+  "duplicate_label_conflict": 13
+ },
+ "rows": 30137,
+ "excluded_by_split_label": [
+  [
+   "mixed",
+   -1,
+   8
+  ],
+  [
+   "test",
+   0,
+   17
+  ],
+  [
+   "test",
+   1,
+   9
+  ],
+  [
+   "train",
+   0,
+   3
+  ],
+  [
+   "train",
+   1,
+   21
+  ]
+ ]
+}

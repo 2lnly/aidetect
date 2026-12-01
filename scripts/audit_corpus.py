@@ -1,7 +1,7 @@
 """Data audit before training (REBUILD.md §6.2, FACTS §2.7, decision 003 §6). Text only: no score is looked at.
 
 Checks over every existing corpus:
-1. Verbatim-human AI rows: an AI or mixed row sharing >= 50% of its 8-word shingles with a human row -> excluded
+1. Verbatim-human AI rows: an AI row sharing >= 50% of its 8-word shingles with a human row -> excluded
    (e.g. a "continuation" whose stored chunk is mostly the human prefix, or a mislabelled human text).
 2. Chunk artefacts: a row whose text is not one of the chunks of its own document when cut again -> excluded
    (needs the loaders; `--rechunk`).
@@ -69,8 +69,9 @@ def main():
             continue
         c = shared(i)
         n = len(sh[i])
-        # 1. verbatim-human AI rows
-        if r["label"] != 0:
+        # 1. verbatim-human AI rows (mixed rows are human text edited by AI and share text with their originals by
+        #    definition, so only AI-labelled rows are checked)
+        if r["label"] == 1:
             for j, k in c.items():
                 if rows[j]["label"] == 0 and k >= 0.5 * n:
                     exclude(i, f"shares {k}/{n} shingles with human row {rows[j]['id']}")
