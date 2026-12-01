@@ -1,0 +1,80 @@
+{
+ "corpus": "corpus_claude",
+ "rows": 1110,
+ "by_split_label_alias": [
+  [
+   "test",
+   1,
+   "fable",
+   59
+  ],
+  [
+   "test",
+   1,
+   "haiku",
+   58
+  ],
+  [
+   "test",
+   1,
+   "opus",
+   96
+  ],
+  [
+   "test",
+   1,
+   "sonnet",
+   59
+  ],
+  [
+   "train",
+   1,
+   "fable",
+   202
+  ],
+  [
+   "train",
+   1,
+   "haiku",
+   219
+  ],
+  [
+   "train",
+   1,
+   "opus",
+   210
+  ],
+  [
+   "train",
+   1,
+   "sonnet",
+   207
+  ]
+ ],
+ "skipped": {
+  "too short": 50
+ },
+ "batches": {
+  "g1_fable": 51,
+  "g1_haiku": 55,
+  "g1_opus": 53,
+  "g1_sonnet": 53,
+  "g2_fable": 47,
+  "g2_haiku": 54,
+  "g2_opus": 50,
+  "g2_sonnet": 51,
+  "g3_fable": 51,
+  "g3_haiku": 55,
+  "g3_opus": 53,
+  "g3_sonnet": 52,
+  "g4_fable": 53,
+  "g4_haiku": 55,
+  "g4_opus": 54,
+  "g4_sonnet": 51,
+  "g5_fable_test": 59,
+  "g5_haiku_test": 58,
+  "g5_opus_test": 56,
+  "g5_sonnet_test": 59,
+  "opus_paraphrase": 40
+ }
+}
