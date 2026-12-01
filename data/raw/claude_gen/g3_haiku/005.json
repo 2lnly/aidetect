@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:005",
+ "batch": "g3_haiku",
+ "task": "005",
+ "text": "# Personal Statement\n\nHonestly I didn't think I'd end up wanting to do public policy. I studied biology for two years and assumed I'd go into research. Then I spent a summer volunteering at a food bank, and I kept seeing the same thing: people who needed help were getting it from a system that had been designed by someone who'd never stood in that queue. The paperwork was impossible, the opening hours made no sense for people working shifts, and nobody was tracking whether any of it actually worked. That was the moment I got interested in how decisions get made, and in whether they could be made better.\n\nSince then I've tried to learn the tools. I took a statistics module and then a second one on economics for public sector decisions, which was harder than I expected but genuinely useful. I also did a six-week placement with a local council, mostly building spreadsheets and writing summaries for a housing team. It wasn't glamorous, but it showed me how much of policy is about the boring details: what data gets collected, who gets counted, and what gets left out.\n\nWhat I want from a master's in public policy is a better toolkit and a clearer sense of where I can contribute. I'm especially interested in evidence-based approaches to local services, and I'd like to understand how to design programmes that survive contact with the real world. I'm also keen to work with people who come from very different backgrounds to mine, because I think that's where most of the useful disagreements happen.\n\nI know I'm not the typical applicant. I haven't worked in government for years and my undergraduate degree isn't in a social science. But I think that gives me something to offer: I've seen policy from the outside, and I still care about the people it's meant to help.\n\nThank you for considering my application.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a personal statement for a master's in public policy. keep it chill and informal",
+ "inputs": null,
+ "genre": "personal_statement",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 319
+}

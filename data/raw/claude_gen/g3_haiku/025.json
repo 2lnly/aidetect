@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:025",
+ "batch": "g3_haiku",
+ "task": "025",
+ "text": "When our group first suggested starting a community garden on the empty lot behind the library, I honestly thought it would be a nice idea that fizzled out within a month. I was wrong, and the process taught me more about myself than I expected.\n\nThe first few weeks were mostly paperwork and phone calls. We needed permission from the council, a rough plan for the beds, and enough people willing to show up on Saturdays. I was the one who kept the spreadsheet of who had signed up for what, which sounds boring but turned out to be the thing holding everything together. When two people double-booked the water tank on the same weekend, I had to be the one to sort it out, and I was surprised how much I enjoyed that.\n\nThe planting days were the highlight. We had about fifteen regulars and a handful of newcomers each week. An older man from the flats across the road started coming along to help with the compost, and he knew more about soil than any of us. He told me once that gardening is mostly waiting, and I think that's true of projects like this too. The first tomatoes took ages, and for a while it looked like the beans were never going to come up, but eventually they did.\n\nFor CAS, the activity strand was the easy part to tick off. What I want to reflect on is the creativity and service side. Creativity showed up in the way we designed the raised beds, painting the old pallets with a mural that the younger kids helped with. Service was less about the vegetables and more about the community: a few neighbours started talking to each other for the first time, and the local food bank took the surplus harvest every fortnight.\n\nI would do a few things differently next time. I'd set up the rota earlier, and I'd make sure the jobs were spread more evenly so that the same five people weren't doing all the watering. But overall I'm proud of what we built, and I learned that a project like this depends much more on everyday organisation and patience than on big ideas.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a CAS reflection about a community garden project. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "cas",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 368
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:009",
+ "batch": "g3_haiku",
+ "task": "009",
+ "text": "Temperatures across the region climbed past their previous records on Tuesday, with the national weather service confirming readings of 41.8°C at the airport station, the highest ever logged there since measurements began in 1941. Several smaller stations recorded new all-time highs as well, and in the city centre the thermometer outside the library hit 40.2°C in the early afternoon.\n\nThe heat built up over the weekend, and forecasters had warned for days that the region was heading for a dangerous spell. By Monday evening, overnight lows had stayed above 28°C in some districts, which meant little relief for people in flats without air conditioning. Hospitals reported a rise in heat-related admissions, mostly older residents and people working outdoors, though officials said it was too early to give a full count.\n\nCouncils opened cooling centres in community halls and libraries, and water distribution points were set up in parks and near bus stops. Several schools closed early on Tuesday, and a number of construction sites paused work during the hottest hours. Transport operators said some trains ran with reduced timetables because of rail track buckling in two locations.\n\nClimate scientists were quick to point out that a single hot spell cannot be blamed entirely on climate change, but they said the odds of temperatures this high had risen sharply over the past few decades. \"What we're seeing is consistent with what the models have been predicting,\" said one researcher at the regional university. \"The records are falling faster than they used to.\"\n\nForecasters expect the heat to ease later this week, though temperatures are likely to stay above average for at least another ten days. Residents are being urged to check on elderly neighbours, keep out of the sun between noon and four, and call emergency services if someone shows signs of heat exhaustion.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a news article about a heatwave breaking temperature records in the region. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "news",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 303
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:026",
+ "batch": "g3_haiku",
+ "task": "026",
+ "text": "The machine gave a flat little chime, the way it always did, and then Dev was standing in the middle of the cafeteria with a tray in his hands that he didn't remember picking up. The room was loud in the particular way of lunchtime: forks scraping, somebody laughing too hard at a table by the windows, the hum of the fridges behind the serving counter.\n\nHe looked down at the tray. Rectangular pizza, a carton of chocolate milk, a bruised apple. Last thing he remembered, he'd been in the physics lab, watching a capacitor fail to do what the textbook promised.\n\n\"Dev? You're blocking the queue.\"\n\nIt was Marcus from the year above, holding a tray of his own and glaring. Dev stepped aside, mumbling an apology, and realised something was off about the date displayed on the screen above the doors. It said 1998. The clock on the wall said 14:17, and his watch, which had been doing its own thing since he'd bought it at the market, said nothing at all.\n\nHe sat at the nearest free table, which happened to be empty. Nobody looked at him twice. He tried to think through what he knew about time travel, which was mostly what he'd absorbed from films and one unhelpful podcast. Stay calm. Don't touch anything. Find out where you are.\n\nHe had only been in the cafeteria for a minute when he noticed the girl at the next table. She was sketching something in a notebook, and every few seconds she glanced up at the kitchen hatch as if it owed her money. Her name badge, if you could call it that, was just a strip of masking tape with \"NINA\" written on it in purple ink.\n\n\"You're the new one, aren't you?\" she said without looking up. \"The one from the future.\"\n\nDev opened his mouth and closed it again. \"How did you—\"\n\n\"Your apple's from the wrong shop. Nobody sells those anymore.\" She turned a page. \"Eat your pizza. Then you can tell me how you got here, and I'll tell you how to get back. It's not as hard as you think, but you have to be quick. The lunch bell ends in eleven minutes, and the machine only opens for people who are really leaving.\"\n\nHe picked up the apple and looked at it properly. It was the wrong shade of red, too bright, almost plastic. He took a bite anyway.\n\nAcross the room, the doors to the corridor swung open and shut, and for a second the light through the gap looked like a different colour altogether, a little warmer, a little older. Nina finally looked up from her notebook and smiled at him, the kind of smile that meant she already knew how this would end.\n\n\"Right,\" she said. \"Shall we go?\"",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "short story, about 1000 words: a time traveller stuck in a high school cafeteria Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "story",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 472
+}

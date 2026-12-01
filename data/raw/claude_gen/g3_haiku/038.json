@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:038",
+ "batch": "g3_haiku",
+ "task": "038",
+ "text": "Evaluate the view that globalisation has benefited developing countries (15 marks)\n\nGlobalisation, understood as the growing integration of national economies through trade, investment, migration and the flow of information, is often presented as a source of rapid growth for developing countries. There is substantial evidence that many have gained from it, particularly in East Asia. However, the benefits have been uneven, and the costs have fallen heavily on some groups and countries, so the view is only partly right.\n\nThe strongest case for the view rests on trade and growth. Countries that opened their economies to global markets, such as China, Vietnam and South Korea, saw large increases in exports, foreign direct investment and manufacturing employment. China's growth since the 1980s lifted hundreds of millions of people out of extreme poverty, and this is the clearest example supporting the claim. Globalisation also allowed the transfer of technology and management practices, which helped firms in developing economies become more productive.\n\nHowever, the benefits have not been shared evenly. Many sub-Saharan African countries remained heavily dependent on exports of primary commodities, whose prices are volatile and tend to fall relative to manufactured goods over time. Integration into global markets therefore left some economies exposed to shocks they could not control. Within countries, gains often went to urban workers and to the owners of capital, while rural communities and workers in declining industries lost out. Rising inequality within developing countries is a significant qualification to the claim that globalisation has benefited them.\n\nA further problem is that the benefits depend on institutions. Countries with strong governance, education systems and infrastructure were better placed to take advantage of trade and investment. Where these were weak, globalisation may have deepened existing divides rather than closing them.\n\nOn balance, the view is supported in aggregate, especially for the countries that managed integration well, but it overstates the case if taken as a general statement. The evidence suggests that globalisation has benefited developing countries conditionally, with the outcome depending on the policies they adopted and the economic structures they inherited.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Answer this exam question: Evaluate the view that globalisation has benefited developing countries. (15 marks)",
+ "inputs": null,
+ "genre": "exam",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 343
+}

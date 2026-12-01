@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:033",
+ "batch": "g3_haiku",
+ "task": "033",
+ "text": "Dear Hiring Manager,\n\nI'm writing to apply for the Sales Associate position at your store on Harbour Street. I've been shopping there for about three years, and the thing that keeps bringing me back is how the staff actually know the stock. Last month I came in looking for a rain jacket for a hiking trip and the person on the floor walked me through three options, explained the difference in the membrane, and then told me honestly that the cheaper one would do fine for what I needed. I bought the cheaper one. I think that's the sort of experience I'd like to be able to give other customers.\n\nFor the past two years I've worked part-time at a café, which sounds unrelated but has taught me a lot about talking to people who are in a hurry, confused, or both. I'm used to handling busy rushes, keeping track of orders, and recovering when something goes wrong, like a card machine going down in the middle of a lunch queue. I'm comfortable with cash handling and I'm quick with a till, and I've been trained to use point-of-sale systems that work much like yours.\n\nI'm not going to pretend I know everything about retail. I haven't managed a shop floor, and I'm still learning the names of the brands you carry. What I do bring is a genuine interest in helping people find what suits them rather than what's most expensive, and a willingness to ask questions until I understand what a customer actually needs.\n\nI'd really like the chance to talk about the role. I'm available for weekend shifts and can work some weekday evenings. Thank you for considering my application. I'd be glad to come in for an interview at a time that suits you.\n\nKind regards,\n\nMaya Ellison\n07700 900412\nmaya.ellison@example.com",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a cover letter for a retail sales associate position. Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 305
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:044",
+ "batch": "g3_haiku",
+ "task": "044",
+ "text": "The sky looks blue because of the way sunlight interacts with the gases in the atmosphere. This is called Rayleigh scattering.\n\nSunlight appears white, but it is actually made up of all the colours of the visible spectrum, each with a different wavelength. Blue light has a shorter wavelength than red light. As sunlight enters the atmosphere, it collides with molecules of nitrogen and oxygen, which are much smaller than the wavelengths of visible light. These small molecules scatter the light in all directions, but they scatter shorter wavelengths much more strongly than longer ones. Blue light is scattered roughly ten times more than red light.\n\nBecause the blue light is scattered across the whole sky, it reaches our eyes from every direction, so the sky appears blue. Red and orange light is scattered less and tends to travel straight through, which is why it is more noticeable at sunrise and sunset. When the sun is low, its light passes through much more atmosphere, so most of the blue has been scattered away before it reaches us, leaving the reds and oranges.\n\nIn short, the sky is blue because shorter wavelengths of light are scattered by the gas molecules in the air far more than longer wavelengths are.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Explain why the sky is blue.",
+ "inputs": null,
+ "genre": "explainer",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 208
+}

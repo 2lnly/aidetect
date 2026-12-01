@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:053",
+ "batch": "g3_haiku",
+ "task": "053",
+ "text": "Hi,\n\nCongrats on looking for your first place. It's a big step, and it's easy to get caught up in the photos and the price and forget the boring stuff that will actually affect your daily life. Here's what I'd check, roughly in order of importance:\n\n**Total monthly cost, not just rent.** Ask about council tax, utilities, internet, and any service charges or fees. A flat that looks cheap can end up costing more than one that seems pricier once bills are added in.\n\n**Heating and insulation.** Ask what the heating system is and how much the last few bills were. Look for double glazing, and check that the radiators and boiler actually work when you visit. Cold, damp flats are miserable and expensive.\n\n**Damp, mould and water pressure.** Check the corners of rooms, behind furniture if you can, and under the sinks. Turn on the taps and flush the toilet while you're there. Small problems can become big ones later.\n\n**Safety basics.** Make sure there are working smoke alarms, a carbon monoxide alarm if there's a gas appliance, and locks on the windows and doors. Ask how the building is secured and who to contact about repairs.\n\n**The commute and neighbourhood.** Visit at a different time from your viewing, ideally in the evening or on a weekday morning. Walk the route to the nearest station or your workplace. Notice how busy the street is and whether you feel comfortable walking back at night.\n\n**The landlord or agency.** Ask how repairs are handled and how quickly they usually get done. Read the tenancy agreement carefully, especially the notice period, deposit terms and any rules about pets or guests. A good landlord will be happy to answer these questions; a vague answer is worth noticing.\n\nDon't feel pressured to decide on the spot. Take photos, write down what you noticed, and compare a few places side by side. Good luck with the search.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Someone on a forum asked: \"What should I look for in a first apartment?\" Write a helpful reply.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 322
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:013",
+ "batch": "g3_haiku",
+ "task": "013",
+ "text": "In 2024 the minimum wage was increased by 10 percent, and the effects on the labour market have been studied closely since. The policy had two visible consequences. Wages rose for the lowest earners, which was its main aim. At the same time, some small firms reduced the hours they offered, and employment among teenagers dipped slightly.\n\nThese two outcomes can be explained by two rival models of the labour market. In a competitive market, employers pay workers their marginal product, and a wage floor above that level leads firms to hire fewer people. The drop in teenage employment and the reduction in hours at small firms are consistent with this story. In a monopsony market, by contrast, a small number of employers have power over wages and can hold pay below what workers would earn in a competitive setting. In that case a higher minimum can raise both pay and employment, because firms were previously restricting hiring to keep wages low.\n\nThe evidence from 2024 does not settle the debate. The modest fall in teenage employment supports the competitive view, while the rise in pay for low earners, with no large loss of jobs overall, points toward some degree of employer power. A reasonable reading is that the aggregate employment effect was small, and that the gains in pay were concentrated among the workers the policy was designed to help. Whether the small firms that cut hours were responding to the wage floor or to other pressures is harder to say, and would need more detailed firm-level data to establish.\n\nOverall, the policy appears to have done what it set out to do, at a cost that was real but limited. The disagreement between the two models is not just academic, because it affects how far a minimum wage can be pushed before the job losses become significant.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Here are my notes. Write a summary for my economics class from them, about 400 words.\n\n- minimum wage up 10% in 2024\n- some small firms cut hours\n- teen employment slightly down\n- but wages up for low earners\n- debate: monopsony vs competitive markets",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 309
+}

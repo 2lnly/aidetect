@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:015",
+ "batch": "g3_haiku",
+ "task": "015",
+ "text": "The lift stopped between the fourth and fifth floors with a jolt that threw Marisol against the mirrored wall. The lights flickered once, twice, and then the whole building went dark, the kind of dark that makes you realise how much light usually leaks in from somewhere.\n\n\"Oh, perfect,\" said the man in the corner. He was holding a takeaway bag, and she could smell the curry through the plastic.\n\n\"Is that the power or just us?\"\n\n\"Just us, probably. Lights are out on the stairwell too, I saw it go when I came in.\" He pressed the emergency button and they both listened to the tinny ring somewhere far away. Nothing. He pressed it again. Still nothing.\n\nThey didn't know each other. He was the new guy on the third floor who always nodded at the lift as if apologising for it. She was the one who worked late and left the radio on in the kitchen. Now they were sharing eighteen square feet of cold metal and a phone torch that was running out of battery.\n\n\"I'm Tobi, by the way,\" he said eventually. \"Sorry. Should've done that first.\"\n\n\"Marisol.\"\n\n\"Well, Marisol, I've got a feeling this is going to take a while.\"\n\nShe laughed, which surprised her. Somewhere above them a door banged and someone shouted. Outside the little gap at the bottom of the doors, a faint orange glow came and went, probably a torch in the corridor, or maybe just her imagination.\n\nThey talked about small things for a long time. His sister's wedding in Lagos, the terrible bread at the corner shop, the cat that lived on the fourth floor and somehow got into everyone's flat. Marisol found herself telling him about her father's workshop, the one she'd been meaning to sell for two years and still couldn't bring herself to clear out.\n\nAt some point the battery died, and they were in full darkness. Tobi broke the silence first.\n\n\"You still there?\"\n\n\"Still here.\"\n\n\"Good,\" he said. \"I was starting to think I'd have to eat this curry alone.\"\n\nWhen the lift finally jerked back into motion, nearly ninety minutes later, neither of them moved to press the button for their floor. They just stood there, a little blinking in the new light, and let the doors open on the lobby.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a short story about two strangers stuck in a lift during a blackout. keep it chill and informal",
+ "inputs": null,
+ "genre": "story",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 388
+}

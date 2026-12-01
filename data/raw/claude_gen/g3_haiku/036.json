@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:036",
+ "batch": "g3_haiku",
+ "task": "036",
+ "text": "# How to Stop Doomscrolling (Without Deleting Everything)\n\nYou know the feeling. You pick up your phone to check one thing, and forty minutes later you're three levels deep into a stranger's argument about a film you've never seen, feeling slightly sick and not sure how you got there. That's doomscrolling. It's not a character flaw. Apps are designed to keep you going, and your brain is pretty good at following the next thing.\n\nHere's what actually helps, based on what tends to work for people (and what has worked for me, on and off).\n\n## 1. Notice the trigger, not the scroll\n\nMost doomscrolling doesn't start with a conscious decision. It starts with a feeling: boredom, anxiety, a bit of loneliness, or just a gap between tasks. Next time you notice yourself reaching for your phone, ask what you were feeling a few seconds before. You don't have to fix the feeling. Just naming it breaks the automatic part of the habit.\n\n## 2. Add friction\n\nWillpower is unreliable, so make the habit harder to start:\n\n- Move social media apps off your home screen, or into a folder called something boring.\n- Turn off all notifications except calls and messages from real people.\n- Log out of the apps on your phone, so opening them requires typing a password.\n- Charge your phone outside your bedroom. This one does more for sleep than almost anything else.\n\n## 3. Set a stopping point before you start\n\nInstead of \"I'll check the news for a bit,\" try \"I'll read the article I came for, then close the app.\" Giving yourself a clear end point makes it much easier to notice when you've moved past it.\n\n## 4. Replace the content, not just the time\n\nIf you cut out scrolling and leave a hole, you'll probably fill it with scrolling again. Try swapping in something that gives your brain a different kind of input: a podcast you actually like, a book you keep meaning to finish, a walk without headphones, or a short call with a friend.\n\n## 5. Be honest about the news\n\nA lot of doomscrolling is really a search for reassurance that things are under control, which they usually aren't, and the feed never delivers that. Pick one or two reliable news sources, check them at set times, and accept that you won't know everything the moment it happens. You're allowed to be informed without being on call for the world.\n\n## When it's more than a habit\n\nIf doomscrolling is tied to persistent low mood, anxiety, or trouble sleeping, it's worth talking to a doctor or a counsellor. Small changes help, but they work best alongside support, not instead of it.\n\nThe goal isn't to become someone who never touches their phone. It's to get back to deciding when you use it, rather than letting it decide for you.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a blog post about how to stop doomscrolling.",
+ "inputs": null,
+ "genre": "blog",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 482
+}

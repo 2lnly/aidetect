@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:030",
+ "batch": "g3_haiku",
+ "task": "030",
+ "text": "Old Matthias had fished from the same wooden skiff for forty-one years, and he had learned to read the sea the way other men read newspapers. He knew the colour of the water before a squall, the particular stillness of the gulls, the smell of rain coming in from the west long before any cloud appeared. That morning, all of it said calm.\n\nHe pushed off from the harbour at first light with his nets stacked in the bow and a tin of bread and salted herring tucked under the thwart. The bay was glassy. Mist lifted slowly off the surface, and the lighthouse on the point blinked its last few signals before the sun took over.\n\nBy mid-morning he had hauled four good catches and was pleased with himself. He was humming an old song his wife used to sing, one he had forgotten the words to years ago, when he noticed the swell had changed. It came from the south now, long and heavy, lifting the boat without any wind to speak of.\n\nHe looked up. The sky was still blue directly above him, but to the south a bank of cloud had gathered, low and the colour of slate. It was moving faster than clouds should move on a day like this.\n\nMatthias had a choice to make, and he made it the way he always did, by thinking about the last time he had ignored the sea. He turned the boat for home.\n\nThe wind arrived before the rain did. It came off the water in a single hard shove that heeled the skiff over and filled his lungs with spray. He got the sail down, and then the rain was on him, a grey wall that erased the shoreline. The waves grew steep and quick. He bailed with a battered tin cup and talked to the boat under his breath, the way his father had taught him to talk to a horse.\n\nThe storm lasted nearly an hour. When it finally passed, the sea was still ugly and heaving, but the sun broke through in long gold bars, and Matthias found himself laughing, soaked to the bone, hands raw on the oars.\n\nHe beached the skiff on the shingle below the cottage with a grunt and sat for a long time without moving. Then he gathered his nets, tipped the water out of the bilge, and went up the path to tell his neighbour that the forecast had been wrong again.\n\nHe did not mention the song. Some things were his to keep.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a short story about an old fisherman and an unexpected storm.",
+ "inputs": null,
+ "genre": "story",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 428
+}

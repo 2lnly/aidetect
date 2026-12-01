@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:017",
+ "batch": "g3_haiku",
+ "task": "017",
+ "text": "Good evening, everyone. Families, friends, teachers, and of course, the graduates themselves.\n\nI want to start by saying how proud I am to be standing here. Some of you walked through these doors four or five years ago as nervous kids who wondered whether you'd ever find your locker, and tonight you are about to leave as people who have worked hard, argued with each other, made mistakes, and got back up again. That is something to celebrate.\n\nMost of us remember this stage in our own lives. The sense that the next step is enormous and that everything is about to change at once. You may be feeling that right now, and I want you to know that's normal. You don't need to have your whole life figured out tonight. Very few people do, and the ones who seem to have it all planned often find that the plan changes anyway.\n\nWhat I hope you carry with you is something a bit simpler. Be curious. Keep asking questions, even when the answer feels obvious or when asking feels uncomfortable. Be kind, especially to the people who are struggling in ways you can't see. And be willing to be wrong, because that is how we learn the things that matter most.\n\nTo the parents and carers here tonight: you have done an extraordinary job, often in ways that nobody thanks you for. Please take a moment to be proud of what you helped build.\n\nTo the graduates: the world is waiting for you, and it is a little messier and more hopeful than it looks from the outside. Go and make your mark on it.\n\nCongratulations, class of this year. Thank you.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a speech for a graduation ceremony.",
+ "inputs": null,
+ "genre": "speech",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 282
+}

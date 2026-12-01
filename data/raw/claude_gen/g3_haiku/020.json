@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:020",
+ "batch": "g3_haiku",
+ "task": "020",
+ "text": "The Treaty of Versailles, signed in 1919, left Germany with a deep sense of injustice that would shape European politics for the following two decades. Its most resented provision was the war guilt clause, which placed sole responsibility for the conflict on Germany and its allies. This justified the demand for reparations, which were eventually set at £6.6 billion. Many Germans felt humiliated by these terms, and the treaty was widely described as a \"diktat\", a dictated peace imposed without negotiation. Economic conditions were already weak, and the burden of reparations contributed to hyperinflation in 1923, when the value of the currency collapsed. Adolf Hitler later exploited this sense of grievance in his speeches, presenting the treaty as proof of a national betrayal and promising to overturn it.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "can you write a paragraph for my history essay from my notes?\n- Treaty of Versailles 1919\n- war guilt clause, reparations £6.6bn\n- Germans felt humiliated (\"diktat\")\n- economy weak, hyperinflation 1923\n- Hitler used it in speeches",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 128
+}

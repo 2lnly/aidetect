@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:043",
+ "batch": "g3_haiku",
+ "task": "043",
+ "text": "Report: Sleep and Phone Use Among Students\n\nWe surveyed 120 students about their sleep on school nights. Nearly two-thirds of them (64%) said they sleep fewer than seven hours. The most common reason given was using their phone in bed, which seems to be cutting into sleep time for many students.\n\nSome students also reported that they feel less awake in morning lessons and suspect their grades are lower in those classes. This link is not yet confirmed, so it should be checked with more data before anyone draws firm conclusions.\n\nWe recommend that students stop using their phones after 10 pm. Putting phones away earlier in the evening could give students more time to sleep, and it may help them concentrate better at the start of the school day. Further research would help show whether the link between sleep and morning performance is real.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Here are my notes. Write a short report from them, about 150 words.\n\n- survey of 120 students\n- 64% sleep under 7 hours on school nights\n- phones in bed main reason\n- lower grades in morning classes?\n- recommend: no phones after 10",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 145
+}

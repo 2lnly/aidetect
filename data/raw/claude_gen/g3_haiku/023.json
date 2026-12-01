@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:023",
+ "batch": "g3_haiku",
+ "task": "023",
+ "text": "Remote work memo, quick version\n\nHi leadership team,\n\nSo staff have been asking about working from home more, and we've had a good look at it. Short version: most people want some flexibility, and a few want to be at home full-time. Our proposal is a bit of a mix.\n\nBasically we'd sort roles into three buckets. Some jobs need people in the building (reception, the warehouse, anything face-to-face with clients), so those stay as they are. Most office roles would be hybrid, around two days in the office a week, with each team picking its own \"everyone's in\" days. And a smaller group of roles, mostly analysis and back-office stuff, could go fully remote from a home base in the country, as long as the manager is happy.\n\nThe worries are fair. People worry about losing touch with each other, new starters not getting properly onboarded, and people who aren't in the office getting overlooked for promotions. So we'd add an in-person induction for new hires in their first month, keep a quarterly in-person all-hands, and make sure promotion decisions are based on written evidence of work rather than who got seen in the corridor.\n\nMoney-wise, we'd probably save around 12% on the lease once things settle, minus some one-off spend on equipment and a bit more for collaboration software.\n\nWhat I'm asking for is a six-month pilot in two departments, with a proper review at the end. If it works, we roll it out properly. If it doesn't, we tweak it or pull back. Happy to go through the numbers at the next meeting.\n\nThanks,\nHR and Ops",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a policy memo on remote work options for staff for a company's leadership team. Casual tone please.",
+ "inputs": null,
+ "genre": "memo",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 270
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:045",
+ "batch": "g3_haiku",
+ "task": "045",
+ "text": "Ethics of Self-Driving Cars: A Short Review\n\nSelf-driving cars have been talked about for years now and they're getting closer to being on real roads, so the ethics question has become kind of urgent. The main worry people raise is the \"trolley problem\" kind of situation, where a car has to choose between two bad outcomes, like swerving to avoid a group of pedestrians and hitting one person instead. A lot of the early discussion focused on this, mostly because it's easy to explain and it makes for good headlines. But I think it's a bit of a distraction from the more boring problems.\n\nSome researchers, like Jean-François Bonnefon and colleagues (2016), ran surveys asking people how cars should be programmed in these crash scenarios. People said cars should minimise total deaths in general, but most also said they wouldn't want to buy a car that would sacrifice its own passenger. So there's a gap between what people think is fair and what they'd actually choose for themselves. That gap is a real problem, because if nobody buys the car that is \"fair,\" then the fair car doesn't really help anyone.\n\nThe more practical issues are about responsibility and data. If a self-driving car crashes, who is to blame? The manufacturer, the software developer, the owner, or the person who was supposed to be watching? Current law isn't really set up for this, and different countries are handling it differently. There's also the question of what the car records and who gets to see it, which links to privacy. A car that knows where you go every day is useful for navigation but also pretty revealing.\n\nI also think there's a fairness issue that doesn't get enough attention. The benefits of self-driving cars, like fewer accidents and less congestion, might mostly go to people who can afford new cars, while the risks and disruption, like job losses for drivers, fall on people who can't. Taxi and lorry drivers are an obvious example. That's not really a flaw in the technology itself, but it's something the ethics discussion should be asking about.\n\nOverall, I think the trolley-style debate matters less than who is accountable, who gets the data and who gets left behind. Those questions are harder to answer, but they're the ones that will affect most people on the road.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a short literature review on the ethics of self-driving cars for my university module. Write it like a college student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "lit_review",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 390
+}

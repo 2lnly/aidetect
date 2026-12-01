@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:029",
+ "batch": "g3_haiku",
+ "task": "029",
+ "text": "Tom had been fishing off the same stretch of harbour wall for forty years, and in all that time the sky had never once lied to him. Today it did.\n\nIt started out fine. Flat grey, a bit of a breeze, the kind of morning that makes the gulls lazy. He had his flask, two rolls his daughter had wrapped in foil, and a bucket with three mackerel he hadn't yet decided what to do with. The radio said light winds all afternoon. Tom believed the radio about as much as he believed his knees, which is to say not at all.\n\nAround eleven the air went strange. Warm one minute, then a cold push off the water like someone had opened a fridge door. The gulls all lifted at once and went inland. Tom looked up and saw the cloud coming in over the headland, dark along the bottom and sort of boiling at the top.\n\n\"Right,\" he said to nobody. \"Right then.\"\n\nHe packed up quicker than he'd packed up in years. The rod slipped twice. A wave came over the wall and soaked one boot, and then the rain hit so hard it stung his face. By the time he got to the slipway the wind was pulling at his jacket and the sea was throwing itself at the stones.\n\nThere was a boy on the far end of the pier, maybe sixteen, in a hoodie that was already black with rain. Tom didn't know him. He was just standing there staring at the water like he was waiting for it to explain itself.\n\n\"You all right, son? You want to get off that?\"\n\nThe boy looked round, startled, and then nodded and came across the slick boards at a jog. He didn't say thanks, but he didn't need to. They ended up crammed in the lee of the lifeboat shed, sharing the last of the flask, which was cold, and watching the storm take the bay apart.\n\nIt didn't last long. Twenty minutes, maybe half an hour. Then the cloud just slid off east like a blanket being pulled away, and the sun came out on wet cobbles as if nothing had happened.\n\n\"Forecast said light winds,\" the boy said.\n\n\"Forecast says a lot of things,\" Tom said. He handed him one of the foil rolls. \"Eat that. You look like a drowned cat.\"\n\nThey walked back up the hill together, the bucket of mackerel swinging between them, neither of them quite ready to say goodbye. At the top, Tom stopped and looked back at the sea. It was calm now, shining, almost friendly. He thought about telling his daughter the story and decided she wouldn't believe him unless he gave her a fish.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a short story about an old fisherman and an unexpected storm. keep it chill and informal",
+ "inputs": null,
+ "genre": "story",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 458
+}

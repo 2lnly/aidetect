@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:001",
+ "batch": "g3_haiku",
+ "task": "001",
+ "text": "So climate tipping points are basically points where the climate system kind of flips into a different state and once it does it's really hard to flip it back. Like a ball on a hill. It can sit there for ages, but if you push it past the top it rolls down the other side and you can't just pull it back up.\n\nThe idea is that the climate has some parts that are really sensitive, and small changes in temperature can push them past a threshold. When that happens the change can keep going on its own, even if we stop adding more greenhouse gases. That's the scary bit.\n\nSome examples people talk about:\n\n- Melting of the Greenland ice sheet. Once it melts past a certain point it might keep melting because the ice is higher up and colder, and when it shrinks it goes lower and warmer. Kind of a feedback loop.\n- The Amazon rainforest. If it loses enough trees, it might stop making its own rain and turn into more of a savanna. The trees make a lot of the moisture they need by recycling it, so cutting them down messes with that.\n- Permafrost. There's a lot of carbon stored in frozen ground in the north, and if it thaws it releases CO2 and methane, which warms things up more.\n- Atlantic circulation (AMOC). This is the big ocean current system that moves warm water north. Some studies suggest it's weakening, and if it collapsed it would change weather in Europe quite a lot.\n\nWhat I find kind of wild is that we don't know exactly where most of these thresholds are. Scientists have estimates but there's a lot of uncertainty, so it's more like \"we might be getting close\" than \"we know it's going to happen at 2 degrees.\"\n\nSo basically it's a reminder that the climate doesn't always change smoothly. It can jump, and some of those jumps might be hard to undo, which is why people push so hard to keep warming low.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Explain what climate tipping points are. Write it like a high school student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "explainer",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 342
+}

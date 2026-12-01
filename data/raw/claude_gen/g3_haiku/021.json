@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:021",
+ "batch": "g3_haiku",
+ "task": "021",
+ "text": "Reflection: Beach Clean-Up Project\n\nThe beach clean-up was the first community project I took on in the public health portfolio, and I went in expecting it to be mostly about picking up rubbish. It was, in part, but the more important thing I learned was about who turns up to these events and why.\n\nWe organised the day with a small group from the health centre. We had gloves, bin bags, a map of the stretch of coastline we wanted to cover, and a rough target of clearing two hundred metres of sand. On the morning itself, about thirty people came, which was more than we expected. Some were regulars from the local environmental group. Others were families, a few retired residents who walked over from the flats near the front, and two students who had been asked to volunteer for a school requirement.\n\nWhat struck me was how much of the litter was small: bottle caps, cigarette ends, crisp packets, and pieces of plastic that had clearly been broken down by the sea. I had assumed the big items would be the problem. Instead, the hazards were hidden in the sand, and that changed how I thought about the public health angle. A bottle cap is not a major health risk on its own, but children put things in their mouths, and broken plastic can be ingested by birds and fish. The link between a clean beach and human health is less direct than I had assumed, and I had to look up the evidence afterwards to get it straight.\n\nI also noticed how useful the conversations were. A woman who had lived in the area for forty years told me the council had stopped emptying the bins on the south side two summers ago, and that was why the litter had built up. It was a small detail, but it pointed to a systemic issue that no amount of volunteering would fix on its own. That is the kind of insight I want to bring into future public health work: listening to residents as well as measuring outcomes.\n\nIf I ran a similar project again, I would collect a few simple data points before and after, such as the number of bags filled and the types of litter found, so that we could show the impact more clearly. I would also make sure there was a follow-up with the council, rather than treating the day as the end of the story. The clean-up was satisfying, but the real public health value depends on whether the conditions that caused the litter are changed.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a reflection for my public health portfolio about a beach clean-up project.",
+ "inputs": null,
+ "genre": "reflection",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 434
+}

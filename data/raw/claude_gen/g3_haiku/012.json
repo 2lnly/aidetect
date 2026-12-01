@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:012",
+ "batch": "g3_haiku",
+ "task": "012",
+ "text": "MEMORANDUM\n\nTO: Leadership Team\nFROM: Human Resources and Operations\nDATE: [Date]\nRE: Proposed remote work options for staff\n\nPurpose\n\nThis memo sets out a proposal for a formal remote work policy and asks the leadership team to approve a pilot before a full roll-out in the next financial year.\n\nBackground\n\nSince the return-to-office period, we have seen a steady rise in requests for flexible working. Staff survey results from last quarter show that 68 percent of respondents would prefer a hybrid arrangement, and 21 percent would prefer to work fully remotely where their role allows. Retention data suggests that a number of departures in the past year cited flexibility as a factor. At the same time, several teams have raised concerns about collaboration, onboarding new hires and maintaining the culture of the organisation.\n\nProposal\n\nWe recommend three tiers of remote work eligibility, based on role type rather than individual negotiation:\n\n1. Fully on-site roles, including reception, warehouse and certain client-facing functions, where physical presence is required.\n2. Hybrid roles, where staff attend the office for a minimum of two days per week, with core collaboration days agreed by each team.\n3. Remote-eligible roles, such as certain software, analysis and back-office functions, where staff may work from home on a permanent basis subject to manager approval and a designated base within the country.\n\nEach tier would be reviewed annually. Teams would set their own core days, and managers would be expected to document the rationale for any exceptions.\n\nRisks and mitigations\n\nThe main risks are reduced informal communication, uneven access to career development and weaker onboarding for new starters. To address these, we propose a mandatory in-person induction for all new hires in their first month, a quarterly all-hands in person, and a rule that promotion decisions must be documented with evidence of performance that does not depend on visibility in the office.\n\nFinancial implications\n\nThe policy is expected to reduce office space requirements, and we estimate a saving of approximately 12 percent on the current lease costs once the pilot is in place. There will be one-off costs for home-working equipment and a small increase in the budget for collaboration tools.\n\nRecommendation\n\nThat the leadership team approves a six-month pilot of the tiered model in two departments, with a review at the end of that period and a full policy presented for approval thereafter.\n\nNext steps\n\nSubject to approval, HR will draft the pilot guidance and communicate it to participating managers within two weeks, with a first review scheduled for month three.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a policy memo on remote work options for staff for a company's leadership team.",
+ "inputs": null,
+ "genre": "memo",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 422
+}

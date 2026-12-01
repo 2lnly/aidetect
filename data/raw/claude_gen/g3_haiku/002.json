@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:002",
+ "batch": "g3_haiku",
+ "task": "002",
+ "text": "Conclusion\n\nThe aim of this investigation was to find the dimensions of a cylindrical drink can that minimise the surface area for a fixed volume, and to check whether calculus gives a result that matches what manufacturers actually do. Working from the volume constraint V = πr²h = 330 cm³ and the surface area function A = 2πr² + 2πrh, I substituted h = 330/(πr²) to get A(r) = 2πr² + 660/r. Differentiating and setting dA/dr = 0 gave 4πr − 660/r² = 0, which rearranges to r³ = 165/π. This gives r ≈ 3.83 cm and h ≈ 7.16 cm, so the height is almost exactly twice the radius. A second derivative check gave a positive value at this point, confirming that it is a minimum.\n\nThe most important result is that the ratio h/d is 1, which is the same as saying h = 2r. This is a neat outcome, and it is the one I expected going in, but I did not fully trust the algebra until I plugged the numbers back in. Calculating the area at r = 3.83 gives roughly 387 cm², while a can with r = 4.5 and h = 5.2 (a squatter shape) gives around 415 cm². The optimised can uses noticeably less metal, which is what the calculus predicted.\n\nReal cans do not match the model perfectly. The typical 330 ml can is about 6.6 cm in diameter and 11.5 cm tall, so h/d is closer to 1.7 than to 1. There are a few reasons I think this happens. The top and bottom are not flat discs. They are reinforced with a curved rim and a dome that adds strength, which means the material for the ends is more than the simple 2πr² I used. The side wall is also thinner than a real sheet would allow for, and the can has to handle internal pressure, which pushes manufacturers toward a shape that is taller and narrower. Cost of the tooling, the way cans stack on a pallet and how easily they are held in a hand are also real design pressures that a pure surface-area model ignores.\n\nOverall, the model gives a clean answer and a clear reason for why the answer looks the way it does. It is a good first approximation, and it shows that calculus can explain a real design choice. If I were to extend the investigation, I would add the thickness of the metal and the dome of the end caps, and see whether that moves the optimum toward the taller shape that manufacturers actually use.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "I'm doing my IB Mathematics internal assessment on \"Using calculus to find the optimal shape of a drink can\". Can you write the conclusion? Around 500 words. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "ib_ia",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 432
+}

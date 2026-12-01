@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:028",
+ "batch": "g3_haiku",
+ "task": "028",
+ "text": "Reflection: Beach Clean-Up\n\nWhen our group first said we wanted to do a beach clean-up for the media studies portfolio, I honestly thought it would be the easy option. Pick up some rubbish, take a few photos, write about it. That was my assumption and I was wrong about most of it.\n\nWe went to the beach on a Saturday morning in October. It was colder than we expected and the wind kept blowing the bin bags over. We had 14 people in the end, which was less than the 20 we'd planned for, and about half of them were only there because their parents made them. For the first hour I mostly just picked up cigarette ends and bottle caps and tried not to get sand in my shoes. My camera was in my bag most of the time because I felt weird filming people who were actually working.\n\nThe media part of the project was supposed to be about how the clean-up gets represented. Our original idea was a short documentary with interviews, but nobody really wanted to be on camera, so we changed to a photo essay and a short Instagram-style series. I took most of the photos. Looking back at them now, the ones I like best are the ones where nobody is looking at the camera, like the girl from our group crouching by the rock pools with a plastic bag hanging off her wrist. The posed group photo is fine but it looks like every other volunteer post online.\n\nOne thing that surprised me was the amount of plastic that was not from people who visit the beach. A lot of it was fishing line and netting, and some of the bottles had labels in languages I couldn't read. I wanted to say something about where it came from in the portfolio but I don't have a source for that, so I've left it as an observation in the captions. I think my teacher would want me to be careful about that.\n\nThe part I'm least sure about is the representation side. When I put the photos together I kept making the rubbish look dramatic, with high contrast and the bags in the foreground. Then I thought about it and realised the people who did the work were kind of missing from the frame. I changed about half the edits so the volunteers are more visible and the trash is smaller. I'm not sure if that's better or just different, and I'd like to talk about it in the viva.\n\nOverall I think the project made me see how much of \"awareness\" content is really about the person posting it. I'm not saying that's bad, but I didn't expect to find it in my own work. Next time I want to plan the story before the day, not after, and maybe ask someone outside our group to look at the edits before I finish.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a reflection for my media studies portfolio about a beach clean-up project. make it sound like a IB Diploma student wrote it",
+ "inputs": null,
+ "genre": "reflection",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 490
+}

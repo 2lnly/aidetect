@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:027",
+ "batch": "g3_haiku",
+ "task": "027",
+ "text": "Procrastination is one of those things almost everyone admits to and few people study carefully. For a long time it was treated as a simple failure of willpower, a character flaw that could be fixed by trying harder. More recent research has complicated that picture considerably, and the psychology of procrastination now looks less like laziness and more like a problem of emotion regulation.\n\nThe most influential account is that procrastination is a way of managing mood. Piers Steel's work, drawing on expectancy-value theory, suggests that people delay tasks when they feel low expectancy of success, low value, or high impulsiveness, and high delay before the reward. Tasks that feel unpleasant, ambiguous or threatening tend to be postponed, not because they are hard in a technical sense, but because thinking about them makes people feel bad. Tim Pychyl and Fuschia Sirois have built on this idea, arguing that procrastinators often choose short-term mood repair over long-term goals. Checking email or tidying a desk provides immediate relief, even though it leaves the real task untouched.\n\nThis framing has practical consequences. If procrastination is driven by negative feelings about a task, then telling people to simply start is unlikely to work for long. Interventions that target the emotional response, such as self-compassion exercises, have shown some promise in experimental studies. Sirois and colleagues found that participants who forgave themselves for an earlier delay were less likely to procrastinate on a subsequent task, possibly because they did not need to repair their mood as much.\n\nThere are, however, gaps in the research. Many studies rely on self-reported procrastination, which may be inaccurate, and most use university student samples, so it is unclear how well the findings apply to other groups. Some researchers also argue that the emotional account does not fully explain why people delay tasks they are actively excited about. The field would benefit from more longitudinal studies and from work that separates procrastination from related problems such as low motivation or depression.\n\nTaken together, the literature suggests that procrastination is best understood as a short-term emotional strategy that undermines long-term goals. This has encouraged a shift away from moralising and toward approaches that help people manage the feelings that come with difficult work.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a short literature review on the psychology of procrastination for my university module. Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "lit_review",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 372
+}

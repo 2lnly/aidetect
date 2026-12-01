@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:051",
+ "batch": "g3_haiku",
+ "task": "051",
+ "text": "Evaluate the view that globalisation has benefited developing countries (15 marks)\n\nGlobalisation has been credited with lifting millions out of poverty, and there is real evidence behind that claim. But the picture is messier than the slogans suggest. Whether it helped developing countries depends on which countries, which people and which decades you look at.\n\nThe best case for the view comes from East Asia. China, South Korea and Vietnam opened their economies to trade and foreign investment and saw exports, factory jobs and incomes rise sharply. China alone brought several hundred million people out of extreme poverty over a few decades. Technology and management know-how also flowed in, which helped local firms get more productive. For these countries, globalisation looks like a clear success.\n\nElsewhere the story is less encouraging. Many sub-Saharan African economies stayed tied to exporting raw materials, whose prices swing wildly and have tended to fall against the price of manufactured goods. When global prices dropped, governments had little room to cushion the blow. Inside countries, the gains often went to city dwellers and owners of capital, while rural communities and workers in industries that could not compete were left behind. Inequality has risen in several developing economies, which weakens the argument that the benefits were shared.\n\nOutcomes also depend on the institutions a country already had. Places with decent schools, working courts and reasonable infrastructure could attract investment and turn it into jobs. Places without those foundations often found that globalisation mainly exposed their weaknesses.\n\nOverall, the view holds up in aggregate and for countries that managed integration carefully, but it is too broad as a general claim. Globalisation has benefited developing countries, but only conditionally, and mostly where governments invested in the capacity to take advantage of it.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Answer this exam question: Evaluate the view that globalisation has benefited developing countries. (15 marks) Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "exam",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 294
+}

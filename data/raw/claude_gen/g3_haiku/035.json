@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:035",
+ "batch": "g3_haiku",
+ "task": "035",
+ "text": "The shelves were half empty by Thursday. Dev had stopped pretending otherwise. The big display of new releases by the window was gone, replaced by a cardboard box that said FINAL CLEARANCE in Sharpie, and the cat, Pemberton, had started sleeping on the till instead of on the stool behind it, which Dev took as a kind of verdict.\n\nMrs. Okonkwo came in at ten past nine, the way she had every weekday for sixteen years, and went straight to the poetry section without looking up. She didn't buy poetry. She never had. She just liked to stand there and read the spines like she was taking attendance.\n\n\"They're asking eight quid for the atlas now,\" she said, holding up a copy with a torn corner. \"For this.\"\n\n\"It's still a good atlas.\"\n\n\"It's a bad atlas with a sticker on it.\" She put it back. \"You should have kept the Thursday readings going. Nobody came to the one about the sea, but the one about the sea was lovely.\"\n\nDev laughed, which surprised him. He had run the Thursday readings for five years, mostly to an audience of four people and a dog. He had always assumed nobody was really listening. He had been wrong about that, apparently, at least once.\n\nThe morning went slowly. A man came in looking for a biography of someone Dev had never heard of, bought it, then came back ten minutes later to ask if the shop had any left in hardback. A girl of about twelve spent forty minutes reading a graphic novel in the corner and then left it on the counter, very carefully, as though it might break. Dev didn't have the heart to say he'd have sold it to her at half price if she'd asked.\n\nAt noon he went into the back room and found the box of old receipts he'd been avoiding. Hundreds of them, going back to when the shop had opened, every sale written out by hand before the till had its own printer. He sat on the floor with a cold cup of tea and went through a few, reading the names. Most of the names meant nothing now. Some of them meant a great deal.\n\nWhen he came back out, Mrs. Okonkwo was still there, and so was the girl with the graphic novel, and there was a small line of people at the counter he hadn't noticed before. They were all holding books. They all looked a bit embarrassed.\n\n\"We heard it was the last day,\" someone said.\n\n\"It's not the last day,\" Dev said. \"It's Thursday.\"\n\nHe rang them all up anyway. It took most of the afternoon, and at the end of it he had about four pounds in the till and a head full of names he wouldn't forget.\n\nAt six he turned the sign to CLOSED and then, after a moment, turned it back to OPEN and went to make another pot of tea.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a short story about the last day before a small bookshop closes. Casual tone please.",
+ "inputs": null,
+ "genre": "story",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 496
+}

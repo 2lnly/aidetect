@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:008",
+ "batch": "g3_haiku",
+ "task": "008",
+ "text": "I'd say yes, but probably not for the reason most people give. If you're hoping Latin will make you fluent in anything, it won't. You won't be reading Cicero by the end of year eleven, and nobody expects you to. The real payoff is that it teaches you how language works. Once you've learned that Latin uses case endings to show who is doing what to whom, you start seeing the same logic in English grammar, in German, in Spanish, and in the vocabulary you're already using. A lot of English words come straight from Latin (or through French), so the vocabulary side pays off almost immediately.\n\nIt also trains a particular kind of patience. Translating a long sentence with three subordinate clauses and a verb at the end is slow and annoying, but it teaches you to hold a lot of information in your head and then assemble it into something that makes sense. That skill transfers to maths proofs, to law, to reading dense academic writing, pretty much anywhere.\n\nThe downsides are real. If you already know you want to go into a language-heavy career, a modern language will probably be more useful day to day, and Latin can feel very removed from anything you'll speak. Some students also find it dry if the teacher relies on memorising paradigms without much context. If your school offers a good teacher and you're curious about how words work, it's a solid choice. If you're mainly choosing it because you think it looks good on a form, I'd think again.\n\nIf you tell me what else you're considering and what you enjoy, I can give a more specific answer.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Someone on a forum asked: \"Is it worth learning Latin in high school?\" Write a helpful reply.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 278
+}

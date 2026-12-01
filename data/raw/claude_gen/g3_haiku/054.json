@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:054",
+ "batch": "g3_haiku",
+ "task": "054",
+ "text": "Footfall was counted at eight sites across the town centre, with each count lasting ten minutes. The highest count was at the market square, with 412 people recorded in ten minutes, and counts fell as the distance from the town centre increased. This pattern partly supports the Burgess model of urban land use, which predicts that activity and land value decline outward from a central business district. The exception is site 6, near the railway station, where footfall was higher than its distance from the centre would predict. This suggests that the station acts as a second focus of movement, so the model may need to account for transport hubs as well as the central business district.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "can you write a paragraph for my geography IA from my notes?\n- footfall counts at 8 sites\n- highest at market square (412/10min)\n- drops with distance from centre\n- anomaly site 6 near station\n- supports Burgess model partly",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 117
+}

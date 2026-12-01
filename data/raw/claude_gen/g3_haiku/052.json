@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:052",
+ "batch": "g3_haiku",
+ "task": "052",
+ "text": "Good morning, everyone, and welcome to the school sports day.\n\nLook around you. Parents, teachers, grandparents, siblings, and a lot of people who have been up since six making sure the cones are straight and the water urns are full. Thank you all for being here. This is a big day for our school, and it looks like the weather has decided to cooperate, which is more than we could have hoped for.\n\nToday is not really about who wins. I know that sounds like something every headteacher says, but I mean it. Some of you will run the 100 metres faster than you ever have, and some of you will cross the finish line last with a grin on your face because you finished at all. Both of those are worth cheering for. Watch out for each other, too. When someone falls over, the best thing you can do is stop, offer a hand, and help them up. Nobody remembers who came first in the egg and spoon race, but people remember who stopped to help.\n\nA few quick reminders before we begin. Please stay behind the white line during the races. The first aid tent is by the main gate, and the staff there will look after any scrapes. Lunch will be served from twelve in the hall, and there is a sign-up sheet by the water station for anyone who would like to help with the afternoon events.\n\nSo let's get started. Let the games begin, and may the best house win, as long as it's Oakfield.\n\nThank you.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a speech for the opening of a sports day.",
+ "inputs": null,
+ "genre": "speech",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 262
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:022",
+ "batch": "g3_haiku",
+ "task": "022",
+ "text": "Our results clearly show that exercise has a strong effect on heart rate. On average, resting heart rate was 72 bpm, and after the exercise session it rose to 128 bpm, an increase of about 56 beats per minute. This fits with what we would expect physiologically: during exercise, the muscles require more oxygen and more glucose, and the heart responds by pumping more blood per minute. The sympathetic nervous system releases adrenaline and noradrenaline, which increase both the rate and the force of contraction.\n\nIt is worth being careful about how far we can generalise. Our sample was small, and we only measured heart rate at one time point after the exercise, so we cannot say exactly how quickly the rate peaked or how long it took to return to baseline. We also did not control for factors such as the participants' fitness levels, which may have changed how much their heart rate rose. A fitter person would generally have a lower resting rate and might reach a lower peak during the same activity, so the averages here may hide a fair amount of individual variation.\n\nSome of the error in our measurements probably came from manual pulse counting. Counting for fifteen seconds and multiplying by four is quick, but it is sensitive to timing mistakes, and a single miscount can shift the result by several beats. Using a chest strap monitor or a pulse oximeter would give more precise readings in future.\n\nOverall, the results support the idea that exercise raises heart rate in a predictable way, and the size of the increase is consistent with the demands placed on the body. Future work could compare different intensities and track recovery over several minutes to see how the heart returns to its resting state.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write the discussion section of a lab report on the effect of exercise on heart rate. Our results: heart rate rose from 72 to 128 bpm on average. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "lab_report",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 296
+}

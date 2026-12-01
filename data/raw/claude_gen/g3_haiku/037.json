@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:037",
+ "batch": "g3_haiku",
+ "task": "037",
+ "text": "hey mr dawson,\n\nhope ur ok. i was wondering if i could take next friday off? its for my cousins wedding up in leeds, we're leaving thurs night and my mum already booked everything so i cant really move it sorry. i know its short notice and i know we're busy this term. i can do the thursday closing shift before if that helps, or stay late the week after, whichever u need.\n\ni've got my revision for the mocks sorted so ill be fine on the work side, i'll bring my laptop if theres anything i should catch up on.\n\nlet me know, thanks\n\nAisha",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an email to my manager about requesting a day off next Friday. Can you write it the way a normal high school student would? Not perfect.",
+ "inputs": null,
+ "genre": "email",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 106
+}

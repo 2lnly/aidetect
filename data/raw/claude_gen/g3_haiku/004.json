@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:004",
+ "batch": "g3_haiku",
+ "task": "004",
+ "text": "Subject: Heater still broken - need it fixed this week\n\nHi Mr. Harwood,\n\nI'm writing again about the heater in my bedroom. It stopped working about two weeks ago and I still don't have heat in that room. I reported it through the portal on the 3rd and got an automatic reply, but nobody has come out to look at it yet.\n\nIt's been getting properly cold at night, and I've had to sleep with the door shut and a blanket and a space heater I borrowed from a friend, which isn't a long-term fix. I'd really like someone to come and look at it in the next few days. If you need to schedule access, I'm home after 5pm on weekdays and all day Saturday.\n\nCould you let me know when someone can come? If it would help, I can send photos of the unit or the error code it's showing.\n\nThanks,\nDaniel Reyes\nFlat 3B",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an email to my landlord about a broken heater that hasn't been fixed for two weeks. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "email",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 157
+}

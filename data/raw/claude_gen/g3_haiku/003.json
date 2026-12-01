@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:003",
+ "batch": "g3_haiku",
+ "task": "003",
+ "text": "MEMO\n\nTo: School Board members\nFrom: Cafeteria review group\nSubject: Single-use plastics in the lunch room\n\nOkay so here's the situation. We went through the cafeteria bins for a week and it's honestly a lot of plastic. Forks, spoons, lids, the little clamshell boxes, straws everywhere. Most of it goes straight in the bin after one use.\n\nOur idea is pretty simple:\n\n1. Switch to reusable cutlery that gets washed in the kitchen dishwasher. We already have the machine, so it's mainly about buying the sets and sorting out a rota.\n2. Replace the plastic clamshells with plant-fibre trays. They're a bit pricier but they compost, which matters because our bin collection goes to compost on Tuesdays.\n3. Get rid of plastic straws. Paper ones can sit behind the counter for anyone who asks.\n4. Put in a water refill point by the entrance so kids aren't buying bottled water every day.\n\nWhy we think it's worth it: the litter round the bins is noticeably worse on Mondays, and a couple of nearby schools already did this and said it helped. Our rough sums suggest the extra spend on the trays mostly evens out once we stop ordering so much plastic.\n\nWhat we're asking for is a go-ahead for a one-term pilot after spring break. If it works we come back with actual numbers and a costed plan. If not, we switch back and nobody's stuck with it.\n\nHappy to talk through any of this at the next meeting, or drop me an email before then.\n\nThanks,\nCafeteria review group",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a policy memo on reducing single-use plastics in the cafeteria for the school board. Casual tone please.",
+ "inputs": null,
+ "genre": "memo",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 260
+}

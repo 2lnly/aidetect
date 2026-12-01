@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_haiku:006",
+ "batch": "g3_haiku",
+ "task": "006",
+ "text": "Reflection on the Group Project\n\nWhen our public health group was first given the task of designing a campaign to reduce youth vaping, I assumed it would be the easy part of the course. We had a clear brief, four people, and three weeks. I thought we'd split the work, write a poster and a short presentation, and be done. That is not what happened, and looking back, the mess was the most useful part.\n\nThe first problem was that we did not agree on what the problem even was. Priya wanted to focus on nicotine addiction and the science behind it. Tomas wanted to go after the marketing, especially the flavoured pods. I was more interested in why kids in our area started in the first place, which led me to the school survey data. We spent almost a whole session arguing about this, and I remember feeling annoyed that we were not getting anywhere. In hindsight, we needed that argument, because it forced us to say out loud what each of us thought public health was for.\n\nThe second problem was the workload. Two of us were doing most of the reading, and the other two were not replying to messages for days. I did not handle that well. I sent a passive-aggressive message in the group chat that I now regret, and it made things tense for a while. Eventually we set up a shared document with clear owners for each section, and that helped more than any amount of talking.\n\nWhat I learned most is that health interventions are rarely about one thing. Our campaign only worked once we combined the evidence on addiction, the ways it is marketed, and the social pressures that make vaping look normal. The course reading talked about this in theory, but I did not really understand it until I had to make a single poster that had to say all of it in six words.\n\nIf I did the project again, I would have set up roles and deadlines in the first session instead of the third. I would also have been more direct when someone was falling behind, rather than waiting until I was frustrated. The final presentation was decent, but the process taught me more than the product did.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a reflective essay about what I learned from a group project in my public health course.",
+ "inputs": null,
+ "genre": "reflection",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 381
+}
