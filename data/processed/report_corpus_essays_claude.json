@@ -1,0 +1,107 @@
+{
+ "corpus": "corpus_essays_claude",
+ "rows": 550,
+ "by_split_label_alias": [
+  [
+   "mixed",
+   -1,
+   "fable",
+   6
+  ],
+  [
+   "mixed",
+   -1,
+   "haiku",
+   6
+  ],
+  [
+   "mixed",
+   -1,
+   "opus",
+   6
+  ],
+  [
+   "mixed",
+   -1,
+   "sonnet",
+   6
+  ],
+  [
+   "test",
+   1,
+   "fable",
+   42
+  ],
+  [
+   "test",
+   1,
+   "haiku",
+   42
+  ],
+  [
+   "test",
+   1,
+   "opus",
+   41
+  ],
+  [
+   "test",
+   1,
+   "sonnet",
+   42
+  ],
+  [
+   "train",
+   1,
+   "fable",
+   89
+  ],
+  [
+   "train",
+   1,
+   "haiku",
+   90
+  ],
+  [
+   "train",
+   1,
+   "opus",
+   90
+  ],
+  [
+   "train",
+   1,
+   "sonnet",
+   90
+  ]
+ ],
+ "skipped": {
+  "too short": 2
+ },
+ "batches": {
+  "asap_fable": 12,
+  "asap_haiku": 12,
+  "asap_opus": 11,
+  "asap_sonnet": 12,
+  "e1_fable": 30,
+  "e1_haiku": 30,
+  "e1_opus": 30,
+  "e1_sonnet": 30,
+  "e2_fable": 30,
+  "e2_haiku": 30,
+  "e2_opus": 30,
+  "e2_sonnet": 30,
+  "e3_fable": 29,
+  "e3_haiku": 30,
+  "e3_opus": 30,
+  "e3_sonnet": 30,
+  "e4_fable_test": 30,
+  "e4_haiku_test": 30,
+  "e4_opus_test": 30,
+  "e4_sonnet_test": 30,
+  "polish_fable": 6,
+  "polish_haiku": 6,
+  "polish_opus": 6,
+  "polish_sonnet": 6
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "corpus": "corpus_extra",
+ "rows": 3147,
+ "by_split_label_alias": [
+  [
+   "test",
+   1,
+   "fable",
+   200
+  ],
+  [
+   "test",
+   1,
+   "haiku",
+   99
+  ],
+  [
+   "test",
+   1,
+   "opus",
+   254
+  ],
+  [
+   "test",
+   1,
+   "sonnet",
+   177
+  ],
+  [
+   "train",
+   1,
+   "fable",
+   703
+  ],
+  [
+   "train",
+   1,
+   "haiku",
+   329
+  ],
+  [
+   "train",
+   1,
+   "opus",
+   800
+  ],
+  [
+   "train",
+   1,
+   "sonnet",
+   585
+  ]
+ ],
+ "skipped": {
+  "short or overlapping chunk": 423
+ },
+ "batches": {
+  "g1_fable": 151,
+  "g1_haiku": 68,
+  "g1_opus": 202,
+  "g1_sonnet": 145,
+  "g2_fable": 136,
+  "g2_haiku": 66,
+  "g2_opus": 162,
+  "g2_sonnet": 123,
+  "g3_fable": 161,
+  "g3_haiku": 65,
+  "g3_opus": 174,
+  "g3_sonnet": 145,
+  "g4_fable": 194,
+  "g4_haiku": 67,
+  "g4_opus": 212,
+  "g4_sonnet": 120,
+  "g5_fable_test": 167,
+  "g5_haiku_test": 83,
+  "g5_opus_test": 216,
+  "g5_sonnet_test": 149,
+  "opus_paraphrase": 20,
+  "redteam_r1_burstiness": 14,
+  "redteam_r1_esl_persona": 13,
+  "redteam_r1_mixed_register": 16,
+  "redteam_r1_narrative_frame": 14,
+  "redteam_r1_noise_injection": 15,
+  "redteam_r1_outline_expand": 9,
+  "redteam_r1_persona_teen": 9,
+  "redteam_r1_self_paraphrase": 21,
+  "redteam_r1_style_mimic": 10,
+  "redteam_r1_vocab_scrub": 14,
+  "redteam_r2_burstiness": 20,
+  "redteam_r2_esl_persona": 18,
+  "redteam_r2_mixed_register": 13,
+  "redteam_r2_narrative_frame": 19,
+  "redteam_r2_noise_injection": 16,
+  "redteam_r2_outline_expand": 19,
+  "redteam_r2_persona_teen": 16,
+  "redteam_r2_self_paraphrase": 25,
+  "redteam_r2_style_mimic": 18,
+  "redteam_r2_vocab_scrub": 22
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "corpus": "corpus_redteam",
+ "rows": 177,
+ "by_split_label_alias": [
+  [
+   "test",
+   1,
+   "fable",
+   18
+  ],
+  [
+   "test",
+   1,
+   "haiku",
+   8
+  ],
+  [
+   "test",
+   1,
+   "opus",
+   10
+  ],
+  [
+   "test",
+   1,
+   "sonnet",
+   18
+  ],
+  [
+   "train",
+   1,
+   "fable",
+   28
+  ],
+  [
+   "train",
+   1,
+   "haiku",
+   38
+  ],
+  [
+   "train",
+   1,
+   "opus",
+   31
+  ],
+  [
+   "train",
+   1,
+   "sonnet",
+   26
+  ]
+ ],
+ "skipped": {},
+ "batches": {
+  "redteam_r1_burstiness": 8,
+  "redteam_r1_esl_persona": 8,
+  "redteam_r1_mixed_register": 8,
+  "redteam_r1_narrative_frame": 8,
+  "redteam_r1_noise_injection": 8,
+  "redteam_r1_outline_expand": 8,
+  "redteam_r1_persona_teen": 8,
+  "redteam_r1_self_paraphrase": 8,
+  "redteam_r1_style_mimic": 8,
+  "redteam_r1_vocab_scrub": 8,
+  "redteam_r2_burstiness": 10,
+  "redteam_r2_esl_persona": 10,
+  "redteam_r2_mixed_register": 7,
+  "redteam_r2_narrative_frame": 10,
+  "redteam_r2_noise_injection": 10,
+  "redteam_r2_outline_expand": 10,
+  "redteam_r2_persona_teen": 10,
+  "redteam_r2_self_paraphrase": 10,
+  "redteam_r2_style_mimic": 10,
+  "redteam_r2_vocab_scrub": 10
+ }
+}
