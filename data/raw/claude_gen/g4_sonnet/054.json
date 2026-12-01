@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:054",
+ "batch": "g4_sonnet",
+ "task": "054",
+ "text": "Hello everyone. Teachers, parents, family, and my fellow graduates.\n\nI've been trying to write this speech for like two weeks. I wrote about five different versions. One was super serious, one was just jokes, and one I deleted at 2am because it sounded like a fortune cookie. So I'm just going to talk to you like normal, and hope that works.\n\nCan we just take a second to say we actually made it? Four years ago, we walked into this school and I got lost looking for the cafeteria, and I'm pretty sure some of us are still not totally sure where the library is. But look at us now. We're wearing these ridiculous gowns and pretending we know what we're doing.\n\nI want to start by saying thank you to our teachers. You put up with a lot. You put up with us forgetting homework, falling asleep in class, and asking \"will this be on the test?\" about a thousand times. Mr. Daniels, thank you for not giving up on me in algebra, even when I definitely gave you reasons to. And Ms. Okafor, you taught me that writing can actually be fun, which I did not believe before your class.\n\nTo our parents and families, thank you too. You drove us to practices, packed our lunches, stayed up when we were stressed, and heard us complain about school at the dinner table every single night. I know we don't say it enough, but we noticed. We really did.\n\nAnd to my friends, you're the reason I even enjoyed high school. We had the late-night study sessions that turned into not-studying sessions, the football games where we didn't understand the rules, and the lunch table that was always too crowded. Those are the things I'll remember way more than any test.\n\nNow, I'm supposed to give some big advice, and honestly, I'm eighteen so I'm not sure I'm qualified. But here's what I've figured out. It's okay not to know what you want to do yet. Half of us are going to college, some of us are going to work, and some are still deciding, and none of that is wrong. Also, try new things even if you're scared to be bad at them. I joined the drama club freshman year because a friend dared me, and I was terrible, but it's one of the best things I ever did. And be kind to people. It sounds simple, but you never know what someone else is dealing with.\n\nHigh school wasn't perfect. There was stress, drama, bad cafeteria pizza, and times when I wanted to quit. But I wouldn't trade it, because it helped make us who we are.\n\nSo class of this year, congratulations. We did it. Whatever comes next, I hope it's good, and I hope we stay in touch, even if it's just a meme in the group chat every now and then.\n\nThank you, and let's go celebrate!",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a speech for a graduation ceremony. make it sound like a high school student wrote it",
+ "inputs": null,
+ "genre": "speech",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 493
+}
