@@ -83,6 +83,8 @@ def main():
     ap.add_argument("--model", choices=["A", "B"], default="B")
     ap.add_argument("--run-tag", default="r1")
     ap.add_argument("--features", default="all", help="comma-separated groups or 'all'")
+    ap.add_argument("--smoke", action="store_true", help="code check on whatever corpora exist: folds are not saved, "
+                    "outputs go to results/smoke/, no metric is printed")
     args = ap.parse_args()
     t0 = time.time()
     log = lambda *a: print(f"[{time.time() - t0:6.0f}s]", *a, flush=True)  # noqa: E731
@@ -95,7 +97,11 @@ def main():
         raise SystemExit(f"{len(missing)} rows without (current) features, e.g. {missing[:5]}: extract first")
     log(f"{len(rows)} rows ({len(excl)} excluded by the audit); features for all")
     train_all = [r for r in rows if r["split"] == "train" and r["label"] in (0, 1)]
-    folds_map = assign_folds([cv_family(r, merges) for r in train_all])
+    if args.smoke:
+        fams = sorted(set(cv_family(r, merges) for r in train_all))
+        folds_map = {f: i % 5 for i, f in enumerate(fams)}
+    else:
+        folds_map = assign_folds([cv_family(r, merges) for r in train_all])
     tr = [r for r in train_all if not (args.model == "A" and r["source"] == "frontier")]
     te = [r for r in rows if r["split"] == "test" and r["label"] in (0, 1)]
     mx = [r for r in rows if r["split"] == "mixed"]
@@ -136,8 +142,9 @@ def main():
     det.scorer_config = {k: cfg[k] for k in ("observer", "performer", "device", "dtype", "max_tokens", "n_samples",
                                               "layers_O", "layers_P", "assistant")}
     det.name, det.trained = f"model {args.model} {args.run_tag}", time.strftime("%Y-%m-%d")
-    log("thresholds", det.thresholds, det.threshold_source)
-    log("school_essay profile", det.profile_thresholds, det.profile_source)
+    if not args.smoke:
+        log("thresholds", det.thresholds, det.threshold_source)
+        log("school_essay profile", det.profile_thresholds, det.profile_source)
     # evaluation
     train_hfam = {heldout_family(r) for r in tr}
 
@@ -176,11 +183,16 @@ def main():
     rep["mixed"] = {"n": len(mx), **{f"flagged_{n}": float((s_mx > thr[f]).mean()) if len(mx) else None
                                      for f, n in zip(FPRS, ("very_likely", "likely", "possibly"))}}
     tag = f"{args.model}_{args.run_tag}"
-    fp = save_bundle(det, os.path.join(ROOT, "results", f"bundle_{tag}"), report=rep)
+    out_root = os.path.join(ROOT, "results", "smoke") if args.smoke else os.path.join(ROOT, "results")
+    reports = os.path.join(out_root, "reports") if args.smoke else REPORTS
+    fp = save_bundle(det, os.path.join(out_root, f"bundle_{tag}"), report=rep)
     rep["fingerprint"] = fp
-    os.makedirs(REPORTS, exist_ok=True)
-    with open(os.path.join(REPORTS, f"{tag}.json"), "w") as fh:
+    os.makedirs(reports, exist_ok=True)
+    with open(os.path.join(reports, f"{tag}.json"), "w") as fh:
         json.dump(rep, fh, indent=1)
+    if args.smoke:
+        log(f"smoke run finished: bundle {fp} in {out_root} (metrics not printed)")
+        return
     with open(os.path.join(REPORTS, f"scores_{tag}.csv"), "w", newline="") as fh:
         wr = csv.writer(fh)
         wr.writerow(["id", "view", "label", "score", "cv_family", "heldout_family", "source", "subset"])

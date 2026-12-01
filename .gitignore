@@ -25,3 +25,4 @@ logs/
 .omc/
 # writer agents' drafts before collection (scripts/gen_collect.py)
 data/raw/claude_gen/*/staging/
+results/smoke/
