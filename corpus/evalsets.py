@@ -232,6 +232,63 @@ def build_ib():
     return write_set("ib", rows)
 
 
+# ---------------------------------------------------------------------------------------- generated sets (M3)
+def _gen_rows(prefix, batches_pred, label=1):
+    from corpus.gen import document_text, load_generated
+    rows = []
+    for d in load_generated():
+        if not batches_pred(d["batch"]):
+            continue
+        text, steps = document_text(d["text"], d["id"])
+        rows.append({"id": d["id"], "text": text, "label": label,
+                     "meta": {"generator": d["model"], "batch": d["batch"], "genre": d.get("genre"),
+                              "style": d.get("style"), "doc_steps": steps}})
+    print(prefix, len(rows), dict(Counter(r["meta"]["generator"] for r in rows)))
+    return rows
+
+
+def build_fullia():
+    return write_set("fullia", _gen_rows("fullia", lambda b: b.startswith("fullia_")))
+
+
+def build_own():
+    return write_set("own", _gen_rows("own", lambda b: b.startswith("own_set")))
+
+
+def build_asap_claude():
+    return write_set("asap_claude", _gen_rows("asap_claude", lambda b: b.startswith("asap_")))
+
+
+def build_fewshot():
+    """Accepted few-shot imitations (data/raw/generated/fewshot/<model>/NNN.json), all AI."""
+    import glob
+    root = os.path.join(os.path.dirname(PROCESSED), "raw", "generated", "fewshot")
+    rows = []
+    for p in sorted(glob.glob(os.path.join(root, "*", "[0-9][0-9][0-9].json"))):
+        d = json.load(open(p, encoding="utf-8"))
+        rows.append({"id": d["id"], "text": d["text"], "label": 1,
+                     "meta": {"generator": d["model"], "prompt_name": d.get("prompt_name"),
+                              "temperature": d["sampling"]["temperature"]}})
+    print("fewshot", len(rows), dict(Counter(r["meta"]["generator"] for r in rows)))
+    return write_set("fewshot", rows)
+
+
+def build_mixed():
+    """Human essays polished by Claude (private batches polish_*): the mixed class, evaluation only."""
+    import glob
+    from corpus.gen import document_text
+    root = os.path.join(os.path.dirname(PROCESSED), "raw", "private_gen")
+    rows = []
+    for p in sorted(glob.glob(os.path.join(root, "polish_*", "[0-9][0-9][0-9].json"))):
+        d = json.load(open(p, encoding="utf-8"))
+        text, steps = document_text(d["text"], d["id"])
+        rows.append({"id": d["id"], "text": text, "label": -1,
+                     "meta": {"generator": d["model"], "batch": d["batch"], "doc_steps": steps}})
+    print("mixed", len(rows))
+    return write_set("mixed", rows)
+
+
 BUILDERS = {"persuade": build_persuade, "ellipse": build_ellipse, "kaggle": build_kaggle, "asap_human": build_asap_human,
             "slop": build_slop, "bias": build_bias, "humdet": build_humdet, "bench2026": build_bench2026,
-            "gedecmp": build_gedecmp, "ib": build_ib}
+            "gedecmp": build_gedecmp, "ib": build_ib, "fullia": build_fullia, "own": build_own,
+            "asap_claude": build_asap_claude, "fewshot": build_fewshot, "mixed": build_mixed}
