@@ -1,0 +1,14 @@
+{
+ "id": "claude_gen:g1_opus:002",
+ "batch": "g1_opus",
+ "task": "002",
+ "text": "**Subject:** Heater still not fixed\n\nHi [Landlord's name],\n\nHope you're doing well. I'm just following up about the heater in my room because it's still not working. I first messaged you about it on [date], so it's been about two weeks now.\n\nIt's getting really cold at night, honestly I've been sleeping in a hoodie with two blankets and it's still freezing when I wake up. I've also been staying at the library way later than usual just to be somewhere warm, which is ok for now but I have exams coming up and I'd really like to be able to study at home.\n\nLast time you said someone would come and take a look but no one has come yet. If someone did come while I was out could you let me know? I didn't see a note or anything.\n\nCould you let me know when it's going to be fixed, or at least when someone can come by? I'm usually home most afternoons after 2, and I don't mind someone coming in while I'm at class as long as I get a heads up.\n\nI get that these things can take a while but two weeks with no heating is kind of a lot, especially with how cold it's been lately. I'd really appreciate it if it could get sorted soon.\n\nThanks,\n[Your name]\n[Address / room number]\n[Phone number]\n\n---\n\nJust fill in the brackets. It's also worth keeping a screenshot of your first message and this one, in case it drags on and you need to show how long you've been waiting.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write an email to my landlord about a broken heater that hasn't been fixed for two weeks. Write it like a first-year university student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "email",
+ "style": "student_voice",
+ "date": "2026-12-01",
+ "n_words": 266
+}

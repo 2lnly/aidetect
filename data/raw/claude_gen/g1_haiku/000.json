@@ -1,0 +1,14 @@
+{
+ "id": "claude_gen:g1_haiku:000",
+ "batch": "g1_haiku",
+ "task": "000",
+ "text": "Okay, so nobody has a totally settled answer on this one, but scientists have a few pretty good guesses.\n\n**The short version:** we dream to help our brains sort through stuff from the day, lock in memories, and maybe practise how to handle tricky situations. Dreaming seems to be doing a lot of background housekeeping.\n\n**Some of the main ideas:**\n\n- **Memory filing.** When you sleep, your brain replays bits of what you learned during the day. A lot of this happens during REM sleep, which is the stage where most vivid dreams happen. The idea is that dreams help move things from short-term storage into long-term memory, and they help you hang on to the important stuff while tossing the rest.\n\n- **Emotional processing.** Dreams often feel emotional, and some researchers think they help you work through feelings. REM sleep seems to be active in the parts of the brain linked to emotions, but with the stress chemicals turned down. So you can revisit something upsetting without it hitting you as hard. That might be why bad days sometimes turn into weird dreams that make a bit more sense in the morning.\n\n- **Threat simulation.** This one's a favourite. The theory says dreams let you rehearse dangerous or awkward situations in a safe space. Ever dreamt you were being chased, or that you forgot to revise for an exam? That's your brain running a drill.\n\n- **Random noise.** There's also the \"it's just noise\" idea, which says that when your brain is offline, it fires off random signals and your mind tries to make a story out of them. It's less about meaning and more about your brain doing a bit of tidying up while you're not looking.\n\nHonestly, it's probably a mix. Dreams might do a few of these jobs at once, and scientists are still arguing about which ones matter most. If you're curious, sleep researchers are one of the more interesting groups to follow, because the research keeps changing.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Explain why we dream. Casual tone please.",
+ "inputs": null,
+ "genre": "explainer",
+ "style": "casual",
+ "date": "2026-12-01",
+ "n_words": 333
+}

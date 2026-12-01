@@ -1,0 +1,14 @@
+{
+ "id": "claude_gen:g1_fable:002",
+ "batch": "g1_fable",
+ "task": "002",
+ "text": "Pedestrian footfall was counted at eight sites across the town to see how activity changes with distance from the centre. The highest count was recorded at the market square, with 412 pedestrians in ten minutes, which fits its role as the core of the central business district, where shops and services are most concentrated. Footfall then fell as distance from the centre increased, and the sites furthest out recorded the lowest counts. This pattern supports the Burgess model, which places the busiest commercial zone at the centre and predicts that land use becomes more residential, and so less busy, towards the edge of the settlement. However, site 6 was an anomaly. Its count was higher than its distance from the centre would suggest, and the most likely reason is its position near the railway station, which draws commuters and other travellers whatever the surrounding land use. The Burgess model does not account for transport hubs of this kind, because it assumes that activity declines evenly in every direction from a single centre. The results therefore support the model only partly: the general decline in footfall matches it, but site 6 shows that local factors such as transport links can interrupt the pattern.\n\nThat comes to about 200 words. If you have the actual count for site 6 and its distance from the centre, add them to the sentence about the anomaly, since quoting your own data will strengthen the analysis.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Here are my notes. Write a paragraph for my geography IA from them, about 200 words.\n\n- footfall counts at 8 sites\n- highest at market square (412/10min)\n- drops with distance from centre\n- anomaly site 6 near station\n- supports Burgess model partly",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "date": "2026-12-01",
+ "n_words": 240
+}

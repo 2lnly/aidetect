@@ -1,0 +1,14 @@
+{
+ "id": "claude_gen:g1_fable:000",
+ "batch": "g1_fable",
+ "task": "000",
+ "text": "Here's a draft you can drop in. I've put placeholders in square brackets where your own details should go, since I don't know your show's name or numbers.\n\n**Starting a school podcast: what I actually learned**\n\nWhen I pitched the idea of a school podcast, I thought the hard part would be the recording. Get a mic, get some people talking, upload it, done. It turned out the recording was the easy bit. The hard part was getting anyone to listen.\n\nOur first episode of [podcast name] got [number] plays, and I'm fairly sure most of them were me checking that the upload had worked. That was a bit of a reality check. We'd spent ages on the content and about ten minutes on telling people it existed, which in hindsight is the wrong way round.\n\nSo I started treating it like a marketing problem. Who is this for? Students, mainly, and they aren't going to go looking for a podcast they've never heard of. We had to turn up where they already were. We made short clips for [Instagram/TikTok], put posters with a QR code near the canteen, and got a mention in the morning announcements. The clips did the most by a long way. A 20-second bit of a teacher answering a silly question got more attention than any \"new episode out now\" post ever did.\n\nI also learned that the name and cover art matter more than I wanted them to. Our original logo was something I made in five minutes, and it looked like it. Once we redid it and kept the same colours and font across everything, the whole thing felt like a real show instead of a group project.\n\nThe other big lesson was consistency. We skipped two weeks around exams and the numbers dropped straight away. After that we settled on [every second Friday], and people started to expect it. A few even asked when the next one was coming, which felt great.\n\nIf I started again, I'd plan the promotion before recording anything, and I'd ask listeners what they wanted much earlier. We guessed for the first few episodes, and the one that did best, [episode topic], was one a listener suggested.\n\nBy the end of [term/year] we were at around [number] listens per episode. That's not huge, but it grew every time, and I can point to what made it grow. That's the bit I'm proudest of: I didn't just make something, I worked out how to get it in front of people.\n\nIf you tell me the real details (name, platform, numbers, what your role was), I can work them in and tighten it up.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write a reflection for my marketing portfolio about starting a school podcast. keep it chill and informal",
+ "inputs": null,
+ "genre": "reflection",
+ "style": "casual",
+ "date": "2026-12-01",
+ "n_words": 445
+}

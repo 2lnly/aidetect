@@ -1,0 +1,14 @@
+{
+ "id": "claude_gen:g1_haiku:002",
+ "batch": "g1_haiku",
+ "task": "002",
+ "text": "Good morning everyone, and welcome to our annual sports day!\n\nLook around you. There are parents, teachers, friends, and a whole lot of very excited students who have been counting down the days to this moment. Thank you all for being here.\n\nToday is about more than winning races or collecting ribbons. It is about effort. It is about the kid who trains every lunchtime and still finishes last, but crosses the line with a grin because they gave it everything. It is about teammates who cheer for someone else's win as loudly as they would for their own. And it is about showing respect to every competitor, whether they wear our house colours or someone else's.\n\nI want to ask all our students to do three things today. First, try your best in every event, even the ones you are not sure about. Second, look out for each other, especially anyone who looks nervous or left out. Third, remember to have fun. Sports day only comes around once a year, so make the most of it.\n\nTo our staff, thank you for the hours of planning, the early starts, and the endless whistles. To our parents and volunteers, thank you for making sure the water bottles are full and the finish line is ready.\n\nNow, before we begin, let us all give a big cheer for our athletes. Whatever happens today, you are all champions.\n\nLet the games begin!",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a speech for the opening of a sports day.",
+ "inputs": null,
+ "genre": "speech",
+ "style": "default",
+ "date": "2026-12-01",
+ "n_words": 240
+}

@@ -1,0 +1,14 @@
+{
+ "id": "claude_gen:g1_fable:001",
+ "batch": "g1_fable",
+ "task": "001",
+ "text": "Here's a paragraph built from your notes:\n\nThe Treaty of Versailles, signed in 1919, created deep and lasting resentment in Germany. Under the war guilt clause, Germany was forced to accept responsibility for the war, and on that basis it was required to pay reparations, later fixed at £6.6 billion. Many Germans felt humiliated by these terms and called the treaty a \"diktat\", a dictated peace, because their government had been given no real say in the negotiations. The reparations also added to the strain on an economy already weakened by the war, and this contributed to the hyperinflation of 1923, when the currency lost its value and many people saw their savings wiped out. Hitler made use of this anger in his speeches, attacking the treaty and the politicians who had signed it, and promising to overturn it. In this way, Versailles gave the Nazis a grievance that large numbers of Germans already shared, which helped them to win support.\n\nTwo things you may want to adjust. The £6.6 billion figure was set in 1921, not in the treaty itself, which is why I wrote \"later fixed\". And the last sentence links the paragraph to the rise of the Nazis, so change it if your essay question is about something else.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "can you write a paragraph for my history essay from my notes?\n- Treaty of Versailles 1919\n- war guilt clause, reparations £6.6bn\n- Germans felt humiliated (\"diktat\")\n- economy weak, hyperinflation 1923\n- Hitler used it in speeches",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "date": "2026-12-01",
+ "n_words": 212
+}
