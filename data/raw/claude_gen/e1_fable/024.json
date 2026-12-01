@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_fable:024",
+ "batch": "e1_fable",
+ "task": "024",
+ "text": "**Together or Solo?**\n\nWhen a teacher announces a new project, the first question students usually ask is, \"Do we get partners?\" Some students hope the answer is yes, and others secretly hope it is no. Both ways of working have their good and bad sides. However, I believe that working in a group is usually better than working alone, because groups come up with more ideas, share the workload, and teach skills that people need throughout their lives.\n\nTo start, a group can think of more ideas than one person can. Each person has different talents and knowledge. One student might be a strong writer, another might be good at drawing, and a third might be great at explaining things out loud. When they combine their strengths, the final project is better than what any of them could have made alone. Group members also catch each other's mistakes. If I get a fact wrong, someone else in my group may notice it before the teacher does.\n\nNext, working in a group makes a big job easier to handle. A project that would take one person a whole week can be finished much faster when four people split it up. This also makes the work less stressful. If I get stuck on my part, I have teammates I can ask for help instead of sitting at home feeling frustrated.\n\nMost importantly, group work teaches skills that we will use for the rest of our lives. In a group, you have to listen to other people, explain your own ideas clearly, and compromise when you disagree. These things are not always easy, but they are important. Almost every job requires working with others. Doctors work with nurses, builders work in crews, and scientists work in teams. Learning how to cooperate now will help us later.\n\nOf course, working alone has some advantages. You can work at your own speed, and you do not have to argue about decisions. It is also true that in some groups, one or two people end up doing most of the work while the others relax. This is unfair, but it can be fixed. Teachers can give each group member a specific job and grade students on their own part. Also, dealing with a difficult group member is a lesson in itself, even if it is an annoying one.\n\nIn conclusion, even though working alone can be simpler, working in a group is the better choice most of the time. Groups produce more ideas, make large tasks manageable, and prepare students for the future. Two heads really are better than one, and three or four are even better.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an essay for my grade 7 English class. Prompt: Is it better to work in a group or alone?",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 441
+}

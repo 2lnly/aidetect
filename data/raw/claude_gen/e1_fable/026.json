@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_fable:026",
+ "batch": "e1_fable",
+ "task": "026",
+ "text": "Of course! Here is an essay with simple, clear English. You can change the examples to ones from your own life.\n\n**Asking More Than One Person for Advice**\n\nEverybody has to make decisions. Some are small, like what to eat for lunch. Others are big, like which school to go to or what job to choose. For big decisions, many people ask for advice. I believe it is better to ask more than one person, because you get more ideas, you can compare them, and you feel more sure about your choice.\n\nFirst, different people know different things. Every person has a different life and different experience. For example, imagine I want to buy my first phone and I do not know which one is good. My older brother knows a lot about technology, so he can tell me which phone is fast. My mother knows about money, so she can tell me which phone is a good price. My friend already has one of the phones, so she can tell me if the battery is good. If I only ask one of them, I get only one part of the answer. If I ask all three, I understand much more.\n\nSecond, when you ask several people, you can compare their answers. One person can be wrong, even a smart person who loves you. Maybe they do not understand your situation well, or maybe they only think about what they like. But if three people give you the same advice, it is probably good advice. And if they give you different advice, this also helps you. You can ask each person \"why do you think this?\" and their reasons will show you things you did not think about before.\n\nThird, asking more people helps you feel calm and sure. When I decide something alone or with only one opinion, I often worry later: \"Was it a mistake?\" When I have listened to a few people first, I know that I thought about it carefully. Even if the result is not perfect, I do not feel so bad, because I did my best to choose well.\n\nSome people say that too many opinions are confusing. This can be true if you ask ten or twenty people. But you do not need so many. Three or four people that you trust is enough. Also, you must remember that advice is only help. In the end, the decision is yours, because it is your life.\n\nIn conclusion, it is better to ask more than one person for advice. You learn more, you can compare different opinions, and you feel more sure about your decision. A good decision needs good information, and other people are a very good place to find it.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "my english is not so good, write essay for class about: Is it better to ask more than one person for advice when making a decision?",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 458
+}

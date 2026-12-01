@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_fable:027",
+ "batch": "e1_fable",
+ "task": "027",
+ "text": "Sure, I can help with that. Here is an essay written in clear, simple English:\n\n**Should Schools Require Students to Join an Extracurricular Activity?**\n\nExtracurricular activities are things students do at school outside of normal lessons, such as sports teams, music groups, drama, or the chess club. In some schools, every student must join at least one activity. In my opinion, this is a good rule. Schools should require students to take part in at least one extracurricular activity.\n\nThe first reason is that activities help students make friends. In class, students must sit and listen to the teacher, so there is not much time to talk. In a club or a team, students work and play together. They share the same interest, so it is easy to start a conversation. This is very important for shy students and for new students who do not know anybody. Without the rule, these students often go home alone right after school. With the rule, they have a place where they belong.\n\nThe second reason is that students learn skills that they do not learn in the classroom. In a sports team, they learn to work with other people and to keep trying after they lose. In a music group, they learn to practice every day and to be patient. In a debate club, they learn to speak in front of people. These skills are useful for all of life, not only for school. Also, colleges and employers like to see that a student did something more than only study.\n\nThe third reason is that activities help students find out what they like. Many students think, \"I am not good at anything,\" but this is because they never tried. A student who joins the art club may find that she loves to paint. A student who tries the robotics club may decide to become an engineer. If the school does not require it, many students will never try anything new.\n\nSome people do not agree with this rule. They say that some students are already very busy. They have a lot of homework, or they have a job, or they must take care of younger brothers and sisters. This is a real problem. However, schools can solve it. They can offer activities at lunch time or that meet only one time a week. Other people say that students should be free to choose. But students can still choose which activity they want. The school only asks them to pick one.\n\nIn conclusion, I think schools should require every student to join at least one extracurricular activity. Students make friends, learn new skills, and discover their interests. One activity is not too much to ask, and it can make school a better experience for everyone.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "my english is not so good, write essay for class about: Should schools require students to take part in at least one extracurricular activity?",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 461
+}

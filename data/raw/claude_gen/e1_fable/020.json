@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_fable:020",
+ "batch": "e1_fable",
+ "task": "020",
+ "text": "Young People and Screens\n\nI think yes, young people spend too much time on screens today. I know this because I am one of them. My phone says me every Sunday how many hours I used it, and last week it was 6 hours for day. I was surprise when I saw it. Six hours is more than I sleep sometimes.\n\nThe first problem is the time. When I come home from school I say to myself \"only ten minutes of TikTok and then homework.\" But the ten minutes become one hour, and after two hours. I don't know how it happens. The videos are short so you think is nothing, but they never finish. Then I do my homework very late and fast, and it is not good homework.\n\nThe second problem is for the body. My eyes hurt sometimes at night and my mom says it is from the phone. Also we don't move. When my father was a kid in our country, he says they played in the street all day with a ball until the night. Now my little brother has 9 years old and he wants only the tablet. If you take it from him he cry like a baby.\n\nOther thing is that people are together but not really together. In the lunch at school, my friends and me sit in the same table and everybody is looking the phone. Sometimes we send memes to each other and we are sitting one next to the other! It is funny but also a little sad I think.\n\nBut screens are not all bad. I have to be honest. I learn a lot of English from YouTube and from games, maybe more than from the book. And I talk with my grandmother by video call every weekend, because she lives far in other country. Without the screen I can not see her face. So for this I am thankful.\n\nIn conclusion, I think the screens are good when we use them for something, but bad when we use them for nothing, only for pass the time. Young people, and me too, should put the phone down more and go outside, or talk with the family. I am going to try to use it only 4 hours. Maybe 5.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an essay like an ESL student in grade 8 would write it. Topic: Do young people today spend too much time on screens? Can you write it the way a normal 8th-grade English-learner student would? Not perfect.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 382
+}

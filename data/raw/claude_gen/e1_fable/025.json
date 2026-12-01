@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_fable:025",
+ "batch": "e1_fable",
+ "task": "025",
+ "text": "**Who Should Fill Out My Schedule?**\n\nRight now I'm in a class called Introduction to Business Applications. I did not sign up for it. I signed up for photography, which was full, so the computer dropped me into a room where we learn how to format spreadsheets. Meanwhile, there's a kid in photography who told me he only took it because he thought it'd be easy. So neither of us is where we want to be, and somehow this is the system working as intended.\n\nThat's kind of why I think students should get more say in what classes they take. Not total control, but a lot more than we get.\n\nThe biggest reason is pretty simple. You try harder when you actually care. I can prove this with my own report card. My best grade is in biology, and it's not because I'm some science genius. It's because I think it's cool that there are more bacteria cells in my body than human ones, so I actually do the reading. My worst grade is in the spreadsheet class, where I do exactly enough to not get in trouble. Same person, same brain, totally different effort. If more of my day was stuff I picked, more of my day would look like biology.\n\nAlso, we're going to have to make big choices soon whether we're ready or not. In two years people will start asking what we want to do with our lives. How are we supposed to know if we've never been allowed to try things? Picking classes is like a practice round. If I take a coding class and hate it, cool, now I know not to major in computer science. Better to find that out for free in tenth grade.\n\nOkay, but I'm not going to pretend there's no downside. If it was 100% up to us, a lot of people would build a schedule out of gym, lunch, and study hall. And I'd probably ditch geometry, which I'm told I'll regret. I get that some classes need to be required. Everybody should come out of high school able to write a decent paragraph, do basic math, and know some history and science. Adults know some things about what we'll need that we don't, even if it's annoying when they say so.\n\nSo here's what seems fair to me. Keep the core classes, but give us options inside them, like letting us choose between a couple of different English or science classes. Then make electives real choices with enough spots so people actually get what they picked. And let us have more freedom every year as we get older.\n\nBasically, school goes better when students want to be in the room. Letting us pick more of our classes is the easiest way to make that happen. And if anyone wants to trade a spot in photography for one in Business Applications, I know a guy.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an essay for my grade 10 English class. Prompt: Should students be allowed to choose their own classes? keep it chill and informal",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 488
+}

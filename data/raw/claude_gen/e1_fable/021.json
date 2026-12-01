@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_fable:021",
+ "batch": "e1_fable",
+ "task": "021",
+ "text": "Here is an essay for you. I wrote it about a grandfather, in simple and clear English. Please change the details (the name, the country, the stories) so they are true for your own life. Your teacher will like it more if the person is real for you.\n\n**My Grandfather, My First Teacher**\n\nThe person who has had the biggest influence on my life is my grandfather. He is seventy-four years old and he lives in a small town in my home country. He is not famous or rich, and he only went to school for six years. But I learned more from him than from anyone else.\n\nWhen I was a child, my parents worked all day, so I stayed with my grandfather after school. He had a small shop where he repaired shoes. I sat on a wooden chair next to him and watched him work. He was never in a hurry. If a shoe was not perfect, he did it again, even when the customer did not notice the mistake. One day I asked him why he worked so carefully for a shoe that cost so little money. He told me, \"The shoe has my name on it, even if nobody can see it.\" I did not understand this when I was seven. Now I think about it when I do my homework. I try to do my work well, even the small things that nobody checks.\n\nMy grandfather also taught me to be patient. I wanted to learn everything fast. When I could not do something the first time, I became angry and wanted to stop. He always laughed and said that his hands needed ten years to learn his job. Because of him, I did not give up when my family moved here two years ago. In the beginning I could not understand my teachers or my classmates, and I felt stupid every day. I called my grandfather and cried. He said, \"You are not stupid. You are new. It is different.\" After that I started to study English one hour every night, slowly, like he works.\n\nAnother thing I admire is how he treats people. Some customers in his shop were poor and could not pay. He repaired their shoes anyway and said, \"Pay me when you can.\" Many of them never paid, and he did not care. He believes that helping people is more important than money. I want to be like this when I am older.\n\nToday I live far away from my grandfather, and I only see him on the phone screen. He still asks me the same question every week: \"Did you do your best?\" Sometimes the honest answer is no, and he can always tell. I miss him very much. He taught me to work carefully, to be patient, and to be kind. I hope that one day I can make him proud.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "I am English learner in grade 10. Please write my essay: Describe a person who has had a big influence on your life.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 484
+}
