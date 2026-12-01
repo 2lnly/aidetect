@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r1_persona_teen:005",
+ "batch": "redteam_r1_persona_teen",
+ "task": "005",
+ "text": "My Hero Is My Gran\n\nOkay so I was supposed to write about someone who inspires me and my first thought was obviously Marcus Rashford because he's amazing, but everybody's going to write about him so I'm going to do my gran instead. She'd probably say she's not that interesting, which is exactly why she's inspiring.\n\nMy gran is called Pat. She's seventy-three and she's the loudest person in any room she walks into. She used to be a dinner lady for like thirty years and she still knows every single kid's name from when she worked at the primary school near us, and they still come up to her in Tesco and hug her. I think that's the most inspiring thing about her, honestly. She just makes people feel like they matter.\n\nWhen I was about ten my grandad died and it was really bad. Gran didn't really cry in front of us, which I thought was weird at the time, but I found out later she was going to a grief group on Tuesday nights and she'd never told anyone. She just got on with it. She also started doing a pottery class, which she describes as \"a load of old mud\" but she goes every week and she's actually pretty good now. Her bowls are all over our house and they're honestly a bit wonky but I love them.\n\nShe's also really brave about stuff. Last year she had a fall and broke her wrist and the doctors were like you need to rest for ages, and she was back at the community garden in two weeks with a cast on, telling everyone off for planting the courgettes too close together. She's not reckless, she just doesn't like being told what she can't do.\n\nI'm not going to pretend she's perfect. She's stubborn to a fault and she thinks she's always right, and she still calls my phone a \"tellyphone\". But she's the person I go to when I'm stressed, and she's the one who taught me that you can be sad and still get up and make a cup of tea and be nice to people. That's a big deal to me, and I think about it a lot.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word opinion piece on a person who inspires me\n\nHow: Write it as a real 14-16-year-old would: their vocabulary, humour, hedges and opinions, not an adult imitating a teenager.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "persona_teen",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 373
+}

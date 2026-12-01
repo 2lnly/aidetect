@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r1_persona_teen:003",
+ "batch": "redteam_r1_persona_teen",
+ "task": "003",
+ "text": "The Person Who Inspires Me\n\nMost people when they're asked about someone who inspires them say something like their mum or a famous footballer, and I was going to do that too, but then I realised my mum would probably be embarrassed if I wrote a whole essay about her, so I'm going with my Uncle Dev instead.\n\nUncle Dev isn't famous. He's not on the telly or anything. He runs a small repair shop on the corner of our road where he fixes bikes, phones, and occasionally a toaster that someone has been trying to fix with a fork. He left school at sixteen because his family needed the money, and for years he thought he was kind of behind everyone else. He's told me that himself, which I think is a bit sad but also really honest.\n\nWhat inspires me about him is that he never stopped learning. He taught himself electronics by watching videos and buying broken stuff off eBay for a few quid. When I was about twelve he showed me how to take apart a laptop and put it back together, and I was so impressed I thought he was basically a wizard. Now he's doing an online course in maths in his spare time, at like forty-six, because he says he wants to know why the formulas work and not just use them. I think that's amazing. Most adults I know would say it's too late.\n\nHe's also really patient, which I'm not, honestly. People come into the shop stressed out about their phone being smashed and he just calms them down and explains what's going on, even when they're being rude. He never makes anyone feel stupid for not knowing something, and I think that's rare.\n\nI don't want to make him sound perfect because he's not. He's terrible at keeping the shop tidy and he once spent three hours fixing something that cost ten pounds to replace. But I think that's kind of the point. He just keeps going, and he's happy with what he does, and I want to be like that when I'm older, whatever job I end up in.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 400-word opinion piece on a person who inspires me\n\nHow: Write it as a real 14-16-year-old would: their vocabulary, humour, hedges and opinions, not an adult imitating a teenager.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "persona_teen",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 360
+}

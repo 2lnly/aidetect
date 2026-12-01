@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r1_persona_teen:007",
+ "batch": "redteam_r1_persona_teen",
+ "task": "007",
+ "text": "Should Junk Food Be Banned in Schools?\n\nAt my school you can buy a sausage roll, a bag of Haribo, and a can of full sugar Coke all from the same tuck shop window in about four minutes, and then the teachers wonder why half of year 9 is bouncing off the walls by period four. I think schools should ban junk food, or at least make a lot of it harder to get. I know that sounds like the kind of thing a headteacher would say, but I actually think it makes sense, and I've tried to think through the other side too.\n\nThe main argument for a ban is that a lot of kids are eating really badly. Some of them basically live on crisps and chocolate, and school is one of the few places where you can actually guarantee someone is feeding them something decent. If the tuck shop sells healthy stuff instead, like fruit or wraps or whatever, then at least the choice is made easier. People always say kids will just buy the junk on their way home anyway, which is true, but it's a lot easier to resist a bag of sweets when you're not standing right next to the till with your mates.\n\nThere's also the concentration thing. I'm not a scientist so I can't prove this, but I've definitely noticed that the lessons after lunch are worse when everyone's had a sugar rush and then a crash. And it's not just the kids eating junk. Some of the people who are most hyper are the ones who've had three energy drinks before school, which is a whole other issue.\n\nOn the other side, a total ban feels a bit controlling. I'm fifteen and I think I should be able to choose what I eat, within reason. Also, lots of kids don't have much money, and for some of them the tuck shop is the only thing they can afford at lunch. If you ban the cheap stuff, do they just go hungry? That would be worse. And a complete ban could make people want the sweets even more, like how the Year 11s get everything they're not supposed to have.\n\nI think the best option is not a full ban but a lot more healthy stuff at the front and the junk moved to the back, or limited to one item a day, plus proper lessons about food that aren't just a poster in the corridor. Also make sure the healthy options are actually nice. Nobody wants a soggy salad that costs three pounds. If the school does that, kids would probably still buy crisps sometimes, but they'd have a real choice, and I think that's the important part.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word argumentative essay: should junk food be banned in schools\n\nHow: Write it as a real 14-16-year-old would: their vocabulary, humour, hedges and opinions, not an adult imitating a teenager.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "persona_teen",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 457
+}
