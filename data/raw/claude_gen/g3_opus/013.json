@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_opus:013",
+ "batch": "g3_opus",
+ "task": "013",
+ "text": "**Insulated steel water bottle (750ml) – 4/5**\n\nI bought this in August just before going back to sixth form, mainly because I was sick of buying plastic bottles from the vending machine every day. At £1.20 a go that adds up quite fast. The bottle was £24, which felt like a lot to spend on something you just put water in, but I've used it pretty much every day for about four months now so I think I can give a proper opinion on it.\n\n**What's good**\n\nIt keeps drinks cold for ages, and I mean properly ages. I fill it with ice and water before I get the bus at half seven and there's still ice in it when I get home at four. Even back in September when it was really warm and our classrooms were basically ovens, it stayed cold all day. I've tried tea in it a couple of times as well, and it was still hot enough at lunch that I nearly burnt my tongue, so it works both ways.\n\nIt doesn't leak, which was my main worry because it goes in the same bag as my laptop and all my folders. It's been on its side in my bag loads of times and there's never been a drop.\n\nThere's also no weird plasticky taste like you get with cheap bottles, and it's saved me money. I used to spend around a fiver a week on drinks, so it had basically paid for itself by October half term. Plus less plastic, obviously.\n\n**What's not so good**\n\nIt's heavy when it's full. On days when I've got my chemistry textbook as well, you really notice it. It's also too wide for the side pocket on my rucksack, so it has to go inside the bag.\n\nI dropped it on the stairs in the science block in October and now it's got a big dent near the bottom and some of the paint has chipped off. It still works completely fine, it just looks a bit battered now. My friend says it gives it character but I'm not convinced.\n\nThe lid is a bit annoying to clean. There's a rubber seal inside that you have to dig out to wash properly, and I found out the hard way that if you leave squash in it over a long weekend it gets pretty grim. It says hand wash only too, so you can't just stick it in the dishwasher.\n\n**Overall**\n\nI'd definitely recommend it, especially if you're at school or college all day and can't get cold water easily. It's not perfect and it's a bit pricey, but it's done exactly what I wanted. Just maybe get a cover for it, or try not to drop it down the stairs like I did.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a review of a reusable water bottle I bought a few months ago. make it sound like a sixth-form student wrote it",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 465
+}

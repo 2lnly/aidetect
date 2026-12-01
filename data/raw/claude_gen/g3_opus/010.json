@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_opus:010",
+ "batch": "g3_opus",
+ "task": "010",
+ "text": "**Summary: The 2024 Minimum Wage Increase**\n\nIn 2024 the minimum wage rose by 10%. The effects so far have been mixed. On the positive side, wages went up for low earners, which was the main goal of the policy. However, there were also some costs: some small firms responded by cutting workers' hours, and teen employment fell slightly. Teenagers are often hit hardest by minimum wage rises because they tend to have less experience and are more likely to be paid at or close to the minimum.\n\nThese outcomes connect to a wider debate about how labour markets actually work.\n\n- **Competitive market model:** Firms are wage-takers and many employers compete for workers. If the minimum wage is set above the market equilibrium, labour becomes more expensive, so firms demand less of it. This leads to fewer jobs or fewer hours. The cuts in hours at small firms and the drop in teen employment fit this view.\n\n- **Monopsony model:** A single employer, or a few large ones, has power over wages in a local labour market. This lets them pay workers less than the value of what they produce and hire fewer people than a competitive market would. In this case, a minimum wage can raise wages *and* employment (up to a point), because the firm no longer gains anything by holding back hiring to keep wages low. Supporters of higher minimum wages often point to this model and to studies such as Card and Krueger (1994), which found no fall in employment at fast-food restaurants in New Jersey after a minimum wage rise.\n\n**Overall:** The 2024 increase appears to have boosted incomes for low-paid workers, but the reduced hours and slight fall in teen employment suggest there are some trade-offs. Which model fits better probably depends on the industry and the area: monopsony power is more likely where there are only a few major employers, while small firms in competitive sectors may be more likely to cut back.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "can you write a summary for my economics class from my notes?\n- minimum wage up 10% in 2024\n- some small firms cut hours\n- teen employment slightly down\n- but wages up for low earners\n- debate: monopsony vs competitive markets",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 330
+}

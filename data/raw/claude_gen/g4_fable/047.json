@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_fable:047",
+ "batch": "g4_fable",
+ "task": "047",
+ "text": "Here's a cover letter you can adapt. I've put placeholders in brackets for your details and the camp's, and I've assumed some typical experience (babysitting, coaching, a first aid certificate). Replace those with what you've really done.\n\n---\n\n[Your Name]\n[Your Address]\n[Email] | [Phone]\n\n[Date]\n\n[Hiring Manager's Name]\n[Camp Name]\n[Camp Address]\n\nDear [Hiring Manager's Name],\n\nI am writing to apply for the Summer Camp Counsellor position at [Camp Name], which I saw advertised on [where you found it]. I have spent the past [two years] working with children aged 6 to 12 as a [volunteer football coach and regular babysitter], and I would love to spend this summer helping campers have the kind of experience I remember from my own camp days.\n\nIn my role as [assistant coach for an under-10s team at my local club], I plan and run weekly training sessions for a group of fifteen children. I have learned how to keep a group engaged when energy is high and attention is short, how to adapt an activity on the spot when it isn't working, and how to make sure the quieter children are included as much as the confident ones. Last season I was also responsible for one player who was very anxious about joining in. By pairing him with a buddy and giving him small jobs to do, I saw him go from standing at the side to asking to play in goal. Moments like that are the reason I enjoy this work.\n\nI take safety and responsibility seriously. I hold a current [First Aid and CPR certificate], and parents who I babysit for trust me with bedtime routines, allergies and the occasional scraped knee. I am comfortable setting clear rules and sticking to them calmly, and I know when a situation needs to be passed on to a senior member of staff.\n\nI can also contribute to your activity programme. I am a strong swimmer, I play [guitar] well enough to lead a campfire song, and I am happy outdoors in any weather. I am reliable, I get on well in a team, and I do not mind early starts or long days.\n\nI am available from [start date] to [end date] and would welcome the chance to talk about how I could contribute to [Camp Name] this summer. Thank you for considering my application.\n\nYours sincerely,\n\n[Your Name]\n\n---\n\nIf you tell me the camp's name, the age group, and a bit about your experience, I can tailor it more closely. It also helps to mention one specific thing about the camp, such as an activity or its values, to show you've read up on them.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write a cover letter for a summer camp counsellor position.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 445
+}
