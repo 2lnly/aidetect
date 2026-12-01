@@ -90,7 +90,8 @@ def build(corpus, table, out=None):
     # a group must not straddle train and test
     gs = defaultdict(set)
     for r in rows:
-        if r["split"] in ("train", "test"):
+        # ungrouped documents carry the bare family name as their group and are split one by one
+        if r["split"] in ("train", "test") and r["group"] != r["meta"]["family"]:
             gs[r["group"]].add(r["split"])
     bad = [g for g, s in gs.items() if len(s) > 1]
     assert not bad, bad[:10]

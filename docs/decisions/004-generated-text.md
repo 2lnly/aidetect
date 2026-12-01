@@ -62,3 +62,17 @@ prompt (or ids + sha256), genre, style, batch, date. Committed. Texts that conta
   used 4-bit GGUF models through llama.cpp; here the Hugging Face checkpoints run in bf16 on the GPU with the same
   sampling rule (llama.cpp is not installed on this PC). Stored under `data/raw/generated/fewshot/<model>/`;
   rejected copies under `data/raw/private_gen/fewshot/<model>/`.
+
+## From reply to document (added 2026-12-01 after the 12-document pilot, before any generated text was used)
+
+The pilot replies carry chat wrappers that a student would not paste into an assignment: a short opening line
+("Here's a draft you can drop in. ...:"), a closing offer ("Let me know if you'd like ..."), and placeholders such as
+"[Your Name]". Left in, they would teach the detector a shortcut that real submissions rarely show. The stored JSON
+keeps the raw reply; the corpus builder (`corpus.gen.document_text`) makes the document:
+- drops a first paragraph of at most 40 words that ends with ":" or starts with an assistant opener (Here's,
+  Here is, Sure, Certainly, Of course, Absolutely, Great, Below is, I've ...), and a last paragraph of at most 50
+  words that offers more help (Let me know, If you'd like, If you want, Want me to, I can also, Feel free, Would you
+  like, Hope this helps, Happy to ...);
+- fills known placeholders with `corpus.essays.fill_placeholders` (seed h(id)), as for the human essays;
+- records both steps in the row's meta.
+The same rule applies to every Claude batch, training and test alike.
