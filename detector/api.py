@@ -96,6 +96,50 @@ class AIDetector:
         res["top_features"] = self._explain(X, L1, ntok) if explain else []
         return res
 
+    def analyze_many(self, texts, profiles=(None,), chunk_batch=256):
+        """Document-level results for many texts at once (no sentences, no explanations): the same normalisation,
+        prose rule, chunking and token-weighted mean as `analyze`, with all chunks scored in large batches.
+        Returns one dict per text: logit, prob_ai, human_percentile, frac_chunks_flagged, n_chunks, n_prose_words,
+        and verdict_<profile> for each profile ("default" for None)."""
+        for p in profiles:
+            self.model.thresholds_for(p)
+        docs, all_chunks = [], []
+        for t in texts:
+            norm, flags = normalize(t)
+            view = ProseView(norm)
+            n_prose = view.prose_words()
+            if n_prose < MIN_PROSE_WORDS:
+                docs.append((n_prose, flags, None))
+                continue
+            spans = chunk_spans(norm, self.scorer.tokenizer, self.max_tokens, view)
+            idx = list(range(len(all_chunks), len(all_chunks) + len(spans)))
+            all_chunks += [norm[a:b] for a, b in spans]
+            docs.append((n_prose, flags, idx))
+        logits = np.zeros(len(all_chunks))
+        ntok = np.zeros(len(all_chunks))
+        for b0 in range(0, len(all_chunks), chunk_batch):
+            part = all_chunks[b0:b0 + chunk_batch]
+            recs = self.scorer.score(part)
+            X, L1 = self._features(part, recs)
+            logits[b0:b0 + len(part)] = self.model.decision(X, L1)
+            ntok[b0:b0 + len(part)] = [r["n"] for r in recs]
+        out = []
+        thr_possibly = self.model.thresholds[FPRS[-1]]
+        for n_prose, flags, idx in docs:
+            r = {"n_prose_words": n_prose, "evasion_suspected": bool(flags.get("evasion_suspected"))}
+            if idx is None:
+                r.update(logit=None, prob_ai=None, human_percentile=None, frac_chunks_flagged=None, n_chunks=0,
+                         **{f"verdict_{p or 'default'}": INSUFFICIENT for p in profiles})
+            else:
+                lg, nt = logits[idx], ntok[idx]
+                logit = float((lg * nt).sum() / nt.sum())
+                r.update(logit=logit, prob_ai=float(self.model.prob(logit)[0]),
+                         human_percentile=self.model.human_percentile(logit),
+                         frac_chunks_flagged=float((lg > thr_possibly).mean()), n_chunks=len(idx),
+                         **{f"verdict_{p or 'default'}": self.model.verdict(logit, p) for p in profiles})
+            out.append(r)
+        return out
+
     def _sentences(self, spans, texts, recs):
         wm = getattr(self.model, "window_model", None)
         if wm is None:

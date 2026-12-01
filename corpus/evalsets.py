@@ -288,7 +288,17 @@ def build_mixed():
     return write_set("mixed", rows)
 
 
+def build_splice():
+    """The splice set (scripts/build_essays.py writes splice_eval.jsonl) in the evaluation-set format."""
+    rows = [{"id": r["id"], "text": r["text"], "label": -1,
+             "meta": {"ai_spans": r["meta"]["ai_spans"], "generator": r["generator"], "subset": "splice"}}
+            for r in read_jsonl(os.path.join(PROCESSED, "splice_eval.jsonl"))]
+    print("splice", len(rows))
+    return write_set("splice", rows)
+
+
 BUILDERS = {"persuade": build_persuade, "ellipse": build_ellipse, "kaggle": build_kaggle, "asap_human": build_asap_human,
             "slop": build_slop, "bias": build_bias, "humdet": build_humdet, "bench2026": build_bench2026,
             "gedecmp": build_gedecmp, "ib": build_ib, "fullia": build_fullia, "own": build_own,
-            "asap_claude": build_asap_claude, "fewshot": build_fewshot, "mixed": build_mixed}
+            "asap_claude": build_asap_claude, "fewshot": build_fewshot, "mixed": build_mixed,
+            "splice": build_splice}
