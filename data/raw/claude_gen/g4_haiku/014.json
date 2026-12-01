@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:014",
+ "batch": "g4_haiku",
+ "task": "014",
+ "text": "The fundraiser was my idea, which is the first thing I regret. In September I suggested we raise money for the children's ward at our local hospital, mostly because my cousin had been there the year before and I'd seen how bored the kids got. I assumed it would be a few bake sales and a raffle. It turned out to be about four months of phone calls, spreadsheets and one very long argument about whether we could sell sausage rolls.\n\nThe bake sales were the easy bit. What took the time was getting people to show up. Our first sale in the library foyer made £60, which was humiliating after I'd promised the head of year we'd raise at least £500. I went home that night and felt like I'd let everyone down. The problem, I realised later, was that we were asking people to buy cupcakes, when we should have been telling them what the money was for.\n\nWe fixed that by getting the nurse who works on the ward to come into assembly. She didn't use a slideshow or any of that. She just described the play room, and how the staff use it to keep kids distracted during long treatments, and then she said something about a seven-year-old who'd spent a whole afternoon building a cardboard castle. The hall went quiet. The second sale made just over £200, and a few parents bought things without even asking what they were.\n\nOrganising twelve people was harder than I thought. Two people quit halfway through, one person kept baking things with nuts in them even after we'd said not to, and I got short-tempered more often than I'd like to admit. I had to learn to stop doing everything myself. Once I actually gave people jobs and checked in on them, things got better. I still think I'm bad at asking for help, but I'm slightly less bad than I was in September.\n\nWe ended up with just under £1,100. The ward is buying new books and a sensory mat with it, which I think is a fair result for a bunch of kids who mostly wanted to sell cakes. I'd do it again, but I'd start earlier, talk to the ward about what they actually need, and bring more people in from the beginning.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a CAS reflection about running a fundraiser for a local hospital. Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "cas",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 387
+}

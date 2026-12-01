@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:051",
+ "batch": "g4_haiku",
+ "task": "051",
+ "text": "Introduction\n\nI chose The Great Gatsby for my IA because I kept coming back to the same question after the first time I read it in Year 10: what does the American Dream actually promise, and who gets to have it? On the surface, Fitzgerald's novel seems to be about wealth and romance, but the more I read it, the more it felt like a book about the distance between what people are told they can achieve and what they can actually reach. This investigation looks at how Fitzgerald presents the American Dream through Gatsby's ambitions, the setting of West Egg and East Egg, and the narrator's changing view of the people around him.\n\nBackground\n\nThe American Dream is a term usually linked to the idea that anyone, regardless of birth, can succeed through hard work and determination. It became a central idea in American culture during the early twentieth century, when the country was growing quickly and the gap between rich and poor was becoming more visible. The 1920s, when the novel is set, were a period of rapid economic growth, new consumer goods and a sharp rise in the number of people living in cities. Many Americans believed that prosperity was within reach, but the reality was far more uneven. Fitzgerald was writing against this background, and his novel is often read as a critique of the idea that wealth can simply be bought or earned into a higher social position. Understanding this context helps explain why Gatsby's pursuit of Daisy and his fortune feels both hopeful and doomed from the start.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write the introduction and background section of my IB English IA. Research question: \"How is the American Dream presented in The Great Gatsby?\" Write it like a sixth-form student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "ib_ia",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 264
+}

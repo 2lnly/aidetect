@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:054",
+ "batch": "g4_haiku",
+ "task": "054",
+ "text": "so i got this reusable water bottle like maybe 4 months ago and i wanna write about it cause i use it every single day lol\n\nits a steel one with a screw top and it keeps stuff cold for like a whole school day which is actually insane. i put ice in it at 8am and at 3pm its still got ice in it. the lid doesnt leak which is the main thing i was worried about because i had a plastic one before that leaked into my bag and ruined my notebook. never again\n\nthe only annoying part is that its kinda heavy when its full, and it doesnt fit in the cup holder on the bus. also i dropped it on the stairs once and got a dent, but it still works so i dont care\n\nthe design is pretty plain which i like, no weird cartoon stuff. its easy to clean too, i just put it in the dishwasher on the top rack and it comes out fine\n\noverall i think its worth it if u want to stop buying bottled water. i calculated i spent like £20 on drinks last month before i got it and now its basically nothing. would recommend, 4/5 because of the weight",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a review of a reusable water bottle I bought a few months ago. Write it like a high school student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 212
+}

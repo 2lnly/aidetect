@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:052",
+ "batch": "g4_haiku",
+ "task": "052",
+ "text": "The power went out at 9:14, which Dana knew only because she had been looking at the clock on the microwave when the kitchen went dark. The lift in her building had been making a low grinding noise for weeks, and it was the first thing she thought of, even before the candle.\n\nShe had gone down to the basement for the recycling. That was the whole plan. Two minutes down, two minutes back up. Instead she was standing in a steel box with a stranger, the emergency light flickering somewhere above them like a dying moth.\n\n\"Don't panic,\" the stranger said. He was older, maybe seventy, wearing a green cardigan buttoned wrong. \"It usually comes back on in a minute or two.\"\n\n\"Usually?\"\n\n\"Well. I've been in here twice before. Once it was four minutes. Once it was nearly an hour.\"\n\nDana sank onto the floor, her back against the cold wall, and tried not to think about the hour. Her phone had one bar of signal, which was one bar more than she had expected, and she used it to send a message to her sister, who replied with three exclamation marks and a question about whether she was safe. Dana typed \"stuck in a lift with a man in a cardigan\" and then deleted it. It sounded like the start of a bad joke.\n\nThe man introduced himself as Walter. He had lived on the eleventh floor since the building was converted into flats, and he told her about the old cinema that used to stand on the corner before it was pulled down. He remembered the carpet, a red pattern like a field of poppies, and he remembered the usher, who had once let him in for free because he had lost his ticket. Dana listened, because the alternative was to listen to the lift.\n\n\"My wife used to say I could talk a fish out of water,\" Walter said. \"She was usually right.\"\n\n\"Was?\"\n\n\"She passed a few years ago.\" He said it simply, without any change in his voice. \"I still come down here to get the recycling. Sometimes I stand in the lift longer than I need to, because it's the one place where nobody needs me to make a decision.\"\n\nDana didn't know what to say to that, so she said nothing. After a while the silence felt less like an absence and more like company.\n\nAt 9:52 the lights came back on with a hum and the lift shuddered upward. Walter stood and brushed off his trousers. At the ground floor he held the door for her and nodded toward the bin room.\n\n\"Same time next week?\" he said. \"I'll bring the biscuits.\"\n\nShe laughed, surprised, and said yes.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "short story, about 800 words: two strangers stuck in a lift during a blackout",
+ "inputs": null,
+ "genre": "story",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 458
+}

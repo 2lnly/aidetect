@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:012",
+ "batch": "g4_haiku",
+ "task": "012",
+ "text": "# What Happened When I Cut Out Sugar for 30 Days\n\nI didn't go into this with a plan so much as a stubborn idea that I was eating too much sugar and needed to prove I could stop. So I picked a month, cleared the cupboards of biscuits and sweet cereal, and told myself I'd see how it went.\n\nThe first week was rough. I got headaches most afternoons, and the cravings were honestly stronger than I expected. I kept reaching for something sweet after dinner, and twice I caught myself staring into the fridge for no reason at all. I drank a lot of water and tried to keep fruit around, which helped a bit, but mostly I just got through it.\n\nSomewhere in the second week things started to change. I noticed I wasn't crashing in the middle of the afternoon anymore. My energy felt steadier, and I stopped needing a big coffee to get through the morning. It's hard to say how much of that was the sugar and how much was just sleeping better, but the difference was clear enough that I stopped doubting the experiment.\n\nI also thought my skin looked better. I'm not sure I'd swear to it in front of a dermatologist, but I had fewer breakouts around my jaw, and my face didn't look as puffy in the mornings. I'll admit it could be a coincidence, or just me being pleased with myself and seeing what I wanted to see.\n\nBy the end of the month I'd stopped thinking about sugar as much. Cravings still showed up now and then, but they were easier to ignore. The biggest surprise was how much I'd been eating without noticing. Once it was gone, I could taste how sweet things actually were, and a lot of stuff I used to love now tasted a bit much.\n\nWould I do it again? Yes, but I wouldn't be as strict next time. Thirty days of no sugar at all felt like more of a test than a lifestyle. I think the better version for me is cutting back on the processed stuff and keeping treats for when I actually want them, rather than acting like they don't exist. If nothing else, it reset my sense of what \"normal\" sweetness feels like, and that alone was worth the headaches.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "can you write a blog post from my notes?\n- tried no sugar for 30 days\n- first week headaches, cravings\n- week 2 more energy\n- skin better?\n- would do again but not so strict",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 392
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:020",
+ "batch": "g4_haiku",
+ "task": "020",
+ "text": "When I first decided to train for a half marathon, I honestly thought it would be a simple case of running more and getting fitter. It turned out to involve a lot more planning, discipline and rethinking my habits than I had expected, and that is what I want to reflect on here.\n\nThe biggest challenge was consistency. In the first few weeks I went out too hard, got a sore shin and had to take a week off. That was frustrating, and it taught me that improvement comes from doing the right amount, not the most possible. I started following a training plan with easy runs, longer weekend runs and a rest day each week, and I stuck with it much better once I stopped trying to prove something every time I laced up my shoes.\n\nTime management was another area where I grew. Fitting four runs a week around school, my part-time job and my family meant I had to plan ahead. I started laying out my running kit the night before and blocking out time in my calendar, and I found that treating training like a commitment rather than a hobby made it easier to keep going on days when I didn't feel like it.\n\nTraining also made me more aware of my body. I learned to notice the difference between normal tiredness and the kind of fatigue that means you need to rest, and I started paying more attention to sleep, hydration and stretching. There were times when I wanted to push through a niggle, and I had to accept that stopping was the sensible decision. That was harder to do than I expected, but it was an important lesson in looking after myself.\n\nWorking with other people helped too. I joined a local running group for the long runs on Sunday mornings, and having people to talk to made the distance feel less daunting. Hearing how other runners dealt with their own setbacks reminded me that I wasn't the only one struggling.\n\nOn race day I finished in just under two hours and thirty minutes, which was slower than my best-case goal but better than I had expected when I started. More than the time, I'm proud that I stuck with a plan over several months, listened to my body and found support when I needed it. The skills I built during training are ones I want to carry into the rest of my life.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a CAS reflection about training for a half marathon.",
+ "inputs": null,
+ "genre": "cas",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 410
+}

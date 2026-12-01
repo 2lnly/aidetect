@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:043",
+ "batch": "g4_haiku",
+ "task": "043",
+ "text": "Knowledge is often described as a kind of wealth, something we accumulate and are better for having. The phrase \"knowledge is power\" is repeated so often that it has become almost automatic. Yet anyone who has ever been told a painful truth, or who has lived with a diagnosis they wish they had never received, knows that knowing something is not always a relief. The question of whether the possession of knowledge is always a burden is therefore a real one, and it deserves more than a quick yes or no.\n\nThe strongest case for the burden view comes from the emotional and moral weight that knowledge can carry. Consider a person who learns that a close relative has been lying to them for years. They now hold a fact that changes how they understand their own life, and they cannot simply forget it. Knowledge of this kind does not sit quietly in the mind; it demands a response, and every response has costs. Similarly, a doctor who knows a patient will die soon must decide how and when to share that information, and whatever they choose, someone will be hurt. In such cases, knowledge seems to create obligations that ignorance would have spared us.\n\nThere is also a more philosophical version of the argument. Thinkers from Ecclesiastes onwards have noted that more knowledge can bring more sorrow, because it sharpens our awareness of what is wrong, unfair or impermanent. Once we understand how much suffering exists in the world, it becomes harder to pretend it is not there. On this view, the burden is not an accident but part of what knowing involves.\n\nNevertheless, I think the burden view overstates its case. Much of the suffering it describes comes not from knowledge itself but from the circumstances in which knowledge arrives: sudden, unsupported, or delivered without care. Knowledge that is shared with compassion and placed within a context of support often becomes a source of direction rather than despair. A patient who understands their illness can plan, make choices, and say what matters to them. Ignorance may feel comfortable, but it can also leave people unable to protect themselves.\n\nUltimately, knowledge is neither inherently a burden nor inherently a gift. What it does depends on the person who holds it and the community that surrounds them. The burden is real, but it is not the whole story, and I would argue that the capacity to bear it is one of the things that makes us able to act well at all.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a TOK essay on the prescribed title: \"Is the possession of knowledge always a burden?\" Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "tok",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 422
+}

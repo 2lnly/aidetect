@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:035",
+ "batch": "g4_haiku",
+ "task": "035",
+ "text": "I gave up sugar for 30 days and here's what actually happened\n\nI didn't go into this with any big plan. A friend mentioned she'd cut out added sugar for a month and felt better, and I thought, sure, why not. Thirty days seemed doable. It was not as easy as I'd assumed.\n\nThe first week was rough. I got headaches most afternoons, the kind that made me want to lie down on the office floor, and the cravings were relentless. Biscuits at work, the chocolate in the cupboard, the sweet chilli sauce I'd been putting on everything. I kept telling myself it was just my body adjusting, which is probably what it was, but it didn't make it feel any better at the time.\n\nBy the second week things started to shift. The headaches faded, and I noticed I wasn't crashing around three o'clock anymore. I still got tired, but it felt more like normal tiredness and less like someone had pulled a plug. I was walking to the station without needing a coffee first, which felt like a small win.\n\nMy skin also looked better, or at least I thought it did. I'm not a dermatologist and I don't want to overclaim, because I changed a few other things around the same time, like drinking more water and going to bed earlier. So I can't say for sure it was the sugar. Still, my face was clearer by the end of the month, and I'm not going to complain about that.\n\nWould I do it again? Yes, but I wouldn't be as strict. I don't think I need to cut everything out to get the benefit, and the all-or-nothing approach made me feel a bit miserable about the times I slipped. Next time I'd probably just cut back on the obvious stuff and see how I felt.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "can you write a blog post from my notes?\n- tried no sugar for 30 days\n- first week headaches, cravings\n- week 2 more energy\n- skin better?\n- would do again but not so strict",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 309
+}

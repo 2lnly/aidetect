@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:038",
+ "batch": "g4_haiku",
+ "task": "038",
+ "text": "Dear Hiring Manager,\n\nI am writing to apply for the Junior Software Developer position advertised on your careers page. I graduated last summer with a BSc in Computer Science, and since then I have been working as a developer at a small logistics company, where I build and maintain internal tools that the operations team uses every day.\n\nIn my current role I have written Python services that automate the reconciliation of delivery records, which previously took two people several hours each week. I also rebuilt a reporting dashboard in TypeScript and React, which reduced page load times noticeably and gave the team a clearer view of late deliveries. Working closely with non-technical colleagues has taught me to ask questions early, to explain trade-offs in plain language, and to treat every bug report as useful information about how the software is really being used.\n\nMy university projects gave me a solid foundation in data structures, databases and software testing. My final-year project was a web application for tracking volunteer hours for a local charity, which I built with a PostgreSQL backend and a test suite that covered most of the core logic. I have also contributed small fixes to two open-source libraries, which taught me how to read unfamiliar code and how to work through a code review.\n\nI am keen to join a team where I can keep growing, learn from more experienced engineers, and take on more responsibility over time. Your company's focus on developer tooling is a good match for the kind of work I enjoy most, and I would welcome the chance to contribute to it.\n\nI have attached my CV and would be happy to talk through any of the projects above in more detail. Thank you for considering my application.\n\nKind regards,\n\n[Your Name]",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a cover letter for a junior software developer position.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 300
+}

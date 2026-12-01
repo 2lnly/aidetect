@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:015",
+ "batch": "g4_haiku",
+ "task": "015",
+ "text": "The gig economy refers to a way of working where people earn money through short-term jobs or tasks arranged through digital platforms, rather than through permanent employment. Examples include food delivery, ride-hailing and online freelance work. While this model offers flexibility, it has also raised serious concerns about workers' rights, particularly around pay, security and protection.\n\nOne of the main benefits of gig work is flexibility. Workers can choose when and how often they work, which suits students, parents and people with health conditions. It can also provide a route into employment for people who find it difficult to get a traditional job. For many, the ability to pick up work quickly is genuinely useful.\n\nHowever, flexibility often comes at a cost. Many gig workers are classified as self-employed, which means they do not receive the rights that employees normally have, such as the national minimum wage, paid holiday and sick pay. They also usually pay their own tax and National Insurance contributions and cover their own equipment and vehicle costs. When these expenses are included, earnings can be much lower than the headline rate suggests.\n\nAnother concern is the lack of job security. Gig workers can be offered less work without warning, or have their accounts suspended by an algorithm that they do not fully understand. Because these decisions are often automated, workers may find it hard to appeal or to learn why they were removed from a platform. This can leave people in a precarious position, with little control over their income.\n\nCollective bargaining is also difficult in the gig economy. Workers are spread out and often work alone, which makes it hard to organise and negotiate with platforms. Some groups have tried to form associations or coordinate action, but legal and practical barriers remain.\n\nRecent court decisions in the UK have started to address these problems. Some rulings have found that certain drivers are \"workers\" rather than fully independent contractors, which gives them access to basic protections. This is an important step, but it does not solve every issue, and different countries have reached different conclusions.\n\nIn conclusion, the gig economy offers real flexibility, but it places many of the risks of employment on individual workers. To protect workers' rights, governments could consider creating a clearer legal category between employee and self-employed, guaranteeing a minimum standard of pay and holiday entitlement while still allowing flexible hours. Balancing flexibility with fairness will be essential if the gig economy is to work for everyone involved.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a 500-word essay for my education class on the gig economy and workers' rights. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "univ_essay",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 416
+}

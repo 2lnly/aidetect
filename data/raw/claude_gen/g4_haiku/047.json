@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:047",
+ "batch": "g4_haiku",
+ "task": "047",
+ "text": "Subject: Broken heater, flat [flat number], [address]\n\nDear [Landlord's name],\n\nI am writing about the heater in my flat, which has not been working for about two weeks. I first reported the fault by phone on [date], and I was told someone would come to look at it. No one has been, and the heater is still not working.\n\nThe flat is very cold at the moment, particularly in the evenings, and I am worried about the effect this is having on my health. I would be grateful if you could arrange for a repair to be carried out as soon as possible. Please let me know a date and time when someone will attend, so that I can make arrangements to be present.\n\nIf the heater cannot be fixed within a reasonable time, I would also like to know what temporary heating you can provide. I am happy to discuss this with you by phone or email.\n\nThank you for your attention to this matter. I look forward to hearing from you.\n\nYours sincerely,\n\n[Your name]",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an email to my landlord about a broken heater that hasn't been fixed for two weeks.",
+ "inputs": null,
+ "genre": "email",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 177
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:000",
+ "batch": "g4_haiku",
+ "task": "000",
+ "text": "Congrats on looking for your first place. It's a bigger decision than it seems, so it's worth slowing down a bit before you sign anything. Here's what I'd check, roughly in order of how much it'll bother you later.\n\n**Total monthly cost, not just rent.** Add up rent, utilities (ask the landlord what the previous tenant paid, since \"utilities included\" can mean very different things), internet, parking, and any building fees. Then see if that number still leaves you room for groceries and a bit of savings. A flat that's £100 cheaper but a 40-minute commute can easily cost more in time and fuel.\n\n**Commute and daily life.** Check the route at the actual hour you'd travel, not at 2pm on a Sunday. Also look at what's within a ten-minute walk: a supermarket, a pharmacy, a laundrette if you don't have a machine. You'll use those far more than you think.\n\n**The boring stuff that becomes not-boring.** Look at water pressure, whether the windows open and close properly, how the heating works and who pays for it, and whether there's enough sockets for your setup. Run the taps and flush the toilet while you're viewing. If there's mould in a corner, assume it's a bigger problem than they're telling you.\n\n**Noise.** Go back at a different time of day, ideally a weekend night. Ask neighbours if you can. A street that's quiet at 11am can be a nightmare on a Friday.\n\n**The contract.** Read the notice period, the deposit protection scheme, and who's responsible for repairs. If anything is vague, ask for it in writing. A decent landlord won't mind.\n\n**Gut check.** Notice how you feel walking in. It sounds soft, but if you're already making excuses for the place, that's usually a sign.\n\nGood luck with the search. Once you've got a shortlist, happy to look over the listings with you if you want a second pair of eyes.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Someone on a forum asked: \"What should I look for in a first apartment?\" Write a helpful reply. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 320
+}

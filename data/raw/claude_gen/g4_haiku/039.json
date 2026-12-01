@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:039",
+ "batch": "g4_haiku",
+ "task": "039",
+ "text": "So I bought this e-reader a few months back and I've been meaning to write something about it for ages, so here goes.\n\nHonestly, I went in expecting it to be a bit of a gimmick. I read mostly on my phone and figured I didn't need another gadget. But I was going on a long train trip and my back was killing me from carrying paperbacks, so I gave in. Best decision I've made in a while, I think.\n\nThe screen is the main reason I'm happy with it. It really does look like paper, and you can read it in full sun on a bench without squinting, which I didn't expect at all. The backlight is adjustable and I keep it fairly low at night, and I don't get the headache I used to get from my phone when I read in bed.\n\nBattery life is excellent. I charged it once in the first two weeks and I'm still on the original charge if I'm being fair about it, though I do read a fair bit. The page turns are a bit slow compared to a real book, and it can be a touch fiddly when you're trying to flick back quickly, but you get used to it.\n\nThe downsides are pretty minor. The storage is fine for my needs but I can see it being a problem if you load up loads of PDFs. The built-in store is clunky, so I mostly side-load things, which isn't hard but does take a few steps. And the cover I got from a third-party shop has started peeling at one corner.\n\nOverall I'd say it's great if you read a lot and want something that doesn't feel like a phone. If you only read the odd book a year, you probably don't need it. For me it's been a good buy, and I've read more in the last few months than I did all of last year.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a review of an e-reader I bought a few months ago. Casual tone please.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 327
+}

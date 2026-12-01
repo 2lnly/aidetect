@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:006",
+ "batch": "g4_haiku",
+ "task": "006",
+ "text": "Old laptops can often feel like new again with a few changes. Here's what I'd try, starting with the easiest:\n\n1. **Check what's running at startup.** Open Task Manager (Ctrl+Shift+Esc on Windows) and go to the Startup tab. Disable anything you don't need immediately, especially apps like chat clients, cloud sync tools and game launchers. This is often the biggest single improvement.\n\n2. **Look at memory and disk usage.** In the same Task Manager, check the Performance tab. If memory is nearly always above 90%, adding RAM is usually the best upgrade for an older machine, and it's often cheap and easy to fit. If the disk sits at 100% while you're doing nothing, you may have a failing drive or just a mechanical hard disk struggling.\n\n3. **Swap a hard drive for an SSD.** If your laptop still has a spinning hard drive, replacing it with a solid state drive is probably the most noticeable change you can make. Boot times and app loading improve dramatically. You can clone your old drive onto the new one so you don't have to reinstall everything.\n\n4. **Clear out junk.** Uninstall programs you no longer use, empty the recycle bin, and use the built-in Storage settings to remove temporary files. Keep at least 15 to 20 percent of the drive free, since a nearly full disk slows everything down.\n\n5. **Check for malware.** Run a full scan with Windows Security or another reputable antivirus. Some slowdowns are caused by unwanted background programs, and a quick scan can rule that out.\n\n6. **Update and reduce browser load.** Keep your browser and system updated, but also check how many tabs and extensions you have open. Each one uses memory, and on an old machine that adds up fast.\n\n7. **Consider a lighter operating system.** If the machine is really old, a lightweight Linux distribution can make it feel usable again, though it's worth checking that your hardware is supported first.\n\nIf you let me know what laptop you have, how much RAM it's got and whether it has a hard drive or an SSD, I can suggest which of these is most likely to help.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Someone on a forum asked: \"How can I make my old laptop run faster?\" Write a helpful reply.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 361
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:029",
+ "batch": "g4_haiku",
+ "task": "029",
+ "text": "Is a four-day work week actually a good idea?\n\nOkay so I've been thinking about this a lot since my cousin told me her company is trialling a four-day week. Everyone in my family had opinions about it at Sunday dinner, which is how I knew I had to write something.\n\nMy first reaction was yes, obviously. Who wouldn't want an extra day off? But then I started thinking about the actual details and it got messier. If you're doing the same amount of work in four days, something has to give. Either people work longer hours each day, which kind of defeats the point, or the work gets squeezed, which means more stress. Neither sounds great.\n\nThe trials I've read about seem to show mixed results. A few studies from the UK and Iceland reported that people were less burnt out and didn't quit as much, and most companies kept going with it afterwards. That's pretty encouraging. But the studies were run by people who were kind of invested in the answer being yes, so I try not to take them at face value.\n\nWhat I keep coming back to is that it probably depends on the job. A nurse can't really do a four-day week in the same way a software developer can, and a shop that needs to be open six days a week has a totally different problem. I think the people who benefit most are probably the ones doing knowledge work where you can actually focus for longer stretches.\n\nSo where do I land? I think it's a good idea for a lot of office jobs, but I don't think it's a magic fix for everything. If your company tries it, they'd need to actually cut meetings and stop pretending that people can do five days of work in four. Otherwise it's just the same job with a worse calendar.\n\nAnyway, that's my take. Would be interested to hear what other people think, especially if you've actually tried it.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a blog post about is a four-day work week a good idea. Write it like a first-year university student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "blog",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 334
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:033",
+ "batch": "g4_haiku",
+ "task": "033",
+ "text": "Gig Economy and Workers' Rights: A Quick Look at the Literature\n\nSo this is going to be a short one, because the literature on the gig economy is huge and I only had room to pick out the main threads. Basically the question is whether platform work like driving for ride-hailing apps or doing delivery shifts has made things better or worse for the people doing it.\n\nThe big early argument, which you still see a lot from the platforms themselves, is that gig work gives people flexibility. You can log on when you want, pick up shifts around your childcare or your studies, and nobody is standing over you. Some workers do say this, and the surveys that back it up are not nothing. But the flexibility argument has been challenged a lot, mostly by researchers who look at what happens when you break the data down. Many gig workers say they would prefer more stable hours, and a lot of them depend on the platform for most of their income, so the flexibility is often a bit of an illusion.\n\nThe second strand is about classification. Most platforms treat their drivers and couriers as independent contractors, which means they don't get holiday pay, sick pay, or the minimum wage in the way employees do. Several court cases in the UK, the US and Spain have tested this, and the rulings have been mixed. The UK Supreme Court's decision on a major ride-hailing company is probably the best-known example, because it found that drivers were workers with at least some basic rights, even though the company argued they were self-employed. That kind of ruling matters, but it also shows how much depends on specific legal tests, which vary from place to place.\n\nThe third strand I found most interesting is about algorithmic management. A lot of the control in gig work is exercised through apps: the software decides who gets which job, how much it pays, and whether a worker keeps their account. Researchers have pointed out that this can make the power relationship harder to see, because there is no manager to argue with. Workers have reported being deactivated after low ratings they felt were unfair, with very little explanation or appeal. That, to me, is the core workers' rights issue, more than whether the hours are flexible.\n\nOverall, the picture is messy. Gig work clearly suits some people, but the protections most workers rely on were designed for a different type of job, and the literature suggests they are not doing their job very well here. I'd be interested in reading more about how countries are trying to close that gap, because that seems like the next thing to figure out.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a short literature review on the gig economy and workers' rights for my university module. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "lit_review",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 454
+}

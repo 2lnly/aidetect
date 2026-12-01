@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:034",
+ "batch": "g4_haiku",
+ "task": "034",
+ "text": "The lift stopped between the fourth and fifth floors with a small, apologetic shudder, and then the lights went out altogether.\n\nMarta swore under her breath. The man beside her, a tall person in a grey raincoat who had been staring at the floor indicator since the ground floor, did not say anything at first. The emergency light above the door came on after a few seconds, a weak orange glow that made both of them look like they were standing in an old photograph.\n\n\"Well,\" the man said eventually. \"That's new.\"\n\n\"It's not new. It happens every time it rains.\" Marta pressed the alarm button. Nothing. She pressed it again, longer. Still nothing. \"It's been doing this since March.\"\n\n\"You live here?\"\n\n\"Fourth floor. You?\"\n\n\"Visiting. My sister's flat is on five.\" He tapped his phone, which showed no signal. \"Her flat has a view of the car park, which I suppose is an achievement of sorts.\"\n\nMarta laughed, despite herself. It came out sharper than she meant, and in the small metal box it echoed. For a while neither of them spoke. Somewhere above them a pipe knocked twice and went quiet.\n\n\"Do you think they know we're in here?\" he asked.\n\n\"The building manager knows. He's useless, but he knows.\" She looked at her own phone, which had four percent battery and a message from her ex that she had been avoiding since breakfast. She put the phone face down on her palm and did not open it.\n\nThe lift gave another faint lurch, and both of them flinched. Then it settled.\n\n\"My name's Tomasz, by the way,\" he said. \"I realise this is an odd time to introduce myself.\"\n\n\"Marta. And honestly, it's the least odd thing that's happened to me this week.\"\n\nThey sat down on the floor after that, backs against the mirrored wall, which made them both look like they had been caught doing something they shouldn't. Tomasz talked about a bakery he used to work in as a teenager, where the owner had insisted on rising bread at four in the morning and had never once explained why. Marta told him about the job she had quit last spring to paint full-time, a decision that had been much less romantic in practice.\n\nWhen the power came back, about forty minutes later, the lift lights flickered on and the doors opened with a soft bell at the fourth floor. Neither of them moved straight away.\n\n\"Same time next blackout?\" Tomasz said.\n\n\"Don't joke about that,\" Marta said, but she was smiling as she stepped out.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a short story about two strangers stuck in a lift during a blackout. Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "story",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 432
+}

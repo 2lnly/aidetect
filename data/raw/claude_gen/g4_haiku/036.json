@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:036",
+ "batch": "g4_haiku",
+ "task": "036",
+ "text": "Personal Statement: LLB Law\n\nSome of my earliest memories of law involve the kitchen table on a Sunday, where my grandmother would read the tenancy agreement out loud before she signed anything. She was not a lawyer. She had left school at fifteen and worked in a textile factory for most of her life, but she had a stubborn, precise respect for words on paper, and she taught me that a contract is only as fair as the person who can read it. That idea has shaped almost every decision I have made since.\n\nAt school I became interested in the gap between what the law says and what it does to people. In a Year 12 history project on the Poor Law reforms, I found that the legislation looked tidy on paper but was applied very unevenly across parishes. I wrote a dissertation-style essay on it that was far longer than the brief asked for, mostly because I could not stop finding new cases. My teacher wrote in the margin that I needed to learn when to stop. It was fair criticism, and I still think about it.\n\nLast year I worked two days a week at a local advice centre, helping people with housing and benefits letters. The work was often frustrating. I remember one client, a man in his sixties, who had received a notice demanding repayment of an overpayment he said he had never been told about. The letter was dense and the deadline was nine days away. Working through the regulations with him, line by line, taught me more about statutory interpretation than any lecture could have. It also showed me how much access to justice depends on whether someone can afford to ask the right question.\n\nI am applying to study law because I want to be the person who can read the letter and explain it. I am drawn to public law and to housing, and I would like to understand how courts balance the rights of individuals against the power of the state. I am also aware that legal training can be a way of protecting privilege rather than challenging it, and I want to spend my degree thinking about which side of that line I want to be on.\n\nOutside the advice centre I captain the school netball team and tutor younger pupils in maths. Both have taught me to work with people who do not share my assumptions, which I expect will matter in every courtroom and client meeting I encounter.\n\nI would bring to your course a genuine curiosity about how the law works in practice, a habit of reading things carefully, and a commitment to making legal ideas accessible to people who need them.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a personal statement for a law degree. Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "personal_statement",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 456
+}

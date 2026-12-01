@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:024",
+ "batch": "g4_haiku",
+ "task": "024",
+ "text": "Good evening, everyone. For those who don't know me, I'm Daniel, and I've known the groom since we were both nine years old and getting into trouble at the same football club. Over the years I've watched him go from the kid who could never find his kit to the man who, somehow, managed to convince the most patient person I know to marry him. So I'm going to try not to embarrass him too much. I'll only manage about half of that.\n\nWhen I think about James, I think about the time he drove four hours through the night to pick up my brother from a motorway services because his car had broken down. He never once mentioned it afterwards, and when I brought it up years later he looked confused, as if it was the most normal thing in the world. That's who he is. He shows up, quietly, and he doesn't need a medal for it.\n\nSarah, I've only known you a few years, but I've seen the way you look at him, and the way he looks at you when he thinks nobody's watching. You bring out a steadiness in him that I didn't know he had. You make him laugh at things that aren't even funny, and you make him slow down when he's about to get stressed. For that, on behalf of everyone in this room who has ever had to listen to him explain a fantasy football league, thank you.\n\nMarriage is not always easy, and I suspect you both know that already. There will be days when one of you is tired or frustrated and the other one is too. But if the last few years are anything to go by, you two are a team that handles the hard days together. So please raise your glasses with me to James and Sarah. May your home always be full of laughter, and may the arguments always end with a cup of tea and a hug.\n\nTo James and Sarah.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a speech for a friend's wedding.",
+ "inputs": null,
+ "genre": "speech",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 337
+}

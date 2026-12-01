@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:028",
+ "batch": "g4_haiku",
+ "task": "028",
+ "text": "Methodology\n\nTo answer the research question, I used a mix of primary and secondary data collected over two field visits to the beach, which sits about a kilometre south of the harbour wall. The main aim was to find out whether the coastal management measures introduced in the last fifteen years, mainly the rock groynes and the sand recharge programme, have actually slowed erosion at the site, or whether the beach is just moving its problems somewhere else.\n\nFor the primary data, I set up six transects at fixed points along the upper beach, spaced about 80 metres apart, so that each one ran from a marked post at the back of the beach down to the low-tide line. At each transect I measured the beach profile with a dumpy level and a ranging pole, taking readings every five metres. I repeated this on both visits so I could compare the change in sediment height. I also took surface sediment samples from the top 5 cm at each transect and sieved them in the lab to work out the median grain size, because a finer beach is usually more vulnerable to being stripped away by waves.\n\nThe secondary data came from the local council's shoreline monitoring reports for 2009 to 2023, which included old aerial photographs and their own survey lines. I digitised the shoreline positions from these in GIS so I could compare them with my own measurements. I was careful here because the council used a different datum from mine, so I corrected for that before comparing anything.\n\nThere are some limitations I should be upfront about. Two visits is not a lot, and the weather was unusually calm on the second one, so I may have missed storm-driven change. The sieving was also done by hand, which adds some error. To reduce the risk of bias, I sampled the transects in a fixed order on both days and did not look at the council data until after my own measurements were finished.\n\nOverall, I think this method is good enough to give a reasonable answer to the question, even if it cannot be perfect with the time and equipment I had.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "I'm doing my IB Geography internal assessment on \"To what extent has coastal management protected the local beach from erosion?\". Can you write the methodology? Around 400 words. make it sound like a first-year university student wrote it",
+ "inputs": null,
+ "genre": "ib_ia",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 364
+}

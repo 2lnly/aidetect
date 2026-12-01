@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:025",
+ "batch": "g4_haiku",
+ "task": "025",
+ "text": "Footfall was counted at eight sites over the survey period, with the highest count recorded at the market square, which had 412 pedestrians per ten minutes. Pedestrian numbers fell steadily with distance from the city centre, which broadly supports the expectation of the Burgess model that activity declines outward from the core. However, site 6, located near the railway station, recorded counts that were higher than would be predicted from its distance alone. This anomaly suggests that transport nodes can generate their own pedestrian flows independent of the central business district, which is a limitation of a purely distance-based interpretation. Overall, the data support the Burgess model in part, but indicate that additional factors such as transport infrastructure should be considered when explaining patterns of urban footfall.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "can you write a paragraph for my geography IA from my notes?\n- footfall counts at 8 sites\n- highest at market square (412/10min)\n- drops with distance from centre\n- anomaly site 6 near station\n- supports Burgess model partly",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 127
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:053",
+ "batch": "g4_haiku",
+ "task": "053",
+ "text": "Thirty Days Without Sugar: A Blog Post\n\nFor one month I stopped eating added sugar, and I'm writing down what happened while it's still fresh in my mind.\n\nThe opening week was the hardest. Headaches showed up almost every afternoon, and I found myself reaching for sweets at my desk without really thinking about it. Cravings were constant, and they seemed to come in waves, especially after dinner. I wouldn't say it was miserable, but it definitely took some willpower to stick with it.\n\nThings got better in the second week. The headaches eased off, and my energy stayed steadier through the day. I no longer felt that mid-afternoon slump that used to send me looking for a snack. It was a noticeable change, and it made the whole experiment feel worth continuing.\n\nMy skin seemed clearer by the end of the month, though I'm careful not to overstate that. I also started drinking more water and going to bed a bit earlier during the same period, so it's hard to know which change deserves the credit.\n\nLooking back, I think a strict ban was more than I needed. The rigid rules made every slip feel like a failure, and I suspect a gentler approach would be easier to live with long term. If I did it again I'd cut back on the obvious sources, like fizzy drinks and biscuits, and leave some room for the occasional treat. The month showed me that my cravings were more about habit than hunger, which was a useful thing to learn.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Turn these notes into a blog post:\n\n- tried no sugar for 30 days\n- first week headaches, cravings\n- week 2 more energy\n- skin better?\n- would do again but not so strict",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 258
+}

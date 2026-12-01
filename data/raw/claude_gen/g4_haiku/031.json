@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:031",
+ "batch": "g4_haiku",
+ "task": "031",
+ "text": "Reflection: Beach Clean-Up Project\n\nWhen our group first agreed to run a beach clean-up for the philosophy module's community project, I honestly thought it would be the easy option. We would turn up on a Saturday, pick up some bottles, and go home. I was wrong about that, and the reasons I was wrong are the most useful thing I took away from the whole experience.\n\nThe first thing that surprised me was how much of what we collected was not litter in any obvious sense. Yes, there were plenty of crisp packets and bottle caps, but there were also hundreds of tiny fragments of plastic buried in the sand near the high-tide line. Several people in the group wanted to bin them, but one of my teammates pointed out that we could not be sure whether they had come from the beach or had simply washed up there from somewhere else. That question stuck with me, because it is the kind of question philosophers spend their lives on: where does responsibility begin and end?\n\nWe spent a lot of our planning meetings arguing about this. Is it fair to say that people who drop litter on a beach are responsible for all the plastic on it, including the pieces that travelled hundreds of miles? Or does responsibility only apply to what we can actually trace back to a specific act? I did not come to a neat answer, and I am not sure there is one. What I did learn is that the way you frame a problem decides what kind of solution you think is reasonable. If we treat it as individual littering, the answer is to tell people to bin their rubbish. If we treat it as a systemic problem of packaging and waste, the answer looks very different.\n\nWorking on the project also made me more aware of my own assumptions. I had assumed that volunteer work like this was basically good, full stop. Talking to a local council worker who had been doing this for decades made me think harder. She pointed out that volunteer clean-ups can sometimes let councils and companies off the hook, because they make it look like the problem is being handled by community goodwill rather than regulation. I still think the clean-up was worth doing, but I now see it as one part of a larger picture rather than the solution itself.\n\nIf I were to do the project again, I would spend more time at the beginning clarifying what we actually meant by \"waste\" and \"responsibility\", rather than jumping straight into the sand with bin bags. That would have saved us several arguments and probably made our final presentation stronger.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a reflection for my philosophy portfolio about a beach clean-up project. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "reflection",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 451
+}

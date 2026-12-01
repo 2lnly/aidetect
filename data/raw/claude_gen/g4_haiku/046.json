@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:046",
+ "batch": "g4_haiku",
+ "task": "046",
+ "text": "E-Reader Review\n\nI bought this e-reader a few months ago after years of reading on my phone and getting increasingly annoyed with the eye strain. After several months of regular use, it has become one of the few gadgets I would genuinely recommend without reservation.\n\nThe display is the standout feature. The e-ink screen reads much like printed paper, and it stays comfortable in bright sunlight. The adjustable front light is well judged, and I find that using a low setting in the evening makes reading in bed far more pleasant than reading on a backlit phone screen.\n\nBattery life is impressive. I read for roughly an hour most days, and the device has needed charging only a handful of times in the past few months. The device is light and fits easily in a bag, which has made it my default reading companion on commutes.\n\nThere are some drawbacks. Page turns are noticeably slower than the ones on a physical book, and the interface can feel a little dated when navigating menus. The built-in bookstore is also less convenient than I would like, so I tend to load books from other sources. Neither issue is a dealbreaker, but they are worth knowing about before you buy.\n\nOverall, this is an excellent choice for anyone who reads regularly and wants a dedicated device that is easy on the eyes. If you only read occasionally, a cheaper option might suit you better, but for frequent readers it has been a very worthwhile purchase.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a review of an e-reader I bought a few months ago.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 252
+}

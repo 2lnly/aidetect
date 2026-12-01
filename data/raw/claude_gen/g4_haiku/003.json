@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:003",
+ "batch": "g4_haiku",
+ "task": "003",
+ "text": "Last autumn our year group took on the fundraiser for the children's ward at the local hospital, and I was put in charge of the bake sale side of it. I'll be honest, I didn't put my hand up for it. I had said yes in a form-time conversation before I'd thought about what it would involve, and by the time I realised I was the one emailing the head teacher and chasing parents for flour, it was too late to back out.\n\nThe first problem was money, or rather, the lack of it. Our first sale in the library foyer raised about £60, which was embarrassing given how many people had said they would come. I spent the evening afterwards looking at the numbers and asking myself why. The answer, when I was honest, was that we were selling cupcakes at breaktime to people who were already in a rush. We had made it about the cakes, not about why anyone should care.\n\nSo we changed the approach. Our science teacher, who had a child on the ward the year before, agreed to let us talk about what the ward actually does in assembly. I was nervous standing up there, but once I started talking about the play room and how the staff use it to keep kids distracted during long treatments, the room went quiet in a way I wasn't expecting. We put a jar on every table with a photo of the play room on it. The second sale made just over £200.\n\nLooking back, the money was not the most useful thing I learnt. What I got out of it was an understanding of how much work goes into something that looks simple from the outside. I had to organise a rota for twelve people, make sure nobody was baking something with nuts in it for a child with an allergy, and deal with a parent who was convinced we should be selling only sugar-free things. Some of that was frustrating, but it made me think harder about who a fundraiser is really for.\n\nI also learnt that I'm better at organising than I thought, though I'm still not great at asking for help. For most of the term I tried to do the ordering and the timetable myself, and I ended up stressed and short with people. Once I started splitting tasks properly and actually following up with the people I'd given them to, things got much smoother.\n\nThe total we raised across the year was just under £1,100. It's not a huge number in hospital terms, but I was told the ward would be able to buy a new set of books and a sensory mat with it. Seeing that list made me feel that the messy, slightly awkward months had been worth it.\n\nIf I did it again I would start the planning earlier, talk to the hospital about what they actually need before choosing anything, and bring more people in from the start. I would also keep a note of the things that went wrong so the next group doesn't have to learn them the hard way.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a CAS reflection about running a fundraiser for a local hospital. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "cas",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 525
+}

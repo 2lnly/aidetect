@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:030",
+ "batch": "g4_haiku",
+ "task": "030",
+ "text": "Personal Statement: BSc Computer Science\n\nI have always been the person in the room who wants to know how things work, usually after I have already broken them. At ten I took apart a games console to find out why the disc tray kept jamming and ended up with three spare screws and no console. My parents were not impressed, but that was the first time I understood that taking something apart and putting it back together was the most reliable way I knew to learn.\n\nThat habit eventually moved from hardware to code. In Year 11 I started building small programs to solve problems I actually had. The first was a timetable tool that could tell me, given my subjects and my part-time job, which evenings were free for revision. It was clumsy and crashed if I entered a blank line, but it worked, and I learned more from fixing its mistakes than I had from any textbook. I then wrote a simple Python script that sorted my photos by date and location, which led me to read about file systems and then, somewhat unexpectedly, about how compression algorithms decide what to throw away.\n\nOutside the classroom, I volunteer once a week at a community digital skills group run by the local library. Most of the people who come in are retired and want help setting up video calls or spotting scam emails. Explaining a concept to someone who has never seen a terminal before has made me much better at breaking problems down into their parts, and it has shown me that the hardest part of computing is often not the technology but making it usable for real people.\n\nI am particularly interested in the theory behind the systems I use every day. I have worked through the first half of an introductory algorithms course online and enjoyed the parts on graph search most, especially how a route planner can explore thousands of possibilities without checking each one. I would like to study computer science at university so that I can understand these ideas properly, rather than only applying them. I am also interested in the ethics of software that makes decisions about people, and I hope a degree will give me the tools to think about that carefully.\n\nOutside of computing, I play the cello in our school orchestra and have been part of the school's debating team for two years. Both have taught me to practise repeatedly on small details and to change my mind when the evidence says I should.\n\nI hope to bring curiosity, persistence and a willingness to take things apart to your programme.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a personal statement for a computer science degree.",
+ "inputs": null,
+ "genre": "personal_statement",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 441
+}

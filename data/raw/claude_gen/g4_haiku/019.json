@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:019",
+ "batch": "g4_haiku",
+ "task": "019",
+ "text": "When I signed up for the half marathon I told myself it was mostly about fitness. Looking back, it ended up being a fairly good way of seeing how my habits affect the environment around me, which is why I'm including it in my environmental science portfolio.\n\nThe most obvious link was transport. For the first two months of training I drove to the park where I ran, which I realised was an odd choice for someone who spends most of their time in an environmental science class talking about emissions. I started walking or cycling to the park after I noticed how many short car journeys I was taking. It wasn't a huge change, but over the whole training period it probably cut out a fair amount of driving.\n\nI also became much more aware of what I was buying. Long runs meant I went through a lot of water, and I started refilling a reusable bottle rather than buying single-use ones from the shop. I bought a pair of running shoes after a lot of research into how long they'd last and whether the company had any take-back scheme, which was not something I'd have considered before. My old pair had fallen apart after about 600 kilometres, and the new pair is expected to last much longer.\n\nTraining also changed how I thought about food. Running more meant I needed more fuel, and I found myself choosing more locally grown produce and cutting back on processed snacks. I'm not sure this was a deliberate environmental decision at first, but when we studied food systems in class I realised my choices had quietly shifted in a more sustainable direction.\n\nThe hardest part was the early mornings. Some mornings I was tired and tempted to just get in the car, and I think that's a reminder that sustainable choices are easiest when they're built into a routine. Once running was part of my day, walking or cycling there stopped feeling like a sacrifice.\n\nFinishing the race was a good moment, but the bigger takeaway for me is that small, repeated decisions add up. Training for a half marathon was a personal goal, but it also taught me how everyday choices about travel, consumption and food connect to wider environmental issues. I want to keep building on that in the rest of my studies.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a reflection for my environmental science portfolio about training for a half marathon.",
+ "inputs": null,
+ "genre": "reflection",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 393
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:021",
+ "batch": "g4_haiku",
+ "task": "021",
+ "text": "In 2024 the national minimum wage rose by 10 percent, and the effects have been mixed. Some small firms responded by cutting employees' hours, which means those workers may have lost some of the gain from the higher hourly rate. Teen employment also fell slightly, though not by a large amount. At the same time, wages rose for the lowest earners, so the policy has clearly helped many people who were already on low pay.\n\nThe main debate is about why these effects happen. One view, based on the monopsony model, argues that some employers have significant power over wages, so they pay less than workers would earn in a competitive market. In that case a minimum wage can raise pay without reducing jobs. The competitive market view argues that a higher minimum wage makes labour more expensive, so employers hire fewer people or cut hours. The evidence suggests that the impact depends on local labour markets and the size of the increase.\n\nOverall, the rise appears to have helped low-paid workers while creating some job losses at the margins, which makes it hard to judge the policy without looking at each group separately.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Here are my notes. Write a summary for my economics class from them, about 150 words.\n\n- minimum wage up 10% in 2024\n- some small firms cut hours\n- teen employment slightly down\n- but wages up for low earners\n- debate: monopsony vs competitive markets",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 194
+}

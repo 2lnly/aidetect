@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:018",
+ "batch": "g4_haiku",
+ "task": "018",
+ "text": "So the main thing we found was that the reaction got faster as the temperature went up. The marble chips and the acid were pretty slow at room temperature, but once we warmed the acid up the gas started coming off way quicker. Roughly, the rate doubled every time we went up about 10 degrees, which was a lot more noticeable than we expected.\n\nThis makes sense when you think about it in terms of particles. When the acid is hotter, the particles are moving faster, so they bump into the marble chips more often. Also, more of those bumps have enough energy to actually make the reaction happen. So it's not just that they collide more, it's that more of the collisions count.\n\nI'll be honest that our numbers weren't perfect. We used a gas syringe to measure how much carbon dioxide came out, and I'm pretty sure some of it leaked out round the plunger. Also the chips weren't all the same size, so some runs had more surface area to react with than others. The acid also got a bit warmer during the reaction, especially in the hotter runs, so the temperature wasn't totally steady. None of that would flip the pattern, but it probably made our graph a bit wobbly.\n\nIf we wanted to do this properly, we'd need more temperature points and maybe a way to measure the actual activation energy. But for a school lab, the overall trend is really clear and it matches what the theory says should happen.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write the discussion section of a lab report on rate of reaction of marble chips with acid. Our results: the rate doubled roughly every 10 C. Casual tone please.",
+ "inputs": null,
+ "genre": "lab_report",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 256
+}

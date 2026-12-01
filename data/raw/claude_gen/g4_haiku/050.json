@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:050",
+ "batch": "g4_haiku",
+ "task": "050",
+ "text": "honestly the easiest thing is to check what's eating your cpu first. open task manager (or htop if ur on linux) and sort by cpu or memory, you'd be surprised how often its just something random running in the background. my brother had like 6 chrome tabs and a updater eating 80% of his ram lol\n\nthen go into startup apps and turn off anything you dont need when the pc boots. most laptops come with a bunch of junk that starts up for no reason and just slows everything down. dont disable stuff you dont understand tho, google it first\n\nif its still slow after that, check how much storage you have left. if the drive is almost full windows gets really laggy so clearing out some old files or uninstalling games you dont play can help a lot\n\nlast thing, if its an old hard drive (not an ssd) swapping it for a cheap ssd makes a HUGE difference. like the biggest upgrade you can do for a old laptop. my friend did it and said it felt like a new computer. only downside is it costs like £30-40 and you have to open the laptop up\n\nhope this helps!!",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Someone on a forum asked: \"How can I make my old laptop run faster?\" Write a helpful reply. Write it like a high school student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 202
+}

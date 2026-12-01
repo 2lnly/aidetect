@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:027",
+ "batch": "g4_haiku",
+ "task": "027",
+ "text": "## Discussion\n\nThe graph of rate against temperature shows that the reaction between marble chips and dilute hydrochloric acid speeds up considerably as the acid is warmed. Over the range we tested, each 10 °C increase was associated with roughly a doubling of the rate. The most plausible explanation lies in collision theory. Heating the acid increases the average kinetic energy of its particles, so they move faster and strike the surface of the calcium carbonate more often. Crucially, a greater fraction of these impacts now carries enough energy to overcome the activation energy barrier, so the proportion of successful collisions rises as well.\n\nSome uncertainty affects the measurements. The carbon dioxide was collected in a gas syringe, and it is likely that a small amount escaped past the plunger, which would have made the apparent rates slightly lower. The marble chips differed in size from run to run, meaning the available surface area was not controlled. This would introduce scatter into the data, particularly between replicate runs at the same temperature. Finally, the acid warmed during the more energetic reactions, so the temperature recorded at the start is not exactly the temperature throughout each run. Improvements could include using chips of a standard mass and size, sealing the apparatus more carefully and taking temperature readings at intervals during the reaction.\n\n## Conclusion\n\nTemperature has a strong effect on the rate of reaction between marble chips and hydrochloric acid, with the rate approximately doubling for every 10 °C rise. This result is consistent with collision theory, which attributes the effect to more frequent and more energetic collisions between reacting particles.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "lab report discussion + conclusion for rate of reaction of marble chips with acid. results: the rate doubled roughly every 10 C",
+ "inputs": null,
+ "genre": "lab_report",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 270
+}

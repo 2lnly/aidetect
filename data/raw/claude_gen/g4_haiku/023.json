@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:023",
+ "batch": "g4_haiku",
+ "task": "023",
+ "text": "The Treaty of Versailles, signed in 1919, placed the blame for the First World War squarely on Germany through the war guilt clause, Article 231. Germany was also required to pay reparations, which were eventually fixed at £6.6 billion. Many Germans felt the terms were humiliating and unjust, and the German word \"diktat\" was widely used to describe a peace imposed rather than negotiated. This sense of grievance was politically powerful, because it gave nationalist and extremist groups a ready explanation for Germany's problems. The economic situation made matters worse. By 1923, the weak economy and the burden of reparations had contributed to hyperinflation, which wiped out savings and left many people desperate. Adolf Hitler later used the Treaty in his speeches, presenting it as proof that Germany had been betrayed and that its honour needed to be restored.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "can you write a paragraph for my history essay from my notes?\n- Treaty of Versailles 1919\n- war guilt clause, reparations £6.6bn\n- Germans felt humiliated (\"diktat\")\n- economy weak, hyperinflation 1923\n- Hitler used it in speeches",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 139
+}

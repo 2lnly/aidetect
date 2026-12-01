@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:048",
+ "batch": "g4_haiku",
+ "task": "048",
+ "text": "Reflection: Community Garden Project\n\nok so when we started the community garden thing in Year 12 i was honestly not that bothered. Our env sci teacher said we had to do a \"practical project\" for the portfolio and the garden was the one that was closest to school so we went with it. I thought it would be boring tbh, just digging and planting stuff while everyone talked about their weekends.\n\nIt was not boring. The first thing that went wrong was the soil. We had a patch behind the old sports hall that everyone said was fine, and then when we dug it up it was full of broken bricks and this weird grey clay. We spent almost two whole lessons just picking out rubble, and a couple of people wanted to give up. I remember thinking it was a total waste of time, but looking back that was probably where we learned the most about how much effort real environmental work takes.\n\nWhat made it click for me was the people who turned up. There was an old man from the flats across the road who came every Thursday with his own trowel and told us loads of stuff about what grew in the area when he was a kid. He knew which plants the bees liked and which ones the slugs would destroy overnight. We would never have figured that out from a textbook. I started to see that environmental science isn't just about data and graphs, it's also about who gets to use a space and who gets forgotten about.\n\nBy the end we had raised beds with tomatoes, beans and some herbs, and a small sign that people kept rubbing out. I'm not going to pretend we saved the planet. But I think I understand now why people get so involved in things like this, and I'd like to keep doing it next year, even if it means getting my hands dirty again.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a reflection for my environmental science portfolio about a community garden project. Can you write it the way a normal sixth-form student would? Not perfect.",
+ "inputs": null,
+ "genre": "reflection",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 328
+}

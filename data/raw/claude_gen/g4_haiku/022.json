@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:022",
+ "batch": "g4_haiku",
+ "task": "022",
+ "text": "Hi Mrs Patel,\n\nI hope you're doing well. I was wondering if I could maybe get some feedback on my last test? I know it was a few weeks ago but I didn't really get a chance to ask in class and I'd like to know what I could do better for the next one.\n\nI think I did ok on the first section but I struggled a bit with the long questions, especially the one about the causes of the war. I wasn't sure how much detail you wanted and I think I ran out of time at the end. If there's a way to look at my paper or just tell me the main things I missed, that would be really helpful.\n\nI can come by at lunch or after school on Thursday if that's easier, or you can just email me back if you'd rather do it that way. Whatever works for you.\n\nThanks so much,\nJordan",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an email to a teacher about asking for feedback on my last test. Can you write it the way a normal 9th-grade student would? Not perfect.",
+ "inputs": null,
+ "genre": "email",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 160
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:041",
+ "batch": "g4_haiku",
+ "task": "041",
+ "text": "Personal Statement: Law (LLB)\n\nLaw first caught my attention not in a courtroom but in a sixth-form debate about whether a person's right to free speech should extend to speech that causes real harm to others. I argued the side I had been assigned, and in preparing for it I read a series of judgments that changed how I thought about rights. What struck me was not which side was correct, but how much the outcome depended on how the question was framed, and by whom.\n\nSince then I have tried to understand the law as a set of choices rather than a fixed body of rules. I read the Human Rights Act alongside a case study on the treatment of asylum seekers, and I was struck by how often the same principle could lead to different results depending on the judge's reading of proportionality. This is the aspect of law I find most compelling, and it is why I want to study it at university.\n\nOver the past year I have volunteered at a local law centre, mainly helping people with employment disputes and small debts. The work taught me that legal problems rarely arrive labelled. A client might come in asking about a parking fine and leave with a question about unpaid wages. Listening carefully and asking the right questions was often more important than knowing the answer, and I have come to value that skill as much as any technical knowledge.\n\nBeyond the law centre, I have spent three years as a peer mentor at my school, supporting younger students through exam stress and friendship problems. I have also worked part-time in a supermarket, which taught me to manage conflict calmly and to explain things clearly to people who are frustrated.\n\nI am looking for a course that will challenge me to think critically, to write precisely, and to consider both the technical and ethical dimensions of legal reasoning. I believe I can contribute a commitment to fairness, a willingness to engage with difficult arguments, and a real interest in the people that the law affects.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a personal statement for a law degree.",
+ "inputs": null,
+ "genre": "personal_statement",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 349
+}

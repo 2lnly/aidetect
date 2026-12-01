@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:042",
+ "batch": "g4_haiku",
+ "task": "042",
+ "text": "Minimum Wage Changes and Employment: A Summary\n\nIn 2024 the minimum wage was increased by 10%, and this change has prompted a debate among economists about its effects on employment and wages. This summary sets out what the evidence so far appears to show, and where the disagreement lies.\n\nThe most immediate effect was on wages for low earners, which rose following the increase. This is the outcome the policy was designed to achieve, and it provides the clearest benefit to workers at the bottom of the earnings distribution. For people who remained in work, the higher rate meant a meaningful improvement in pay.\n\nThe evidence on employment is less clear-cut. Some small firms reduced the hours they offered to staff, and there is a slight decline in employment among teenagers. Economists disagree about how to interpret this. Those who favour the competitive model of labour markets argue that a higher wage floor will reduce the number of jobs firms are willing to offer, and that the reduction in hours and teen employment is evidence of this effect. They would expect the losses to fall most heavily on the workers the policy was meant to help.\n\nThe monopsony view offers a different explanation. In a labour market where a small number of employers have significant power over wages, a minimum wage can push pay closer to the level that would prevail in a competitive market without reducing employment. On this view, the modest employment effects seen so far may be a sign that employers had been paying below the competitive level.\n\nThe debate is unlikely to be settled by a single year of data. The size of the effects, the sector involved, and the local labour market all seem to matter, and the most reliable conclusions will come from comparing regions with different experiences over a longer period.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Here are my notes. Write a summary for my economics class from them, about 500 words.\n\n- minimum wage up 10% in 2024\n- some small firms cut hours\n- teen employment slightly down\n- but wages up for low earners\n- debate: monopsony vs competitive markets",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 308
+}

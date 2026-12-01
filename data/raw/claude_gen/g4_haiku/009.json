@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:009",
+ "batch": "g4_haiku",
+ "task": "009",
+ "text": "ok so globalisation has definitely helped some developing countries, but saying it's helped them all is a stretch imo.\n\nthe big success stories are obviously East Asia. China, South Korea, Vietnam, they opened up to trade and foreign investment and it turned into loads of factory jobs. millions of people got out of extreme poverty, and a lot of that happened in countries that were properly plugged into global markets. so if you're arguing the benefits side, that's your strongest evidence.\n\nbut then look at a lot of sub-Saharan Africa. they got far less investment and mostly exported raw stuff like oil, minerals and crops. the problem with that is commodity prices jump around a lot, so when they crash the economy takes a hit. some countries also opened up really fast in the 80s and 90s and their local industries couldn't compete with cheap imports, so they basically deindustrialised. for them globalisation kind of made things riskier, not safer.\n\nthere's also the inequality thing. trade tends to help skilled workers and people in cities more than the unskilled rural poor, so average incomes can go up while the gap between groups gets bigger. and the environmental costs, like pollution from export factories, usually land on poorer communities, not on the companies or the shoppers in the UK who get the cheap stuff.\n\nmy overall take: partly true. globalisation has benefited some developing countries a lot, especially the ones that combined opening up with good schools, decent infrastructure and deliberate industrial policy. but for lots of others the benefits were smaller, unevenly shared, or cancelled out by new risks. so I'd say it's a massive opportunity, but whether a country actually gets the benefit depends on how it plays it.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Answer this exam question: Evaluate the view that globalisation has benefited developing countries. (15 marks) keep it chill and informal",
+ "inputs": null,
+ "genre": "exam",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 290
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:017",
+ "batch": "g4_haiku",
+ "task": "017",
+ "text": "Hey all,\n\nBefore we get too far into the project I wanted to sort out how we're splitting the work, so nobody ends up doing way more than everyone else (or the last-minute panic happens again).\n\nHere's what I'm thinking, but obviously shout if you want to swap anything:\n\n- **Research and sources:** Dev, you were good at finding stuff for the last group project, so could you take the first pass on sources?\n- **Draft sections:** Priya and I can each take two sections of the report. I'm happy to do the methods and discussion if that works for you.\n- **Data and charts:** Tom, you mentioned you liked making graphs, so would you be up for the charts and the appendix?\n- **Final edit and references:** Let's all have a go at proofreading the full thing once we've got a draft, then one person does the final check on the references.\n\nI know it's not a perfect split, so if anyone has a section they really don't want, or they're swamped with other coursework that week, just say so and we'll rework it. It's better to be honest now than to be stressed later.\n\nCan we agree on this by Thursday so we can start on the research next week? If you're happy with it, just reply and that'll do.\n\nThanks,\nSam",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an email to my group project members about dividing up the work fairly. keep it chill and informal",
+ "inputs": null,
+ "genre": "email",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 224
+}

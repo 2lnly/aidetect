@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:007",
+ "batch": "g4_haiku",
+ "task": "007",
+ "text": "Ok so for the evaluation part I think the honest answer is that fear of communism was a big motivation but not the only one, and the source base kind of shows that pretty clearly if you look at it properly.\n\nThe first thing that jumps out is the Truman speech in 1947 and how it frames the whole thing as a fight between free peoples and totalitarian regimes. Reading that, you'd think containment was basically all about stopping Moscow. But the actual Marshall Plan speech at Harvard in 1947 is way more about economics. Marshall talks about \"hunger, poverty, desperation and chaos\" and says the US needs to get Europe back on its feet, and he barely mentions communism at all. So the official rhetoric is doing a lot of work, and historians have argued about whether it was the real driver or more of a sales pitch to Congress.\n\nThat's where the evaluation gets interesting. Congress was pretty sceptical about spending that much money abroad, so the administration had to make a case that would win votes. Fear of Soviet expansion was an easy argument to make in 1947 and 1948, especially after the Czech coup in February 1948. So you could say communism was the thing that made the plan politically possible, even if economic recovery was the actual goal.\n\nOn the other hand, if fear of communism was the main motive, you'd expect the aid to be pretty focused on countries at risk of going communist, like Italy and France. Some of it did go there, but the plan covered a lot of places and a lot of the money went into things like industrial reconstruction and trade liberalisation that don't obviously fit a purely anti-communist story. Plus the economic side mattered for the US too, because it needed European markets to buy American goods. That's a pretty strong self-interested reason that doesn't depend on the Soviets at all.\n\nSo my honest take is that fear of communism was probably the most important political motive, but it sits alongside economic self-interest and a genuine (if partly strategic) belief that a prosperous Europe was more stable. If I had more time I'd want to look at the Congressional debates and the internal State Department memos, because those would show which argument people were actually using behind closed doors.\n\nOverall I'd say the source evidence supports \"to a considerable extent\" but not \"entirely\". That's a reasonable conclusion for an evaluation, I think, as long as I make clear which sources push each way.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "IB History IA, RQ: To what extent was the Marshall Plan motivated by fear of communism?\nWrite the evaluation part. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "ib_ia",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 425
+}

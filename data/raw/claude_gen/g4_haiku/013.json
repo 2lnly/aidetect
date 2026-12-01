@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_haiku:013",
+ "batch": "g4_haiku",
+ "task": "013",
+ "text": "So I bought this coffee grinder a few months back, mostly because my old blade grinder was giving me gritty, uneven coffee and I was tired of it. I went with a burr grinder in the mid-range price bracket, nothing fancy, and I've been using it most mornings since.\n\nThe good news first. The grind consistency is a massive step up. Coffee from the blade grinder always had a mix of dust and chunks, and now my pour-over tastes cleaner and more even. The dial has enough settings that I can go finer for espresso-style brews or coarser for the French press, and it holds the setting well once I've found what works. It's also pretty quiet compared to what I expected, so I don't wake up the whole flat at six.\n\nThe downsides are smaller but they do exist. The hopper is a bit fiddly to pull out and put back, and I've had a few coffee grounds escape onto the counter because I didn't seat it properly. Cleaning is more annoying than I'd like. You have to brush out the burrs now and then, and if you forget for a few weeks the retained grounds start to taste stale. The lid also doesn't fit as snugly as I'd like, so I've started keeping a cloth over the top.\n\nOverall I'm happy with it. It's not the sort of thing you'd take on holiday, and the cleaning routine is a bit of a chore, but for everyday coffee it's clearly better than what I had before. If you're a casual drinker who just wants decent cups without a lot of faff, it's a solid buy. If you're very particular about your brewing, you'll probably want to spend a bit more and get something with finer adjustments.\n\nI'd give it four stars, maybe four and a half if they fixed the lid.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a review of a coffee grinder I bought a few months ago. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 312
+}
