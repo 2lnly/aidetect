@@ -21,3 +21,5 @@ __pycache__/
 .env.*
 # job logs (local)
 logs/
+# local tool state (oh-my-claudecode)
+.omc/
