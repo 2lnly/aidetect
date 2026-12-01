@@ -16,7 +16,7 @@ was ever pushed. The plan is [REBUILD.md](REBUILD.md); what survived of the firs
 | M0-M4: environment, `detector/` package, data, generated text, training | done |
 | M5: evaluation, comparison with other detectors, parity verdict | done: [docs/RESULTS.md](docs/RESULTS.md), [docs/COMPARISON.md](docs/COMPARISON.md) |
 | M6: audit with independent verification | done: [docs/AUDIT.md](docs/AUDIT.md) |
-| M7+: improvements, one decision file each | in progress: [docs/decisions/](docs/decisions/) |
+| M7+: improvements, one decision file each | in progress ([docs/decisions/](docs/decisions/)): 005 mislabelled rows and 006 training copies of evaluation documents (adopted: model B r3); 007 larger reader pair (not adopted); 008 learner-writing test sets (added) |
 
 ## Results at a glance
 
@@ -53,6 +53,19 @@ the default thresholds. Full tables, Wilson intervals and results without docume
   'likely' (9.9% of the TOEFL essays 'possibly'). On the learner sets Desklib flags 12.7% (W&I) and 4.8% (FCE).
 - Weakest: text written to imitate a student (few-shot imitations, base PaLM 2 / Gemini 1.0 Kaggle essays, complete
   IB documents written by Claude). The audit of the M5 model: [docs/AUDIT.md](docs/AUDIT.md).
+
+## Next steps
+
+Need the owner's decision (REBUILD.md §10):
+- **Test and training text from current top models** (items 1-3: a report-only set of current flagships, Gemini
+  coverage, less Claude-heavy training). This needs paid API calls (the first build estimated about $80 for 300
+  documents from each of about 31 models through OpenRouter; prices need re-checking) and a key set as an environment
+  variable, never pasted into a chat.
+- **RAID leaderboard**: submitting is a public pull request.
+
+Can run locally, each with a decision file written first: a fine-tuned encoder as one more stack member (item 5),
+more student-imitation text (item 6), and a new decision on the larger reader pair if wanted (decision 007 missed one
+of its four criteria).
 
 ## Install
 
