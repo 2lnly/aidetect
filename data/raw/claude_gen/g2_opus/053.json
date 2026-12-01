@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_opus:053",
+ "batch": "g2_opus",
+ "task": "053",
+ "text": "## Evaluation\n\nOverall, I think my investigation did a decent job of showing that the neighbourhood has changed, but there are a few things that make me less sure about some of my conclusions.\n\nThe biggest issue is that my question is about *change*, but I only collected primary data over [two days]. That's really just a snapshot. For the \"before\" picture I relied on older Google Street View images, census data and house price records. These were really useful, but Street View doesn't cover every street for every year, so my comparison of shopfronts and land use is only as good as the images I could find.\n\nMy environmental quality survey was also pretty subjective. A building I gave a 4 for condition, someone else might have given a 3, and since I did it on my own, there was nobody to check my scores against.\n\nThe questionnaires were probably the weakest part. I only got [X] responses, and I was stopping people on [weekday afternoons], so I mostly reached whoever happened to be around at that time. More importantly, I could only ask people who still live or spend time in the area. Long-term residents who've been priced out, who are kind of the whole point when it comes to gentrification, weren't there to answer. That means my results might make the changes look more positive than they really are for everyone affected.\n\nIf I did it again, I'd survey on different days and at different times, get in touch with a residents' association or community group to reach people who've lived there longer, and have a second person do the EQS so I could average the scores.\n\nEven with these problems, the different data sources mostly pointed in the same direction, so I'm still fairly confident in my overall conclusion.\n\n---\n\nJust fill in the bits in brackets with your actual details. One heads-up: IA moderators usually expect a slightly more formal tone, so you might want to smooth out a few of the casual phrases (\"kind of the whole point,\" \"pretty subjective\") before you submit.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "I'm doing my IB Geography internal assessment on \"How has gentrification changed the character of a local neighbourhood?\". Can you write the evaluation? Around 300 words. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "ib_ia",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 349
+}
