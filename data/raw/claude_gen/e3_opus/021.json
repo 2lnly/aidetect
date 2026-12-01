@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_opus:021",
+ "batch": "e3_opus",
+ "task": "021",
+ "text": "**A Voice, Not a Veto: Student Choice in Course Selection**\n\nFew things shape a student's day more than a class schedule, yet most students have little control over theirs. It is easy to see why many people argue that students should be allowed to choose their own classes. Giving students more input is a good idea, but letting them decide everything would undercut one of the main purposes of school: exposing young people to subjects they would never pick on their own.\n\nSupporters of free choice make a reasonable case. Students who are interested in a subject tend to participate more, complete more of their work, and remember more of what they learn. Choice also teaches responsibility. A sixteen-year-old who plans a schedule around future goals is practicing the kind of decision-making that adults face constantly. These benefits are real, and they explain why most high schools already offer at least some electives.\n\nThe trouble is that students often do not know what they will enjoy or need until they encounter it. Many people discover a passion in a class they were required to take. A student who dreads chemistry might find that balancing equations is oddly satisfying, and a reluctant reader assigned a poetry unit might start writing poems of their own. If students only selected courses that already appealed to them, these discoveries would become far less likely. Teenagers also tend to weigh the present more heavily than the future. Given complete freedom, some would avoid difficult courses such as advanced math or a foreign language, closing doors to college programs and careers before they realized those doors mattered.\n\nThere is also a shared purpose behind a common curriculum. Schools are expected to produce graduates who can read critically, reason with numbers, understand basic science, and take part in a democracy. Those goals require certain subjects to be universal rather than optional.\n\nThe best approach is a balance. Schools should keep a core of required courses in English, math, science, and history while expanding the number and variety of electives. Students could also choose among different versions of a requirement; a social studies credit, for example, might be earned through world history, economics, or a course on local government. Counselors can guide these decisions so that students understand how their choices affect their options later.\n\nStudents deserve a voice in their education. But school is not only about following the interests students already have. It is also about discovering new ones.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Essay prompt from my teacher: \"Should students be allowed to choose their own classes?\" About 400 words.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 413
+}

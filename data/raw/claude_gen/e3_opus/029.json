@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_opus:029",
+ "batch": "e3_opus",
+ "task": "029",
+ "text": "**Later Bells, Better Students**\n\nFor many teenagers, the school day begins before their brains are fully awake. Classes that start at 7:30 a.m. force students to get up around 6:00, often in the dark, and the result is a building full of yawning, unfocused students. Schools should start later, ideally no earlier than 8:30 a.m., because doing so would improve students' health, learning, and safety.\n\nThe main reason is biology. During puberty, the body's internal clock shifts, so teenagers naturally fall asleep and wake up later than younger children and adults. This is not laziness; it is a change in when the body releases melatonin, the hormone that signals it is time to sleep. A teenager who cannot fall asleep until 11:00 p.m. but must wake up at 6:00 a.m. will inevitably fall short of the eight to ten hours of sleep experts recommend. For this reason, the American Academy of Pediatrics has recommended that middle and high schools begin classes at 8:30 a.m. or later.\n\nEvidence shows that later start times work. When Seattle's public high schools moved their start time from 7:50 to 8:45 a.m., researchers found that students slept about half an hour more each night and earned higher grades. Better-rested teenagers are also safer drivers, which matters because drowsy driving is a serious risk for new drivers.\n\nCritics point out that later start times can complicate bus schedules, after-school sports, and parents' work routines. These challenges are real, but they are problems of logistics, and logistics can be solved with planning. California has already shown it is possible by passing a statewide law that requires later start times for high schools.\n\nSchools exist to help students learn, and students cannot learn well when they are exhausted. Starting the day later is a simple change that respects how teenagers' bodies actually work.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Essay prompt from my teacher: \"Should the school day start later?\" About 300 words.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 305
+}

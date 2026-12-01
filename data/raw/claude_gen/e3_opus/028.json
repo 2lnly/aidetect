@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_opus:028",
+ "batch": "e3_opus",
+ "task": "028",
+ "text": "**Make Them Easy to Join, Not Required**\n\nMost adults who liked high school can point to one thing outside of class that made it worth it. A coach, a spring musical, a robotics team that stayed way too late the night before a competition. So I get why some people want every student to join at least one extracurricular activity. If clubs and sports are where a lot of kids find their place, why not make sure nobody misses out?\n\nThe problem is that a requirement assumes every student has free time after school, and plenty don't. Some work part-time jobs because their families need the money. Others go straight home to watch younger siblings until a parent gets off work. For these students, a rule like this isn't an opportunity. It's one more thing they'll have to explain their way out of, or one more thing they'll fall short on through no fault of their own.\n\nThere's also something strange about forcing people into activities that are supposed to be about choice. The whole value of joining the debate team or the school paper comes from wanting to be there. A student who signs up for chess club just to check a box will probably show up, sit in the back, and leave the second attendance is taken. That doesn't build leadership or friendships. It mostly builds resentment, and it can drag down the experience for the people who actually care.\n\nNone of this means extracurriculars don't matter. Studies have linked participation to better grades, better attendance, and a stronger sense of belonging at school, and those benefits are real. But the students who miss out usually aren't skipping because they're lazy. They're kept out by practical stuff: activity fees, expensive equipment, and no way to get home after 5 p.m.\n\nThat's where schools should put their energy. A late bus a few days a week would open up after-school activities to kids who live far away or don't have someone to pick them up. Waiving fees, lending out gear, and running some clubs during lunch or an activity period would help the students who can't stay late. Schools could also count things like a part-time job or caring for family as real commitments instead of treating those students as uninvolved.\n\nA requirement sounds like it would help everyone, but it mostly lands on the students who are already stretched thin. If schools want more kids involved, the answer is to lower the barriers, not to add another rule.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Essay prompt from my teacher: \"Should schools require students to take part in at least one extracurricular activity?\" About 400 words. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 420
+}
