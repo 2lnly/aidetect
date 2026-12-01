@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:own_set3:002",
+ "batch": "own_set3",
+ "task": "002",
+ "text": "**Exact Change**\n\nMarisol worked the overnight shift at the toll plaza on Route 9, booth three, from ten at night until six in the morning. Most drivers had transponders now, and they slid past in the electronic lanes without slowing, little green lights blinking their thanks. The ones who came to her were the ones who hadn't planned ahead: truckers with lapsed accounts, rental cars, teenagers in their parents' sedans.\n\nShe kept a notebook in the drawer under the register. In it she wrote down the things people gave her that weren't money.\n\n*A peppermint, March 3rd, from a man in a tow truck.* *A paper crane folded from a receipt, from a girl in the back seat of a minivan whose mother didn't notice.* *A business card for a dentist in Harrisburg.* *One gold hoop earring, handed over by mistake with a fistful of quarters, by a woman who was crying and never came back for it.*\n\nShe never told anyone about the notebook. Her supervisor, Dale, would have called it a waste of time, and her sister would have called it sad. Marisol thought of it more like weather records. Someone ought to be paying attention.\n\nIn August, the state announced the plaza would go cashless after Thanksgiving. Cameras would read the license plates and mail out the bills. Dale said they'd all be offered positions somewhere, probably the maintenance depot.\n\nOn her last night, a little after four, an old Buick rolled up. The driver was a man about her father's age, wearing a cap with a faded unit patch, his hands shaking as he counted out coins.\n\n\"I'm short,\" he said. \"Fifteen cents. I'm sorry.\"\n\n\"It's fine,\" she said, and meant it. She'd covered worse.\n\nHe looked at her for a moment, then reached into his shirt pocket and pulled out a photograph gone soft at the corners. A young woman on a porch, laughing, one hand raised against the sun.\n\n\"My wife,\" he said. \"I don't know why I'm giving you this. I have others.\"\n\nMarisol took it. She didn't know why either.\n\nAfter the taillights were gone, she opened the notebook to its last page and wrote: *Photograph, November 30th.* Then she sat with it a while, the booth humming around her, headlights coming over the hill one at a time, and waited for the next car.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a short story (about 400 words) for the evaluation set of an AI-text detector.",
+ "inputs": null,
+ "genre": "short_story",
+ "style": "default",
+ "role": "eval",
+ "date": "2026-12-01",
+ "n_words": 393
+}

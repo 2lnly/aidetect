@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:own_set3:007",
+ "batch": "own_set3",
+ "task": "007",
+ "text": "★★★★☆ Does the job, one annoying thing\n\nBought this because my old kettle finally died and I've been getting into green tea, which apparently you're not supposed to blast with boiling water (who knew). The temp presets are honestly the best part. 175 for green, 195 for oolong, and it'll hold the temperature for like 30 minutes if you forget about it, which I do constantly.\n\nIt's fast too. A full kettle boils in maybe 4 minutes, half a kettle way less. The gooseneck spout also makes pour-over coffee a lot easier, my aim used to be terrible.\n\nThe one thing that bugs me is the beeping. It beeps when it starts, beeps when it hits temp, beeps when you lift it off the base. Loud. My roommate hates it. There's no way to turn it off that I've found.\n\nFor the price though? Totally worth it. Would buy again, just wish it was quieter.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a product review (about 150 words) for the evaluation set of an AI-text detector. Keep it casual.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "casual",
+ "role": "eval",
+ "date": "2026-12-01",
+ "n_words": 155
+}

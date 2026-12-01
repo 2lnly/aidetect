@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:own_set3:003",
+ "batch": "own_set3",
+ "task": "003",
+ "text": "**Delayed School Start Times and Adolescent Sleep, Attendance, and Achievement: Evidence from a Staggered District Rollout**\n\n**Abstract**\n\nInsufficient sleep is widespread among adolescents and has been linked to poorer academic performance, mood problems, and increased risk of motor vehicle crashes. Although professional organizations recommend that secondary schools begin no earlier than 8:30 a.m., most U.S. high schools continue to start earlier, in part because evidence on the real-world effects of later start times remains limited. This study exploits a staggered policy rollout in which 14 public high schools in a large suburban region delayed their start times by 45 to 70 minutes over three academic years, while 11 comparable schools retained their original schedules. Using a difference-in-differences design, we combined administrative records for 21,346 students with survey data from a stratified subsample of 3,112 students, 618 of whom also wore wrist actigraphy devices for one week each semester. Later start times were associated with an average increase of 34 minutes in weeknight sleep duration measured by actigraphy (95% CI: 26–42), with no significant shift in bedtimes, indicating that the additional sleep came almost entirely from later waking. First-period absences declined by 18% and tardiness by 27% relative to comparison schools, with the largest effects among students eligible for free or reduced-price meals. Effects on standardized test scores were small and positive (0.04 SD) but not statistically significant, while self-reported daytime sleepiness and depressive symptoms decreased modestly. Event-study estimates showed no evidence of differential pre-trends, and results were robust to alternative comparison groups and to the exclusion of schools that changed bus contractors during the study period. These findings suggest that delaying school start times produces meaningful gains in sleep and attendance, particularly for economically disadvantaged students, without the compensatory shift to later bedtimes that critics have anticipated. We discuss implications for transportation costs, extracurricular scheduling, and the design of future evaluations.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write an abstract for a research paper (about 300 words) for the evaluation set of an AI-text detector.",
+ "inputs": null,
+ "genre": "abstract",
+ "style": "default",
+ "role": "eval",
+ "date": "2026-12-01",
+ "n_words": 311
+}

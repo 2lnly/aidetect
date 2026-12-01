@@ -15,8 +15,10 @@ from detector.textutil import h
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GEN = os.path.join(ROOT, "data", "raw", "claude_gen")
-_OPENER = re.compile(r"^(here'?s|here is|here are|sure|certainly|of course|absolutely|great|okay|ok|below is|below are|"
-                     r"i'?ve |i have |happy to|no problem|(a )?(quick )?note\b|good question)\b", re.IGNORECASE)
+_OPENER = re.compile(r"^(here'?s\b|here is\b|here are\b|sure[,!. ]|certainly[,!. ]|of course[,!. ]|absolutely[,!. ]|"
+                     r"below (is|are)\b|happy to\b|no problem\b|great question\b|good question\b|"
+                     r"i'?ve (written|put|kept|drafted|made|included|tried|used|added)\b|"
+                     r"i have (written|put|kept|drafted|made|included)\b|(a )?(quick )?note\b)", re.IGNORECASE)
 _CLOSER = re.compile(r"^(let me know|if you'?d like|if you want|if you need|want me to|i can also|feel free|"
                      r"would you like|hope this helps|happy to|good luck|i hope this|do you want|should i |"
                      r"(a |one |quick |a quick |a few |some )?(notes?|tips?|things to)( on| about| for)?\b[^.]{0,40}:|"

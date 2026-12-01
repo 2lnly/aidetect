@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:own_set3:004",
+ "batch": "own_set3",
+ "task": "004",
+ "text": "Okay so I lived with a guy exactly like this for two years and here's what actually worked, after a lot of stuff that didn't.\n\nFirst, stop doing his dishes. I know it's gross and you just want a clean sink, but every time you clean up after him you're basically confirming the system works. Get yourself one plate, one bowl, one mug, one set of utensils and keep them in your room if you have to. Sounds petty, but it changes the math real fast when he runs out of clean stuff and the only pile in the sink is his.\n\nSecond, have the actual conversation, but not when you're mad. Don't do it standing over the sink at 11pm. Pick some random chill moment and keep it short, like \"hey, the dishes thing is stressing me out, can we figure out something that works for both of us?\" Some people genuinely don't notice mess the way others do. Doesn't make it okay, but it helps not to assume he's doing it AT you.\n\nThird, make it concrete. \"Clean up more\" means nothing. \"Dishes get washed the same night\" or \"nothing sits in the sink longer than a day\" is something you can actually point to later without it turning into a whole thing.\n\nIf none of that works and he just shrugs it off... honestly that tells you a lot about what living with him is gonna be like long term. Maybe check when your lease is up lol.\n\nGood luck, this kind of stuff wears on you way more than people think.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a Reddit advice reply (about 250 words) for the evaluation set of an AI-text detector. Keep it casual.",
+ "inputs": null,
+ "genre": "reddit_advice",
+ "style": "casual",
+ "role": "eval",
+ "date": "2026-12-01",
+ "n_words": 265
+}

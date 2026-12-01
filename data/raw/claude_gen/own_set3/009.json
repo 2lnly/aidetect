@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:own_set3:009",
+ "batch": "own_set3",
+ "task": "009",
+ "text": "Good evening, graduates, families, and friends.\n\nI want to start by saying something you may not hear often enough: this was hard. Many of you studied after long shifts, after putting your kids to bed, or on lunch breaks in a parked car. Some of you came back after ten, twenty, even thirty years away from a classroom. You sat down in front of algebra problems that hadn't made sense the first time around, and you decided to try again anyway.\n\nThat decision is what we're celebrating tonight.\n\nA diploma is a piece of paper, and I won't pretend it changes everything overnight. But it opens doors that were closed yesterday. It means the job application that asked for a high school credential no longer stops you. It means the training program, the college course, the promotion you've had your eye on is now within reach.\n\nAnd it means something to the people watching you. Somewhere in this room is a son or a daughter, a niece, a grandchild, who saw you do this. They will remember it.\n\nSo when they call your name, walk across this stage slowly. Look out at the people cheering for you. You earned every second of it.\n\nCongratulations, graduates.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a short speech (about 200 words) for the evaluation set of an AI-text detector.",
+ "inputs": null,
+ "genre": "speech",
+ "style": "default",
+ "role": "eval",
+ "date": "2026-12-01",
+ "n_words": 205
+}
