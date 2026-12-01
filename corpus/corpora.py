@@ -68,7 +68,7 @@ PUBLIC = [
 
 FRONTIER = [
     ("slopbench", "heldout", 135, 296, 100, ()),
-    ("editlens", "heldout", 75, 225, 100, ("nonnative_english",)),
+    ("editlens", "heldout", 75, 225, 100, ("nonnative_english", "human_detectors", "raid_10k")),
     ("mirage", "heldout", 120, 221, 0, ()),
     ("ytscript", "heldout", 20, 20, 0, ()),
     # DNA-DetectLLM's resamples of older benchmarks (M4, DetectRL, RealDet; unknown generators) are not frontier text

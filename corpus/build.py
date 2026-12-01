@@ -75,8 +75,8 @@ def make_row(d, split, tok=None, seen=None, dup_log=None):
     fam = d["family"]
     group = fam if d.get("group") is None else f"{fam}:{d['group']}"
     meta = dict(d.get("meta") or {})
-    meta.update(loader=d["loader"], doc_id=d["doc_id"], full_words=len(norm.split()), n_chunks=len(chunks),
-                chunk_index=i, dedup_key=key)
+    meta.update(loader=d["loader"], doc_id=d["doc_id"], family=fam, full_words=len(norm.split()),
+                n_chunks=len(chunks), chunk_index=i, dedup_key=key)
     if flags.get("evasion_suspected"):
         meta["evasion_flags"] = flags
     return {"id": rid, "text": ch, "label": d["label"], "split": split, "source": d["source"], "subset": d["subset"],

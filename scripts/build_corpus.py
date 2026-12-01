@@ -17,7 +17,7 @@ from corpus.build import make_row, read_jsonl, select, split_by_unit, tokenizer,
 from corpus.corpora import FRONTIER, PUBLIC, before, path
 from detector.textutil import h
 
-HUMANIZER_HELDOUT_TOOLS = 5  # decision 003 §2 (the first build held out 5 of 17 tools)
+HUMANIZER_TOOL_SHARE, HUMANIZER_SAMPLE_SHARE = 0.30, 0.25  # decision 003 §2
 
 
 def seen_keys(corpus):
@@ -31,32 +31,35 @@ def seen_keys(corpus):
 
 
 def humanizer_rows(docs, tok, seen, dups):
-    """HumanizerBench: tools sorted by h(name); the last 5 (or 30%) held out with every source sample they touch;
-    raw outputs and seen tools train (520) with a seen-tool in-distribution test split (200)."""
+    """HumanizerBench (decision 003 §2): the last 30% of tools by h(name) and the last 25% of source samples by
+    h(sample) are held out; held-out rows are held-out tools' outputs on held-out samples (cap 120); training rows
+    are raw outputs and seen tools' outputs on the other samples (cap 720), with whole sample groups of about 200
+    rows as the seen-tool in-distribution test split."""
     tools = sorted({d["meta"].get("tool") for d in docs if d["meta"].get("tool")}, key=lambda t: (h(t), t))
-    n_out = HUMANIZER_HELDOUT_TOOLS if len(tools) == 17 else max(1, round(0.3 * len(tools)))
-    held = set(tools[-n_out:])
-    held_groups = {d["group"] for d in docs if d["meta"].get("tool") in held}
-    heldout = [d for d in docs if d["meta"].get("tool") in held and d["label"] == 1]
-    rest = [d for d in docs if d["group"] not in held_groups and d["label"] == 1]
-    rows = select(heldout, 10 ** 9, lambda d: make_row(d, "test", tok, seen, dups))
+    held_tools = set(tools[-max(1, round(HUMANIZER_TOOL_SHARE * len(tools))):])
+    samples = sorted({d["group"] for d in docs}, key=lambda g: (h(g), g))
+    held_samples = set(samples[-max(1, round(HUMANIZER_SAMPLE_SHARE * len(samples))):])
+    heldout = [d for d in docs if d["label"] == 1 and d["group"] in held_samples and d["meta"].get("tool") in held_tools]
+    rest = [d for d in docs if d["label"] == 1 and d["group"] not in held_samples
+            and d["meta"].get("tool") not in held_tools]
+    rows = select(heldout, 120, lambda d: make_row(d, "test", tok, seen, dups))
     for r in rows:
-        r["group"] = "frontier:HumanizerBench"  # held-out family, separate from the seen tools'
+        r["meta"]["family"] = "frontier:HumanizerBench"  # held-out family, separate from the seen tools'
     seen_rows = select(rest, 720, lambda d: make_row(d, "train", tok, seen, dups))
-    # seen-tool in-distribution test: 200 rows, whole source groups by h(group)
     groups = sorted({r["group"] for r in seen_rows}, key=lambda g: (h(g), g))
     test_groups, n = set(), 0
     for g in groups:
         if n >= 200:
             break
-        k = sum(r["group"] == g for r in seen_rows)
         test_groups.add(g)
-        n += k
+        n += sum(r["group"] == g for r in seen_rows)
     for r in seen_rows:
         if r["group"] in test_groups:
             r["split"] = "test"
-        r["group"] = "frontier:HumanizerBench:seen:" + r["group"].split(":", 2)[-1]
-    info = {"tools": tools, "heldout_tools": sorted(held), "heldout_rows": len(rows),
+        r["meta"]["family"] = "frontier:HumanizerBench:seen"
+        r["group"] = "frontier:HumanizerBench:seen:" + r["group"][len("frontier:HumanizerBench:"):]
+    info = {"tools": tools, "heldout_tools": sorted(held_tools), "n_samples": len(samples),
+            "heldout_samples": len(held_samples), "heldout_rows": len(rows),
             "seen_train": sum(r["split"] == "train" for r in seen_rows),
             "seen_test": sum(r["split"] == "test" for r in seen_rows)}
     return rows + seen_rows, info

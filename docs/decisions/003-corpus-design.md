@@ -35,9 +35,19 @@ held-out generated batches (M3). The first build's held-out human rows came from
 | evaluation only (whole documents, `eval_docs`) | kaggle, persuade, ellipse, asap, slop, bias, humdet, bench2026, gedecmp, textbook, famous, ib (and M3: fullia, fewshot, own, mixed, asap Claude side) |
 | not used | KarrAbstracts and AI-Humanizer-dataset (no source found, DATA_SOURCES §12); datasets whose loader yields no usable English documents (listed in the data report) |
 
-HumanizerBench: tools are split once, before any row is built, by sorting the tool names by `h(name)` and holding
-out the last 5 (if the release has 17 tools as in the first build; otherwise the last 30%, rounded). Source texts of
-held-out tools never appear in training (groups follow the source sample).
+HumanizerBench (clarified before the first build, once its loader showed the release: 6 monthly cycles, 189 source
+samples, 19 tools, 11 of them in every cycle, no human texts): tools and source samples are both split, so held-out
+outputs come from unseen tools on source texts that no training row uses ("split by tool on disjoint source texts",
+FACTS §2.2). Tools sorted by `h(name)`: the last 30% (6 of 19) are held out. Samples sorted by `h(sample id)`: the
+last 25% are held out. Held-out rows: held-out tools' outputs on held-out samples (cap 120). Training rows: raw
+outputs and seen tools' outputs on the other samples (cap 720, of which whole sample groups of about 200 rows form
+the seen-tool in-distribution test split).
+
+Other clarifications from the loader reports (before the first build): EditLens rows come from its own test and
+validation files only (`raid_10k.csv` is RAID's older text, `human_detectors.csv` repeats Russell et al.'s held-out
+set and `nonnative_english.csv` is a comparison input). MIRAGE's polish and rewrite outputs are rewrites of human
+text, so they are mixed (label -1) here and do not count as AI; its Chinese texts are not used. SlopBench's chunk
+rows are drawn from all its English items; the `slop` evaluation set is its 811 essay items.
 
 ## 3. Rows per source (caps)
 
