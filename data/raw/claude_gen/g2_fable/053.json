@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_fable:053",
+ "batch": "g2_fable",
+ "task": "053",
+ "text": "Congrats on getting your first place! I've moved a bunch of times now, and here's the stuff I wish somebody had told me before the first one.\n\n**Money stuff first**\n\n- The rent isn't the whole cost. Ask what utilities are included. Heat, water, electric, internet, trash, and parking can easily add a couple hundred a month on top.\n- Rough rule: try to keep rent around a third of your income or less. You can stretch it, but being house-poor in your first place is miserable.\n- Find out the move-in costs up front (deposit, first/last month, application fees, pet fees). It adds up to way more than you'd guess.\n\n**When you tour it, actually test things**\n\nDon't just walk through and nod. You're allowed to poke around.\n\n- Turn on the shower and check the water pressure, and see how long hot water takes.\n- Flush the toilet. Open the windows. Flip the light switches.\n- Look under the sinks and at the ceilings for water stains or mold.\n- Check your phone signal in every room. My second apartment was a dead zone and I took calls on the balcony for a year.\n- Count the outlets. Old buildings sometimes have like one per room.\n- Look for signs of pests: droppings in cabinets, traps in corners.\n\n**Noise and neighbors**\n\nVisit at night or on a weekend if you can. A place that's dead quiet at 2pm on a Tuesday can be right above a bar that goes till 2am. Also, top floor = nobody stomping on your ceiling. Worth the stairs imo.\n\n**The boring-but-huge ones**\n\n- **Laundry.** In-unit > in-building > laundromat. Hauling laundry down the street gets old fast.\n- **Commute.** Do the actual trip at the actual time you'd be doing it. Maps lies.\n- **The landlord/management.** Google them, read reviews. If you can catch a current tenant, ask how fast stuff gets fixed. A decent landlord matters more than a nice kitchen, seriously.\n- **Heating/AC.** Ask what kind and who pays for it. Electric baseboard heat can wreck your winter bills.\n\n**Read the lease. All of it.**\n\nI know. But check: how long it is, what it costs to break it, whether rent can go up, the guest and pet rules, whether you can sublet, and how you get your deposit back.\n\n**On move-in day**\n\nTake photos and video of EVERYTHING before your stuff goes in. Every scratch, stain, and dent. Email them to yourself and the landlord so there's a timestamp. This is what saves your deposit when you leave.\n\n**Last thing**\n\nYou're not going to find a perfect place, especially not on a first-apartment budget. Pick your two or three dealbreakers (for me it's laundry, light, and a commute under 30 min) and be flexible on the rest. And if something feels off about the place or the landlord, trust that. There's always another apartment.\n\nGood luck with the hunt!",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Someone on a forum asked: \"What should I look for in a first apartment?\" Write a helpful reply. Casual tone please.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 489
+}
