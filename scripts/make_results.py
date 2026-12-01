@@ -25,6 +25,44 @@ def rate(s, lab, key):
     return None if d is None else d["rate"]
 
 
+def per_subset_check(rep, tag="B_r1", min_n=20, top=20):
+    """REBUILD.md §7: for every human subset of the training data, the share of OOF scores above each threshold."""
+    import csv
+    from collections import defaultdict
+    thr = {float(k): v for k, v in rep["thresholds"].items()}
+    # the CSV holds scores rounded to 5 decimals: compare with the thresholds rounded alike, so that rows tied at a
+    # threshold stay below it (strict '>')
+    t01, t1, t5 = (round(thr[k], 5) for k in sorted(thr))
+    groups, top_scores = defaultdict(list), []
+    with open(os.path.join(ROOT, "results", "reports", f"scores_{tag}.csv")) as fh:
+        for r in csv.DictReader(fh):
+            if r["view"] == "oof":
+                s = float(r["score"])
+                if r["label"] == "0":
+                    groups[(r["cv_family"], r["subset"])].append(s)
+                top_scores.append((s, r["label"]))
+    rows = [(k, len(v), sum(x > t01 for x in v), sum(x > t1 for x in v), sum(x > t5 for x in v))
+            for k, v in groups.items()]
+    rows.sort(key=lambda r: (-r[4] / r[1], -r[1]))
+    n_h = sum(r[1] for r in rows)
+    smax = max(s for s, _ in top_scores)
+    at_max = sum(1 for s, _ in top_scores if s > t01 - 1e-9)
+    L = ["", "## Per-subset check (OOF scores of training humans, model B r1)", "",
+         f"{len(rows)} human subsets, {n_h} rows; above the 'very likely' / 'likely' / 'possibly' thresholds: "
+         f"{sum(r[2] for r in rows)} / {sum(r[3] for r in rows)} / {sum(r[4] for r in rows)}. The subsets with "
+         f"at least {min_n} rows and the highest share above 'possibly':", "",
+         "| CV family | subset | n | > very likely | > likely | > possibly |", "|---|---|---|---|---|---|"]
+    for (fam, sub), n, a, b, c in [r for r in rows if r[1] >= min_n][:top]:
+        L.append(f"| {fam} | {sub} | {n} | {a} | {b} ({100 * b / n:.1f}%) | {c} ({100 * c / n:.1f}%) |")
+    L += ["", f"The OOF meta scores top out at {smax:.3f}; {at_max} OOF rows (humans and AI) score at or above the "
+          f"'very likely' threshold ({t01:.3f}), which coincides with that ceiling, so the tier is almost never "
+          "reached. The highest-scoring training humans are RaidarLLMDetect News/Human.json rows; a score-free "
+          "check confirmed that this file mixes in GPT text, and decision 005 excludes its rows from the next "
+          "models (with a trigger for a resolution decision if the tier stays unreachable). B r1 is reported as "
+          "trained."]
+    return L
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--runs", default="B_r1,B_r2,A_r1")
@@ -73,6 +111,7 @@ def main():
         auc = a.get("auroc")
         L.append(f"| {name} | {' | '.join(cells)} | {'' if auc is None else f'{auc:.4f}'} | "
                  f"{ev[name]['contamination']['docs_ge3']} |")
+    L += per_subset_check(rB)
     # parity verdict
     L += ["", "## Parity verdict (decision 001)", ""]
     crit = []

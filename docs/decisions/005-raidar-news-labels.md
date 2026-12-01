@@ -7,7 +7,7 @@ results and parity verdict are reported; this decision changes the next bundle.
 
 REBUILD.md §7 asks for a per-subset check after training: for every human subset, the share of OOF scores above
 each threshold. In B r1's OOF scores, rows of `RaidarLLMDetect` `News/Human.json` are 19 of the 20 highest-scoring
-training humans and 31 of the 59 training humans above the 'likely' threshold. Many sit at the meta-model's score
+training humans and 31 of the 58 training humans above the 'likely' threshold. Many sit at the meta-model's score
 ceiling (3.563), which is also the 0.1% ('very likely') threshold, so that tier is almost unreachable (OOF TPR
 0.04%). The first build excluded RaidarLLMDetect News rows by hand ("labels mixed upstream", FACTS §2.7). REBUILD.md
 §6.2 allows re-applying such a category only when the rebuild's own audit confirms the label error without looking
