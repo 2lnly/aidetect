@@ -47,7 +47,7 @@ decision file with OOF-only criteria.
 ## Text processing (detector/normalize.py, prose.py, chunking.py)
 
 - Normalisation: odd spaces (U+2000-U+200A, U+205F, U+3000, U+1680) are counted as evasion; U+00A0 and U+202F are replaced silently (common in genuine text). `evasion_suspected` = any zero-width character inside a word, any look-alike letter inside a Latin word, or 3+ odd spaces. Flags are reported, not used in the score.
-- Prose filter: line-based heuristics (tables, code, equations, reference entries), code fences, a reference-section heading (everything after it is a reference), and a repeated line of 5+ words. Headings and captions count as prose.
+- Prose filter: line-based heuristics (tables, code, equations, reference entries), code fences, a reference-section heading (everything after it is a reference), and a repeated line of 5+ words. Headings and captions count as prose. A prose block of under 10 words between non-prose lines (for example text between code lines) is a fragment: not scored and not counted towards the 50-word rule, unless it is the text's only block. Found in the M1 smoke test, where a docstring's code examples cut its prose into 17 chunks.
 - Chunking: sentence units (terminal punctuation or newline), greedy packing to ≤ 256 tokens; a chunk ends at the last paragraph end inside it when that keeps at least half the limit; a last chunk under 64 tokens is rebalanced with the one before it.
 
 ## Corpus-builder constants (fixed now, used from M2)

@@ -15,6 +15,7 @@ from dataclasses import dataclass
 MIN_PROSE_WORDS = 50
 RELIABLE_WORDS = 150
 REPEAT_MIN_WORDS = 5
+MIN_BLOCK_WORDS = 10  # a prose block this short between non-prose lines is a fragment, not scored
 
 _ALPHA_WORD = re.compile(r"[^\W\d_]{2,}")
 _ANY_WORD = re.compile(r"\w+")
@@ -128,8 +129,8 @@ class ProseView:
                     seen.add(key)
             self.segments.append(Segment(start, end, kind))
 
-    def prose_blocks(self):
-        """[(start, end)]: maximal runs of prose lines (blank lines inside a run allowed), trimmed of whitespace."""
+    def _blocks(self):
+        """[(start, end, n_words)] of maximal runs of prose lines (blank lines inside a run allowed)."""
         blocks, cur = [], None
         for seg in self.segments:
             if seg.kind == "prose":
@@ -142,17 +143,29 @@ class ProseView:
                 cur = None
         if cur:
             blocks.append(tuple(cur))
-        return blocks
+        return [(a, b, len(_ANY_WORD.findall(self.text[a:b]))) for a, b in blocks]
+
+    def prose_blocks(self):
+        """[(start, end)] of the prose blocks that are scored: runs of prose lines with at least MIN_BLOCK_WORDS
+        words, or the only block of the text."""
+        bl = self._blocks()
+        return [(a, b) for a, b, n in bl if n >= MIN_BLOCK_WORDS or len(bl) == 1]
 
     def prose_words(self):
-        return sum(len(_ANY_WORD.findall(self.text[s.start:s.end])) for s in self.segments if s.kind == "prose")
+        """Words in the scored prose blocks (the abstention rule counts these)."""
+        return sum(len(_ANY_WORD.findall(self.text[a:b])) for a, b in self.prose_blocks())
 
     def counts(self):
-        """Number of non-blank lines of each kind."""
+        """Number of non-blank lines of each kind; prose lines in fragments (short blocks) count as "fragment"."""
+        scored = self.prose_blocks()
         out = {}
         for s in self.segments:
-            if s.kind != "blank":
-                out[s.kind] = out.get(s.kind, 0) + 1
+            if s.kind == "blank":
+                continue
+            k = s.kind
+            if k == "prose" and not any(a <= s.start and s.end <= b for a, b in scored):
+                k = "fragment"
+            out[k] = out.get(k, 0) + 1
         return out
 
 

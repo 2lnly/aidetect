@@ -132,16 +132,26 @@ def test_repeated_paragraphs_not_scored():
     kinds = [s.kind for s in v.segments if s.kind != "blank"]
     assert kinds == ["prose", "prose", "repeat", "prose", "prose"]
     blocks = v.prose_blocks()
-    assert len(blocks) == 2 and all(text[a:b].strip() == text[a:b] for a, b in blocks)
+    assert len(blocks) == 1  # the two short lines after the repeat form a fragment under MIN_BLOCK_WORDS
+    assert v.counts() == {"prose": 2, "repeat": 1, "fragment": 2}
+    assert all(text[a:b].strip() == text[a:b] for a, b in blocks)
 
 
 def test_reference_section_and_fences():
     text = ("Essay text here that is long enough to matter for this test.\n\n```\nprint(1)\n```\n\n"
-            "More prose after the code block.\n\nReferences\n\nAnything after this heading is a reference.")
+            "More prose after the code block, long enough to be scored.\n\nReferences\n\nAnything after this heading is a reference.")
     v = ProseView(text)
     assert v.counts() == {"prose": 2, "code": 3, "reference": 2}
     assert [text[a:b] for a, b in v.prose_blocks()] == ["Essay text here that is long enough to matter for this test.",
-                                                        "More prose after the code block."]
+                                                        "More prose after the code block, long enough to be scored."]
+
+
+def test_fragments_between_code_lines_not_scored():
+    text = "A real paragraph of prose that is long enough to count as a block here.\n>>> x = f(1)\nok\n>>> y = 2\n"
+    v = ProseView(text)
+    assert [text[a:b] for a, b in v.prose_blocks()] == [text.split("\n")[0]] and v.counts()["fragment"] == 1
+    single = "Just a few words."
+    assert ProseView(single).prose_blocks() == [(0, len(single))]  # the only block is kept (abstention decides)
 
 
 def test_abstention_threshold():

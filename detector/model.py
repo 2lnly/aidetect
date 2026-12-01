@@ -53,6 +53,8 @@ def pick_thresholds(s, human_mask, references, fprs):
     thr, src = {}, {}
     for f in fprs:
         cand = {name: threshold_at_fpr(s[m], f) for name, m in refs.items() if np.asarray(m).sum() >= 100}
+        if not cand:  # [new] guard: the recovered code failed here with an opaque max() error
+            raise ValueError("pick_thresholds: no human reference set has at least 100 texts")
         name = max(cand, key=cand.get)
         thr[f], src[f] = cand[name], name
     return thr, src
