@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:058",
+ "batch": "g5_haiku_test",
+ "task": "058",
+ "text": "Subject: Thanks for today, and a quick follow-up\n\nHi [Name],\n\nThanks so much for taking the time to meet with me today. I really enjoyed hearing more about the team and the work you're doing on the [project/product], and it made me even keener on the role.\n\nI just wanted to follow up and say I'm still very interested. Our conversation about [specific topic discussed] stuck with me, and I've been thinking about a couple of ideas that might be useful for the next stage. I'm happy to share them if it would be helpful.\n\nPlease let me know if you need anything else from me, such as references or a work sample. I'm around all week, so I can fit in whatever works best for you.\n\nThanks again, and I hope you have a good rest of your week.\n\nBest,\n\n[Your name]\n[Phone number]",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an email to a hiring manager about following up after an interview. Casual tone please.",
+ "inputs": null,
+ "genre": "email",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 145
+}

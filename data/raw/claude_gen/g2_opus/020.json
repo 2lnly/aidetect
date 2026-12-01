@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_opus:020",
+ "batch": "g2_opus",
+ "task": "020",
+ "text": "Here's a cover letter template for a summer camp counsellor role. Fill in the bracketed parts with your own details.\n\n---\n\n[Your Name]\n[Your Address]\n[City, Postcode]\n[Email] | [Phone Number]\n\n[Date]\n\n[Camp Director's Name]\n[Camp Name]\n[Camp Address]\n\nDear [Mr/Ms Last Name],\n\nI am writing to apply for the Summer Camp Counsellor position at [Camp Name]. Having spent [number] summers as a camper myself, I know how much a good counsellor can shape a child's experience, and I would love the chance to give that same experience to a new group of campers.\n\nOver the past [two] years, I have gained experience working with children in several different settings. As a volunteer assistant coach for an under-10s [football] team, I helped plan weekly training sessions, kept energy levels up during long Saturday mornings, and learned how to encourage children of different abilities so that everyone felt part of the team. I have also babysat regularly for families in my area, looking after children aged [3 to 11]. This has taught me patience, responsibility, and how to stay calm and adapt when plans change at the last minute.\n\nI hold current certification in [First Aid and CPR] and [lifeguarding / swimming], and I take the responsibility of keeping campers safe very seriously. At the same time, I believe camp should be fun. I enjoy bringing creativity to activities, whether that means running a scavenger hunt, organising a talent show, or turning a rainy afternoon into an arts and crafts session. I can also offer [any specific skills, e.g. guitar, hiking, drama, a particular sport].\n\nI am especially drawn to [Camp Name] because of [something specific about the camp, e.g. its focus on outdoor education, its inclusive programme, or its leadership training for older campers]. I would be excited to contribute to that, and to work as part of a team of counsellors who support one another throughout the summer.\n\nI am available from [start date] to [end date] and would welcome the opportunity to discuss how I could contribute to your camp. Thank you for your time and consideration, and I look forward to hearing from you.\n\nYours sincerely,\n[Your Name]\n\n---\n\n**A few suggestions:**\n\n- **Research the camp.** The paragraph about why you want to work there is often what makes a letter stand out, so mention something real from their website or programme.\n- **Use your strongest examples.** If you've done youth work, tutoring, Scouts or Guides, Sunday school, or anything else involving children, swap it in for the examples above.\n- **Keep it to one page.** Camp directors often read a lot of applications in a short space of time.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a cover letter for a summer camp counsellor position.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 443
+}

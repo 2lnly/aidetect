@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_opus:035",
+ "batch": "g2_opus",
+ "task": "035",
+ "text": "Good news is you don't need much at all anymore. When I started I had maybe $50 a month to put aside and it still added up over a few years. Here's roughly the order I'd go in:\n\nFirst, sort out the boring stuff. If you've got credit card debt at 20%+ interest, paying that off beats basically any investment you could make. And try to have a small emergency fund (even a few hundred bucks) in a savings account so you're not forced to sell your investments the first time your car breaks down.\n\nAfter that, if your job has a 401k (or pension, depending on where you are) with an employer match, put in at least enough to get the full match. It's free money and nothing else comes close.\n\nThen for actual investing, open an account with a low-cost broker. Fidelity, Schwab, Vanguard are the usual ones in the US. Most of them have no minimum and let you buy fractional shares now, so you can literally invest $10 at a time. If you're eligible for a Roth IRA, that's a great account to start in because the growth is tax free later.\n\nWhat to buy: for most people starting out, a broad index fund is honestly all you need. Something that tracks the whole US market or the S&P 500, or a total world fund if you want it even more spread out. Fees should be really low, like under 0.1%. You're basically buying a tiny piece of hundreds or thousands of companies at once so you're not betting on any one of them.\n\nThe thing that actually matters most is consistency. Set up an automatic transfer every payday, even if it's $25, and then mostly leave it alone. The market will drop at some point, sometimes a lot, and the hardest part is not panic selling when it does.\n\nStuff I'd avoid when you're starting out:\n- picking individual stocks because someone on reddit or tiktok is hyping them\n- options, crypto day trading, anything with \"leverage\" in the name\n- apps that make it feel like a game, they want you trading a lot\n- anyone promising guaranteed returns\n\nIf you want to read more, \"The Simple Path to Wealth\" by JL Collins is a pretty easy read and explains the index fund approach better than I can. The Bogleheads forum wiki is also really good and free.\n\nHonestly the amount you start with matters way less than starting early and sticking with it. Good luck!",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Someone on a forum asked: \"How do I start investing with little money?\" Write a helpful reply. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 422
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:020",
+ "batch": "g4_sonnet",
+ "task": "020",
+ "text": "The first program I ever wrote that did something useful was a spreadsheet macro that stopped my dad from double-booking the family minibus. He ran a small youth football team, and every weekend somebody ended up stranded. I was thirteen, I had no idea what I was doing, and I copied half of it from a forum. It broke constantly. But on the Saturday it worked, nobody was late, and I remember feeling that code was less about computers than about removing small annoyances from other people's lives.\n\nThat idea has stayed with me, though it has had to survive a lot of failure. At fourteen I tried to build a chess engine and gave up after three weeks, when my evaluation function decided that the best move in every position was to sacrifice the queen. I came back to it a year later, after reading about minimax and alpha-beta pruning, and rewrote it from scratch. It still loses to my grandfather, who plays in a Tuesday club, but it now beats me. I count that as progress.\n\nMost of what I know I learned in a slightly haphazard way. I worked through the CS50 lectures over one summer, then spent months stuck on a recursion problem until I finally drew the call stack on the back of a cereal box and saw it. My A-level maths and physics have helped, particularly the parts that involve modelling something messy with something clean. Last year I volunteered at a local library, helping older people with their phones and email. It taught me more about software design than any course. Someone who cannot find the \"back\" button is not stupid; the interface has failed them.\n\nThat experience pushed me towards the human side of computing. I am interested in how systems fail, how people misuse them, and why a technically perfect tool can still be useless. I would like to explore this through areas such as human-computer interaction and software engineering, but I am also keen on the theory beneath it, such as algorithms and computational complexity, which I have only started to glimpse through a few online lectures.\n\nOutside academics I run, badly, and play bass in a band that has performed twice, once to a crowd mostly made up of our parents. Both have taught me to practise slowly and accept being worse than the people around me.\n\nI want to study computer science because I want to keep building things that matter to someone, and to do it with more rigour than a forum post and a lot of luck.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a personal statement for a computer science degree. Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "personal_statement",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 431
+}

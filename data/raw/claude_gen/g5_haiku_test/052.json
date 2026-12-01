@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:052",
+ "batch": "g5_haiku_test",
+ "task": "052",
+ "text": "Okay so this is basically my intro for the EE. My research question is how land use affects microclimate across a city, and I'm looking at temperature and humidity in different parts of the city.\n\nCities are usually warmer than the countryside, which is called the urban heat island effect. Lots of people know this but it's not always clear why some parts of a city are hotter than others. I thought it would be interesting to look at this in more detail, especially because the difference between a park and a car park on the same street can be quite big.\n\nI picked my study area because it has a mix of parkland, residential streets and a large industrial and retail zone close together. That means I can compare really different surfaces without having to travel too far. The idea is that concrete and asphalt absorb and hold heat, while vegetation and water tend to cool the air through shade and evaporation. So I expect the retail zone to be hottest and the park to be coolest, but I want to actually measure it rather than just assume.\n\nI'm using handheld sensors at set points on three different days, at the same time of day, to keep things fair. I'll record temperature and humidity and then compare the averages for each land use type. I know three days is not a lot, and weather could change things, so I'll mention that in my limitations.\n\nHopefully this will show something useful about how planning decisions, like where to put trees, could make a difference to people living in hot areas. Anyway that's the plan, let me know what you think of the structure.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write the introduction to my Extended Essay in Geography. RQ: How does land use affect microclimate across a city? Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "ib_ee",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 283
+}

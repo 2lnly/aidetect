@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:035",
+ "batch": "g5_haiku_test",
+ "task": "035",
+ "text": "Okay, so dark matter is basically the name we give to something we can't see but know is there, because of how things move.\n\nHere's the short version. When astronomers measure how fast stars orbit near the edge of a galaxy, they expect those stars to slow down, like how outer planets orbit the Sun more slowly than Mercury. They don't. The outer stars move about as fast as the inner ones. That means there's way more mass holding the galaxy together than we can actually see in light, gas and dust.\n\nThe same thing shows up in galaxy clusters, where galaxies are zooming around way faster than the visible stuff should allow, and in how light from far-off objects bends around massive clumps on its way to us. All of it points to some extra mass that doesn't emit, absorb or reflect light, which is why we call it \"dark.\"\n\nNobody has actually detected a dark matter particle yet. Physicists have a bunch of candidates, like WIMPs and axions, and there are huge experiments buried deep underground and in space trying to catch one. So it's still a bit of a mystery, but a pretty well-supported one.\n\nRough estimate: it's about five times more common than ordinary matter in the universe. Which is kind of wild, because all the stuff we're made of, planets and stars included, is the minority.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Explain what dark matter is. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "explainer",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 231
+}

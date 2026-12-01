@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_opus:015",
+ "batch": "g2_opus",
+ "task": "015",
+ "text": "This one comes to just over 300 words:\n\nFew aspects of the post-war settlement caused more lasting bitterness in Germany than the Treaty of Versailles. Signed in 1919, it contained Article 231, the war guilt clause, which placed the blame for the conflict on Germany and its allies and gave the victors a legal basis for demanding compensation. The final bill, announced by the Reparations Commission in 1921, came to £6.6 billion. Since German representatives had played no part in drawing up the terms, the treaty was widely condemned as a \"diktat\" – an imposed peace rather than a negotiated one. The sense of humiliation ran deeper than money. Many Germans believed their army had never truly been beaten in the field, so being branded the aggressor felt like an injustice, and the politicians who signed the treaty were seen as having betrayed the nation. Economic crisis sharpened these feelings. Germany's economy had been badly strained by the war, and when it fell behind on payments in 1923, French and Belgian troops occupied the Ruhr, its industrial heartland. The government responded by printing money to support striking workers, and the result was hyperinflation so extreme that by November a loaf of bread cost around 200 billion marks. Wages and savings became almost worthless, and ordinary people found it easy to trace their suffering back to Versailles. Hitler recognised the political value of this anger. His speeches returned to the treaty again and again, presenting it as proof that the Weimar leaders had sold Germany out and promising that a strong nation would tear it up. Historians still debate how harsh the treaty really was, but its significance lies as much in how Germans perceived it as in its actual terms. By sustaining a widespread sense of injustice, it gave Hitler a ready-made grievance to exploit.\n\nIf your essay is about the causes of Hitler's rise to power, you might want to finish with a sentence that weighs Versailles against other factors, such as the Great Depression, so the paragraph links clearly back to your overall argument.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Here are my notes. Write a paragraph for my history essay from them, about 300 words.\n\n- Treaty of Versailles 1919\n- war guilt clause, reparations £6.6bn\n- Germans felt humiliated (\"diktat\")\n- economy weak, hyperinflation 1923\n- Hitler used it in speeches",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 346
+}

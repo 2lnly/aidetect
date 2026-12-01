@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:032",
+ "batch": "g5_haiku_test",
+ "task": "032",
+ "text": "## Reflection: Tutoring younger students in maths\n\nThis term I started tutoring two Year 5 pupils on Tuesday afternoons, mostly on fractions and long division. I went in thinking I would mainly be explaining the work. In practice I spent most of the first session just trying to find out what each of them already understood, which turned out to be more useful than I expected.\n\nOne of the pupils, who I will call Amira, got stuck on the idea that a half of 10 and a half of 12 were \"the same kind of thing.\" Her answers were technically wrong but internally consistent, so I had to slow down and ask her to show me how she got there. Drawing bars on paper worked better than my explanation had. When she finally saw that she was halving the whole amount each time, she said \"oh, it's just sharing,\" and I felt a small but real sense that the explanation had landed in her terms rather than mine.\n\nThe second pupil was harder to read. He answered quickly and confidently, and I assumed he understood, until a worksheet showed he had been guessing the answers to every second question. I had to change my approach and stop accepting speed as a sign of understanding. We now do one problem out loud before he writes anything down.\n\nWhat I have taken from this for my nursing practice is the importance of checking understanding rather than assuming it. In placements, patients and relatives often nod along to explanations about medication or discharge plans without really following them. The tutoring has made me more willing to ask a simple question back, such as \"what do you think will happen next?\", before I move on.\n\nI also noticed how much patience matters and how easily I lost it. On the second Tuesday I snapped at Amira when she rushed a question, and I could see her shut down. I apologised and we started again. I want to be more consistent about that kind of self-regulation, both with children and with patients who are frightened or in pain.\n\nNext term I plan to write a short set of questions I can use to check understanding in any teaching situation, and to ask my placement mentor whether there is a version of that approach I could use with patients.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a reflection for my nursing portfolio about tutoring younger students in maths. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "reflection",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 393
+}

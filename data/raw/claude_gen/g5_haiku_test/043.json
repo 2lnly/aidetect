@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:043",
+ "batch": "g5_haiku_test",
+ "task": "043",
+ "text": "CAS reflection: coaching the Under-11s\n\nThis term I took on coaching the Under-11s football team at our local club, which I had mostly thought about as a way to get my Creativity and Service hours sorted. It ended up being a lot harder and more interesting than that.\n\nFor the first few weeks I basically just ran drills and told the kids where to stand. The problem was that half of them were bored and the other half were confused, and I could not work out why. Our assistant coach, who has done this for about ten years, pointed out that I was talking at them for way too long before they got a ball. So I cut the explanations down to about thirty seconds and started putting them into small games straight away. Attendance went up almost immediately, which honestly surprised me.\n\nThe bit I found hardest was dealing with a kid called Tom (not his real name) who kept walking off the pitch when he got frustrated. At first I just told him off, which obviously did not help. After talking to his mum I realised he was mostly embarrassed when he made mistakes in front of the others. So I started giving him a specific job to focus on in every game, and I praised the effort rather than the goals. By the end of term he was the one encouraging the others when they messed up, which I did not expect at all.\n\nLooking back, I think the main thing I learned is that coaching is less about knowing football and more about working out what each kid needs to actually enjoy playing. I also got better at admitting when my first idea was wrong, which is a skill I want to keep using at university and in future volunteering.\n\nNext term I want to get a qualification in basic first aid for sport, since I realised I had no idea what to do if someone got hurt in a game. I have already booked the course.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a CAS reflection about coaching a younger football team. Write it like a IB Diploma student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "cas",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 341
+}

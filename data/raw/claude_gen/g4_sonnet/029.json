@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:029",
+ "batch": "g4_sonnet",
+ "task": "029",
+ "text": "okay so i started actually paying attention to how much money i spend on food and honestly it was kind of scary. like i was spending so much on snacks and random stuff that i didnt even need. so here's what i've figured out about saving money on groceries, from a teenager who is not a pro at this\n\n**1. Make a list and actually stick to it**\n\nthis sounds so obvious but it really works. if i go into the store without a list i always come out with chips, candy and some random thing i saw near the checkout. if i write it down before i go, i usually just buy what's on it. my mom says never go shopping when you're hungry and she's right. everything looks good when your stomach is growling.\n\n**2. Buy the store brand**\n\ni used to think name brands were better but honestly store brand cereal, pasta, and stuff like that tastes the same to me. my friend said the same thing. its usually like 20-30% cheaper too. the only thing i still get the real brand for is peanut butter because i'm picky.\n\n**3. Check the unit price**\n\nthe little price tag on the shelf has a price per ounce or per item on it. the big package isn't always cheaper! i learned this the hard way when i bought a \"family size\" thing that cost more per ounce than the small one. now i check that number before i put anything in the cart.\n\n**4. Don't buy too many snacks**\n\nthis is my biggest problem lol. snacks add up so fast. i try to make my own, like popcorn on the stove is way cheaper than microwave popcorn bags or chips. you can also buy a big bag of pretzels or something and put them in smaller bags yourself.\n\n**5. Cook at home more**\n\neating out or getting takeout is so much more expensive than cooking, even if you're just making pasta or rice and beans. my family cooks a big batch of something on Sunday and we eat the leftovers for a few days. it also means less food gets thrown away which is wasting money too.\n\n**6. Use the apps and coupons**\n\na lot of stores have an app with coupons and its free. i didn't think it would matter but i saved like $6 last time just by clicking on some deals before checkout. also look at the sale flyer, you can plan what you eat around what's on sale.\n\n**7. Frozen fruits and veggies are fine**\n\nfresh stuff goes bad super quick and then you throw it away. frozen is usually cheaper and lasts way longer, and they're still healthy. i put frozen berries in my yogurt all the time.\n\nso yeah that's pretty much it. i'm not saying i'm perfect at it, i still buy a drink or something I don't need sometimes. but if you try even a few of these you will probably notice a difference in your bank account. let me know if you have any other tips, i'm always looking for ways to save more!",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a blog post about how to save money on groceries. Write it like a high school student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "blog",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 524
+}

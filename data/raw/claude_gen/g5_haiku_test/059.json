@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:059",
+ "batch": "g5_haiku_test",
+ "task": "059",
+ "text": "Okay so the question is \"How do we decide which knowledge is worth preserving?\" and honestly I think it's a more tricky one than it first looks. Like, we kind of assume some things are obviously worth keeping (cures for diseases, Shakespeare) but then who gets to decide that? And what about knowledge that gets lost by accident?\n\nI think the first thing to notice is that preserving knowledge isn't free. Libraries and archives have limited space and money, so someone has to choose. Historically, a lot of what we have today survived because of who was in power. The Library of Alexandria is the classic example, although historians argue about how much was actually lost and when. What we do keep is shaped by the people who had the resources to copy and store it, which means that the record is already filtered before anyone decides what to keep on purpose.\n\nThis connects to the idea of the knower. Whose knowledge counts? For a long time, a lot of knowledge from colonised communities, oral traditions and women's domestic skills was simply not written down by the institutions that were recording things. So when we talk about \"worth preserving\", we are often really talking about what the dominant group already considered valuable. Archives are not neutral, and recent work in archival studies has pushed back on the idea that they just store facts.\n\nOn the other hand, there is a strong argument that some knowledge should be kept because it is useful. Medical research, engineering data and climate records are obvious cases where losing information could cause real harm. Here the question is less about power and more about usefulness and reliability, which are easier to judge.\n\nI think the best answer is that we decide by combining these criteria: usefulness, how unique the knowledge is, and whether it represents perspectives that would otherwise disappear. None of these is perfect, and they can pull against each other. A medical study might be useful but outdated, while a folk recipe might be unscientific but culturally important.\n\nSo I'd say the decision is never purely objective. It depends on values, and we should be honest about whose values are being used. Going back to the title, the question is not just which knowledge is worth keeping, but who gets to keep it.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a TOK essay on the prescribed title: \"How do we decide which knowledge is worth preserving?\" Casual tone please.",
+ "inputs": null,
+ "genre": "tok",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 390
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:031",
+ "batch": "g4_sonnet",
+ "task": "031",
+ "text": "Congrats on starting the apartment hunt! Here's what I'd prioritise, roughly in order of how much they affect day-to-day life.\n\n**Budget and total cost**\n- Rent should ideally be no more than about 30% of your gross income.\n- Ask what's *not* included: utilities, internet, parking, trash, pest control, amenity fees. Also ask about the security deposit, application fees and any move-in costs.\n- Check how much rent can go up when the lease renews.\n\n**Location**\n- Time the commute during rush hour, not on a quiet Sunday.\n- Visit the neighbourhood at night and on a weekend to check noise, parking and how safe it feels.\n- Look at what's within walking distance: groceries, public transit, pharmacy.\n\n**Condition of the unit**\n- Run the taps and flush the toilet to check water pressure and drainage.\n- Open and close every window and door, and check that the locks work.\n- Look for signs of water damage, mould, or pests (stains on ceilings, droppings, musty smell).\n- Test the outlets, heating and air conditioning, and check your phone signal in every room.\n- Ask about the age of the appliances and who fixes them when they break.\n\n**The building and landlord**\n- Look up reviews of the landlord or property management company. Slow repairs are a very common complaint.\n- Ask how maintenance requests are handled and how fast they typically get done.\n- Find out about laundry (in-unit, in the building, or nearby), storage, and package delivery.\n- Ask the neighbours how they like living there if you can.\n\n**The lease**\n- Read it fully before signing. Pay attention to the policy on breaking the lease early, subletting, pets, guests and renewal terms.\n- Get any promises (repairs, repainting, new appliances) in writing.\n- Take photos or a video of the apartment on move-in day and note existing damage, so you aren't charged for it later.\n\n**Other things worth checking**\n- Noise: ask which units are above, below and next to you, and listen for traffic or neighbours.\n- Natural light and which direction the windows face.\n- Renter's insurance, which is cheap and sometimes required.\n- Whether the rent is negotiable, especially in slower seasons like winter.\n\nFinally, don't feel pressured to sign on the spot, even if the agent says it'll be gone tomorrow. If something feels off, trust that. It's much easier to keep looking than to be stuck in a bad lease for a year.\n\nGood luck! If you tell us your city and budget, people here can probably give more specific advice.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Someone on a forum asked: \"What should I look for in a first apartment?\" Write a helpful reply.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 428
+}

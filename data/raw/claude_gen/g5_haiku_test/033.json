@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:033",
+ "batch": "g5_haiku_test",
+ "task": "033",
+ "text": "**Review: Beginner acoustic guitar (bought about 4 months ago)**\n\nI bought this guitar in the spring after a few weeks of borrowing my flatmate's, and I've been playing it most evenings since. Four months in, here's my honest take.\n\nThe good first. It came set up better than I expected for the price. The strings didn't buzz much at the first fret and the action (how high the strings sit off the neck) was low enough that barre chords didn't make my hand want to quit. The body is a decent size, not too big for a smaller person, and the finish has held up even though I've knocked it against the doorframe a couple of times.\n\nThe sound is fine. It's not warm or full like the guitars in the shop I tried, but for practising it's more than enough, and friends have said it sounds better than I do, which is probably true.\n\nThe downsides. The tuning pegs slip a little if you tune up hard, so I now bring each string up to pitch gently and then check it again after a few minutes. The nut (the little piece at the top of the neck) was cut a bit wide, and I had a few strings buzz on the high E until I rubbed some graphite into the slot. That's a fix I had to find out about myself from a forum, which is annoying for someone who doesn't know what a nut is.\n\nWould I buy it again? Yes, mostly. If you're a complete beginner who wants something to learn on without spending a lot, it does the job. If you're planning to play in a band or record, I'd save up for something with a better top and tuners, because you'll outgrow this one.\n\nThree stars. Solid for the price, a few small annoyances that I'm glad I learned to sort myself.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a review of a beginner's acoustic guitar I bought a few months ago. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 317
+}

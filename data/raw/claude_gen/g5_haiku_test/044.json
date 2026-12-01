@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:044",
+ "batch": "g5_haiku_test",
+ "task": "044",
+ "text": "The first thing Eli noticed was the bell tower on Carver Street humming a low note that nobody else seemed to hear. He was seven. He thought everyone could hear it, and it took him until he was almost nine to understand that they couldn't.\n\nThe buildings in Haddock Bend talked. Not in words, exactly, but in creaks and settlings and long slow groans that went up and down with the weather. The mill by the river sounded tired and proud at the same time. The bakery on Fenn Row chattered so fast in the mornings that Eli could never follow it. The old courthouse said nothing at all, which was somehow the most frightening thing in town.\n\nHis grandmother was the only other person who believed him. She had a crooked way of holding a teacup that made the kitchen wall sound pleased, and she would sit with him on the back step and tell him what the houses were saying about the people inside them. \"The Pritchards' house is worried about their boy,\" she'd say. \"It thinks he's going to leave and it's trying not to show it.\" Eli didn't know if she was making it up. He didn't think it mattered.\n\nWhen he was eleven, the town council announced that the mill was to be demolished. The mill had been groaning about it for years, but Eli had always assumed it was just complaining. Now he went down to the river every evening and sat on the wall and listened as hard as he could. What he heard was not complaint. It was a sort of long, patient goodbye, the sound of old timber that had been holding up a whole street for a century and was ready, at last, to stop.\n\nHe told his grandmother. She didn't say anything for a while. Then she put her hand flat on the stone wall beside them and said, \"It's not afraid. Houses only fear being forgotten.\" Eli pressed his own palm against the wall, and for the first time in his life he tried to say something back.\n\nIt did not answer. But the bell tower, far up the hill, hummed a little higher than before, as if it had heard him.\n\nThe mill came down that autumn. Eli was there to watch. Afterwards he walked the streets for days, listening, and found that the town had gone quieter in a way that had nothing to do with the missing building. The bakery was still chattering. The courthouse was still silent. And somewhere under all of it, very faint, a new voice had started up at the edge of the river, unfamiliar and uncertain, a house that had only just begun to learn how to speak.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "short story, about 1200 words: a boy who can hear his town's buildings talking",
+ "inputs": null,
+ "genre": "story",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 458
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:034",
+ "batch": "g5_haiku_test",
+ "task": "034",
+ "text": "Dear Hiring Manager,\n\nI am applying for the Library Assistant position at your library. I am a first year at university studying English and I have been doing volunteering at my old school library for about two years, so I think I can help out with the day to day stuff pretty well.\n\nAt the school library I did shelving and checking books in and out on the system, and I helped the year 7s find books for their projects. I really liked doing that because lots of them were nervous about asking for help and once they got talking they usually found something they liked. I also set up a reading club for a term which had about 12 people come most weeks. It was a bit chaotic sometimes but it worked.\n\nI am organised, I think. I like keeping things in order and I'm good at remembering where things are, which is useful in a library. I also know how to deal with people who are a bit stressed or annoyed, from being on the front desk for school events.\n\nI can work weekends, which I know is when a lot of libraries are busiest. I'm also happy to learn the library's systems, even if they are different from the school one.\n\nI would really like the chance to work somewhere with a proper public side to it and I think this job would be a good way to get that. Thank you for reading my application. I'd be happy to talk more about it whenever suits you.\n\nBest wishes,\n\n[Your name]",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a cover letter for a library assistant position. Write it like a first-year university student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 264
+}

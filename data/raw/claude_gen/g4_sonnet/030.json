@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:030",
+ "batch": "g4_sonnet",
+ "task": "030",
+ "text": "Honest answer first: nobody knows for sure why we dream. Scientists have a few good ideas, though, and they're fun to go through.\n\nHere's the basic setup. You dream mostly during a stage of sleep called REM (rapid eye movement), when your brain is nearly as active as when you're awake, but your body is mostly paralysed so you don't act things out. You have several REM periods a night, and you dream in other stages too, just less vividly. Most dreams are forgotten within minutes of waking up, which is why it feels like you only dream sometimes. You probably dream every night.\n\nSo what's it for? The main theories:\n\n**Memory sorting.** While you sleep, your brain seems to replay the day and decide what to keep and what to throw out. Dreams might be what this looks like from the inside, a messy side effect of your brain filing things away. This is why you often dream about things from the last day or two. Studies show that people who sleep after learning something tend to remember it better.\n\n**Emotional processing.** Some researchers think dreams help us deal with feelings. During REM sleep the stress chemicals in your brain drop, so you may be able to go over upsetting stuff without as much anxiety. That might explain why a problem often feels smaller after a night's sleep.\n\n**Practice for real life.** One idea is that dreams are a kind of simulator. Lots of dreams involve being chased, falling or being unprepared for a test, and the thought is that rehearsing threats in a safe place might help you deal with them awake. Not everyone buys this, because plenty of dreams are just weird and have nothing to do with danger.\n\n**Random noise.** Another view, the activation-synthesis theory, says dreams don't mean much at all. Your brain stem fires random signals while you sleep, and the thinking part of your brain tries to turn them into a story. That would explain why dreams jump around and make no sense: your brain is making up a plot for static.\n\nRight now, the most likely answer is a mix. Sleep does several useful jobs for your brain, and dreaming is probably tied to some of them, even if the content is partly accidental. And that bit about dreams having secret meanings, like Freud thought? There's no good evidence for it, though dreams do tend to pull from what's on your mind.\n\nSo if someone asks you why we dream, a fair answer is: probably to help the brain sort memories and handle emotions, and the strange stories are what that process looks like from the inside. But we're still working it out.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Can you explain why we dream to someone with no background? Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "explainer",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 451
+}

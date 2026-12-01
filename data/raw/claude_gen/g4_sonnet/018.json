@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:018",
+ "batch": "g4_sonnet",
+ "task": "018",
+ "text": "**Report: Sleep, Phones and School Performance Among Students**\n\n**Background**\n\nThis short report presents findings from a survey of 120 students on how much they sleep during the school week and what keeps them up.\n\n**Results**\n\nThe survey suggests that sleep deprivation is widespread. Almost two thirds of respondents (64%) said they usually get less than seven hours of sleep on school nights, well short of what is recommended for people of their age.\n\nWhen asked about the cause, the most common answer was phone use in bed. Students described staying up to scroll, watch videos or chat, often long after they intended to switch off.\n\nThere are also hints that this has academic consequences. Some responses pointed to lower grades in morning lessons, when tiredness is likely to be at its worst. However, the survey only collected self-reported information, so it cannot show that lack of sleep is the cause. Comparing sleep data with real attainment figures would be needed to confirm the connection.\n\n**Discussion**\n\nThe findings are consistent with wider research linking evening screen use to later bedtimes and poorer sleep quality. Because the figures come from one group of 120 students and rely on memory and honesty, they should be treated as an indication rather than a firm conclusion.\n\n**Recommendation**\n\nI recommend that a rule be introduced asking students to stop using phones after 10pm on school nights. To make this realistic, it could be supported by information for students and parents about sleep, and by suggestions such as keeping phones charging outside the bedroom. A second survey a few months later could check whether students are sleeping more and whether morning performance improves.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "can you write a short report from my notes?\n- survey of 120 students\n- 64% sleep under 7 hours on school nights\n- phones in bed main reason\n- lower grades in morning classes?\n- recommend: no phones after 10",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 276
+}

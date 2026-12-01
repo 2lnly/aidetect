@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:036",
+ "batch": "g5_haiku_test",
+ "task": "036",
+ "text": "Personal Statement: Medicine\n\nI first understood what a doctor actually does on a wet Tuesday night, when my younger brother had a asthma attack and I sat in the back of the ambulance holding the oxygen mask while the paramedic talked to him in a calm voice that I didn't know people could have in emergencies. He was fine. I was not, for about a week afterwards. What stayed with me was less the fear than the way the paramedic kept explaining, step by step, what she was doing and why. I wanted to be able to do that.\n\nSince then I have tried to find out what medicine really involves, beyond the TV version. I shadowed a GP for three afternoons at my local surgery and spent most of it watching her listen. Patients would come in with a list of symptoms and a worry they hadn't quite said out loud, and she would spend the first few minutes just letting them talk before touching the keyboard. I came away thinking that the diagnosis was often the easy part, and that the harder skill was making someone feel heard enough to tell you the truth.\n\nOutside of that, I volunteer as a befriender for older people through a local charity, which means visiting a retired teacher every Thursday. We mostly talk about the history of our town and her garden. Some weeks she is sharp and funny, and some weeks she is tired and forgets what we talked about the week before. I have learned to be patient with that and to keep the conversation going without making it feel like a test. I think that experience has taught me more about communication than any textbook.\n\nI'm also drawn to the science. I particularly enjoyed my biology A-level, where we spent a term on how the immune system responds to infection, and I have been reading about vaccine development in my own time. I like the idea that the same careful thinking that goes into a lab experiment can end up shaping how one person, sitting in a clinic chair, is treated.\n\nI know medicine asks a lot. I expect long shifts, difficult conversations and days that will test me. I would like to be the kind of doctor my brother's paramedic was: clear, steady, and willing to explain.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a personal statement for a medicine degree. Casual tone please.",
+ "inputs": null,
+ "genre": "personal_statement",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 390
+}

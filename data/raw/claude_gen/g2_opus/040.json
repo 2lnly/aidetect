@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_opus:040",
+ "batch": "g2_opus",
+ "task": "040",
+ "text": "Here's a relaxed one you can tweak. Just swap in the names and a story or two of your own:\n\n---\n\nHey everyone! For those who don't know me, I'm [Your Name], and I've been friends with [Friend] since [how you met, e.g., \"we got stuck on the same terrible group project in college\"]. So, roughly [X] years of putting up with each other.\n\nI'll keep this short, because I know the bar's open and nobody came here to listen to me talk.\n\nWhen [Friend] first mentioned [Partner], I didn't think much of it. [Friend] has had, let's say, a few \"this could be something\" moments over the years. But this time was different. They kept bringing [Partner] up. Like, constantly. We'd be talking about literally anything — football, dinner plans, the weather — and somehow it'd circle back to \"oh, [Partner] said this funny thing.\" At some point I just accepted that this was my life now.\n\nThen I actually met [Partner], and it all made sense. [Partner], you're [something genuine, e.g., \"ridiculously kind,\" \"the only person who can beat [Friend] at Mario Kart,\" \"way too good for this guy\"], and honestly, you make my friend a better version of themselves. They're calmer, happier, and they've finally learned to [funny small thing, e.g., \"reply to texts within the same week\"]. So thank you for that. Seriously.\n\n[Optional short story: one quick moment that shows what they're like together, like a trip, a disaster dinner, or the time you saw them handle something as a team.]\n\nWhat I love about you two is that you don't make a big deal of things. You're just good together, in the easy, laughing-at-the-same-dumb-stuff way. And that's the kind of thing that lasts.\n\nSo if everyone could grab a drink and raise it up...\n\nTo [Friend] and [Partner]: may your Wi-Fi always be strong, your arguments always be short, and your life together be as fun as this party's about to get. Cheers!\n\n---\n\nShould take about 2–3 minutes out loud. If you tell me a bit about the couple (how they met, inside jokes, anything embarrassing but not *too* embarrassing), I can make it more personal.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a speech for a friend's wedding. keep it chill and informal",
+ "inputs": null,
+ "genre": "speech",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 363
+}

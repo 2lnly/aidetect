@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:012",
+ "batch": "g4_sonnet",
+ "task": "012",
+ "text": "Here's a conclusion you can adapt. Fill in your actual numbers wherever you see brackets, since the examiner will check that it matches your data.\n\n---\n\n## Conclusion\n\nSo, did the logistic model actually work for the spread of a rumour? Mostly, yeah.\n\nMy research question was whether logistic growth could model how a rumour spreads through a group, and I think the answer is a qualified yes. When I plotted the number of people who'd heard the rumour against time, the data followed the classic S-shape: slow at first, then a fast middle stretch, then flattening out as nearly everyone knew. The fitted model had a growth rate of r = [value] and a carrying capacity of K = [value], and the curve sat close to my data points, with an R² of [value].\n\nThe nice thing was that the parameters actually meant something. A carrying capacity close to the size of my group makes sense, because a rumour can't spread to more people than exist. The growth rate also matched what I saw in real life: the rumour took about [X] days to reach half the group, which is roughly where the model said the inflection point would be.\n\nThat said, it wasn't a perfect match. The model assumes everyone is equally likely to pass the rumour on, and that's just not how people work. Some students are way more connected than others, so the data had a few bumps that the smooth curve couldn't capture. The model also ignores people forgetting or getting bored of the rumour. Because of this, I wouldn't say logistic growth is the best model, just a good simple one.\n\nIf I took this further, I'd try a model that includes people who stop spreading the rumour, or look at how the friendship network affects the speed. A bigger sample would help too.\n\nOverall, I'd say the investigation showed that a pretty basic maths model can describe something as messy as gossip, as long as you remember its limits. It also changed how I think about maths in general: it's less about getting a perfect answer and more about finding a model that's useful and being honest about where it breaks down.\n\n---\n\nIf you give me your actual values and findings, I can make it match your IA more closely.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "IB Mathematics IA, RQ: Modelling the spread of a rumour with logistic growth\nWrite the conclusion part. keep it chill and informal",
+ "inputs": null,
+ "genre": "ib_ia",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 388
+}

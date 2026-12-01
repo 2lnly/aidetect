@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_opus:024",
+ "batch": "g2_opus",
+ "task": "024",
+ "text": "Here's a paragraph built from your notes:\n\nPedestrian footfall was recorded for ten minutes at each of eight sites, and the results show a clear overall pattern of distance decay from the town centre. The highest count was at the market square, where 412 pedestrians were recorded in ten minutes, and footfall generally declined at each site as distance from the centre increased. This pattern is consistent with the Burgess concentric zone model (1925), which places the Central Business District (CBD) at the core of the urban area, where accessibility is greatest and shops and services are most concentrated; the market square would therefore be expected to attract the highest number of people. However, the decline was not perfectly regular. Site 6, located near the railway station, recorded [X] pedestrians, noticeably more than would be expected for its distance from the centre, and so it stands out as an anomaly in the downward trend. The most likely explanation is that the station acts as a secondary node, generating its own pedestrian flows as commuters and visitors walk to and from trains regardless of how far the site is from the CBD. Burgess's model does not take transport hubs like this into account, which is one of its main limitations, and this result fits more closely with the multiple nuclei model of Harris and Ullman (1945), which recognises that urban areas can develop several separate centres of activity. It is also possible that the count at Site 6 coincided with a train arrival, which would have temporarily inflated the figure. Overall, therefore, the data only partly supports the Burgess model: the general fall in footfall with distance from the centre matches its predictions, but the anomaly at Site 6 suggests that the pattern of activity in [town name] is more complex than a simple concentric structure can explain.\n\nA couple of things to fill in or consider:\n\n- Add the actual footfall figure for Site 6 where I've put [X], and ideally the counts for the sites either side of it so the anomaly is clear.\n- If you have the distances for each site, a Spearman's rank correlation between distance and footfall would let you say how strong the relationship is, which examiners tend to reward in the analysis section.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Turn these notes into a paragraph for my geography IA:\n\n- footfall counts at 8 sites\n- highest at market square (412/10min)\n- drops with distance from centre\n- anomaly site 6 near station\n- supports Burgess model partly",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 380
+}

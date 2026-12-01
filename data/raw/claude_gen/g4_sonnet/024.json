@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:024",
+ "batch": "g4_sonnet",
+ "task": "024",
+ "text": "Here's a relaxed wedding speech with placeholders you can swap for real names and stories:\n\n---\n\nHey everyone!\n\nFor those who don't know me, I'm [Your Name], and [Friend] has been stuck with me as a friend for about [number] years. When they asked me to give a speech, I said yes straight away, and then spent the next three weeks panicking. So bear with me.\n\nI'll keep it short, because I know there's food waiting and nobody wants to hear me talk while it gets cold.\n\n[Friend], I've known you through some questionable haircuts, a few bad jobs, and at least one disastrous camping trip. Through all of it, you've been the person I call when something goes wrong, and the person I call when something goes right. You're funny, you're loyal, and you give terrible directions, but somehow I always end up where I need to be.\n\nThen [Partner] showed up. I remember [Friend] telling me about meeting them, and I swear they were grinning the whole time, like they'd won a prize. I'd never seen them like that. And once I met [Partner], I got it. You're kind, you're patient, you laugh at [Friend]'s jokes even when they aren't good, and that is true love, honestly.\n\nWatching you two together, it's obvious you just fit. You make each other better, and you make everyone around you happier, too.\n\nI don't have any big wisdom about marriage, since I can barely keep a houseplant alive. But I do know this: pick someone who makes you laugh, who has your back, and who'll still hold your hand when things get messy. You two have already done that.\n\nSo, everybody, can you grab a glass? To [Friend] and [Partner]: may you always be each other's best friend, may your arguments be small, and may your life together be full of good food and good company.\n\nCheers!\n\n---\n\nIf you tell me a story or two about the couple, I'll work it in so it sounds more like you.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a speech for a friend's wedding. keep it chill and informal",
+ "inputs": null,
+ "genre": "speech",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 338
+}

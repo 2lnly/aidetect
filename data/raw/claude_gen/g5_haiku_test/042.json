@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:042",
+ "batch": "g5_haiku_test",
+ "task": "042",
+ "text": "The results suggest that osmosis in potato tissue depends on the concentration of the surrounding sucrose solution, though the relationship is not as simple as a straight line. Mass fell in every strip placed in solutions above 0.3 M, which is consistent with water moving out of the cells by osmosis and into the more concentrated external solution. Below that threshold, the strips gained or barely changed in mass, indicating that the internal solute concentration of the potato cells lies close to 0.3 M. This is useful because it gives a rough estimate of the cell sap's water potential, even though our method cannot measure it precisely.\n\nSome of the variation within each concentration group was larger than we expected. Strips cut from the outer part of the potato appeared to lose mass more readily than those from the centre, which may reflect differences in cell structure or in how much water the tissue held before the experiment. We did not control for this, and it is a plausible source of error. Blotting the strips inconsistently before weighing is another possibility, since surface water can change the reading by a noticeable amount on a small sample.\n\nIt is also worth noting that osmosis is only one of the processes that could affect mass in this set-up. Some solute may have diffused into the cells, and a small amount of tissue may have been damaged during cutting, which would make the cells more permeable. Neither would fully explain the pattern we saw, but both could push the measured threshold slightly up or down.\n\nTaken together, the data support the view that potato cells behave as partially permeable membranes in these conditions, and that the net direction of water movement shifts at a sucrose concentration close to 0.3 M. Repeating the experiment with more replicates per concentration, standardised blotting and strips cut from a single region of the tuber would reduce the uncertainty and allow a more confident estimate of the threshold.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write the discussion section of a lab report on osmosis in potato strips. Our results: mass decreased above 0.3 M sucrose. Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "lab_report",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 330
+}

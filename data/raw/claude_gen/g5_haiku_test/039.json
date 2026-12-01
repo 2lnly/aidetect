@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:039",
+ "batch": "g5_haiku_test",
+ "task": "039",
+ "text": "A blockchain is a shared record of transactions that many computers keep copies of. Each copy is checked against the others, so no single person or company has to be trusted to keep the record honest. Here's how it works, step by step.\n\n**1. Transactions get grouped into blocks.** When someone sends a payment, the transaction is broadcast to a network of computers (called nodes). Nodes collect pending transactions and bundle them into a \"block.\"\n\n**2. Each block is linked to the one before it.** Every block contains a cryptographic fingerprint, called a hash, of the block before it. That's what makes it a *chain*. Change anything in an old block and its hash changes, which breaks the link to every block that follows. Tampering is easy to spot.\n\n**3. The network agrees on which block comes next.** Because many computers hold copies, they need a way to agree on the latest version. Bitcoin uses \"proof of work\": nodes compete to solve a difficult mathematical puzzle, and the winner adds the next block and is rewarded with new coins. Ethereum and many newer chains use \"proof of stake,\" where validators lock up coins as a deposit and are chosen to propose blocks, with dishonest behaviour penalised by losing that deposit.\n\n**4. Everyone updates their copy.** Once a block is accepted, every node adds it to its own copy of the chain. Over time, changing a past transaction would mean redoing the work for that block and every block after it, which is so expensive it becomes impractical.\n\n**Why it matters:** The main idea is that trust comes from the structure of the record and from the cost of cheating, not from a central authority like a bank. That's useful for some things, like tracking ownership or preventing double-spending of digital money. It's less clearly useful for many other applications that were proposed, and the technology is still debated for those reasons.\n\nIn short: transactions are grouped into linked, tamper-evident blocks, and a network of computers agrees on the chain so that no one can quietly rewrite it.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Explain how blockchain works.",
+ "inputs": null,
+ "genre": "explainer",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 347
+}

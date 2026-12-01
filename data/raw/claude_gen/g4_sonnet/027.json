@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:027",
+ "batch": "g4_sonnet",
+ "task": "027",
+ "text": "I've nursed a few ageing laptops back to usefulness, so here's what has actually made a difference for me, roughly in order of how much it helps.\n\n**Swap the hard drive for an SSD.** If your laptop still has a spinning hard drive, this is the single biggest upgrade you can make. A basic SSD costs around 30 to 40 quid and turns a machine that takes four minutes to boot into one that's ready in twenty seconds. There are plenty of step-by-step videos for most models. You can clone the old drive across so you don't have to reinstall anything.\n\n**Add RAM if it's cheap to do.** Open a task manager and watch memory use while you browse. If it's constantly near the limit, you're hitting the disk for everything, and that's painfully slow. Going from 4GB to 8GB helps a lot. Check whether your model has a slot first, as some have it soldered to the board.\n\n**Cut down what starts with the computer.** On Windows, open Task Manager, go to the Startup tab, and disable anything you don't need immediately. Chat apps, update helpers and printer software are common culprits. On a Mac, it's under Login Items.\n\n**Clear out the browser.** Honestly, a lot of \"slow laptop\" problems are just forty open tabs. Try a lighter browser, or at least remove extensions you don't use. Ad blockers actually speed things up on a lot of pages.\n\n**Uninstall junk.** Old trial software, toolbars, and the stuff that came pre-installed all eat resources. Be careful with \"PC cleaner\" programs, though, since many are useless or worse.\n\n**Check for dust and heat.** If the fan is loud and the laptop gets hot, it may be throttling itself. Compressed air through the vents can help, and if you're comfortable opening it up, replacing the dried-out thermal paste can make a real difference.\n\n**Update, or try Linux.** Make sure the system's up to date. If the laptop is really old and no longer supported, a lightweight Linux distro like Linux Mint or Xfce flavours of Ubuntu can feel surprisingly fast on old hardware.\n\n**Last resort: reinstall.** A clean install of the OS gets rid of years of accumulated clutter. Back up first.\n\nIf you tell me the model, how much RAM it has, and whether it's got an SSD or HDD, people here can give you more specific advice.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Someone on a forum asked: \"How can I make my old laptop run faster?\" Write a helpful reply. Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 397
+}

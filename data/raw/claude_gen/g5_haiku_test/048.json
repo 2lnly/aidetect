@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:048",
+ "batch": "g5_haiku_test",
+ "task": "048",
+ "text": "# What makes a good podcast?\n\nI've been listening to podcasts for about six years now, mostly on long walks and on the bus, and I've gone through hundreds of them. Some I finished in a single episode. Others I've kept going back to for years. So I think I've got a decent sense of what makes one work, and it's not always what you'd expect.\n\n**It sounds good, but not too good.** Okay, audio quality matters. If I can't hear the host over the traffic in the background, I'm out. But I've stuck with shows recorded on a laptop mic in someone's spare room way longer than shows with fancy studio sound and no personality. Clean audio is the minimum, not the thing that makes you love a show.\n\n**The host has a point of view.** This is the big one for me. The best podcasts have someone who clearly cares about the topic and isn't afraid to say what they think. Even if you disagree with them, you can tell they've thought about it, and that's what keeps you listening.\n\n**The episodes have a shape.** Rambling can be lovely, but a good episode usually has a beginning, a middle and an end. You know what it's about, you learn something, and you feel like you got somewhere. The worst ones are two people talking for ninety minutes with no clear reason to be there.\n\n**The guests are chosen carefully.** A great guest can carry a whole episode, but a bad one can sink it. The hosts I like tend to ask questions that go beyond the usual promotional chat, and they're willing to push back a little.\n\n**It respects your time.** I don't mind a longer episode if it's earning its length. What annoys me is when the host repeats the same point five times or spends the first ten minutes on sponsor reads that have nothing to do with the show. Sponsors are fine, but not if they take over.\n\nSo for me, a good podcast is one where someone with a real opinion makes an episode with a clear shape, and respects the people listening to it. The rest is mostly decoration.\n\nWhat about you? Is there a show you've stuck with for ages, and what made you keep listening?",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a blog post about what makes a good podcast. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "blog",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 384
+}

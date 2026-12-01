@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_opus:036",
+ "batch": "g2_opus",
+ "task": "036",
+ "text": "**Kobo Clara BW: four months in**\n\nI bought this mostly because I was tired of reading on my phone before bed and then somehow ending up on YouTube an hour later. I'd had an old Kindle years ago that died, so I wasn't new to e-readers, but I wanted something that wasn't tied to Amazon this time.\n\nThe size is the first thing I noticed. It's small, about the size of a paperback but thinner, and it fits in the pocket of my winter coat. I read a lot on the bus, and holding it in one hand while hanging onto the rail is easy. The screen is sharp enough that I stopped noticing it after the first day. The warm light setting is the feature I use most. At night I turn it way down and make it almost orange, and it doesn't keep me awake the way my phone does.\n\nBattery life is really good. I charge it maybe every three weeks, and that's reading most days. I actually forgot where the cable was the first time it got low.\n\nThe library thing is the main reason I'd recommend it. You can link your library card through OverDrive/Libby and borrow ebooks straight on the device, no computer needed. I've read probably twelve books since I got it and paid for two of them. I didn't expect that to matter as much as it does.\n\nIt's not perfect though. The store is fine but it doesn't have everything, and a couple of books I wanted were only on Kindle. The page turns are a bit slow sometimes, especially in bigger books or anything with pictures. There aren't any page turn buttons either, so you just tap the screen, which works but I sometimes turn two pages by accident when I'm lying down. And it's waterproof, which sounded like a gimmick until I read in the bath for the first time. Now I kind of can't go back.\n\nI paid around $130 for it. Considering how much I use it and how much I've saved on books, I think it was worth it. If you mostly buy from Amazon, a Kindle probably makes more sense. But if you use the library or just want to read more and scroll less, this has been a good buy for me.\n\n4/5. I'd buy it again.\n\n---\n\nIf you have a different model, change the name and the details that don't match (price, battery life, what you actually use it for) so it lines up with your own experience.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a review of an e-reader I bought a few months ago. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 426
+}

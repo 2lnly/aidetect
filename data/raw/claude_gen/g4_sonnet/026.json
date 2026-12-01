@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:026",
+ "batch": "g4_sonnet",
+ "task": "026",
+ "text": "Here's a paragraph you can use or adapt:\n\n---\n\nFootfall counts were taken at eight sites to investigate how pedestrian flow changes with distance from the city centre. The highest count was at Market Square, with 412 people per ten minutes, and numbers generally fell the further sites were from the centre, which indicates a pattern of distance decay. This is what would be expected if the central business district attracts the most activity because of its concentration of shops, services and transport links. One site, Site 6, did not follow this trend, and recorded more pedestrians than its distance from the centre would suggest. A likely explanation is its location near the station, where commuters and travellers add to the flow regardless of the distance from the centre. Overall, these results partly support the Burgess concentric zone model, since activity does decline outwards from the core, but the anomaly shows that the model's assumption of a single centre with regular rings does not fully explain pedestrian patterns, because transport nodes can alter the pattern. The conclusions are limited by the small number of sites and the short counting period, so repeating the counts at other times would make them more reliable.\n\n---\n\nI can lengthen it or add references to specific data from your table if you'd like.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Turn these notes into a paragraph for my geography IA:\n\n- footfall counts at 8 sites\n- highest at market square (412/10min)\n- drops with distance from centre\n- anomaly site 6 near station\n- supports Burgess model partly",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 219
+}

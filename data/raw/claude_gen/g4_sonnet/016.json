@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:016",
+ "batch": "g4_sonnet",
+ "task": "016",
+ "text": "**Tiny plastic found in tap water, study says**\n\nResearchers have detected microscopic pieces of plastic in drinking water drawn straight from household taps, adding to growing concern about how far plastic pollution has spread.\n\nThe study, which tested samples from [number] cities, found particles in the large majority of them. Most were fibres and fragments thinner than a human hair, and the average sample contained several pieces per litre. The scientists said the results suggest that microplastics are now a routine part of the water supply, rather than an unusual contaminant.\n\n\"We weren't surprised to find some,\" said the study's lead author. \"What did surprise us was how common it was. It showed up almost everywhere we looked, including places with modern treatment plants.\"\n\nWhere the plastic comes from is not entirely clear. The researchers pointed to several likely sources: synthetic clothing that sheds fibres in the wash, tyre wear, broken-down packaging, and the pipes and treatment equipment themselves. Some particles may also arrive through the air, settling in reservoirs and rivers.\n\nWhat the findings mean for health is much less certain. So far there is little firm evidence that the amounts found in drinking water cause harm, and the authors were careful not to overstate the risk. The World Health Organization has said that the available data suggests no immediate cause for alarm, but it has also called for more research, especially on the smallest particles, which are the hardest to measure and may be able to pass into body tissue.\n\n\"People shouldn't panic and stop drinking tap water,\" said a toxicologist not involved in the research. \"Bottled water often contains plastic too, sometimes more. But this is a good reason to keep investigating.\"\n\nWater companies said their supplies meet current safety standards, though there are no legal limits specifically for microplastics. One industry spokesperson said the sector would \"follow the science\" and support efforts to cut plastic pollution at its source.\n\nCampaigners argue that waiting for more proof is not good enough. They want tougher rules on microfibres from washing machines, a ban on unnecessary single-use plastic, and mandatory testing of drinking water.\n\nThe study was published this week in a peer-reviewed journal. The authors say they hope to repeat the work over several years to see whether levels are rising.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a news article about a study finding microplastics in tap water. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "news",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 383
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:057",
+ "batch": "g5_haiku_test",
+ "task": "057",
+ "text": "Personal Statement: Architecture\n\nI cannot remember the exact moment I started noticing buildings, but I can remember the staircase. It was in the old tram depot my grandfather managed when I was small, a concrete spiral that wound up through four floors with a slot of light coming in from a single high window. I used to climb it while he finished his paperwork and stand at the top, waiting for the light to move across the wall. I think that was where I first understood that a space can change how you feel before you know why.\n\nSince then I have tried to work out why certain places affect people the way they do. At school I took a studio art course in which we spent a term making scale models of spaces in our town, and I became fixated on the difference between a room that is merely functional and one that makes you slow down. My models were often too crowded and my drawings were messy, but my tutor kept pushing me to think about how someone would move through a space, not just how it looked from above. That question has stayed with me.\n\nI have also spent time looking at the work of architects whose buildings I have only seen in photographs. Reading about how Alvar Aalto used timber and natural light, or how Lina Bo Bardi made public spaces feel generous rather than imposing, taught me that architecture is always a negotiation between materials, budgets, climate and the people who will live with the result. I want to understand that negotiation properly, and a degree in architecture would give me the technical grounding and critical framework to do so.\n\nOutside of school, I volunteer at a community garden on the edge of our estate. Working on the design of the raised beds with residents taught me how much a small intervention can change the way people use a shared space. Several people told me they had never felt the space was theirs before. I was surprised how much that mattered to me, and it reinforced my belief that design should begin with the people who use a place.\n\nI know that architecture demands a great deal of patience, technical skill and tolerance for criticism, and I am prepared for that. I am eager to learn to draw and model properly, to understand structure and sustainability, and to develop a sense of when a design is finished. I would be grateful for the opportunity to study at your programme, and to begin building the spaces I have been thinking about for years.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a personal statement for an architecture programme. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "personal_statement",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 437
+}

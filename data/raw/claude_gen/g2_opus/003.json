@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_opus:003",
+ "batch": "g2_opus",
+ "task": "003",
+ "text": "# Student Sleep Habits: Survey Report\n\n## Purpose\n\nThis report summarises the findings of a survey on students' sleep during the school week and makes a recommendation based on the results.\n\n## Method\n\nA total of 120 students completed a questionnaire about how many hours they usually sleep on school nights, what keeps them awake, and how they get on in morning lessons.\n\n## Findings\n\n**Most students are not getting enough sleep.** 64% of respondents (around 77 students) said they sleep less than seven hours on a typical school night. Health guidelines recommend eight to ten hours a night for teenagers, so the majority of students surveyed are falling well short.\n\n**Phones are the main reason.** Using a phone in bed was the most common reason students gave for going to sleep late. Many described scrolling through social media, messaging friends or watching videos long after they had planned to go to sleep.\n\n**There may be a link with morning performance.** Some responses suggested that students who sleep less do worse in morning classes. However, this was not clearly established by the survey, and grades are affected by many other factors. Comparing sleep data with actual grade records in a follow-up study would show whether the pattern is real.\n\n## Recommendation\n\nStudents should be encouraged not to use their phones after 10 pm on school nights. This could be supported by:\n\n- charging phones outside the bedroom overnight;\n- using built-in \"bedtime\" or \"downtime\" settings to limit app use late at night;\n- sharing these survey results in assemblies or tutor time so students can see how common the problem is.\n\n## Conclusion\n\nThe survey shows that short sleep is widespread among students and that late-night phone use is the main cause. Cutting out phones after 10 pm is a simple, free change that could help students get more rest and may also improve how they do in morning lessons.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Here are my notes. Write a short report from them, about 300 words.\n\n- survey of 120 students\n- 64% sleep under 7 hours on school nights\n- phones in bed main reason\n- lower grades in morning classes?\n- recommend: no phones after 10",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 320
+}

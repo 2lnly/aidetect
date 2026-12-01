@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:045",
+ "batch": "g5_haiku_test",
+ "task": "045",
+ "text": "# Buying a used car: the honest pros and cons\n\nWhen I was looking for my first car, I spent about three weeks going back and forth between a nearly new hatchback and a six-year-old estate that cost less than half as much. I ended up with the estate, and I've had it for two years now. Here's what I wish someone had told me before I started.\n\n## The pros\n\n**The money goes further.** This is the big one. A car loses a large chunk of its value in the first few years, so buying one that's already been through that drop means you get more for your budget. I got a car with better specs than the new hatchback would have given me for the same price.\n\n**Insurance and tax can be cheaper.** Depending on the model and your country, older cars often sit in lower insurance groups and have lower road tax. Check before you buy, because it varies a lot.\n\n**Plenty of choice.** You're not limited to what a dealer has in stock this week. Private sellers, independent dealers and online marketplaces all give you a huge range.\n\n## The cons\n\n**You don't know its history.** This is the main risk. Someone else has driven it, maintained it (or not), and you don't always know how hard they drove it. A full service history, a recent MOT and a vehicle history check are the minimum I'd want before handing over money.\n\n**Repairs can come out of nowhere.** Even a good used car will need things over time, like tyres, brakes or a clutch. I set aside about £50 a month for this and it's saved me from panicking twice.\n\n**Warranty is limited or absent.** Some dealers offer a short warranty, but private sales usually come with none. If something breaks a week after you buy it, that's your problem.\n\n## My advice\n\nGet a proper pre-purchase inspection from an independent garage, not the seller's mechanic. It cost me around £90 and it found a worn suspension bush that I was able to use to negotiate the price down. Test drive it in traffic and on a faster road, and listen for noises when you turn and brake.\n\nA used car can be a very good deal, but it's a deal that depends a lot on doing the checks yourself.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a blog post about the pros and cons of buying a used car. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "blog",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 393
+}

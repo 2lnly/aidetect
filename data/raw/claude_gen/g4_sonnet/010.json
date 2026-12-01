@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:010",
+ "batch": "g4_sonnet",
+ "task": "010",
+ "text": "I bought this grinder about four months ago, so I've had enough time to get past the shiny-new-toy stage. It's a burr grinder, the hand-crank kind, and I paid around 60 for it.\n\nFirst thing: it's built better than I expected. The body is steel and feels solid in your hand. The crank has a bit of wobble, which bugged me at the start, but it doesn't seem to affect the grind. Setting the grind size is done with a dial underneath, and you count clicks. It took me about a week of bad cups to find my sweet spot for pour-over (about 18 clicks, if you're curious).\n\nThe grind itself is pretty consistent. My old blade grinder gave me a mix of dust and boulders, and coffee tasted either sour or bitter depending on the day. With this one, cups are noticeably smoother. I won't pretend I have a refined palate, but my partner, who usually doesn't care about coffee, asked what I'd changed.\n\nDownsides? It takes effort. Grinding enough for two mugs takes me about a minute and a half of cranking, and on groggy mornings that's not fun. The hopper holds around 25 grams, which is fine for one or two cups but annoying if you're making coffee for guests. It's also fiddly to clean. Oils build up and I have to unscrew the burr every few weeks and brush it out. Fine grinds for espresso are a struggle, so if that's what you want, look elsewhere.\n\nStill, I use it every single day, and that says something. I've stopped buying pre-ground coffee entirely, because fresh beans make that much of a difference.\n\nWould I recommend it? If you drink one or two cups a day and don't mind a little arm workout, yes. If you want convenience or espresso, spend more on an electric one. For me it was money well spent.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a review of a coffee grinder I bought a few months ago. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 316
+}

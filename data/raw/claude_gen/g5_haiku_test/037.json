@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:037",
+ "batch": "g5_haiku_test",
+ "task": "037",
+ "text": "# Review: Noise-Cancelling Headphones (after a few months)\n\nI've had these headphones for about three months now, mostly for commuting on the train and for working in a shared flat where the neighbours' bass comes through the wall. Here's how they've held up.\n\n**Noise cancelling:** This is the main reason I bought them, and it does the job well. On the train, the constant rumble of the engine mostly disappears, and the lower-pitched hum from the air conditioning is almost gone. It's less effective against sudden sounds like announcements or people talking right next to you, which is about what I expected. Switching it on in a noisy café makes a clear difference.\n\n**Sound quality:** Pretty good out of the box. Bass is punchy without being muddy, and vocals sound clear. I'd say they're a bit bright in the treble, so some hi-hats can sound sharp, but the app has an equaliser that fixes that in a minute.\n\n**Comfort:** The clamp is firm at first and loosened up after a couple of weeks. I can wear them for a long session, around two hours, without my ears getting sore, though after that I start to notice the pressure on the top of my head.\n\n**Battery:** Rated for around 30 hours with noise cancelling on. In practice I charge them about once a week with my commute and a few evening calls, so the rating seems roughly right.\n\n**Downsides:** The case is bulky and doesn't fit in a jacket pocket. The touch controls are sensitive, and I've accidentally paused music more than once when adjusting them. Multipoint Bluetooth is handy, but it sometimes takes a few seconds to switch between my phone and laptop.\n\n**Verdict:** Four out of five. They are a strong choice if you travel or work somewhere noisy, and the sound is better than you'd expect at this price. I'd knock a point off for the touch controls and the case, but I'd still recommend them.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a review of a pair of noise-cancelling headphones I bought a few months ago.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 328
+}

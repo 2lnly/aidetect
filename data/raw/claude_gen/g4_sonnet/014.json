@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:014",
+ "batch": "g4_sonnet",
+ "task": "014",
+ "text": "Here's a paragraph based on your notes:\n\n---\n\nThe Treaty of Versailles, signed in 1919, imposed harsh terms on Germany that fuelled lasting resentment and helped create the conditions for extremism. Under the war guilt clause, Germany was forced to accept responsibility for starting the war, which provided the legal basis for demanding reparations of £6.6 billion. Many Germans regarded the settlement as deeply humiliating and referred to it as a \"diktat\", a dictated peace in which they had no real say. The financial burden placed further strain on an economy already weakened by war, and this vulnerability became obvious in 1923, when hyperinflation destroyed savings and left many ordinary people in poverty. Although the treaty was not the only cause of these difficulties, it became a powerful symbol of national injustice. Hitler exploited this anger in his speeches, presenting the treaty as proof that Germany had been betrayed and promising to overturn it. In this way, the Treaty of Versailles did not just punish Germany but also provided extremist politicians with a ready-made grievance that they could use to win support.\n\n---\n\nIf you want, I can adjust the length or add a short link to your essay's main argument.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Turn these notes into a paragraph for my history essay:\n\n- Treaty of Versailles 1919\n- war guilt clause, reparations £6.6bn\n- Germans felt humiliated (\"diktat\")\n- economy weak, hyperinflation 1923\n- Hitler used it in speeches",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 201
+}

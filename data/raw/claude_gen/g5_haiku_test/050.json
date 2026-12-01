@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:050",
+ "batch": "g5_haiku_test",
+ "task": "050",
+ "text": "Imagine a shared notebook that thousands of people each keep a copy of. Whenever someone writes a new entry, everyone's copy gets updated, and no one can quietly erase or change an old entry without everyone else noticing. That, roughly, is what a blockchain is.\n\nHere's the way it works, in plain terms.\n\nSay you want to send someone some digital money. You announce that payment to a big network of computers. Those computers gather up a batch of recent payments and put them into a \"block,\" which is basically a page in the notebook.\n\nEach new page includes a kind of fingerprint of the page before it. That fingerprint is generated from the page's contents, so if anyone tries to change an old page, its fingerprint changes too, and the link to the next page breaks. The pages form a chain, which is where the name comes from.\n\nThen the computers need to agree on which page goes next. In Bitcoin, they race to solve a difficult puzzle that takes a lot of computing power. The first one to solve it gets to add the page and is rewarded. Other systems use a different method, where people lock up some of their money as a kind of security deposit and get chosen to add pages, and they lose that deposit if they cheat.\n\nThe clever part is that nobody has to trust a bank or any single person. Rewriting history would mean redoing an enormous amount of work on every page after the change, and the rest of the network would reject it. So the record is kept honest by its structure and by the cost of cheating.\n\nIt's a neat idea, and it's useful for some things, like keeping track of who owns what. It's also been hyped for many uses that don't really need it, so it's worth being a bit sceptical about the bigger claims.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Can you explain how blockchain works to someone with no background? Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "explainer",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 319
+}

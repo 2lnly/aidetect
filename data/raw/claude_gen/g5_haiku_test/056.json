@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:056",
+ "batch": "g5_haiku_test",
+ "task": "056",
+ "text": "Dear Hiring Manager,\n\nI am writing to apply for the position of Library Assistant. I have spent the last two years volunteering at my school library, where I have built up a good understanding of how a busy library runs and a real enjoyment of helping people find what they need. I am now studying English Literature, which has made me even more interested in working somewhere that puts books and readers at the centre of things.\n\nAt my school library, I have been responsible for shelving, checking books in and out, and keeping the catalogue tidy. I have also helped younger students find texts for their projects, which has taught me to listen carefully to what someone is looking for, even when they cannot describe it precisely. I am comfortable working with children and have found that patience and clear explanations go a long way.\n\nI consider myself an organised person. I like to keep systems consistent, and I notice quickly when something is out of place, whether that is a misfiled book or a shelf that needs restocking. I am used to working with a range of people, from staff to pupils and visiting parents, and I try to stay calm and helpful when things get busy.\n\nI am available to work weekends, which I understand are often among the busiest times for a library. I am also keen to learn your specific systems and procedures, and I would welcome any training you are able to offer.\n\nThank you for considering my application. I would be very glad to discuss how my experience could contribute to your library, and I look forward to hearing from you.\n\nYours sincerely,\n\n[Your name]",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Here are my notes. Write a cover letter from them, about 300 words.\n\n- applying: library assistant\n- 2 yrs volunteering at school library\n- organised, good with kids\n- available weekends\n- studying English lit",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 282
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_opus:019",
+ "batch": "g2_opus",
+ "task": "019",
+ "text": "You didn't mention the model, so I've written this about a Kobo Clara BW. Swap in yours and change any details that don't match how it's actually been for you.\n\n---\n\n**Kobo Clara BW: four months in**\n\n★★★★☆\n\nI bought this in July, mostly because my old Kindle's battery had started draining overnight and I was tired of being steered toward Amazon's store every time I switched it on. Four months later I use it nearly every day, usually for half an hour before bed and longer at weekends.\n\nThe screen is the best thing about it. Text is sharp, and I've never noticed the grainy look that cheaper e-ink screens used to have. In the evening the light shifts warmer on its own. That sounded like a gimmick to me until I realised I'd stopped squinting at a blue-white glare at midnight. I keep the brightness at about 30% and it's plenty in a dark room.\n\nBattery life is good, not miraculous. With Wi-Fi off I charge it roughly every three weeks. Leave Wi-Fi on and that drops a fair bit. It charges over USB-C, so it shares a cable with everything else I own, which matters to me more than it probably should.\n\nWhat actually sold me on Kobo was the library borrowing. Most of what I read comes from my local library, and here I log in once and borrow straight from the device. No laptop, no transferring files. I've read eleven books that way since summer and haven't paid for any of them.\n\nNow the annoying parts.\n\nThere are no page-turn buttons. You tap or swipe, and one-handed on a crowded train that sometimes means skipping two pages or opening the menu by accident. If you've owned a reader with buttons, you'll miss them.\n\nThe home screen still shows store recommendations, and I haven't found a way to get rid of them completely. It's less pushy than what I had before, but it's there.\n\nIt's small. Six inches fits in a coat pocket, but with margins and a font size I can read comfortably, I'm turning the page a lot. My sister tried it and said it was like reading on a phone. It doesn't bother me much. Still worth knowing.\n\nAnd no case in the box. The official one adds a fair chunk to the price, and the cheap one I bought instead doesn't wake the screen reliably when I open it.\n\nWould I buy it again? Probably, yes. If you read a lot of library books or buy ebooks from places other than Amazon, it's an easy one to recommend. If you're settled in the Kindle world and happy there, I'm not sure it gives you enough reason to switch.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a review of an e-reader I bought a few months ago. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 456
+}

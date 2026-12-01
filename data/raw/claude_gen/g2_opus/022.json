@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_opus:022",
+ "batch": "g2_opus",
+ "task": "022",
+ "text": "Depends what you want out of it, honestly.\n\nIf the goal is to actually talk to people (order food on holiday, use a language at work, chat with your neighbours) then no, pick Spanish or French or whatever's useful where you live. Nobody is going to speak Latin back to you, and anyone who says otherwise is overselling it.\n\nBut that's not really what Latin is for. Things it's genuinely good at:\n\n**English grammar finally clicks.** You can spend years being told what a direct object is and never care. In Latin, word endings change depending on the job a word is doing in the sentence, so you can't translate a single line until you've worked that out. Plenty of people say they learned more English grammar in Latin class than in English class.\n\n**Vocabulary.** A huge chunk of longer English words are Latin underneath. Once you know *bene* means \"well\" and *volo* means \"I want\", \"benevolent\" stops being a word you have to memorize. It helps a lot later with science, medicine and law terms too.\n\n**Head start on Romance languages.** Spanish, French, Italian and Portuguese all grew out of it. You won't magically know Spanish, but a lot of it will look familiar.\n\n**You get to read the real stuff.** By the second or third year most classes are reading actual Caesar, Ovid, Catullus. There's something kind of wild about reading a guy from 2,000 years ago complaining about his girlfriend in his own words.\n\nThe downsides:\n\n- It's more like solving puzzles than learning to speak. If you hate grammar charts and memorizing endings, the first year can be a grind.\n- The teacher makes or breaks it. Latin is usually a small program with one teacher, so if that person is checked out, you're stuck with them for years. Ask older students what the class is like.\n- Check that the colleges you might apply to count it toward their language requirement. Most do, but it's worth confirming.\n\nMy rough rule: if you like history, words or logic puzzles, or you're thinking about medicine, law or science, take it. If you mainly want a language you'll use with living people, go with that instead. And if your schedule lets you fit both in at some point, even better.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Someone on a forum asked: \"Is it worth learning Latin in high school?\" Write a helpful reply. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 382
+}

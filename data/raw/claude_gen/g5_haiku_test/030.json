@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:030",
+ "batch": "g5_haiku_test",
+ "task": "030",
+ "text": "Subject: Request for an extension on my essay\n\nDear Professor [Surname],\n\nI am writing to ask whether I could have an extension on my essay, which is due on [date]. I have been ill for the past [number] days and have not been able to work on it as I had planned.\n\nI have attached my doctor's note / I can provide a medical certificate if you need one. I expect to be well enough to finish the essay by [proposed new date], and I would rather hand in a piece of work I am proud of than rush it.\n\nThank you for considering my request. I understand if you need to check this with the department first, and I am happy to talk it through in person or over email during your office hours.\n\nKind regards,\n\n[Your name]\n[Student ID]\n[Course name and seminar group]",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an email to my professor about asking for an extension on my essay because I was ill.",
+ "inputs": null,
+ "genre": "email",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 146
+}

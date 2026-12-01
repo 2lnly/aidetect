@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:054",
+ "batch": "g5_haiku_test",
+ "task": "054",
+ "text": "Reflection: Organising a charity bake sale\n\nFor my public health portfolio I helped organise a charity bake sale for our local food bank. I went in thinking the main challenge would be baking, but most of what I learned was about planning, teamwork and understanding why this kind of event matters to people.\n\nThe first thing I had to do was agree on a target and a budget. We wanted to raise money for the food bank's winter appeal, and our group of six needed to decide what we could realistically sell and how much we needed to make to cover ingredients, table hire and a card reader. I wrote a simple spreadsheet tracking donations, costs and volunteer shifts. It sounds dull, but it stopped us from overspending on flour in the first week.\n\nFood safety was an important part of the planning. Because we were selling food to the public, we had to think about allergens, labelling and keeping cakes at the right temperature. We put a list of ingredients and common allergens on every table and asked anyone baking at home to follow the council's guidance. This connected directly to what we have covered in public health, particularly the way simple, low-cost measures can prevent harm when they are applied consistently.\n\nWorking with other people was harder than I expected. One member of the group wanted to focus on expensive, elaborate cakes, while I thought more basic items would sell faster and bring in more money. We compromised by making a mix of both and pricing the simpler items lower. I learned that listening to the reasons behind someone's suggestion is often more productive than simply arguing for my own.\n\nOn the day, we raised just over £640. That was more than we had planned, and the food bank contacted us afterwards to say it would cover around 300 meals. I found that moment more meaningful than I expected, because it made the abstract link between community health and food access feel very concrete.\n\nNext time, I would start the planning earlier, assign clear roles from the beginning and collect more feedback from customers about what they want to buy. I would also like to explore how events like this could be connected to longer-term work on food insecurity, rather than being a one-off.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a reflection for my public health portfolio about organising a charity bake sale.",
+ "inputs": null,
+ "genre": "reflection",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 386
+}

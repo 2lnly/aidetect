@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:047",
+ "batch": "g5_haiku_test",
+ "task": "047",
+ "text": "Okay so protein synthesis is basically how cells make proteins, and it happens in two main stages.\n\n**Transcription** happens in the nucleus. The gene for the protein is in DNA, and an enzyme called RNA polymerase unzips that section and uses one strand as a template to build a matching strand of mRNA (messenger RNA). The mRNA then leaves the nucleus through a pore.\n\n**Translation** happens at the ribosomes, which can be free in the cytoplasm or attached to the rough ER. The mRNA attaches to a ribosome, which reads it three bases at a time. Each three-base codon codes for one amino acid. Transfer RNA (tRNA) molecules bring the correct amino acids to the ribosome, matching their anticodons to the codons. The ribosome links the amino acids together with peptide bonds, and the chain grows until it reaches a stop codon.\n\nSo overall: DNA gets transcribed into mRNA in the nucleus, then the mRNA is translated into a polypeptide chain at the ribosome, which folds into the final protein.\n\nThat's the core of it. If you're writing it for an exam, make sure you name both stages, say where each happens, and mention codons, anticodons and peptide bonds, because those are the usual mark points.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Answer this exam question: Describe the process of protein synthesis. (6 marks) Casual tone please.",
+ "inputs": null,
+ "genre": "exam",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 206
+}

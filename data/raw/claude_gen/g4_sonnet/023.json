@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:023",
+ "batch": "g4_sonnet",
+ "task": "023",
+ "text": "Honestly, nobody knows for sure why we dream, which is a strange thing to admit about something that happens to you every night. What we have is a handful of decent theories, and the truth is probably some mix of them.\n\nStart with what we do know. You dream mostly during REM sleep, the phase where your eyes dart around under the lids and your brain is almost as active as when you're awake. Your body, meanwhile, is mostly paralysed, which is lucky, because otherwise you'd be acting out your dreams. You go through several REM periods a night, and they get longer toward morning. That's why your most vivid dreams tend to come right before the alarm.\n\nSo what's it all for?\n\nOne popular idea is that dreaming helps with memory. While you sleep, your brain seems to replay and sort the day's experiences, deciding what to keep and what to toss. There's decent evidence for this: people who sleep after learning something often remember it better than people who don't. Dreams might just be the part of that process we happen to notice, like the sound a machine makes while it works.\n\nAnother idea is about emotions. Dreams often feel emotional, and some researchers think REM sleep lets your brain process difficult feelings in a safe setting, since the stress chemicals are turned down. This might explain why a bad day can feel a bit less awful after a night's sleep.\n\nThere's also the \"threat rehearsal\" theory, which suggests dreaming evolved as a practice run for danger. Lots of dreams involve being chased or failing a test, which kind of fits. And then there's a more sceptical view that dreams don't have any purpose at all. They might simply be the brain's random firing during sleep, which our mind tries to stitch into a story. Freud thought dreams were hidden wishes, but that idea has fallen out of favour with most scientists.\n\nMy own take is that these aren't really in competition. Sleep clearly does several jobs, and dreams could be a side effect of some of them.\n\nIf you want a one-line answer: we dream probably because the brain is busy tidying up memories and feelings while we sleep, and the story we experience is what that activity feels like from the inside. But scientists are still arguing about it, and that's part of what makes it interesting.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Explain why we dream. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "explainer",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 401
+}

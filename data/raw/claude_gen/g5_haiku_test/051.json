@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:051",
+ "batch": "g5_haiku_test",
+ "task": "051",
+ "text": "Biology portfolio reflection: learning guitar\n\nOkay so I started guitar this year because my cousin kept playing at family stuff and I felt kind of left out. I got a cheap acoustic from a shop near me and watched a LOT of videos. For biology it doesnt sound like it fits but the way I learned it actually connects a bit, which is why I picked it.\n\nThe first month was honestly so bad. My fingers hurt and the chords sounded like buzzing. I wanted to quit like three times. What helped was thinking about it like a body thing, like muscles need to adapt, which is basically what we learned in the unit about adaptation and homeostasis. Your fingertips form calluses after a few weeks so it stops hurting. I found that kind of cool.\n\nI also realised I learn better when I break things down. Instead of trying to play a whole song I'd just do one chord change over and over with a metronome. My teacher said that's called deliberate practice, which we didnt really cover in bio but it made sense to me.\n\nSome stuff didnt go well. I tried to learn a song that was way too hard and got frustrated and stopped for two weeks. When I came back I went easier and it was better. I need to remember to pick things at the right level.\n\nNow I can play about eight songs, not very well but I can do them. Next I want to learn fingerpicking, and I'm going to ask my cousin to show me some stuff on the weekend. I think the biggest thing I got from this is that you get better by doing small things every day and not giving up when it feels bad.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a reflection for my biology portfolio about learning to play the guitar. Write it like a 9th-grade student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "reflection",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 297
+}

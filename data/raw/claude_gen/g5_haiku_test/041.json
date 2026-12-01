@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:041",
+ "batch": "g5_haiku_test",
+ "task": "041",
+ "text": "MEMORANDUM\n\nTO: Director, Transport Department\nFROM: Policy Analyst, Active Travel Unit\nDATE: [date]\nRE: Options for improving cycling safety in the downtown core\n\n1. Purpose\n\nThis memo sets out options for reducing collisions involving people cycling in the downtown core and recommends a package of measures for approval.\n\n2. Background\n\nBetween 2021 and 2024, the downtown core recorded 146 collisions involving cyclists, 19 of which resulted in serious injury. Around 60 percent of these occurred at junctions, and a further 25 percent on the three arterial roads that run through the area. Cycle counts have risen by roughly a third over the same period, so the rate of incidents per trip has fallen slightly, but the absolute number of injuries remains unacceptable.\n\n3. Options\n\nOption A: Protected cycle lanes on Harbour Street and Mill Road. This would physically separate cyclists from traffic along the two highest-risk corridors. Estimated cost is £2.4 million, with construction taking approximately nine months. Evidence from comparable schemes suggests a significant reduction in collisions with motor vehicles.\n\nOption B: Junction redesign at the five worst-performing intersections, including advanced stop lines, separate signal phases for cyclists and early release signals. Estimated cost is £1.1 million. This targets the largest single category of collisions but would not address mid-block risk.\n\nOption C: Lower speed limits (20 mph) across the downtown core, supported by speed cameras at three locations. Estimated cost is £380,000 including signage and enforcement equipment. This is the cheapest option and has wide benefits for pedestrians, but it has less direct effect on cyclist-specific risk.\n\n4. Recommendation\n\nI recommend that the department proceed with Option B immediately, as it addresses the most common collision type at low cost and can be delivered within the current financial year. Option A should be developed in parallel for consideration in the next capital programme, given its higher cost and longer delivery time. Option C should be assessed for public support before a decision is taken.\n\n5. Risks\n\nThe main risks are resistance from local businesses over loss of kerbside parking under Option A, and the possibility that junction changes displace risk rather than remove it if drivers adjust their behaviour. Both can be managed through early consultation and a monitoring plan with collision data reviewed at six and twelve months.\n\n6. Next steps\n\nSubject to approval, the unit will commission detailed junction designs within six weeks and bring a costed business case for Option A to the next capital planning meeting.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a policy memo on improving bike safety downtown for the transport department.",
+ "inputs": null,
+ "genre": "memo",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 412
+}

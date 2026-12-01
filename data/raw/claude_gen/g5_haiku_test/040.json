@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:040",
+ "batch": "g5_haiku_test",
+ "task": "040",
+ "text": "After five years of delays, the new Eastwood Branch Library opened its doors on Saturday morning, and the first people through the entrance were a line of parents with prams, a retired couple with a tote bag already half full, and a boy of about nine who asked the staff whether the books were really free.\n\n\"They are,\" said Maria Ortiz, the branch manager, who had been waiting for this day since she was hired in 2019 to run a building that did not yet exist. \"Well, as long as you bring them back.\"\n\nThe project was held up by a mix of planning disputes, a contractor who went bust in 2022, and a funding gap that opened after costs rose sharply during the pandemic. At one point, the council considered selling the site. Local campaigners, who had met every few weeks in the community centre across the road, kept the file open, and the building was finally approved last year.\n\nThe result is a single-storey space with a children's reading room, twelve public computers and a small room that can be booked for meetings. There is also a quiet study area on the upper level with views over the park. Residents who came to the opening praised the light and the seating, though several said they would have liked more toilets.\n\n\"It's been a long wait,\" said Dev Okafor, who has lived two streets away for almost twenty years and joined the campaign in its second year. \"But you can see it now, and the kids are going to grow up with this.\"\n\nThe library will open Monday to Saturday, with extended hours on Thursdays. Staff say they will run weekly story sessions for under-fives and a homework club for older children, starting next month.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a news article about a new library opening after five years of delays. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "news",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 296
+}

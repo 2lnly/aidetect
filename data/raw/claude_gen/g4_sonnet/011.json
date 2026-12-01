@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:011",
+ "batch": "g4_sonnet",
+ "task": "011",
+ "text": "I've only been renting for about a year and a half (just moved into my second place for uni) so here's what I wish I'd known the first time.\n\n**Check the damp.** Seriously, look in the corners of the ceiling and behind furniture if you can. Black mould is a nightmare and some landlords just paint over it. If the place smells musty, that's a red flag. My first flat had it in the bathroom and it never really went away.\n\n**Test everything.** Turn on all the taps, flush the toilet, try the shower, open and close every window. Check that the heating works, because you don't want to find out in November that it doesn't. Plug your phone charger into the sockets too, and see how the wifi signal is.\n\n**Work out the real cost.** Rent isn't the only thing. Add on bills, council tax, internet, and travel. A cheap place that's far from uni or work can end up costing more once you add transport.\n\n**Think about the area.** Go there at night and on a weekday evening, not just during a viewing in the daytime. Is it noisy? Does it feel safe? How far is the nearest shop, bus stop, or station?\n\n**Read the contract properly.** Look at the length of the tenancy, the deposit (and whether it's protected in a scheme), and what happens if you want to leave early. If you're not sure, ask someone who knows, like your uni's accommodation office. They'll often check it for free.\n\n**Take photos when you move in.** Every scratch and stain. Otherwise you could lose part of your deposit for damage that was already there. I learned that one the hard way.\n\n**Ask the current tenants.** If you can, chat to whoever lives there now. They'll tell you the truth about the landlord, the neighbours, and whether the place gets cold.\n\nAlso don't feel pressured to sign on the spot just because the agent says loads of people are interested. Take a day to think. Good luck!",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Someone on a forum asked: \"What should I look for in a first apartment?\" Write a helpful reply. make it sound like a sixth-form student wrote it",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 339
+}

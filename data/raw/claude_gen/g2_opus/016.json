@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_opus:016",
+ "batch": "g2_opus",
+ "task": "016",
+ "text": "Here's a cover letter you can adapt. I've kept the wording plain and specific rather than formal and generic. The more of your own real details you put into the brackets, the more it will read like you.\n\n---\n\n[Your Name]\n[Address] | [Phone] | [Email]\n\n[Date]\n\nHiring Manager\n[Store Name]\n[Store Address]\n\nDear Hiring Manager,\n\nI'd like to apply for the sales associate position at [Store Name]. I've shopped at your [location] store for a few years now, mostly for [type of product], and one thing I've always noticed is that the staff actually know the stock. When I ask where something is, they don't just point at an aisle. That's the kind of employee I want to be.\n\nI don't have a lot of retail experience yet, but I've spent the last [two summers] working at [previous job, e.g. a local café], where I ran the till, handled queues on busy weekends and learned to stay polite with customers who were clearly having a bad day. I also help out at [charity shop / school event], sorting donations and keeping the displays tidy. It's less exciting than it sounds, but it taught me that a shop floor only looks organised because someone keeps putting things back.\n\nI'm currently [in Year X at school / studying X], and I'm free to work [weekday evenings after 4pm and weekends]. I turn up on time, I pick up new systems quickly, and I'm happy to do the less glamorous jobs like restocking and folding as well as helping customers.\n\nI'd really appreciate the chance to talk with you about the role. I can come in for an interview whenever suits you, and I've attached my CV with references.\n\nThanks for considering my application.\n\nYours sincerely,\n[Your Name]\n\n---\n\nA couple of tips:\n\n- **Mention something real about the store.** A specific detail, even a small one, makes the letter sound like it was written for that job and not copied from somewhere.\n- **Keep the examples true.** If you haven't worked in a café, swap in whatever you've actually done: babysitting, a sports team, a school club. Interviewers often ask about whatever's in your letter.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a cover letter for a retail sales associate position. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 364
+}
