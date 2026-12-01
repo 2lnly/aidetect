@@ -46,6 +46,8 @@ thresholds and which reference set fixes them, and the per-subset check.
 
 If after this fix the 'very likely' tier still has an OOF TPR under 5% (B r1: 0.04%), the meta-model's resolution at
 the top of its range is a defect of its own: open a new decision with OOF-only criteria before trying any change.
+(Edited after the retraining: this line first said "open decision 006"; that number went to the contamination fix.
+The criterion is unchanged.)
 
 ## Outcome (recorded 2026-12-01, after retraining; OOF data only)
 
