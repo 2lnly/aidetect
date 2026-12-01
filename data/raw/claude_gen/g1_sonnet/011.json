@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_sonnet:011",
+ "batch": "g1_sonnet",
+ "task": "011",
+ "text": "Congrats on the move! Here's what I wish someone had told me before I signed my first lease:\n\n**The boring-but-important stuff**\n\n- **Read the lease properly.** Look for how much notice you need to give, what happens if you break it early, and who pays for repairs. Ask about the rent increase policy too.\n- **Know the total cost.** Rent is only part of it. Ask what utilities cost on average, whether there's a parking fee, and whether internet is included. Ask the current tenants if you can, since they'll usually give you a straight answer.\n- **Get everything in writing.** If the landlord promises to fix something or repaint, make sure it's in the lease or an email.\n\n**Things to check when you view it**\n\n- **Water pressure and hot water.** Turn on the shower and the taps. It takes thirty seconds and it matters more than you'd think.\n- **Windows, heating, and AC.** Are the windows drafty? Do they open properly? How old is the heating system?\n- **Signs of damp or mould.** Look at corners, ceilings, and behind furniture. Sniff the air too, because a musty smell is a red flag.\n- **Cell signal and wifi.** Check your phone in every room. Dead zones are annoying.\n- **Outlets.** Count them. Older places often have way too few.\n- **Pests.** Look in cupboards and under the sink for droppings or traps.\n\n**The neighbourhood**\n\nGo back at a different time of day, ideally in the evening or on a weekend. That's when you find out about noisy bars, loud neighbours, or parking chaos. Also check how long your commute really is and whether you feel comfortable walking home at night.\n\n**Practical stuff people forget**\n\n- Laundry: is there a washer and dryer, or at least a laundromat nearby?\n- Storage: closets and kitchen space disappear fast.\n- Natural light: a dark apartment can bring your mood down, especially in winter.\n- Take photos of the place when you move in so you're covered when it's time to get your deposit back.\n\n**A last tip**\n\nDon't rush because you're scared of losing the place. There will always be another apartment, and a bad one can be a headache for a whole year. If something feels off, trust that feeling.\n\nGood luck, and enjoy having your own space!",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Someone on a forum asked: \"What should I look for in a first apartment?\" Write a helpful reply. Casual tone please.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 387
+}

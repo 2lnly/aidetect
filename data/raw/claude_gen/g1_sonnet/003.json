@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_sonnet:003",
+ "batch": "g1_sonnet",
+ "task": "003",
+ "text": "# I Quit Sugar for 30 Days. Here's What Actually Happened\n\nA month ago I decided to cut out sugar completely. No candy, no soda, no sneaky sweetened yogurt. I'd been eating way too much of it, and I wanted to see whether the hype about quitting was real or just wellness-influencer talk. Here's how it went.\n\n## Week one: the rough part\n\nI'll be honest: the first week was miserable. By day two I had a headache that wouldn't quit, and it hung around for a good few days. The cravings were worse than I expected. I'd be sitting at my desk at 3 p.m. and suddenly be able to think about nothing except a chocolate bar. If you're considering trying this, know that this stage is normal. Your body is adjusting, and it does pass.\n\n## Week two: something shifted\n\nAround the start of week two, the headaches faded and the cravings dialled down. What surprised me was the energy. I wasn't hitting that mid-afternoon slump anymore, and I felt steadier through the day instead of riding spikes and crashes. I didn't expect to notice that so clearly.\n\n## The skin thing\n\nSomewhere in the second half of the month I started thinking my skin looked better. I want to be careful here, because I can't prove it was the sugar. It could be that I was also drinking more water or sleeping a bit better. But it felt clearer, and I'm not going to pretend I didn't notice.\n\n## Would I do it again?\n\nYes, but not in such a strict way. Cutting out everything made social situations awkward, and I found myself reading every label like a detective. Next time I'd aim to drop the obvious stuff, like sodas, sweets and desserts as daily habits, while leaving room for a slice of birthday cake without guilt.\n\nThe biggest lesson for me was that the strict version isn't the point. What mattered was resetting my relationship with sugar, so I eat it on purpose instead of out of habit. If you're curious, try a shorter stretch first and see how you feel.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Turn these notes into a blog post:\n\n- tried no sugar for 30 days\n- first week headaches, cravings\n- week 2 more energy\n- skin better?\n- would do again but not so strict",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 355
+}

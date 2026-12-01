@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_sonnet:033",
+ "batch": "g1_sonnet",
+ "task": "033",
+ "text": "**MEMO**\n\n**To:** The School Board\n**From:** Student Council, Sixth Form\n**Subject:** Reducing single-use plastics in the cafeteria\n\n**The problem**\n\nEvery lunchtime, our cafeteria goes through a huge amount of plastic. Plastic cutlery, cups, lids, straws, sandwich wrappers and little sauce packets all get used for about ten minutes and then thrown out. Last month some of us did a bin audit over one week and counted roughly 1,200 single-use plastic items a day. Almost none of them were recycled, because the bins get contaminated with food.\n\nWe think this does not match what the school says it cares about. We learn about climate change and pollution in Geography and Biology, and then we go to lunch and throw plastic away. A lot of students have said that it feels pretty hypocritical.\n\n**What we are asking for**\n\nWe would like the Board to think about these changes:\n\n1. **Replace plastic cutlery with metal ones** that are washed in the kitchen. The dishwasher already exists, so we don't think this would need new equipment.\n2. **Stop giving out plastic straws and lids** unless a student asks for one, because some people with disabilities really do need straws.\n3. **Offer a small discount on drinks** (for example 20p) for students who bring a reusable cup or bottle.\n4. **Switch sauce packets to refillable pump dispensers.**\n5. **Add clearly labelled recycling and compost bins** and put a student volunteer by them in the first few weeks so people learn to use them.\n\n**Costs and concerns**\n\nWe know that money is a worry. Metal cutlery costs more at the start, but it should save money after a few terms because the school will not have to keep buying disposables. We asked a supplier, and a set for the whole cafeteria would cost around £400, whereas the school currently spends nearly that much on plastic cutlery every term. The drink discount would cost a bit, but we expect most of this will be covered by what is saved on cups.\n\nAnother concern is hygiene and the extra work for kitchen staff. We think this could be handled by asking the kitchen team what they think before anything is decided, and by trying it out for one term first.\n\n**Next steps**\n\nWe suggest a one-term trial starting in September. The Student Council can help by running the bin audit again at the end of term to see whether the number of plastic items goes down, and by making posters. We would be happy to come to the next Board meeting to explain our ideas in person.\n\nWe believe this is a small change that would make a real difference, and students are ready to help make it work.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a policy memo on reducing single-use plastics in the cafeteria for the school board. make it sound like a sixth-form student wrote it",
+ "inputs": null,
+ "genre": "memo",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 451
+}

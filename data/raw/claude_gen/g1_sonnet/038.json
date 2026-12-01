@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_sonnet:038",
+ "batch": "g1_sonnet",
+ "task": "038",
+ "text": "**Review: A Solid Hand Grinder That Earns Its Spot on the Counter (4/5)**\n\nI've now been using this coffee grinder for about four months, which feels like long enough to give a fair verdict. I bought it after getting tired of pre-ground coffee that tasted flat by the end of the bag, and I wanted something that would give me a noticeably better cup without costing a fortune.\n\n**What I like**\n\n*Grind consistency.* This is the main reason to buy a decent grinder, and it delivers. The burrs produce a fairly even grind, and the difference in my pour-over was obvious from the first day. The coffee is sweeter and less bitter than what I was making before.\n\n*Range of settings.* There are plenty of steps between espresso-fine and coarse French press, and I've been able to dial in a setting for each of my brewing methods. Once you find the right number, it stays put.\n\n*Build quality.* It feels sturdy. Four months in, nothing has loosened or rattled, and the finish still looks good despite daily use.\n\n*Easy to clean.* The burrs lift out, and a quick brush every week or so keeps things tidy.\n\n**What could be better**\n\n*It takes effort.* If you go for a manual model like mine, grinding enough for two cups takes about a minute of cranking. That's fine on a slow weekend morning, but on a rushed weekday it can be annoying. If you drink a lot of coffee, I'd think about an electric one.\n\n*Retention.* A little bit of coffee gets stuck inside, so the first gram or two of a new dose may be left over from the last one. It's not a big deal, but it bugs me a little.\n\n*Static.* In dry weather the grounds can cling to the container and make a mess. A tiny spritz of water on the beans helps.\n\n**Verdict**\n\nFor the price, I think it's good value. It isn't perfect, and the hand-cranking will not be for everyone, but if you care about getting better flavor out of your beans and you don't mind a bit of effort, it's a worthwhile purchase. I'd happily buy it again, and I've already recommended it to two friends.\n\n**Rating: 4 out of 5 stars**",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a review of a coffee grinder I bought a few months ago.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 377
+}

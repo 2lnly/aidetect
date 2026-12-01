@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_sonnet:049",
+ "batch": "g1_sonnet",
+ "task": "049",
+ "text": "Subject: Junior Software Developer Application\n\nHi there,\n\nI'm writing to apply for the Junior Software Developer position at your company. I've been following what your team has been building for a while, and I'd love the chance to be part of it.\n\nA bit about me: I recently finished a degree in computer science, and over the last couple of years I've been getting as much hands-on experience as I can. During my final year I built a web app for my university's student society that handles event sign-ups and sends reminders. It uses React on the front end and Node with PostgreSQL on the back end, and around 400 students now use it. It was a great way to learn what happens when real people use something you've built, including all the bugs I never saw coming. I fixed more than a few at 11pm the night before a big event.\n\nI also did a summer internship at a small logistics company, where I worked on an internal tool for tracking deliveries. I wrote tests, fixed bugs, and got used to working with a team using Git and code reviews. My teammates were generous with their feedback, and I learned loads about writing code that other people can actually read, which is trickier than it sounds.\n\nWhat excites me most about this role is the chance to keep learning from people who have more experience than I do. I'm comfortable with JavaScript, Python and SQL, and I'm happy picking up new tools when I need them. I'm also a decent communicator, and I like explaining technical stuff in plain language, which I think helps a lot when you're working with people outside of engineering.\n\nOutside of work, I enjoy tinkering with side projects (right now it's a small tool that helps me track my reading list) and contributing to open source when I can. I've had a few small pull requests accepted, which was pretty exciting.\n\nI'd really like to chat more about how I could help your team. Thanks so much for taking the time to read this, and I hope to hear from you soon.\n\nBest,\nAlex Morgan\nalex.morgan@email.com",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a cover letter for a junior software developer position. Casual tone please.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 362
+}

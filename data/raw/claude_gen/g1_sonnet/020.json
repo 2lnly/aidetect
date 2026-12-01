@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_sonnet:020",
+ "batch": "g1_sonnet",
+ "task": "020",
+ "text": "Hi there,\n\nI'm writing to apply for the Retail Sales Associate position at your store. I've been a customer for a while, and I've always liked how friendly and helpful the staff are, so the chance to be part of the team really appeals to me.\n\nI like talking to people, and I'm good at figuring out what someone actually needs. In my last job (and in a bunch of volunteer gigs), I got used to greeting people, answering questions, and helping them find the right thing, even when they weren't totally sure what they were looking for. I'm comfortable on a cash register, I'm quick at learning new systems, and I don't mind a busy shift. In fact, I kind of enjoy it when the day goes fast.\n\nA few things I think I'd bring to the team:\n\n- **A positive attitude.** I try to stay upbeat, even on a hectic Saturday afternoon.\n- **Reliability.** If I say I'll be there, I'll be there, and on time.\n- **Teamwork.** I'm happy to jump in wherever it's needed, whether that's restocking shelves, tidying displays, or helping a coworker with a long line.\n- **Honesty and care with money.** I'm careful with cash handling and I double-check my work.\n\nI'm also flexible with scheduling and can work evenings, weekends, and holidays, which I know are the busiest times for retail.\n\nThanks so much for taking the time to read my application. I'd love the chance to chat more about how I could help your store, and I'm happy to share references whenever you need them.\n\nBest,\n[Your Name]\n[Phone] | [Email]",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a cover letter for a retail sales associate position. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 270
+}

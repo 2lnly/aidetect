@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_sonnet:045",
+ "batch": "g1_sonnet",
+ "task": "045",
+ "text": "The Treaty of Versailles, signed in 1919, imposed harsh terms on Germany that fed lasting resentment and instability. Its war guilt clause forced Germany to accept responsibility for the war, and the reparations demanded, set at £6.6 billion, placed a heavy burden on an already weakened economy. Many Germans saw the settlement as a humiliation and referred to it as a \"diktat,\" a dictated peace in which they had no real say. The financial strain contributed to the hyperinflation of 1923, when the value of the mark collapsed and savings were wiped out. This sense of injustice and economic hardship created fertile ground for extremist politics, and Hitler exploited it, regularly denouncing the Treaty in his speeches as a national disgrace in order to win support.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "can you write a paragraph for my history essay from my notes?\n- Treaty of Versailles 1919\n- war guilt clause, reparations £6.6bn\n- Germans felt humiliated (\"diktat\")\n- economy weak, hyperinflation 1923\n- Hitler used it in speeches",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 126
+}

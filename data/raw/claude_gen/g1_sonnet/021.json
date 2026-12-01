@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_sonnet:021",
+ "batch": "g1_sonnet",
+ "task": "021",
+ "text": "Why do we dream?\n\nHonestly, scientists don't completely know, which is kind of the cool part. But there are a few main ideas, and I'll try to explain them like I would to a friend.\n\nFirst, the basics. We dream mostly during a stage of sleep called REM sleep (Rapid Eye Movement). That's when your brain is almost as active as when you're awake, but your body is basically paralysed so you don't act out your dreams. You go through a few of these REM periods every night, even if you don't remember them.\n\nSo why does it happen? Here are the main theories:\n\n**1. Memory and learning.** One idea is that dreaming helps your brain sort through everything from the day. You take in a crazy amount of information, and sleep might be when your brain decides what to keep and what to throw out. That's why a lot of people say studying and then sleeping works better than staying up all night. Dreams might just be a side effect of this \"filing\" process.\n\n**2. Emotions.** Another idea is that dreams help us deal with feelings. Ever noticed how you dream about stressful stuff like exams, or about people you're worried about? Some researchers think dreaming is a kind of night-time therapy, where your brain goes over emotional experiences in a safer way, so they're less intense the next day.\n\n**3. Random brain activity.** There's also the activation-synthesis theory, which says that dreams don't mean anything. During REM sleep, the brain fires off random signals, and your brain tries to make a story out of them. That would explain why dreams are so weird and jump from one thing to another, like suddenly you're in your school but it's also your grandma's house.\n\n**4. Practising for danger.** Some people think dreams are a kind of simulation. Because we often dream about being chased or in trouble, maybe it's like a training ground for threats, so we're more ready in real life. It's a fun theory, but there isn't a ton of proof.\n\nThen there's Freud, who thought dreams were hidden wishes from our unconscious mind. Most scientists today don't really agree with him, though people still find it interesting.\n\nSo overall, no one has the one final answer. It's probably some mix of these things: memory, emotions, and the brain just doing its thing while we sleep. What we do know is that sleep matters a lot, and that dreaming is a normal part of it. I find it kind of amazing that something we all do every night is still a bit of a mystery.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Can you explain why we dream to someone with no background? Can you write it the way a normal IB Diploma student would? Not perfect.",
+ "inputs": null,
+ "genre": "explainer",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 437
+}

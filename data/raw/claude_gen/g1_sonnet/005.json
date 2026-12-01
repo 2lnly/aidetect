@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_sonnet:005",
+ "batch": "g1_sonnet",
+ "task": "005",
+ "text": "Dear Hiring Manager,\n\nI am writing to apply for the Summer Camp Counsellor position at your camp. I am enthusiastic, patient, and energetic, and I would love the chance to help children have a safe, fun, and memorable summer.\n\nI have always enjoyed working with young people. Over the past two years I have volunteered as a youth group leader, where I planned weekly activities for groups of eight to twelve children aged 8 to 11. This role taught me how to keep a group engaged, settle disagreements calmly, and adapt a plan when the weather or the mood of the group changed. I also helped younger children feel included, particularly those who were shy or new to the group.\n\nI believe I would bring several strengths to your team:\n\n- **Reliability and responsibility:** I take safety seriously. I am comfortable supervising children during outdoor activities, keeping track of headcounts, and following camp procedures. I hold a current first aid and CPR certification.\n- **Creativity and energy:** I enjoy leading games, arts and crafts, songs, and nature activities, and I am always looking for new ideas that make children excited to take part.\n- **Teamwork:** I work well with other staff members, communicate openly, and am happy to take on whatever tasks are needed, from setting up activities to helping with cleanup.\n- **Positive attitude:** I try to be an encouraging role model who makes every child feel valued and capable.\n\nI am also keen to learn from experienced counsellors, and I am available for the full summer season, including any pre-camp training.\n\nThank you for taking the time to consider my application. I would welcome the opportunity to discuss how I can contribute to your camp, and I can provide references on request.\n\nSincerely,\n[Your Name]\n[Phone Number] | [Email Address]",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a cover letter for a summer camp counsellor position.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 302
+}

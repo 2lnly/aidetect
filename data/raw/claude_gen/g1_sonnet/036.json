@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_sonnet:036",
+ "batch": "g1_sonnet",
+ "task": "036",
+ "text": "**MEMO**\n\n**To:** Leadership Team\n**From:** [Your name]\n**Re:** Where we land on remote work\n\nHi all,\n\nRemote work keeps coming up in conversations with staff, so I wanted to put together a quick overview of our options and what I'd recommend. Short version: I think a structured hybrid model is our best bet, but let me walk you through the thinking.\n\n**Why this matters now**\n\nPeople have gotten used to flexibility, and it's become one of the first things candidates ask about in interviews. At the same time, some of our teams say they do their best work when they're together, especially newer staff who benefit from being around more experienced colleagues. So we're trying to balance two real needs, and neither side is wrong.\n\n**The three options**\n\n1. **Fully in-office.** This is the simplest to manage and keeps the culture tight. But we'd likely lose people, and we'd have a harder time hiring outside our local area.\n2. **Fully remote.** This opens up a much bigger talent pool and could cut our office costs. The downside is that it can be isolating, and it takes real effort to keep collaboration and mentoring going.\n3. **Hybrid.** Staff come in a few days a week and work from home the rest. It's a middle path that gives most people something they want, though it takes some planning to make it work well.\n\n**What I'd suggest**\n\nI'd go with hybrid: two or three core in-office days per week (say Tuesday through Thursday) so teams can overlap, and flexibility on the other days. Managers would have some room to adjust for their teams, and we'd make exceptions for roles that really can't be done remotely or for people with particular circumstances.\n\nTo make this work we'd need to:\n\n- Be clear about expectations, such as availability and response times\n- Invest a bit in video conferencing and home-office support\n- Rethink our office space, since we probably won't need as many desks\n- Check in regularly on how people are feeling, so nobody gets left behind\n\n**Risks to keep an eye on**\n\nThe biggest one is fairness. If some people are in the office more than others, they might get more visibility and better opportunities. We'll need to watch for that. There's also the risk that \"flexible\" turns into \"always on,\" so we should make sure people can switch off.\n\n**Next steps**\n\nIf you're on board, I'd propose a three-month pilot starting next quarter, with a staff survey at the end to see what's working. We can then adjust before making anything permanent.\n\nHappy to talk through any of this at our next meeting. Let me know what you think.\n\nThanks,\n[Your name]",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a policy memo on remote work options for staff for a company's leadership team. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "memo",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 450
+}

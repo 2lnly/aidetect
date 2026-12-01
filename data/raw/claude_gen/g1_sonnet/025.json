@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_sonnet:025",
+ "batch": "g1_sonnet",
+ "task": "025",
+ "text": "## Discussion\n\nSo the big result: after exercise, heart rate went from an average of 72 bpm at rest up to 128 bpm. That's a jump of 56 bpm, which is almost double (about 78% higher). Pretty clear evidence that exercise makes your heart beat faster, which is what we expected.\n\n**Why does this happen?**\n\nBasically, when you exercise, your muscles need a lot more oxygen to keep working, and they make more carbon dioxide as waste. Your body notices this, and your brain tells your heart to speed up. A faster heartbeat pumps more blood around, which delivers more oxygen to your muscles and clears away the waste faster. Adrenaline also gets released when you're active, and that gives your heart rate an extra push.\n\nThe resting average of 72 bpm is right in the normal range for adults (around 60 to 100), so our starting numbers looked sensible. And 128 bpm is a moderate level, so nobody was working at their absolute max.\n\n**Things that might have messed with our results**\n\nNothing is perfect, and there are a few things we should be honest about:\n\n- **Taking the pulse by hand.** If we counted the pulse manually, it's easy to lose count or be slightly off with the timing, especially when the heart is racing.\n- **Delay after exercise.** Your heart rate starts to drop quickly once you stop, so if there was a delay before measuring, the real peak might have been higher than 128.\n- **People are different.** Fitter people usually have lower heart rates and recover faster. Averages hide that, so we can't tell how much variation there was.\n- **Small group.** With only a few participants, one or two unusual results could shift the average.\n- **Not totally controlled.** Things like how hard each person exercised, how much caffeine they had, or whether they were nervous could all change the numbers.\n\n**How we could improve it**\n\nA heart rate monitor would give more accurate readings than counting a pulse. We could also set a standard exercise, like a fixed number of step-ups per minute, so everyone does the same amount of work. More participants would help too, and it'd be interesting to measure how long it takes for heart rate to return to normal, which tells you something about fitness.\n\n## Conclusion\n\nOverall, our results show that exercise raises heart rate, from 72 bpm at rest to 128 bpm on average, which fits with the idea that the heart speeds up to supply more oxygen to working muscles. There are some limits to how precise our data is, but the pattern is clear enough, and with better equipment and a bigger group we could make the conclusion even stronger.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "lab report discussion + conclusion for the effect of exercise on heart rate. results: heart rate rose from 72 to 128 bpm on average Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "lab_report",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 455
+}

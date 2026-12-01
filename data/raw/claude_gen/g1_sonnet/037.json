@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_sonnet:037",
+ "batch": "g1_sonnet",
+ "task": "037",
+ "text": "**Local School Introduces Phone Ban as Parents and Students Weigh In**\n\n*Students will be required to hand in devices at the start of each day from next term*\n\nA secondary school has announced that mobile phones will be banned during the school day, a decision the headteacher says is aimed at improving concentration and reducing bullying.\n\nUnder the new policy, which begins at the start of next term, students will be required to place their phones in locked pouches when they arrive in the morning. The pouches will be unlocked at the end of the day. Students who are found with a phone during lessons or at break times will have it confiscated and returned only to a parent or guardian.\n\nAnnouncing the change in a letter to families, the headteacher said that the school had seen a growing number of problems linked to phone use, including students being distracted in class and conflicts that began on social media and carried over into the playground.\n\n\"We want our students to be present with each other and focused on their learning,\" the headteacher said. \"This is not about punishing young people. It is about giving them a break from constant notifications and helping them build better habits.\"\n\nThe school said it had consulted staff, governors and a sample of parents before making its decision. A survey carried out last term found that around two thirds of the parents who responded supported a ban, although some raised concerns about being unable to contact their children in an emergency. The school has said that parents will still be able to reach their children through the main office, and that students will be allowed to use a school phone if needed.\n\nReaction among students has been mixed. Some said they understood the reasons for the change but felt it was unfair to treat everyone the same. \"I use my phone to check my timetable and for homework reminders,\" said one Year 10 student. \"I get why they're doing it, but I think they should trust us more.\" Others welcomed the idea, saying they sometimes found it hard to put their phones down.\n\nThe move comes as schools across the country are reconsidering their approach to mobile devices. Government guidance published earlier this year encouraged head teachers to restrict phone use, and research from several studies has suggested that bans may be linked to improved attention, although experts say the evidence on exam results is less clear.\n\nTeachers' unions have generally welcomed bans but cautioned that enforcement can be time-consuming. A spokesperson for one union said that schools need clear rules and support from parents for such policies to work.\n\nThe school plans to review the policy after one term, using feedback from students, parents and staff to decide whether any changes are needed.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a news article about a school introducing a phone ban.",
+ "inputs": null,
+ "genre": "news",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 469
+}

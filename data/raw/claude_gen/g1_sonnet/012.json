@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_sonnet:012",
+ "batch": "g1_sonnet",
+ "task": "012",
+ "text": "# Old Town Goes Car-Free: Quiet Streets, Mixed Feelings\n\nThe city's historic centre woke up to something unusual this week: silence. After years of debate, the council has banned private cars from the old town, and the narrow streets around the main square are now the domain of pedestrians, cyclists, and the occasional electric shuttle.\n\nThe rules are fairly simple. Residents with permits, emergency services, and people with mobility needs can still drive in, and shops can take deliveries early in the morning. Everyone else has to leave their car at one of the car parks on the edge of the district and walk the rest of the way.\n\nCity officials say the decision comes down to safety and air quality. The old town's lanes were built long before cars existed, and traffic had become a daily headache for walkers. \"It's about giving the streets back to the people who actually use them,\" one council spokesperson said.\n\nFirst reactions have been generally positive. Cafés have already started setting out extra tables, buskers are playing in spots that used to be clogged with traffic, and plenty of residents say the difference in noise is huge. \"It feels like a different town,\" one local told reporters.\n\nBut there's some grumbling too. A few business owners are worried that fewer people will stop by if they can't park close, and some older residents say the new car parks are a long way from the centre. The council has promised extra shuttle buses and says it will review the plan after six months, based on air quality readings, visitor numbers, and feedback from traders.\n\nOther European cities that have tried similar bans have often seen a dip in business at first, followed by a recovery as more people come to enjoy the calmer streets. Whether the same happens here remains to be seen, but for now the old town is cleaner, quieter, and a lot more relaxed.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a news article about a city banning cars from its old town. Casual tone please.",
+ "inputs": null,
+ "genre": "news",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 323
+}

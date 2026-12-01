@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_sonnet:009",
+ "batch": "g1_sonnet",
+ "task": "009",
+ "text": "# City Bans Cars From Its Old Town, and Not Everyone's Thrilled\n\nIf you've ever tried to cross a cobbled street in the old town while a delivery van squeezes past with about two inches to spare, you'll understand why the city council has finally decided to say enough is enough. As of this week, private cars are officially banned from the historic centre, and the streets that once rumbled with traffic have gone surprisingly quiet.\n\nThe ban covers the maze of narrow lanes around the cathedral and the main market square. Residents, emergency vehicles, and people with disabilities can still get in with a permit, and deliveries are allowed in the early morning. Everyone else is being asked to park on the edge of town and walk, cycle, or hop on one of the new electric shuttle buses.\n\nCouncil officials say the move has been years in the making. According to the mayor, the old town was never designed for cars, and the fumes and noise were damaging both the health of residents and the centuries-old buildings. \"We want people to enjoy this place, not just drive through it,\" she said at the launch event.\n\nOn the first morning, the mood was a mix of curiosity and cautious optimism. Café owners were putting tables out where parking spaces used to be, and a handful of kids were using the empty square as a football pitch. \"I can actually hear the birds,\" said one resident who has lived in the area for thirty years.\n\nNot everybody is convinced, though. Some shopkeepers worry that customers who can't park right outside will just go to the out-of-town shopping centre instead. A local baker said she's nervous about the first few months. \"If people can't be bothered to walk five minutes, I'm in trouble,\" she said. Others have raised concerns about older residents who find the walk from the new car parks difficult.\n\nThe council says it will review the scheme after six months and look at footfall, air quality, and business figures before deciding whether any changes are needed. In the meantime, similar bans in other European cities offer some encouragement, with many reporting more visitors and stronger sales after an initial dip.\n\nFor now, the old town is quieter, cleaner, and a lot easier to cross. Whether it stays that way, and whether the shopkeepers come around, is something the next few months will tell.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a news article about a city banning cars from its old town. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "news",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 404
+}

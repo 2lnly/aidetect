@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_sonnet:046",
+ "batch": "g1_sonnet",
+ "task": "046",
+ "text": "Review of my water bottle (after a few months)\n\nok so i got this reusable water bottle a few months ago and i figured i'd write a review since i actually use it every day lol.\n\nFirst of all, it's a 750ml steel one in dark green. I picked it mostly because my old plastic one smelled weird after like two weeks and i was sick of it. This one doesn't smell at all, even when i forget to wash it for a few days (not proud of that).\n\nGood things:\n- It keeps water cold for ages. I fill it with ice in the morning and there's still ice at the end of the school day, which is honestly kind of amazing\n- It's pretty tough. I've dropped it on the floor in the hallway like 4 or 5 times and it just has a few dents, nothing leaking\n- Fits in my bag side pocket (just about)\n- The lid has a little loop so you can carry it with one finger\n\nNot so good things:\n- It's kind of heavy, esp. when it's full. My bag already weighs a ton with all my textbooks so that doesn't help\n- The paint is starting to chip near the bottom, which is annoying cause it looked really nice at first\n- The straw lid thing is hard to clean. There's this little rubber part and I had to use a toothbrush to get the gunk out (gross)\n- It's pricey, I got it for about $30, and my friend got a cheaper one that seems pretty much the same\n\nOverall I'd say it's good and I would buy it again but maybe a different brand since the paint thing bugs me. If you drink a lot of water at school it's worth it, and it's also better for the environment than buying plastic bottles all the time so that's a plus.\n\n4 out of 5 stars, would recommend.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a review of a reusable water bottle I bought a few months ago. Can you write it the way a normal high school student would? Not perfect.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 329
+}

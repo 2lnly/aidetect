@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_sonnet:035",
+ "batch": "g1_sonnet",
+ "task": "035",
+ "text": "Subject: Heater still broken after two weeks\n\nDear Mr. Harrison,\n\nI'm writing about the heater in my apartment (Flat 4B), which has not worked for two weeks now. I first told you about it on the 14th, and again by text on the 19th, and I haven't heard back about when it will get fixed.\n\nIt's getting really cold at night, and it's hard to be in the flat. I have my IB exams coming up so I need to be able to study at home, but it's difficult to concentrate when I can see my breath in the living room. I have been using extra blankets and a small fan heater that I borrowed from a friend, but it's not a solution and it's making my electricity bill go up.\n\nCould you please let me know when someone can come and look at it? I'm free most afternoons after 4pm and all day on weekends, so I can let a repair person in whenever suits them. If it can't be fixed quickly, would it be possible to get a temporary heater from you in the meantime?\n\nI would really appreciate a reply by Friday so I know what is happening. I understand that these things can take time to arrange, but two weeks feels like a long time in winter, and I think it is something that should be dealt with soon under my tenancy agreement.\n\nThank you for your help.\n\nKind regards,\nDaniel Reyes\nFlat 4B",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write an email to my landlord about a broken heater that hasn't been fixed for two weeks. Write it like a IB Diploma student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "email",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 248
+}

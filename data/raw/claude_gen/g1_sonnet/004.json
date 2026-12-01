@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_sonnet:004",
+ "batch": "g1_sonnet",
+ "task": "004",
+ "text": "# What a Group Project Taught Me (Besides How to Use Git)\n\nWhen my CS professor announced we'd be building a web app in a team of four, I did the thing everyone does: quietly hoped I'd get paired with people who were as keen as I was. I ended up with three people I barely knew, and honestly? It was one of the most useful things I did all semester, though not for the reasons I expected.\n\n## The first week was chaos\n\nWe spent the first meeting basically agreeing that we should have another meeting. Everyone had a different idea of what the app should do, and nobody wanted to be the person who shot down someone else's idea. We burned almost a week being polite before one of us finally said, \"Okay, can we just vote?\" We voted. It took five minutes. I remember thinking that we could have saved ourselves days if we'd just been a little more direct.\n\n## Git is where friendships go to be tested\n\nIf you've never experienced a merge conflict at 11 p.m. the night before a deadline, I envy you. We had two people edit the same file, push at nearly the same time, and somehow wipe out an afternoon's worth of work. Nobody was angry, which surprised me. We just sat there on a call, untangling it together. After that we agreed on a simple rule: small branches, short commits, and tell the group before touching shared files. It sounds boring, but it fixed about 90% of our problems.\n\n## Not everyone works the same way\n\nOne teammate wrote code in huge bursts at 2 a.m. Another wanted a plan for everything. I'm somewhere in between, and I had to learn not to take it personally when someone's style clashed with mine. I used to think a good teammate was someone who did things the way I did. Now I think a good teammate is someone who tells you what they're doing and delivers what they said they would.\n\n## What I'd do differently\n\n- Set expectations on day one. Who's doing what, and by when?\n- Check in more often, even for ten minutes.\n- Say when I'm stuck instead of quietly struggling for two days.\n\nThat last one was my biggest mistake. I got stuck on our database setup and didn't mention it because I felt like I should be able to solve it myself. When I finally asked, a teammate fixed it in about twenty minutes.\n\n## The takeaway\n\nThe code we wrote was fine. It worked, it looked okay, we got a decent grade. But what I'll actually remember is how much of software is just people talking to each other clearly. Writing the program was maybe half the job. The other half was communication, and I was a lot worse at that than I thought. I'm hoping to get better at it before my next group project, which, knowing my course, will be in about three weeks.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a reflective essay about what I learned from a group project in my computer science course. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "reflection",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 503
+}

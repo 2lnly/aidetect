@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_sonnet:010",
+ "batch": "g1_sonnet",
+ "task": "010",
+ "text": "Subject: Request for Feedback on My Recent Test\n\nDear [Teacher's Name],\n\nI hope you are well. I am writing to ask whether it would be possible to get some feedback on my most recent test.\n\nI would like to understand where I lost marks and which topics I should focus on to improve. If you have time, I would be grateful for any advice on how I could strengthen my answers, whether in terms of content, structure, or exam technique.\n\nI am happy to come and see you during a break, after class, or at any other time that suits you. If it is easier to reply by email, that would work for me as well.\n\nThank you very much for your time and support.\n\nKind regards,\n[Your Name]\n[Class/Subject]",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write an email to a teacher about asking for feedback on my last test.",
+ "inputs": null,
+ "genre": "email",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 130
+}
