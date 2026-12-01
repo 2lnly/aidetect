@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_haiku:004",
+ "batch": "e3_haiku",
+ "task": "004",
+ "text": "# Should Students Choose Their Own Classes\n\nWhen I first came to this country, I thought school would be the same everywhere. In my old school, the teachers gave us our schedule and we just followed it. Here, students are asked to choose their classes, and at first I was confused and a little scared. I didn't know what the names meant and I didn't know who to ask. Now I think the question of whether students should choose their own classes is important, because it is about how we learn to make decisions.\n\nI believe students should have a lot of choice, but not complete choice. When a student picks a class they are interested in, they usually work harder and remember more. For me, I chose biology because I liked the pictures in the textbook, and now I want to be a nurse. If I had been forced into a class I did not like, maybe I would not have found this path. Also, when students choose, they learn to think about their future, which is something many of us never think about in my country.\n\nBut some students make bad choices because they do not understand what the classes need. My friend chose an advanced math class because he thought it would be easy since he likes numbers, but the class was very hard and he had to change after two months. The school counselor should help more with this. Some classes are required for university, and students should know that before they choose. Also, if everybody chooses only easy classes, they will not learn new things, so maybe there should be some rules about how many hard classes a student must take.\n\nMy opinion is that students should choose their classes with guidance. The school can give a list of what each class is about and what it prepares you for. The counselor can talk to each student one time before the choice is final. This way students have freedom, but they also have information. I think freedom without information can be dangerous, but information without freedom is boring. A good school should give both.\n\nIn the end, choosing your own classes teaches responsibility. You have to think, you have to ask questions, and sometimes you have to live with the mistake. For a student like me, this was a big change, but I am grateful for it. It made me feel like my future belongs partly to me.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an essay like an ESL student in grade 11 would write it. Topic: Should students be allowed to choose their own classes? Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 413
+}

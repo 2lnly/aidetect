@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_haiku:006",
+ "batch": "e3_haiku",
+ "task": "006",
+ "text": "# Is Failure Necessary for Success?\n\nEveryone says failure is necessary for success, like it's a rule of life. Posters say it, coaches say it, and my grandma says it every time I get a bad grade. I used to just nod along. But I'm not sure it's that simple, and honestly I think the answer depends a lot on what you mean by failure.\n\nIf failure means trying something and it not working, then yeah, I think you kind of need it. Like when I tried out for the school musical last year and didn't get a part. I was really upset for like a week. But then I realized I had been singing the same way for years and nobody had ever told me my breathing was off. After that I took voice lessons and the next year I got a small role. So the failure showed me something I couldn't have seen otherwise.\n\nBut there's a difference between failing and just being crushed. Some people fail and they learn from it, and some people fail and they just stop trying because they think they're bad at everything. My cousin dropped out of the robotics team after one bad competition and never went back, even though he was the one who knew the most about the code. I don't think he needed to fail more. I think he needed someone to help him see the failure as information instead of a judgment about who he is.\n\nAlso, a lot of people who seem successful didn't fail that much. Some of them just had really supportive families or got lucky with timing. So saying failure is necessary kind of ignores the people who had it easier. It can make people who are struggling feel like they're doing it wrong, when really they just need better support.\n\nSo my answer is kind of in the middle. I don't think you have to fail to succeed, but I do think if you never try anything hard enough to fail, you probably won't grow much. The trick is learning from it and not letting one bad result decide everything. That's what I'm trying to do now, anyway.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a high school English essay (IB / AP level) responding to: Is failure necessary for success? make it sound like a high school student wrote it",
+ "inputs": null,
+ "genre": "school_essay:ib_hs",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 365
+}

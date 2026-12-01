@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_haiku:022",
+ "batch": "e3_haiku",
+ "task": "022",
+ "text": "# Keeping Up the Grades to Play\n\nMy coach told us at the start of the season that if your grades drop, you sit out. Some people in my class think that's unfair, because sports is the thing that keeps them coming to school at all. Others think it's obviously right. I used to be in the second group, but after watching my friend Marco get benched for a whole month, I'm not so sure anymore. So should students have to keep at least a B average to play sports or join clubs? I think yes, but the way it's usually done has some problems.\n\nA B average makes sense to me as a minimum. Clubs and teams are supposed to be extras, and school is the main thing. If you're failing three classes, you probably shouldn't be spending four afternoons a week at practice. I also think it sends a message that the grades matter, which some students need to hear. When I was younger I didn't care about homework at all, but I wanted to play soccer and that's what got me to start doing it.\n\nThe problem is that a grade rule can punish kids who are already struggling. Marco was not lazy. His mom was working two jobs and he was looking after his little sister in the evenings, so he couldn't finish his essays. Taking away the one place where he felt good at something made it worse, not better. He ended up quitting school for a while, and it took months to get him back. A rule that only looks at the number misses the whole situation.\n\nSo I'd say keep the B average but add some support. If a student is slipping, the school should step in with tutoring and check-ins before the sports ban kicks in. Maybe there's a probation period where you can still practice but can't play in games. That way the rule is a warning and a help, not just a punishment.\n\nI think that's the fair version. Sports should be earned with some effort in the classroom, but the school should care enough to help people get there.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "my english is not so good, write essay for class about: Should students have to keep at least a B average to play sports or join clubs? Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 360
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_haiku:001",
+ "batch": "e3_haiku",
+ "task": "001",
+ "text": "# Uniforms Are Not the Answer\n\nWhen my middle school announced that uniforms were coming, the reaction in the hallways was almost unanimous: groans, a few cheers from the kids who liked the idea of never having to pick an outfit again, and a lot of people trying to figure out how they could get out of wearing polo shirts. Years later, I still think about that debate, because it's really a question about what a school is for and what it owes its students.\n\nSupporters of uniforms make reasonable points. Uniforms can reduce the pressure that comes from brand names and expensive clothes. A kid whose family can't afford the latest sneakers is less likely to be singled out if everyone wears the same thing. Uniforms also make it easier to tell who belongs on campus, which can matter for safety, and many parents say mornings get calmer when there's no fight over what to wear. Some schools that adopted uniforms report fewer disciplinary problems, though the research on whether uniforms actually improve learning is mixed at best.\n\nStill, I don't think uniforms solve the problem they claim to solve. Wealthy students will always find ways to signal status, through watches, bags, haircuts, or whatever is cool that year. Inequality doesn't disappear because everyone wears navy pants. Meanwhile, uniforms take away one of the few places where teenagers get to experiment with who they are. Clothes are how many of us figure out our taste and our independence, and a school that controls that completely is asking students to stop practicing self-expression at the exact age when they need it.\n\nThere is also a practical cost. Uniforms are not cheap, and families who are struggling may have to buy several sets, which can be more expensive than a few mismatched shirts from a discount store. Schools that require specific uniforms from one supplier can make this worse. A dress code that focuses on basic rules, like no offensive slogans and reasonable clothing for gym class, does most of what uniforms are supposed to do without the extra expense.\n\nDiscipline and focus are real goals, and I don't dismiss them. But I think they are better served by clear expectations about behavior than by rules about fabric and color. Students learn more when they feel respected and when adults explain why a rule exists. A uniform can be a symbol of unity, but unity built on sameness tends not to last. If schools want students to feel like they belong, they might start by asking the students what would help them feel that way.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a high school English essay (IB / AP level) responding to: Should students wear school uniforms? Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "school_essay:ib_hs",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 434
+}

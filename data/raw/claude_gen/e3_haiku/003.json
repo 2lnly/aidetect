@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_haiku:003",
+ "batch": "e3_haiku",
+ "task": "003",
+ "text": "# Who Should Design the Summer Project?\n\nEvery spring, my English teacher hands out a summer reading list along with a project that's due the first week of school. Last year it was a teacher-designed poster on a novel I'd already been assigned, and this year it was supposed to be a \"passion project\" that we planned ourselves. Both versions were supposed to teach us something, and both taught me something different. That experience makes me think the question of who should design summer projects, teachers or students, matters more than it seems.\n\nTeacher-designed projects have clear advantages. Teachers know what skills students need to build, and they can make sure a project connects to what students will study in the fall. A teacher can also set a clear rubric, which tells students exactly what a good result looks like. Without that structure, many students would spend the summer doing very little, and the students who most need the help are the ones most likely to drift. Teacher-designed work is also easier to grade fairly, which matters when a grade affects placement or scholarships.\n\nStill, projects that students design themselves tend to produce better learning. When you pick a topic you care about, you are more likely to keep working on it when no one is checking. Planning the project also builds skills that teachers rarely have time to teach directly, like setting goals, managing a schedule, and deciding what counts as good enough. Students who design their own work often have to defend their choices, which trains the kind of thinking that shows up in college seminars and in jobs.\n\nI think the strongest approach is a hybrid. Teachers could set a broad frame, such as a theme, a required skill, or a minimum amount of time, and then let students choose the details. A project might ask students to investigate a local problem using two sources and one interview, for example, without dictating which problem. That gives students room to care about the work while still making sure the core skills are covered. Teachers would also need to check the proposals early in the summer, so that students who get stuck can change direction before it's too late.\n\nThe summer is supposed to be a break, but it can also be the time when students finally get to pursue something on their own terms. If schools trust students enough to design part of their own learning, they may find that students take the work more seriously. A project that a student owns is one they are more likely to finish.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Should summer projects be teacher-designed or student-designed? Write a persuasive essay, I'm in 11th grade.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 432
+}

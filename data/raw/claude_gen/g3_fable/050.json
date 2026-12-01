@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_fable:050",
+ "batch": "g3_fable",
+ "task": "050",
+ "text": "**Summary: Effects of the 2024 Minimum Wage Increase**\n\nIn 2024 the minimum wage was raised by 10%. The evidence on its effects is mixed, with costs for some groups and benefits for others.\n\nOn the negative side, some small firms responded to higher labour costs by cutting workers' hours, and teen employment fell slightly. Teenagers are often the least experienced workers, so they tend to be the first affected when employers reduce hiring or hours.\n\nOn the positive side, wages rose for low earners, which was the main aim of the policy. The fall in teen employment was small, suggesting that most low-paid workers kept their jobs and were better off as a result.\n\nThese outcomes connect to a wider debate in economics about how labour markets work:\n\n- **Competitive market view:** Wages are set by supply and demand. A minimum wage above the equilibrium acts as a price floor, so firms demand less labour and employment (or hours) falls. The cuts in hours and the drop in teen employment support this view.\n- **Monopsony view:** Employers with wage-setting power pay workers less than the competitive wage and hire fewer of them. In this case a higher minimum wage can raise pay without reducing employment, and may even increase it. The wage gains for low earners, alongside only slight job losses, are consistent with this view.\n\nOverall, the 2024 increase raised pay for low earners at the cost of some reduced hours and slightly lower teen employment. Neither model fits the evidence perfectly, and which one applies best probably depends on the type of firm and local labour market involved.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Turn these notes into a summary for my economics class:\n\n- minimum wage up 10% in 2024\n- some small firms cut hours\n- teen employment slightly down\n- but wages up for low earners\n- debate: monopsony vs competitive markets",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 270
+}

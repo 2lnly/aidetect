@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_haiku:005",
+ "batch": "e3_haiku",
+ "task": "005",
+ "text": "# Phones in School\n\nShould students be allowed to use their phones during school? My answer is mostly no, but not for the reason people usually give. The phone itself isn't the problem. The problem is that a phone is built to pull your attention away, and school is supposed to be the place where you learn to hold your attention on one thing for a while.\n\nSome people say phones are useful for learning. That's true sometimes. If a teacher says \"look up the population of Brazil,\" then the phone helps. But most of the time, students are not using phones for school. They are checking messages, scrolling, or watching videos under the desk. Even when you only mean to look at one notification, it can take ten minutes to get back to the work. I have done this myself, and I know it happens.\n\nAnother reason is that phones make it harder to talk to people. At lunch, I see many students sitting together but all looking at their screens. The social part of school is important too. We learn to argue, to be patient, and to read faces. A phone takes that away a little bit each day.\n\nOn the other hand, some students need their phones for emergencies or for family reasons. My cousin's mom works late, so he uses his phone to text her after the bus. I don't think we should take that away. So the rule should be clear: phones go away during class, but students can use them between classes and at lunch, and they can keep them for emergencies.\n\nI think this rule makes sense because it treats students like people who can learn to manage themselves, but it also admits that the phone is very strong. School should help us practice the skill of putting the phone down. That skill will matter for the rest of our lives, not only for the test.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Essay prompt from my teacher: \"Should students be allowed to use their phones during school?\" About 250 words. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 323
+}

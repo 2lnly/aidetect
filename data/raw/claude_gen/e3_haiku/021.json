@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_haiku:021",
+ "batch": "e3_haiku",
+ "task": "021",
+ "text": "Is it better to ask more than one person for advice when making a decision?\n\nIn my opinion, yes, it is better to ask more than one person for advice when you make a decision. When I have a big problem, I ask my mother, my teacher and my friend. Each person tell me something different and this help me to think about the problem in many ways.\n\nMy mother always think about the family. For example when I wanted to change school, she ask me if it is far from home and if we can afford the bus. My teacher think about my studies. She ask me if the new school has good science classes because she know I like science. My friend think about fun and friends. She ask if I will be happy and if I will still see her. All of these questions are important, and I never think about them all by myself.\n\nSome people say that if you ask many people, you get confused, because everybody say something different. This is true sometimes. But I think it is good to be confused a little, because then you think harder. When my mother and my teacher gave different answers, I had to decide which reason was more important for me. So the advice did not make the decision for me, but it helped me understand my own feelings.\n\nAlso, if you ask only one person, that person may have a problem or a bias. For example, my friend wanted me to stay in our school because she did not want me to leave. If I only asked her, I might not have seen the other side. Asking more people give you a better picture of the situation.\n\nIn conclusion, I think it is better to ask more than one person when you make a decision. But you should not ask too many people, because then it becomes too hard. Ask a few people who you trust, and then decide for yourself. That is what I did, and I am happy with my choice.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an essay like an ESL student in grade 8 would write it. Topic: Is it better to ask more than one person for advice when making a decision?",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 348
+}

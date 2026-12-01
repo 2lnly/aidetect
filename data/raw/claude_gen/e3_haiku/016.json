@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_haiku:016",
+ "batch": "e3_haiku",
+ "task": "016",
+ "text": "# Learning From Home: A Good Idea?\n\nWhen schools closed suddenly a few years ago, many students were told they would be learning from home for \"a few weeks.\" Those weeks turned into months for a lot of people, and the experience taught me a lot about what distance learning can and cannot do. So when people ask whether it is a good idea for students to attend classes from home, my answer is that it can be useful in specific situations, but it should not replace the classroom as the standard way of learning.\n\nThe main advantage is flexibility. A student who is recovering from an illness, who lives in a remote area, or who must care for a family member can keep up with schoolwork without falling far behind. Distance learning also gives students access to courses that their local school may not offer. Some students find that they can work at their own pace, rewatch lectures, and avoid the anxiety of speaking in front of a large group. For these students, learning from home is not just convenient; it can be the difference between finishing school and dropping out.\n\nHowever, learning from home has real limits. The most important one is the loss of direct contact with teachers and peers. In a classroom, a teacher can notice when a student looks confused, and can stop and explain again. Students also learn from each other through discussion, debate, and collaboration, which is hard to replicate through a screen. Many students found it difficult to stay motivated during the pandemic, and some fell behind in ways that were hard to recover from. Research from several countries found that learning losses were largest among students who had the fewest resources at home.\n\nAccess is another concern. Not every household has a reliable internet connection, a quiet place to study, or a device that works well for schoolwork. When learning moves online, these differences can widen the gap between students who are already advantaged and those who are not. A policy that treats distance learning as a normal option could therefore increase inequality, even if it is well-intentioned.\n\nFor these reasons, I believe distance learning should be available as a support rather than a default. Schools can offer it to students who need it, and they can design online components that add to classroom instruction instead of replacing it. Used thoughtfully, it expands options. Used as the main model, it risks losing what makes school valuable in the first place: the shared experience of learning alongside other people.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Essay prompt from my teacher: \"Is it a good idea for students to attend classes from home through distance learning?\" About 400 words. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 427
+}

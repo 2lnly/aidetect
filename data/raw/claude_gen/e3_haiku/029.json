@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_haiku:029",
+ "batch": "e3_haiku",
+ "task": "029",
+ "text": "# Should Students Learn Personal Finance in School?\n\nI'll be honest, when I got to college I had no idea how a credit card worked. I knew you swipe it and then at some point you have to pay money back, but the details were a total mystery to me. My first semester I signed up for a store card to get a discount on textbooks and I didn't even read the interest rate. That's kind of the problem. So I think students should learn personal finance in school, and the reasons are more practical than they might sound.\n\nThe basic argument is pretty simple. Almost every adult deals with money every day, whether that means budgeting, paying rent, using a bank account, or deciding whether to take out a loan. Most of us learn these things by trial and error, which is expensive and sometimes painful. A high school class could cover budgeting, how interest works, how to read a pay stub, and what to know before signing a lease. Those skills affect people's lives far more than a lot of the content students memorize for exams.\n\nSome people argue that financial literacy should be taught at home, and that schools should stick to academics. I understand that view, and family does play a huge role. But not every family has the time or knowledge to teach these things, and some students come from homes where money is a stressful topic that nobody discusses openly. School is one of the few places where every student can get the same basic information. That seems like a reasonable use of public education to me.\n\nThere is also evidence that financial education can make a difference, although the size of the effect varies. Some studies have found that students who take a personal finance course make better decisions about saving and borrowing later on, while others find that the effect fades unless students practice what they learn. That suggests the best programs are hands-on, with real examples, simulations, and chances to make small mistakes without serious consequences.\n\nIf I could change my own education, I would have spent a few weeks on credit, debt, and taxes before graduating. It would have saved me a few hundred dollars and a lot of anxiety. Personal finance is not an optional extra. It is one of the subjects most likely to matter to students after they leave school, and it deserves a place in the curriculum alongside the subjects that have always been taught.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "College composition essay: Should students learn about personal finance in school? Use an academic tone. Write it like a first-year college student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "school_essay:college",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 419
+}

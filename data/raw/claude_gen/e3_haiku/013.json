@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_haiku:013",
+ "batch": "e3_haiku",
+ "task": "013",
+ "text": "# Distance Learning: Is It Actually a Good Idea?\n\nHonestly, I think distance learning is kind of a mixed bag. When schools shut down during the pandemic, everyone was like \"okay, we'll just do class on Zoom,\" and at first it felt almost fun to wear pajamas to chemistry. But after a few months most of us were exhausted, and I don't think it's a good idea for students to attend classes from home as a regular thing. It works for some situations, but not as the default.\n\nThe good part is obvious. If you're sick, or you live really far from school, or you have a job or you're taking care of a sibling, being able to join from home is a lifesaver. Some people also just learn better at home where they can control the noise and take breaks whenever they want. I know a kid who's way more focused when she's in her own room, and she's a total introvert, so the usual classroom stuff stresses her out. For those people, distance learning can be really good.\n\nThe problem is that a lot of the value of school isn't the lecture. It's the random conversations before class, the group projects where you have to actually figure out how to work with someone you don't like, and the teacher noticing that you look confused and asking if you're okay. Those things are really hard to do on a screen. When everyone's camera is off, it's easy to just disappear, and nobody notices until it's too late.\n\nI also think a lot of students just don't have the setup for it. Not everyone has a quiet room or a good internet connection or a laptop that doesn't crash every twenty minutes. That gap gets bigger when everything is online.\n\nSo my take is: keep distance learning as an option for when people really need it, maybe a few days a term for certain kids, but let's not make it the normal way school works. School is more than the content. It's the people, and it's hard to get the people part through a webcam.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a high school English essay (IB / AP level) responding to: Is it a good idea for students to attend classes from home through distance learning? keep it chill and informal",
+ "inputs": null,
+ "genre": "school_essay:ib_hs",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 355
+}

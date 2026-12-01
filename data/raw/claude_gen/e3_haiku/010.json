@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_haiku:010",
+ "batch": "e3_haiku",
+ "task": "010",
+ "text": "Should junk food be sold in school cafeterias\n\nIn my opinion junk food should not be sold in school cafeterias. Students need healthy food to learn good and to grow strong. Junk food has a lot of sugar and salt and fat and it does not give the body what it needs. When students eat chips and candy for lunch, they feel tired in the afternoon and they cannot focus in class.\n\nSome people say that if the school does not sell junk food, the students will just buy it somewhere else, like the store across the street. This is true. But the school is responsible for what it offers in the cafeteria. If the school sells only healthy food, then at least the choice at school is good. Also, many students do not have time to go to the store, so the cafeteria is their main place to eat.\n\nOther people say that junk food makes money for the school and the school needs money for books and sports. I understand this problem. Schools do not have a lot of money. But I think the school can get money from other things, like fundraisers or sponsors. Also, if students eat healthy food, they will have fewer health problems later, and that is good for everyone including the school.\n\nIn my country we have a saying that the body is the house of the mind. If the house is dirty, the mind cannot work well. I think this is true for students too. So the cafeteria should sell food that helps the house stay clean. Schools should teach students to eat well, and the cafeteria should be part of that lesson. Junk food should be only for special days, not every day.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "my english is not so good, write essay for class about: Should junk food be sold in school cafeterias?",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 292
+}

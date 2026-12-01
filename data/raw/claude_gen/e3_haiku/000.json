@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_haiku:000",
+ "batch": "e3_haiku",
+ "task": "000",
+ "text": "# Should Students Be Allowed to Use Their Phones During School?\n\nAlmost every student I know has a phone in their pocket during class, and most of them would say it's the first thing they reach for when they get bored. That's exactly the problem. The question of whether students should be allowed to use their phones during school usually gets answered with a quick yes or no, but the real answer depends on what we want school to do for us in the first place.\n\nThe strongest argument for allowing phones is that they are useful tools. A student who finishes a test early can check a fact, look up a word, or review notes. Phones also serve as calculators, translators, and cameras for science labs. Many teachers already use apps for quizzes and class polls, and banning phones entirely would take those options away. There is also a fairness argument: some students need their phones to contact family, especially when something goes wrong at home or during a bus delay. Taking the phone away completely can make a school feel like it doesn't trust its students.\n\nStill, the evidence that phones distract people is hard to ignore. When a phone buzzes on a desk, even face-down, part of the brain stays on it. Students who could be focusing on a math problem end up checking notifications, and the work they miss is the part that matters most. Teachers also spend time telling students to put their phones away, which takes time from actual teaching. Cyberbullying and group chats can spread during lunch and carry into class, so the drama often follows students into the room.\n\nI think the best answer is a middle path. Phones should be off and put away during lessons, with an exception when a teacher explicitly asks students to use them for a task. Between classes and at lunch, students should be able to use their phones freely, as long as they are respectful. This keeps the useful parts of phones while protecting the time when students are supposed to be learning. It also teaches something important: knowing when a tool helps and when it gets in the way is a skill that will matter long after graduation.\n\nSchools shouldn't have to choose between control and freedom. A clear rule, explained honestly to students and enforced consistently, is more effective than a total ban that students will try to break. If we want students to think for themselves, they need practice deciding when to put the phone down, and school is a good place to start.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Essay prompt from my teacher: \"Should students be allowed to use their phones during school?\" About 400 words.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 432
+}

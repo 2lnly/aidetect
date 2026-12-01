@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_haiku:025",
+ "batch": "e3_haiku",
+ "task": "025",
+ "text": "# Phones in Class: Yes or No?\n\nOkay so the question is whether students should be allowed to use their phones during school, and honestly my answer is yes, but with some rules. Like I don't think a total ban is going to work. Everyone just hides their phone and checks it anyway, and then the teacher gets mad and it's just a whole thing. Kids are smart enough to get around stuff like that.\n\nHere's why I think they should be allowed. Phones are kind of everything now. I use mine for my calendar, my notes, my timer when I'm studying, and sometimes to look up a word when I'm reading. If we can't use them at all, we're basically losing a tool that's really handy. Also, if there's an emergency, like my mom needs to reach me or something happens at home, I want to be able to get in touch. That matters to me a lot.\n\nBut I know phones can be a huge distraction. I've definitely been in a class where somebody's phone buzzes every two minutes and the whole room gets off track. So I think there should be some limits. Phones should be away during lessons unless the teacher says it's okay. Between classes and at lunch, people can use them but not be on them all the time while they're walking into the wrong room. That's just common sense.\n\nI think the school could also teach us how to use our phones in a good way instead of just being like \"no.\" Like how to take notes on them, or how to turn off notifications so they don't pull you in. That would be more useful than another poster on the wall.\n\nSo yeah, my vote is phones are okay, with a clear set of rules and some training. Lets us use the good stuff and keeps the class from turning into a group chat.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Should students be allowed to use their phones during school? Write a persuasive essay, I'm in 9th grade. keep it chill and informal",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 322
+}

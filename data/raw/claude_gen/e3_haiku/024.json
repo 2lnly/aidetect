@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_haiku:024",
+ "batch": "e3_haiku",
+ "task": "024",
+ "text": "Do young people today spend too much time on screens?\n\nyes i think so. like i see my little cousin who is 8 and he cant even go 5 minutes without the tablet. and when im honest with myself i do it too. i am on my phone basically all the time, in bed, in the morning, on the bus. so i think the answer is yes young people spend way too much time on screens.\n\nthe main reason is sleep. when i scroll before bed i always stay up later than i planned and then i am so tired in school. my teacher said the same thing about a lot of kids in our class, that they are falling asleep in first period. screens are really bright and the videos keep going so you dont stop. also i think it makes people feel bad about themselves because everyone looks so perfect online and you compare yourself. i know i do this a lot.\n\nbut it is not all bad. during covid my friends and i used screens to stay together when we couldn't meet, and that was actually really important. and i learned a bit of guitar from youtube, which is cool. so i dont think we should just say screens are bad. the problem is more that the apps are designed to keep you on them and its hard to stop.\n\nwhat could help? maybe parents could set some limits but also give us other things to do, like sports or hanging out with friends in person. and schools could teach us how to notice when we're scrolling too long. i dont think we need to throw our phones away, we just need to be more aware of how much time they take.\n\nso yeah, we spend too much time on screens, but i think it's fixable if we figure out how to use them on purpose instead of just by habit. thats my opinion anyway. i hope its good enough for class lol",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "my english is not so good, write essay for class about: Do young people today spend too much time on screens? Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 336
+}

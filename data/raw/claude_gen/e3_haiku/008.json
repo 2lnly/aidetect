@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_haiku:008",
+ "batch": "e3_haiku",
+ "task": "008",
+ "text": "# Few Close Friends or Many Friends?\n\nWhen people ask whether it is better to have a few close friends or many friends, they often assume the answer is obvious. Social media seems to reward having many connections, with hundreds of followers and tagged photos from every event. Yet most people, when they think about who actually helped them through a bad year, name only a handful of individuals. This tension between breadth and depth is worth examining, and on balance I argue that a small circle of close friends contributes more to a fulfilling life than a large network of acquaintances.\n\nThe case for many friends rests on exposure. A wide social circle introduces a person to different perspectives, opportunities, and cultures. Acquaintances can be sources of job leads, new hobbies, and information that a close friend would never think to share. Sociologist Mark Granovetter's work on \"the strength of weak ties\" suggests that people often find employment and useful news through loose connections rather than through their closest relationships. Having many friends can therefore be a practical advantage.\n\nNevertheless, the emotional benefits of friendship depend heavily on closeness. Close friends provide support during crises, honest feedback, and the sense that someone truly knows us. Research on social relationships, including studies associated with the Harvard Study of Adult Development, has consistently found that the quality of close relationships is one of the strongest predictors of long-term well-being. Maintaining many shallow relationships requires time and energy, and when that energy is spread thin, the deeper bonds can weaken.\n\nA reasonable middle position is that breadth and depth serve different functions. A person benefits from a few intimate friendships that offer trust and care, supplemented by a larger ring of acquaintances that broaden perspective and create opportunity. The mistake lies in treating the two as interchangeable. Counting friends as a measure of social success can lead people to neglect the relationships that matter most.\n\nIn conclusion, while many friends can expand our horizons, a few close friends are what sustain us. The most valuable social life is probably one with a small core of deep connections and a wider periphery of casual ones, giving each its proper place.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "College composition essay: Is it better to have a few close friends or many friends? Use an academic tone. Casual tone please.",
+ "inputs": null,
+ "genre": "school_essay:college",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 367
+}

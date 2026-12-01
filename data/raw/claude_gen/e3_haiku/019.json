@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_haiku:019",
+ "batch": "e3_haiku",
+ "task": "019",
+ "text": "# Should Everyone Have to Do an Extracurricular?\n\nOkay so my school is one of those places where you basically have to be in something after school or people look at you weird. Like, you don't have to, but everyone assumes you're either a robot or you're going home to do nothing. So the question of whether schools should require students to take part in at least one extracurricular activity is kind of a real one for me. My answer is yes, probably, but not in a super strict way.\n\nThe good part is obvious. Clubs and sports are where a lot of people actually find their people. I was super shy in ninth grade and I joined the debate team mostly because a friend dragged me to the first meeting. Now I'm the one who gets nervous about speaking, but at least I can do it. Kids who don't do anything after school tend to just go home and scroll, which is fine sometimes but not every day. And honestly, a lot of college applications look at this stuff, so having something on the list helps.\n\nBut here's the thing: making it required can backfire. Some kids have jobs to help their families, or they take care of siblings, or they just don't have the money for uniforms and travel. If you force them into something, it's one more thing they're stressed about. Also a lot of people will just pick the easiest activity to check the box and then do nothing for the whole year. That's not really what the requirement is supposed to be.\n\nSo I think the school should require it but make the options really wide. Like, you can do sports or art or robotics or a volunteer thing or even just a club that meets during lunch. And if you have a real reason you can't, there should be a way to get a pass without being judged. The goal is to get people connected to something, not to make everyone miserable.\n\nI guess that's my take. A little push is probably good for most people, but it has to be flexible enough that it doesn't punish the kids who already have a lot on their plates.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Should schools require students to take part in at least one extracurricular activity? Write a persuasive essay, I'm in 11th grade. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 373
+}

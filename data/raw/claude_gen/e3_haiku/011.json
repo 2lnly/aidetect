@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_haiku:011",
+ "batch": "e3_haiku",
+ "task": "011",
+ "text": "# Phones and the Wheel: Why Drivers Should Not Be Allowed to Text\n\nEvery year, thousands of people die on roads where a driver was looking at a screen instead of the traffic around them. The numbers are hard to read and easy to ignore, which is part of why distracted driving remains such a serious problem. Some people argue that drivers should be free to use their phones as they see fit, and that the responsibility lies with each individual. I disagree. Drivers should not be allowed to use their phones while driving, including hands-free calls, because a car is a machine that can kill, and the risks of phone use are too great to leave to personal judgment.\n\nThe first reason is that attention is limited. Psychologists who study attention have long shown that people cannot fully focus on two complex tasks at once. Driving requires constant scanning of the road, the other cars, pedestrians, and the signals. A text message takes the eyes away from the road for several seconds at a time, and at highway speed a car can cover the length of a football field in that time. Studies using driving simulators and real-world data have found that texting increases the risk of a crash substantially, and some findings suggest that the impairment is comparable to driving with a blood alcohol level above the legal limit.\n\nSupporters of hands-free systems often argue that voice commands solve the problem. However, research by the University of Utah and other institutions has found that talking on a hands-free phone still reduces a driver's awareness of the surroundings. The mental effort of conversation takes away from the mental effort of driving, even when the hands remain on the wheel. This means that a law that only bans holding a phone does not address the core issue, which is distraction itself.\n\nAnother argument is that enforcement is difficult, and that laws against phone use are unfair to people who only want to check a map. I accept that enforcement is a challenge. But laws do not need to be perfect to change behavior. Seat belt laws and drunk driving laws were not enforced flawlessly, yet they changed what people considered normal. A clear ban sends a message about what is acceptable, and it gives police a reason to stop dangerous behavior before it causes a crash.\n\nFinally, there is a matter of fairness. A driver who texts is taking a risk that falls on other people, including pedestrians, cyclists, and passengers who did not agree to that risk. Freedom to use a phone should not extend to endangering others who have no say. For these reasons, drivers should be prohibited from using phones while driving, and the law should be written to cover all forms of phone use, not just the most visible ones.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an argumentative essay for my AP Language class: Should drivers be allowed to use their phones while driving?",
+ "inputs": null,
+ "genre": "school_essay:ib_hs",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 474
+}

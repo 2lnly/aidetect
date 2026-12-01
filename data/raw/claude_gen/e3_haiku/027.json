@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_haiku:027",
+ "batch": "e3_haiku",
+ "task": "027",
+ "text": "# The Screen Question\n\nYoung people today spend an enormous amount of time on screens, and this concerns many parents, teachers, and researchers. The average teenager in many countries reports several hours of screen use on a typical day, much of it on smartphones. Whether this amount is \"too much\" depends on what the time is replacing and what it is providing. This essay argues that screen use is a real concern, especially for sleep, attention, and emotional health, but that the framing of \"too much time\" can obscure the more important question of how screens are designed and used.\n\nThe most robust concerns involve sleep and attention. Bright screens in the evening can interfere with melatonin production, and the endless, autoplaying nature of many platforms encourages users to continue long past their intentions. Students who check their phones during the night often report fatigue during the day, which affects memory and concentration. Attention is also fragmented by notifications and rapid switching between apps. Researchers have found that heavy multitasking is associated with weaker performance on certain tasks, although the strength of these effects is debated.\n\nConcerns about emotional well-being are more contested. Some studies have linked heavy social media use with higher rates of anxiety and depression among adolescents, particularly among girls, while other large studies have found much smaller associations. The discrepancy suggests that the content, the context, and the individual all matter. Passive scrolling and constant social comparison appear to be more harmful than active communication with friends, which is a distinction that many policy discussions overlook.\n\nAt the same time, screens provide real benefits. They have allowed young people to maintain friendships, access educational resources, create art, and participate in communities that would otherwise be unavailable to them. During the pandemic, digital communication kept many students connected to peers and teachers. A policy that treats all screen time as equivalent would ignore these advantages.\n\nThe more productive approach, then, is to focus less on total hours and more on design and habits. Platforms can be designed to reduce compulsive use, and families and schools can help young people develop the self-awareness to use screens intentionally. The goal is not to eliminate screens but to ensure that they serve young people's goals rather than capturing their attention by default.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a high school English essay (IB / AP level) responding to: Do young people today spend too much time on screens?",
+ "inputs": null,
+ "genre": "school_essay:ib_hs",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 382
+}

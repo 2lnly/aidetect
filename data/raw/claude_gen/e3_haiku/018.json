@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_haiku:018",
+ "batch": "e3_haiku",
+ "task": "018",
+ "text": "# Who Should Pick My Classes?\n\nLast spring our counselor handed us a sheet with about forty class options and told us to pick seven for next year. I stared at it for a long time. I wanted to take ceramics, but my parents wanted me to take a second language, and my friends were all signing up for something called Introduction to Economics that nobody could explain. So the question of whether students should be allowed to choose their own classes is not abstract for me. I have to live with the answer.\n\nI think students should be allowed to choose most of their classes. When you pick something yourself, you actually want to show up. Last year I was forced to take a class I hated, and I spent the whole semester doodling in the margins. This year I picked a film class and I've been staying late to finish projects. Same kid, totally different effort. Also, if we never choose anything, we don't really learn how to choose, and then college hits and suddenly you have to plan your own schedule with no one telling you what to do.\n\nBut it can't just be a free-for-all. Half my grade wanted to take the easiest electives because they assumed they'd get a good grade without trying, and then they realized the colleges they wanted needed a certain number of hard classes. The school should make sure we know what each choice leads to. Right now the counselor has like five minutes per student, which is not enough to explain much. There should be real conversations, and maybe a parent meeting too, so that the decision isn't made in a rush.\n\nI also think there should be a few required classes that everyone takes, like math and writing and some science, because those are the foundation for almost everything else. Choice should happen around those core subjects, not instead of them.\n\nSo my answer is yes, but with guidance and with a few requirements. Let us choose, but make sure we understand what we're choosing. That seems fair to me, and it's honestly the closest thing to what adults do with their own decisions, which is kind of the point.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an argumentative essay for my AP Language class: Should students be allowed to choose their own classes? make it sound like a high school student wrote it",
+ "inputs": null,
+ "genre": "school_essay:ib_hs",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 371
+}

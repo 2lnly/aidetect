@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_haiku:020",
+ "batch": "e3_haiku",
+ "task": "020",
+ "text": "# Should the School Day Start Later?\n\nTeenagers are famously difficult to wake up, and for years adults have explained this as laziness. Recent research suggests something different. During puberty, the body's internal clock shifts so that many teenagers feel alert later at night and sleepy later in the morning. When a school day begins at seven or seven-thirty, students are asked to learn at a time when their brains are not yet fully awake. For this reason, I believe the school day should start later, and the benefits for students would outweigh the practical costs.\n\nThe most persuasive evidence comes from sleep research. Organizations such as the American Academy of Pediatrics have recommended that middle and high schools start no earlier than 8:30, because adolescents need roughly eight to ten hours of sleep but many get far less. Studies in several districts that moved start times later have reported improvements in attendance, fewer car crashes among teen drivers, and better grades in some cases. These results are not uniform, and some researchers caution that other factors may be involved, but the pattern is consistent enough to take seriously.\n\nCritics raise several objections. Later start times can complicate bus schedules, affect after-school jobs and sports practices, and create childcare problems for working parents. These concerns are legitimate. However, they are largely administrative problems that can be solved with planning, such as staggering bus routes or adjusting practice schedules. The cost of solving them should be weighed against the cost of asking sleep-deprived students to perform at their best during first period.\n\nThere is also a question of what students do with their extra time. Some would likely spend it on screens or on sleep they already need, while others would use it for work or activities. Still, the opportunity to rest is not a small thing. A student who gets enough sleep is better able to regulate mood, remember what they learn, and manage stress, which are all important parts of education even if they do not appear on a transcript.\n\nIn the end, the school day is a schedule that was set for reasons that no longer apply in the same way. Changing it would require effort, but it would reflect what we now know about how young people develop. A later start is not about giving teenagers an easier life. It is about giving them a better chance to learn.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an essay for my grade 12 English class. Prompt: Should the school day start later?",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 402
+}

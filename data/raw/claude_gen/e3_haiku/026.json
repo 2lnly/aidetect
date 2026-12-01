@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_haiku:026",
+ "batch": "e3_haiku",
+ "task": "026",
+ "text": "# Choosing Our Own Classes\n\nEvery spring I sit in the counseling office with a printed course catalog and a highlighter, trying to figure out which of the forty-odd classes I should take next year. Some of the choices feel like they matter a lot, and some feel like guesses. So I think it's a fair question whether students should be allowed to choose their own classes, and I'd say yes, mostly, with a few limits to keep people from making bad decisions.\n\nFirst, choice keeps people engaged. I took a required history class in tenth grade that I absolutely dreaded, and I barely remember any of it. This year I picked a class on world religions because I was curious, and I've been reading way beyond what the teacher assigns. When you care about what you're learning, you remember it longer and you're more willing to work through the hard parts. Students who choose their classes are less likely to be sitting there just waiting for the bell.\n\nSecond, choosing helps us practice real decisions. In college and at work, nobody hands you a schedule. You have to weigh your interests against your goals and deal with the consequences. If the school makes every choice for us, we'll be unprepared when we finally have to make one on our own.\n\nThat said, I don't think students should be left entirely on their own. Many people I know picked classes based on who their friends were, or on which teacher was supposed to be easy, and then they found out that a class they needed for a major was full. A few guidelines would help. Certain core subjects should be required, like English, math, and at least one science, because those skills are needed everywhere. Counselors should also be required to talk with each student about the consequences of their choices, including what colleges expect.\n\nSo the best system might be a mix: a solid core that everyone takes, and then real freedom in the electives and advanced options. That gives students room to explore without leaving them to figure out the whole system alone.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Should students be allowed to choose their own classes? Write a five-paragraph essay, I'm in 12th grade. keep it chill and informal",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 355
+}

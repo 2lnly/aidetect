@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_haiku:007",
+ "batch": "e3_haiku",
+ "task": "007",
+ "text": "# Asking More Than One Person\n\nWhen I have a hard decision to make, my first instinct is to ask one person, usually my mom, because she always knows what to say. But last year I had to choose between two summer programs, and I asked my mom, my science teacher, and my best friend. Each one gave me a different answer. That was confusing at first, but it ended up helping me think more clearly. I think it is usually better to ask more than one person when making a decision, as long as you know how to use what they tell you.\n\nThe main reason is that every person sees a situation from a different angle. My mom cared most about whether the program was safe and close to home. My science teacher focused on which one would look better on a college application. My friend only cared whether we would be in the same place. None of them was wrong, but none of them had the full picture either. When I put their answers together, I could see which concerns mattered most to me personally.\n\nAsking several people also protects you from bad advice. If one person has a bias, for example if a parent wants you to do something they never got to do, the other opinions can balance it out. If everyone tells you the same thing, you can feel more confident. If they disagree, that tells you the decision is harder than you thought and you should look at it more carefully.\n\nOn the other hand, asking too many people can make things worse. I have had friends who asked ten people about a small choice and then got so overwhelmed that they couldn't decide anything. So I think the key is to pick a few people who know you well and who will be honest, and then to make the decision yourself. The advice is there to help you think, not to think for you.\n\nSo yes, I think it's better to ask more than one person, but you should keep it manageable. Talk to a few people, write down what they say, and then take some time alone to decide what you really want. That's the way I ended up choosing the program I'm in now, and I'm glad I did.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an essay for my grade 7 English class. Prompt: Is it better to ask more than one person for advice when making a decision? Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 389
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_haiku:028",
+ "batch": "e3_haiku",
+ "task": "028",
+ "text": "# Few Close Friends or Many?\n\nIs it better to have a few close friends or many friends? In the age of social media, this question can seem outdated, since a person can have hundreds of online connections without ever meeting most of them in person. Yet many people still feel the pull of close friendship when they are struggling, and the question remains relevant. I want to argue that while a wide circle of acquaintances has real value, a small number of close friends does more to shape a satisfying life.\n\nHaving many friends has clear advantages. A broad social network introduces people to new ideas, opportunities, and experiences. Acquaintances are often the ones who tell us about a job opening or an apartment for rent, because they move in different circles than our closest friends. Meeting people from different backgrounds also builds tolerance and helps us see the world from perspectives we would not otherwise encounter. A person with many friends rarely has to feel alone at a party.\n\nHowever, depth is what makes friendship sustain us. Close friends know our histories, notice when something is wrong, and stay with us through difficult periods. Research in social psychology suggests that people with strong, confiding relationships report higher levels of happiness and lower levels of stress. These relationships require time, honesty, and vulnerability, and most people can maintain only a limited number of them. Spreading attention across many relationships can mean that none of them receive enough care to become truly close.\n\nUltimately, the two kinds of friendship serve different needs, and a healthy social life usually includes both. The mistake is to treat the number of friends as a measure of success, which can push people toward shallow connections at the expense of the relationships that matter most. A better goal might be to invest in a few close friendships while remaining open to new acquaintances who can widen our world.\n\nIn my view, a few close friends are more valuable than many friends, because they provide the support and understanding that make life feel meaningful. Still, the acquaintances we meet along the way are not wasted. They give us breadth, and the close friends give us depth, and it is the combination that makes a social life complete.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an argumentative essay for my AP Language class: Is it better to have a few close friends or many friends?",
+ "inputs": null,
+ "genre": "school_essay:ib_hs",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 381
+}

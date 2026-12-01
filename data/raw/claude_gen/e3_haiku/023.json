@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_haiku:023",
+ "batch": "e3_haiku",
+ "task": "023",
+ "text": "# Phones During School\n\nShould students be allowed to use their phones during school? Honestly I go back and forth on this one. Like half the time I want my phone in class so I can look stuff up or check the time, and the other half I'm annoyed at myself for scrolling when I'm supposed to be doing calc. So I think the answer is kind of yes and kind of no, and I want to explain why, because I think that's actually the real issue.\n\nFor yes: phones are literally in our pockets and most of us are gonna use them for the rest of our lives. School is supposed to help us get ready for that. Last year in government we had a whole project where we used our phones to find census data and make charts, and it was way more interesting than using the old books. Also some of my friends have anxiety and their phone is the thing that helps them calm down. If you take that away completely, it doesn't feel like they're being trusted.\n\nFor no: when my phone buzzes, my brain just goes there. It's not even about willpower, it's kind of how the apps are designed. I'd put my phone in my bag at the start of class and still end up checking it during a lecture. And it's not just the person using it. There's a lot of drama that starts in group chats at lunch and then carries into class, and that's stressful for everybody.\n\nSo what I'd actually want is something in the middle. Phones away during lessons unless the teacher says to use them, and then phones are okay at lunch and between classes. And the school should teach us how to manage it instead of just taking the phones and calling it a day. I think the phone is a tool like anything else, and we should learn when we need it and when we don't. That's something I'll need in college too, probably more than I need to know the quadratic formula.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Essay prompt from my teacher: \"Should students be allowed to use their phones during school?\" About 400 words. Can you write it the way a normal 12th-grade student would? Not perfect.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 348
+}

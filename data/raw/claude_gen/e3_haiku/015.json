@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_haiku:015",
+ "batch": "e3_haiku",
+ "task": "015",
+ "text": "# Screens and the Young\n\nMany adults say that young people today spend too much time on screens, and sometimes I think they are right. I am a student in grade twelve, and I have grown up with a phone in my hand. But the question is more complicated than it looks, because screens are not only a distraction. They are also where many of us learn, talk to friends, and figure out who we are. So the problem is not simply the amount of time, but what that time is used for.\n\nLet me start with the problems. I have noticed that when I am on my phone for a long time, I feel worse afterward. I am tired, I cannot remember what I read, and I feel like I wasted the evening. Many of my classmates say the same thing. Sleep is a big issue. People stay up late watching videos, and then they come to school exhausted. Some studies have found that heavy screen use is linked to poorer sleep and higher anxiety among teenagers, although the connection is not always simple. Social media can also make people compare themselves to others, and that can be hard when you are already unsure of yourself.\n\nHowever, screens are not all bad. During the pandemic, many students stayed in touch with their friends through video calls and group chats. Some of my friends learned to code, to draw, or to speak a new language by using apps and online tutorials. My brother is learning music production from videos made by people in other countries. Blaming screens for everything ignores these good uses. A book can also be a waste of time if you only read the first page and get bored, so the tool is not the whole story.\n\nI think the real issue is that many young people do not have much control over how they use screens. The apps are designed to keep us watching. Notifications and endless feeds make it hard to stop. So asking teenagers to simply use less willpower is not a complete answer. Parents and schools could help by teaching us how to plan our screen time, and by making sure there are other things to do, like sports, clubs, or part-time jobs. Companies could also make their apps less addictive, but I do not think that will happen without pressure.\n\nIn my view, young people do spend too much time on screens, but the solution is not to demonize technology. It is to help us build habits that let us use it on our own terms. If we learn that skill, the screen becomes a tool again instead of a place we get lost in.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an essay like an ESL student in grade 12 would write it. Topic: Do young people today spend too much time on screens? Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 453
+}

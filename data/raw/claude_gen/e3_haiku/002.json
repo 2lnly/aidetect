@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_haiku:002",
+ "batch": "e3_haiku",
+ "task": "002",
+ "text": "# The Night I Chose to Tell the Truth\n\nFor most of my sophomore year, I kept a secret from my family, and it was eating me alive. My younger brother had been borrowing my dad's car without permission, and when it got a dent in the parking lot at the grocery store, he asked me to say I had done it. I had a choice to make: protect him and lie, or tell the truth and probably get him into serious trouble. I didn't sleep much that week.\n\nThe easy option looked like loyalty. He was my brother, he was fifteen, and I knew our dad would be furious. I told myself that taking the blame was the kind thing to do, that I was protecting the family from a fight. But the more I thought about it, the more I realized that I wasn't really protecting anyone. I was just making the problem bigger and making myself the person who carried a lie that wasn't mine.\n\nWhat finally made the decision for me was a small moment at dinner. My dad mentioned, almost casually, that he trusted me more than anyone else in the house to be honest. He didn't know what I was going through, and that made it worse. Sitting there, I felt like a fraud. I knew that if I kept quiet, the lie would sit between us every time we talked about the car, and every time he trusted me with something.\n\nSo I went to my dad that night, before I could talk myself out of it. I told him the whole thing: that my brother had taken the car, that he had asked me to lie, and that I had decided I wasn't going to do it anymore. My hands were shaking. My dad was quiet for a long time. Then he said he was disappointed in both of us, but that he was glad I hadn't let it turn into something worse. My brother got grounded for a month, and we didn't talk for about three days.\n\nLooking back, the choice was not really about the car. It was about what kind of person I wanted to be when nobody was checking. A difficult choice often feels like a trade between two bad options, but sometimes the real decision is about which discomfort you can live with. I chose the discomfort of telling the truth, and it turned out to be lighter than the weight of the lie. My brother and I are closer now, and I think he understood that I was trying to help him, even though it didn't feel that way at the time.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an argumentative essay for my AP Language class: Write about a time you had to make a difficult choice. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "school_essay:ib_hs",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 446
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_haiku:012",
+ "batch": "e3_haiku",
+ "task": "012",
+ "text": "Should students be allowed to use their phones during school?\n\nok so this is kind of a big question because honestly everyone has their phone out all the time, even in class when the teacher is like \"put them away.\" my opinion is that they should be allowed to have them but not use them during class time. like they can keep it in the bag or whatever but no scrolling during the lesson.\n\nthe main reason is that phones are really useful sometimes. last week in chem we had to look up the boiling point of something and the whole class just used their phones and it took two minutes instead of having to go to the library. also my teacher uses this quiz app where we answer questions on our phones and it's way better than paper. if phones were totally banned we would lose stuff like that.\n\nbut phones are also super distracting. i'll be on a worksheet and then i'm like \"wait, did she text me back\" and suddenly it's been ten minutes. i don't think it's fair to say everyone can just control themselves, because a lot of people can't, me included sometimes. and it's not only the person with the phone. when someone's phone goes off in class, everybody looks.\n\nanother thing is that the school cant really check every single phone every single period, so a rule that says \"no phones at all\" just gets ignored half the time. i think the teachers should have a clear rule and it should be the same in every class. like, phones go in a pocket during lessons, come out at lunch, and if you need one for a teacher-approved thing you can take it out. that seems simple and it would probably work better than what we have now which is basically chaos.\n\ni don't know, i think the answer is somewhere in the middle. phones are a tool and they're also a problem, and school should teach us to tell the difference. that's probably the most useful thing we could learn about phones anyway.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Essay prompt from my teacher: \"Should students be allowed to use their phones during school?\" About 600 words. Can you write it the way a normal 11th-grade student would? Not perfect.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 350
+}
