@@ -1,0 +1,85 @@
+{
+ "rows_checked": {
+  "C1": 18,
+  "C6": 49,
+  "C7": 11,
+  "C8": 29
+ },
+ "mismatches": {
+  "C1": [
+   [
+    "asap_claude",
+    "largest",
+    0.007,
+    0.006,
+    "union-share value: 0.007"
+   ],
+   [
+    "bench2026",
+    "largest",
+    0.089,
+    0.071,
+    "union-share value: 0.089"
+   ],
+   [
+    "ellipse",
+    "largest",
+    0.018,
+    0.012,
+    "union-share value: 0.018"
+   ],
+   [
+    "fullia",
+    "largest",
+    0.003,
+    0.002,
+    "union-share value: 0.003"
+   ],
+   [
+    "humdet",
+    "largest",
+    0.007,
+    0.004,
+    "union-share value: 0.007"
+   ],
+   [
+    "ib",
+    "ge30",
+    1,
+    0,
+    "union-share value: 1"
+   ],
+   [
+    "ib",
+    "largest",
+    0.591,
+    0.23,
+    "union-share value: 0.591"
+   ],
+   [
+    "kaggle",
+    "ge30",
+    1,
+    0,
+    "union-share value: 1"
+   ],
+   [
+    "kaggle",
+    "largest",
+    0.338,
+    0.182,
+    "union-share value: 0.338"
+   ],
+   [
+    "textbook",
+    "largest",
+    0.005,
+    0.002,
+    "union-share value: 0.005"
+   ]
+  ],
+  "C6": [],
+  "C7": [],
+  "C8": []
+ }
+}

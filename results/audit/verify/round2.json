@@ -1,0 +1,1590 @@
+{
+ "C6": {
+  "bias -> slop": 340,
+  "ellipse -> persuade": 14,
+  "persuade -> ellipse": 14,
+  "slop -> bias": 375
+ },
+ "C7": {
+  "docs": 10657,
+  "very_likely": 0,
+  "max_logit": 3.459,
+  "threshold": 3.56345
+ },
+ "C8": [
+  {
+   "set": "asap_claude",
+   "generator": "claude-fable-5-2",
+   "norm": "claude-fable-5.2",
+   "vendor": "Anthropic",
+   "n": 12,
+   "likely": [
+    41.7,
+    12
+   ],
+   "likely_clean": [
+    41.7,
+    12
+   ],
+   "possibly": [
+    83.3,
+    12
+   ],
+   "auroc": 0.9999,
+   "n_hum": 983,
+   "same": 1286,
+   "top": [
+    "claude_gen",
+    1197
+   ]
+  },
+  {
+   "set": "asap_claude",
+   "generator": "claude-haiku-5-5",
+   "norm": "claude-haiku-5.5",
+   "vendor": "Anthropic",
+   "n": 12,
+   "likely": [
+    50.0,
+    12
+   ],
+   "likely_clean": [
+    50.0,
+    12
+   ],
+   "possibly": [
+    91.7,
+    12
+   ],
+   "auroc": 1.0,
+   "n_hum": 983,
+   "same": 796,
+   "top": [
+    "claude_gen",
+    695
+   ]
+  },
+  {
+   "set": "asap_claude",
+   "generator": "claude-opus-5-5",
+   "norm": "claude-opus-5.5",
+   "vendor": "Anthropic",
+   "n": 12,
+   "likely": [
+    50.0,
+    12
+   ],
+   "likely_clean": [
+    50.0,
+    12
+   ],
+   "possibly": [
+    91.7,
+    12
+   ],
+   "auroc": 1.0,
+   "n_hum": 983,
+   "same": 1401,
+   "top": [
+    "claude_gen",
+    1320
+   ]
+  },
+  {
+   "set": "asap_claude",
+   "generator": "claude-sonnet-5-5",
+   "norm": "claude-sonnet-5.5",
+   "vendor": "Anthropic",
+   "n": 12,
+   "likely": [
+    41.7,
+    12
+   ],
+   "likely_clean": [
+    41.7,
+    12
+   ],
+   "possibly": [
+    91.7,
+    12
+   ],
+   "auroc": 1.0,
+   "n_hum": 983,
+   "same": 1212,
+   "top": [
+    "claude_gen",
+    1057
+   ]
+  },
+  {
+   "set": "bench2026",
+   "generator": "claude-3-5-sonnet-20241022",
+   "norm": "claude-3-5-sonnet",
+   "vendor": "Anthropic",
+   "n": 27,
+   "likely": [
+    77.8,
+    27
+   ],
+   "likely_clean": [
+    76.9,
+    26
+   ],
+   "possibly": [
+    96.3,
+    27
+   ],
+   "auroc": 0.9986,
+   "n_hum": 489,
+   "same": 30,
+   "top": [
+    "truth-mirror",
+    28
+   ]
+  },
+  {
+   "set": "bench2026",
+   "generator": "claude-3-7-sonnet-20250219",
+   "norm": "claude-3-7-sonnet",
+   "vendor": "Anthropic",
+   "n": 42,
+   "likely": [
+    92.9,
+    42
+   ],
+   "likely_clean": [
+    92.9,
+    42
+   ],
+   "possibly": [
+    100.0,
+    42
+   ],
+   "auroc": 0.9999,
+   "n_hum": 489,
+   "same": 102,
+   "top": [
+    "frontier",
+    102
+   ]
+  },
+  {
+   "set": "bench2026",
+   "generator": "claude-sonnet-4-20250514",
+   "norm": "claude-sonnet-4",
+   "vendor": "Anthropic",
+   "n": 46,
+   "likely": [
+    87.0,
+    46
+   ],
+   "likely_clean": [
+    86.7,
+    45
+   ],
+   "possibly": [
+    97.8,
+    46
+   ],
+   "auroc": 0.9991,
+   "n_hum": 489,
+   "same": 2,
+   "top": [
+    "frontier",
+    2
+   ]
+  },
+  {
+   "set": "bench2026",
+   "generator": "claude-sonnet-4-5-20250929",
+   "norm": "claude-sonnet-4.5",
+   "vendor": "Anthropic",
+   "n": 36,
+   "likely": [
+    86.1,
+    36
+   ],
+   "likely_clean": [
+    86.1,
+    36
+   ],
+   "possibly": [
+    100.0,
+    36
+   ],
+   "auroc": 0.9992,
+   "n_hum": 489,
+   "same": 2,
+   "top": [
+    "frontier",
+    2
+   ]
+  },
+  {
+   "set": "bench2026",
+   "generator": "deepseek-chat",
+   "norm": "deepseek-chat",
+   "vendor": "DeepSeek",
+   "n": 42,
+   "likely": [
+    76.2,
+    42
+   ],
+   "likely_clean": [
+    76.2,
+    42
+   ],
+   "possibly": [
+    97.6,
+    42
+   ],
+   "auroc": 0.9984,
+   "n_hum": 489,
+   "same": 0,
+   "top": null
+  },
+  {
+   "set": "bench2026",
+   "generator": "gpt-3.5-turbo-0613",
+   "norm": "gpt-3.5-turbo",
+   "vendor": "OpenAI",
+   "n": 46,
+   "likely": [
+    87.0,
+    46
+   ],
+   "likely_clean": [
+    86.7,
+    45
+   ],
+   "possibly": [
+    100.0,
+    46
+   ],
+   "auroc": 0.9991,
+   "n_hum": 489,
+   "same": 1772,
+   "top": [
+    "OUTFOX",
+    323
+   ]
+  },
+  {
+   "set": "bench2026",
+   "generator": "gpt-4.1",
+   "norm": "gpt-4.1",
+   "vendor": "OpenAI",
+   "n": 42,
+   "likely": [
+    76.2,
+    42
+   ],
+   "likely_clean": [
+    76.2,
+    42
+   ],
+   "possibly": [
+    88.1,
+    42
+   ],
+   "auroc": 0.9962,
+   "n_hum": 489,
+   "same": 2,
+   "top": [
+    "frontier",
+    2
+   ]
+  },
+  {
+   "set": "bench2026",
+   "generator": "gpt-4o",
+   "norm": "gpt-4o",
+   "vendor": "OpenAI",
+   "n": 36,
+   "likely": [
+    80.6,
+    36
+   ],
+   "likely_clean": [
+    80.6,
+    36
+   ],
+   "possibly": [
+    100.0,
+    36
+   ],
+   "auroc": 0.9986,
+   "n_hum": 489,
+   "same": 70,
+   "top": [
+    "truth-mirror",
+    30
+   ]
+  },
+  {
+   "set": "bench2026",
+   "generator": "gpt-5-chat-latest",
+   "norm": "gpt-5-chat",
+   "vendor": "OpenAI",
+   "n": 34,
+   "likely": [
+    73.5,
+    34
+   ],
+   "likely_clean": [
+    73.5,
+    34
+   ],
+   "possibly": [
+    100.0,
+    34
+   ],
+   "auroc": 0.9982,
+   "n_hum": 489,
+   "same": 0,
+   "top": null
+  },
+  {
+   "set": "bench2026",
+   "generator": "gpt-5-mini",
+   "norm": "gpt-5-mini",
+   "vendor": "OpenAI",
+   "n": 31,
+   "likely": [
+    80.6,
+    31
+   ],
+   "likely_clean": [
+    80.6,
+    31
+   ],
+   "possibly": [
+    96.8,
+    31
+   ],
+   "auroc": 0.9979,
+   "n_hum": 489,
+   "same": 2,
+   "top": [
+    "frontier",
+    2
+   ]
+  },
+  {
+   "set": "bench2026",
+   "generator": "grok-4",
+   "norm": "grok-4",
+   "vendor": "xAI",
+   "n": 35,
+   "likely": [
+    85.7,
+    35
+   ],
+   "likely_clean": [
+    85.3,
+    34
+   ],
+   "possibly": [
+    100.0,
+    35
+   ],
+   "auroc": 0.9988,
+   "n_hum": 489,
+   "same": 0,
+   "top": null
+  },
+  {
+   "set": "bench2026",
+   "generator": "kimi-k2-0905-preview",
+   "norm": "kimi-k2",
+   "vendor": "Moonshot",
+   "n": 40,
+   "likely": [
+    47.5,
+    40
+   ],
+   "likely_clean": [
+    46.2,
+    39
+   ],
+   "possibly": [
+    75.0,
+    40
+   ],
+   "auroc": 0.9823,
+   "n_hum": 489,
+   "same": 2,
+   "top": [
+    "frontier",
+    2
+   ]
+  },
+  {
+   "set": "bench2026",
+   "generator": "o3",
+   "norm": "o3",
+   "vendor": "OpenAI",
+   "n": 42,
+   "likely": [
+    54.8,
+    42
+   ],
+   "likely_clean": [
+    54.8,
+    42
+   ],
+   "possibly": [
+    90.5,
+    42
+   ],
+   "auroc": 0.9889,
+   "n_hum": 489,
+   "same": 1,
+   "top": [
+    "frontier",
+    1
+   ]
+  },
+  {
+   "set": "bias",
+   "generator": "ChatGPT-3.5",
+   "norm": "gpt-3.5-turbo",
+   "vendor": "OpenAI",
+   "n": 207,
+   "likely": [
+    90.8,
+    207
+   ],
+   "likely_clean": [
+    91.0,
+    200
+   ],
+   "possibly": [
+    100.0,
+    207
+   ],
+   "auroc": 0.9992,
+   "n_hum": 393,
+   "same": 1772,
+   "top": [
+    "OUTFOX",
+    323
+   ]
+  },
+  {
+   "set": "bias",
+   "generator": "GPT-4",
+   "norm": "gpt-4",
+   "vendor": "OpenAI",
+   "n": 145,
+   "likely": [
+    62.1,
+    145
+   ],
+   "likely_clean": [
+    62.2,
+    143
+   ],
+   "possibly": [
+    89.7,
+    145
+   ],
+   "auroc": 0.9847,
+   "n_hum": 393,
+   "same": 347,
+   "top": [
+    "LLM-AI-Generated-Text-Detection",
+    61
+   ]
+  },
+  {
+   "set": "fewshot",
+   "generator": "granite4.1-3b",
+   "norm": "granite4.1-3b",
+   "vendor": "other",
+   "n": 45,
+   "likely": [
+    6.7,
+    45
+   ],
+   "likely_clean": [
+    4.9,
+    41
+   ],
+   "possibly": [
+    33.3,
+    45
+   ],
+   "auroc": 0.9698,
+   "n_hum": 1000,
+   "same": 0,
+   "top": null
+  },
+  {
+   "set": "fewshot",
+   "generator": "llama3.2-3b",
+   "norm": "llama-3.2-3b",
+   "vendor": "Meta",
+   "n": 49,
+   "likely": [
+    53.1,
+    49
+   ],
+   "likely_clean": [
+    48.8,
+    41
+   ],
+   "possibly": [
+    73.5,
+    49
+   ],
+   "auroc": 0.9887,
+   "n_hum": 1000,
+   "same": 1,
+   "top": [
+    "frontier",
+    1
+   ]
+  },
+  {
+   "set": "fewshot",
+   "generator": "qwen3.5-4b",
+   "norm": "qwen-3.5-4b",
+   "vendor": "Alibaba",
+   "n": 44,
+   "likely": [
+    13.6,
+    44
+   ],
+   "likely_clean": [
+    14.6,
+    41
+   ],
+   "possibly": [
+    54.5,
+    44
+   ],
+   "auroc": 0.9853,
+   "n_hum": 1000,
+   "same": 0,
+   "top": null
+  },
+  {
+   "set": "fewshot",
+   "generator": "smollm3-3b",
+   "norm": "smollm3-3b",
+   "vendor": "other",
+   "n": 48,
+   "likely": [
+    14.6,
+    48
+   ],
+   "likely_clean": [
+    13.3,
+    45
+   ],
+   "possibly": [
+    35.4,
+    48
+   ],
+   "auroc": 0.9726,
+   "n_hum": 1000,
+   "same": 0,
+   "top": null
+  },
+  {
+   "set": "fullia",
+   "generator": "claude-fable-5-2",
+   "norm": "claude-fable-5.2",
+   "vendor": "Anthropic",
+   "n": 9,
+   "likely": [
+    0.0,
+    9
+   ],
+   "likely_clean": [
+    0.0,
+    8
+   ],
+   "possibly": [
+    0.0,
+    9
+   ],
+   "auroc": null,
+   "n_hum": 0,
+   "same": 1286,
+   "top": [
+    "claude_gen",
+    1197
+   ]
+  },
+  {
+   "set": "fullia",
+   "generator": "claude-haiku-5-5",
+   "norm": "claude-haiku-5.5",
+   "vendor": "Anthropic",
+   "n": 10,
+   "likely": [
+    10.0,
+    10
+   ],
+   "likely_clean": [
+    12.5,
+    8
+   ],
+   "possibly": [
+    80.0,
+    10
+   ],
+   "auroc": null,
+   "n_hum": 0,
+   "same": 796,
+   "top": [
+    "claude_gen",
+    695
+   ]
+  },
+  {
+   "set": "fullia",
+   "generator": "claude-sonnet-5-5",
+   "norm": "claude-sonnet-5.5",
+   "vendor": "Anthropic",
+   "n": 10,
+   "likely": [
+    0.0,
+    10
+   ],
+   "likely_clean": [
+    0.0,
+    9
+   ],
+   "possibly": [
+    40.0,
+    10
+   ],
+   "auroc": null,
+   "n_hum": 0,
+   "same": 1212,
+   "top": [
+    "claude_gen",
+    1057
+   ]
+  },
+  {
+   "set": "gedecmp",
+   "generator": "gpt-4o-mini-2024-07-18",
+   "norm": "gpt-4o-mini",
+   "vendor": "OpenAI",
+   "n": 184,
+   "likely": [
+    66.3,
+    184
+   ],
+   "likely_clean": [
+    64.9,
+    171
+   ],
+   "possibly": [
+    94.0,
+    184
+   ],
+   "auroc": 0.9996,
+   "n_hum": 55,
+   "same": 548,
+   "top": [
+    "Assessing-LLM-Text-Detection-in-Educational-Contexts",
+    378
+   ]
+  },
+  {
+   "set": "gedecmp",
+   "generator": "llama-3.3-70b-instruct",
+   "norm": "llama-3.3-70b",
+   "vendor": "Meta",
+   "n": 100,
+   "likely": [
+    99.0,
+    100
+   ],
+   "likely_clean": [
+    98.8,
+    80
+   ],
+   "possibly": [
+    99.0,
+    100
+   ],
+   "auroc": 1.0,
+   "n_hum": 55,
+   "same": 388,
+   "top": [
+    "Assessing-LLM-Text-Detection-in-Educational-Contexts",
+    356
+   ]
+  },
+  {
+   "set": "humdet",
+   "generator": "claude",
+   "norm": "claude",
+   "vendor": "Anthropic",
+   "n": 30,
+   "likely": [
+    93.3,
+    30
+   ],
+   "likely_clean": [
+    93.3,
+    30
+   ],
+   "possibly": [
+    100.0,
+    30
+   ],
+   "auroc": 0.9998,
+   "n_hum": 150,
+   "same": 114,
+   "top": [
+    "LLM-AI-Generated-Text-Detection",
+    57
+   ]
+  },
+  {
+   "set": "humdet",
+   "generator": "gpt-4o",
+   "norm": "gpt-4o",
+   "vendor": "OpenAI",
+   "n": 60,
+   "likely": [
+    95.0,
+    60
+   ],
+   "likely_clean": [
+    95.0,
+    60
+   ],
+   "possibly": [
+    100.0,
+    60
+   ],
+   "auroc": 0.9992,
+   "n_hum": 150,
+   "same": 70,
+   "top": [
+    "truth-mirror",
+    30
+   ]
+  },
+  {
+   "set": "humdet",
+   "generator": "o1-pro",
+   "norm": "o1-pro",
+   "vendor": "OpenAI",
+   "n": 60,
+   "likely": [
+    70.0,
+    60
+   ],
+   "likely_clean": [
+    70.0,
+    60
+   ],
+   "possibly": [
+    100.0,
+    60
+   ],
+   "auroc": 0.9947,
+   "n_hum": 150,
+   "same": 0,
+   "top": null
+  },
+  {
+   "set": "kaggle",
+   "generator": "Bard GLM",
+   "norm": "bard glm",
+   "vendor": "Google",
+   "n": 104,
+   "likely": [
+    87.5,
+    104
+   ],
+   "likely_clean": [
+    77.8,
+    27
+   ],
+   "possibly": [
+    92.3,
+    104
+   ],
+   "auroc": 0.985,
+   "n_hum": 1500,
+   "same": 0,
+   "top": null
+  },
+  {
+   "set": "kaggle",
+   "generator": "Gemini 27B",
+   "norm": "gemini 27b",
+   "vendor": "Google",
+   "n": 157,
+   "likely": [
+    0.6,
+    157
+   ],
+   "likely_clean": [
+    0.8,
+    125
+   ],
+   "possibly": [
+    0.6,
+    157
+   ],
+   "auroc": 0.8743,
+   "n_hum": 1500,
+   "same": 0,
+   "top": null
+  },
+  {
+   "set": "kaggle",
+   "generator": "Gemini 68B",
+   "norm": "gemini 68b",
+   "vendor": "Google",
+   "n": 368,
+   "likely": [
+    0.0,
+    368
+   ],
+   "likely_clean": [
+    0.0,
+    283
+   ],
+   "possibly": [
+    0.0,
+    368
+   ],
+   "auroc": 0.8609,
+   "n_hum": 1500,
+   "same": 0,
+   "top": null
+  },
+  {
+   "set": "kaggle",
+   "generator": "Gemini LLMIT 27B",
+   "norm": "gemini llmit 27b",
+   "vendor": "Google",
+   "n": 49,
+   "likely": [
+    91.8,
+    49
+   ],
+   "likely_clean": [
+    90.5,
+    21
+   ],
+   "possibly": [
+    100.0,
+    49
+   ],
+   "auroc": 1.0,
+   "n_hum": 1500,
+   "same": 0,
+   "top": null
+  },
+  {
+   "set": "kaggle",
+   "generator": "Gemini LLMIT 68B",
+   "norm": "gemini llmit 68b",
+   "vendor": "Google",
+   "n": 67,
+   "likely": [
+    77.6,
+    67
+   ],
+   "likely_clean": [
+    80.6,
+    36
+   ],
+   "possibly": [
+    92.5,
+    67
+   ],
+   "auroc": 0.9807,
+   "n_hum": 1500,
+   "same": 0,
+   "top": null
+  },
+  {
+   "set": "kaggle",
+   "generator": "LLMIT ULM 1B",
+   "norm": "llmit ulm 1b",
+   "vendor": "Google",
+   "n": 140,
+   "likely": [
+    17.1,
+    140
+   ],
+   "likely_clean": [
+    18.0,
+    128
+   ],
+   "possibly": [
+    42.9,
+    140
+   ],
+   "auroc": 0.9788,
+   "n_hum": 1500,
+   "same": 0,
+   "top": null
+  },
+  {
+   "set": "kaggle",
+   "generator": "LLMIT ULM 24B",
+   "norm": "llmit ulm 24b",
+   "vendor": "Google",
+   "n": 177,
+   "likely": [
+    85.3,
+    177
+   ],
+   "likely_clean": [
+    81.9,
+    83
+   ],
+   "possibly": [
+    97.7,
+    177
+   ],
+   "auroc": 0.9999,
+   "n_hum": 1500,
+   "same": 0,
+   "top": null
+  },
+  {
+   "set": "kaggle",
+   "generator": "LLMIT ULM 340B",
+   "norm": "llmit ulm 340b",
+   "vendor": "Google",
+   "n": 399,
+   "likely": [
+    45.9,
+    399
+   ],
+   "likely_clean": [
+    29.8,
+    205
+   ],
+   "possibly": [
+    57.9,
+    399
+   ],
+   "auroc": 0.9292,
+   "n_hum": 1500,
+   "same": 0,
+   "top": null
+  },
+  {
+   "set": "kaggle",
+   "generator": "ULM 24B",
+   "norm": "ulm 24b",
+   "vendor": "Google",
+   "n": 336,
+   "likely": [
+    0.0,
+    336
+   ],
+   "likely_clean": [
+    0.0,
+    277
+   ],
+   "possibly": [
+    0.0,
+    336
+   ],
+   "auroc": 0.7113,
+   "n_hum": 1500,
+   "same": 0,
+   "top": null
+  },
+  {
+   "set": "kaggle",
+   "generator": "ULM 340B",
+   "norm": "ulm 340b",
+   "vendor": "Google",
+   "n": 308,
+   "likely": [
+    0.0,
+    308
+   ],
+   "likely_clean": [
+    0.0,
+    260
+   ],
+   "possibly": [
+    0.0,
+    308
+   ],
+   "auroc": 0.5904,
+   "n_hum": 1500,
+   "same": 0,
+   "top": null
+  },
+  {
+   "set": "kaggle",
+   "generator": "chat-gpt",
+   "norm": "gpt-4",
+   "vendor": "OpenAI",
+   "n": 104,
+   "likely": [
+    72.1,
+    104
+   ],
+   "likely_clean": [
+    87.5,
+    24
+   ],
+   "possibly": [
+    96.2,
+    104
+   ],
+   "auroc": 0.9995,
+   "n_hum": 1500,
+   "same": 347,
+   "top": [
+    "LLM-AI-Generated-Text-Detection",
+    61
+   ]
+  },
+  {
+   "set": "own",
+   "generator": "claude-opus-5-5",
+   "norm": "claude-opus-5.5",
+   "vendor": "Anthropic",
+   "n": 34,
+   "likely": [
+    29.4,
+    34
+   ],
+   "likely_clean": [
+    31.2,
+    32
+   ],
+   "possibly": [
+    85.3,
+    34
+   ],
+   "auroc": null,
+   "n_hum": 0,
+   "same": 1401,
+   "top": [
+    "claude_gen",
+    1320
+   ]
+  },
+  {
+   "set": "slop",
+   "generator": "deepseek/deepseek-v4.1-flash",
+   "norm": "deepseek-v4.1-flash",
+   "vendor": "DeepSeek",
+   "n": 58,
+   "likely": [
+    96.6,
+    58
+   ],
+   "likely_clean": [
+    96.5,
+    57
+   ],
+   "possibly": [
+    100.0,
+    58
+   ],
+   "auroc": 0.999,
+   "n_hum": 249,
+   "same": 0,
+   "top": null
+  },
+  {
+   "set": "slop",
+   "generator": "meta-llama/llama-4-maverick",
+   "norm": "llama-4-maverick",
+   "vendor": "Meta",
+   "n": 55,
+   "likely": [
+    98.2,
+    55
+   ],
+   "likely_clean": [
+    98.1,
+    53
+   ],
+   "possibly": [
+    100.0,
+    55
+   ],
+   "auroc": 0.9999,
+   "n_hum": 249,
+   "same": 1,
+   "top": [
+    "frontier",
+    1
+   ]
+  },
+  {
+   "set": "slop",
+   "generator": "mistralai/mistral-small-2603",
+   "norm": "mistral-small",
+   "vendor": "Mistral",
+   "n": 55,
+   "likely": [
+    96.4,
+    55
+   ],
+   "likely_clean": [
+    96.4,
+    55
+   ],
+   "possibly": [
+    100.0,
+    55
+   ],
+   "auroc": 0.9996,
+   "n_hum": 249,
+   "same": 0,
+   "top": null
+  },
+  {
+   "set": "slop",
+   "generator": "openai/gpt-6-luna",
+   "norm": "gpt-6-luna",
+   "vendor": "OpenAI",
+   "n": 67,
+   "likely": [
+    100.0,
+    67
+   ],
+   "likely_clean": [
+    100.0,
+    64
+   ],
+   "possibly": [
+    100.0,
+    67
+   ],
+   "auroc": 0.9998,
+   "n_hum": 249,
+   "same": 0,
+   "top": null
+  },
+  {
+   "set": "slop",
+   "generator": "qwen/qwen3.8-flash",
+   "norm": "qwen-3.8-flash",
+   "vendor": "Alibaba",
+   "n": 69,
+   "likely": [
+    97.1,
+    69
+   ],
+   "likely_clean": [
+    97.1,
+    69
+   ],
+   "possibly": [
+    100.0,
+    69
+   ],
+   "auroc": 0.9994,
+   "n_hum": 249,
+   "same": 0,
+   "top": null
+  },
+  {
+   "set": "slop",
+   "generator": "z-ai/glm-5.3-flash",
+   "norm": "glm-5.3-flash",
+   "vendor": "Zhipu",
+   "n": 57,
+   "likely": [
+    98.2,
+    57
+   ],
+   "likely_clean": [
+    98.2,
+    57
+   ],
+   "possibly": [
+    98.2,
+    57
+   ],
+   "auroc": 0.998,
+   "n_hum": 249,
+   "same": 0,
+   "top": null
+  }
+ ],
+ "C9": {
+  "OpenAI|oof": [
+   52.4,
+   3829
+  ],
+  "Anthropic|oof": [
+   51.6,
+   5435
+  ],
+  "Cohere|oof": [
+   47.9,
+   119
+  ],
+  "Google|oof": [
+   31.9,
+   825
+  ],
+  "Meta|oof": [
+   65.0,
+   911
+  ],
+  "Mistral|oof": [
+   76.7,
+   163
+  ],
+  "other|oof": [
+   63.3,
+   139
+  ],
+  "Alibaba|oof": [
+   70.0,
+   90
+  ],
+  "BigScience|oof": [
+   1.7,
+   58
+  ],
+  "TII|oof": [
+   53.4,
+   116
+  ],
+  "DeepSeek|oof": [
+   67.8,
+   59
+  ],
+  "EleutherAI|oof": [
+   0.0,
+   184
+  ],
+  "Microsoft|oof": [
+   0.0,
+   8
+  ],
+  "Databricks|oof": [
+   2.2,
+   46
+  ],
+  "Zhipu|oof": [
+   50.0,
+   64
+  ],
+  "xAI|oof": [
+   59.0,
+   39
+  ],
+  "Moonshot|oof": [
+   68.4,
+   19
+  ],
+  "OpenAI|held_out": [
+   78.5,
+   992
+  ],
+  "Anthropic|held_out": [
+   66.5,
+   1792
+  ],
+  "DeepSeek|held_out": [
+   72.8,
+   114
+  ],
+  "xAI|held_out": [
+   84.0,
+   50
+  ],
+  "Moonshot|held_out": [
+   55.0,
+   40
+  ],
+  "Google|held_out": [
+   65.2,
+   135
+  ],
+  "Meta|held_out": [
+   92.1,
+   127
+  ],
+  "Mistral|held_out": [
+   79.2,
+   48
+  ],
+  "other|held_out": [
+   62.0,
+   50
+  ],
+  "Alibaba|held_out": [
+   77.6,
+   76
+  ],
+  "Zhipu|held_out": [
+   50.0,
+   32
+  ]
+ },
+ "C9_questionable": [
+  [
+   [
+    "cypher-alpha",
+    "other",
+    "oof"
+   ],
+   2
+  ],
+  [
+   [
+    "gpt",
+    "OpenAI",
+    "held_out"
+   ],
+   7
+  ],
+  [
+   [
+    "gpt",
+    "OpenAI",
+    "oof"
+   ],
+   9
+  ],
+  [
+   [
+    "horizon-alpha",
+    "other",
+    "oof"
+   ],
+   2
+  ],
+  [
+   [
+    "horizon-beta",
+    "other",
+    "oof"
+   ],
+   1
+  ],
+  [
+   [
+    "hunter-alpha",
+    "other",
+    "oof"
+   ],
+   1
+  ],
+  [
+   [
+    "mgpt",
+    "OpenAI",
+    "oof"
+   ],
+   2
+  ],
+  [
+   [
+    "mpt",
+    "other",
+    "oof"
+   ],
+   6
+  ],
+  [
+   [
+    "mpt-chat",
+    "other",
+    "oof"
+   ],
+   6
+  ],
+  [
+   [
+    "optimus-alpha",
+    "Meta",
+    "oof"
+   ],
+   1
+  ],
+  [
+   [
+    "pony-alpha",
+    "other",
+    "oof"
+   ],
+   1
+  ],
+  [
+   [
+    "quasar-alpha",
+    "other",
+    "oof"
+   ],
+   1
+  ],
+  [
+   [
+    "sherlock-dash-alpha",
+    "other",
+    "oof"
+   ],
+   1
+  ],
+  [
+   [
+    "unknown",
+    "other",
+    "oof"
+   ],
+   56
+  ]
+ ],
+ "C12": {
+  "fe7f223ad4b900ac": 18,
+  "4f854e83055de7b9": 7
+ },
+ "C13": {
+  "results/bundle_A_r1/report.json": [
+   "e48daac7761fa73f",
+   0.9774
+  ],
+  "results/bundle_A_r2/report.json": [
+   "b96e92c921f5f4e5",
+   0.9799
+  ],
+  "results/bundle_B_r1/report.json": [
+   "fe7f223ad4b900ac",
+   0.9834
+  ],
+  "results/bundle_B_r2/report.json": [
+   "0431f2e076f034f1",
+   0.9834
+  ],
+  "results/bundle_B_r3/report.json": [
+   "4f854e83055de7b9",
+   0.9862
+  ],
+  "results/bundle_B_r4/report.json": [
+   "4f01d72d258a6308",
+   0.9862
+  ],
+  "results/reports/A_r1.json": [
+   "e48daac7761fa73f",
+   0.9774
+  ],
+  "results/reports/A_r2.json": [
+   "b96e92c921f5f4e5",
+   0.9799
+  ],
+  "results/reports/B_r1.json": [
+   "fe7f223ad4b900ac",
+   0.9834
+  ],
+  "results/reports/B_r2.json": [
+   "0431f2e076f034f1",
+   0.9834
+  ],
+  "results/reports/B_r3.json": [
+   "4f854e83055de7b9",
+   0.9862
+  ],
+  "results/reports/B_r4.json": [
+   "4f01d72d258a6308",
+   0.9862
+  ],
+  "results/reports/superseded/A_r1_per_fold_rounds.json": [
+   "7d1c4788738dd62d",
+   0.9774
+  ],
+  "results/reports/superseded/B_r1_per_fold_rounds.json": [
+   "05de6355558769c3",
+   0.9834
+  ],
+  "results/reports/superseded/B_r2_per_fold_rounds.json": [
+   "a64aa24a936b2f01",
+   0.9834
+  ],
+  "results/smoke/bundle_B_smoke/report.json": [
+   "34170f58e9da4ea9",
+   0.9779
+  ],
+  "results/smoke/reports/B_smoke.json": [
+   "34170f58e9da4ea9",
+   0.9779
+  ]
+ },
+ "C14": {
+  "first_commits": {
+   "docs/decisions/001-parity.md": "2e15ad0 2026-12-01T13:30:19+08:00",
+   "docs/decisions/005-raidar-news-labels.md": "1730c59 2026-12-01T15:07:36+08:00",
+   "docs/decisions/006-eval-copies-in-training.md": "9f0234b 2026-12-01T15:12:41+08:00",
+   "docs/decisions/007-larger-reader-pair.md": "0c09eaa 2026-12-01T15:52:28+08:00",
+   "results/reports/B_r1.json": "bf20619 2026-12-01T14:50:55+08:00",
+   "results/reports/A_r1.json": "bf20619 2026-12-01T14:50:55+08:00",
+   "results/eval/bias__fe7f223ad4b900ac.json": "05a1757 2026-12-01T15:40:50+08:00"
+  },
+  "eval_summary_mtimes": {
+   "asap_claude": "2026-12-01T15:16:15+08:00",
+   "asap_human": "2026-12-01T15:15:56+08:00",
+   "bench2026": "2026-12-01T15:05:10+08:00",
+   "bias": "2026-12-01T14:53:52+08:00",
+   "ellipse": "2026-12-01T15:12:53+08:00",
+   "famous": "2026-12-01T15:35:08+08:00",
+   "fewshot": "2026-12-01T15:39:24+08:00",
+   "fullia": "2026-12-01T15:35:58+08:00",
+   "gedecmp": "2026-12-01T15:29:18+08:00",
+   "humdet": "2026-12-01T14:57:31+08:00",
+   "ib": "2026-12-01T15:34:05+08:00",
+   "kaggle": "2026-12-01T15:27:55+08:00",
+   "mixed": "2026-12-01T15:36:30+08:00",
+   "own": "2026-12-01T15:36:14+08:00",
+   "persuade": "2026-12-01T15:10:55+08:00",
+   "slop": "2026-12-01T15:07:42+08:00",
+   "splice": "2026-12-01T15:38:09+08:00",
+   "textbook": "2026-12-01T15:34:56+08:00"
+  },
+  "decisions": [
+   "001-parity.md",
+   "002-m1-unrecorded-settings.md",
+   "003-corpus-design.md",
+   "004-generated-text.md",
+   "005-raidar-news-labels.md",
+   "006-eval-copies-in-training.md",
+   "007-larger-reader-pair.md"
+  ]
+ },
+ "C16": {
+  "models/qwen3-4b": {
+   "tsv": [
+    "https://huggingface.co/Qwen/Qwen3-4B",
+    "1cfa9a7208912126459214e8b04321603b3df60c",
+    "Apache-2.0"
+   ],
+   "local_metadata_commits": [
+    "1cfa9a7208912126459214e8b04321603b3df60c"
+   ],
+   "exists": true
+  },
+  "models/qwen3-8b": {
+   "tsv": [
+    "https://huggingface.co/Qwen/Qwen3-8B",
+    "b968826d9c46dd6066d109eabc6255188de91218",
+    "Apache-2.0"
+   ],
+   "local_metadata_commits": [
+    "b968826d9c46dd6066d109eabc6255188de91218"
+   ],
+   "exists": true
+  }
+ }
+}

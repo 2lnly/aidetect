@@ -1,0 +1,72 @@
+{
+ "slop_in_bias_by_label": {
+  "-1|0": 35,
+  "0|0": 249,
+  "-1|-1": 91
+ },
+ "slop_in_bias_by_subset": [
+  [
+   [
+    "human-essay-toefl",
+    "TOEFL"
+   ],
+   91
+  ],
+  [
+   [
+    "human-mixed-toefl-polished",
+    "TOEFL"
+   ],
+   91
+  ],
+  [
+   [
+    "human-essay-hewlett",
+    "US 8th grade"
+   ],
+   88
+  ],
+  [
+   [
+    "human-essay-college",
+    "college"
+   ],
+   70
+  ],
+  [
+   [
+    "hard-mixed-continued",
+    "US 8th grade"
+   ],
+   12
+  ],
+  [
+   [
+    "hard-human-ai-polished",
+    "TOEFL"
+   ],
+   9
+  ],
+  [
+   [
+    "hard-human-ai-polished",
+    "college"
+   ],
+   6
+  ],
+  [
+   [
+    "hard-human-ai-polished",
+    "US 8th grade"
+   ],
+   4
+  ],
+  [
+   [
+    "hard-mixed-continued",
+    "college"
+   ],
+   4
+  ]
+ ]
+}

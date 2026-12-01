@@ -15,7 +15,7 @@ was ever pushed. The plan is [REBUILD.md](REBUILD.md); what survived of the firs
 |---|---|
 | M0-M4: environment, `detector/` package, data, generated text, training | done |
 | M5: evaluation, comparison with other detectors, parity verdict | done: [docs/RESULTS.md](docs/RESULTS.md), [docs/COMPARISON.md](docs/COMPARISON.md) |
-| M6: audit with independent verification | in progress |
+| M6: audit with independent verification | done: [docs/AUDIT.md](docs/AUDIT.md) |
 | M7+: improvements, one decision file each | in progress: [docs/decisions/](docs/decisions/) |
 
 ## Results at a glance

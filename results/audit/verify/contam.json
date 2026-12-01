@@ -1,0 +1,1518 @@
+{
+ "C1": {
+  "asap_claude": {
+   "docs": 48,
+   "ge3": 0,
+   "ge10": 0,
+   "ge30pct_union": 0,
+   "ge30pct_one_row": 0,
+   "largest_union_share": 0.007,
+   "largest_one_row_share": 0.006,
+   "auroc_all": null,
+   "human_likely_all": [
+    0,
+    0,
+    null
+   ],
+   "ai_likely_all": [
+    22,
+    48,
+    45.8
+   ],
+   "abstained_all": 0,
+   "auroc_clean": null,
+   "human_likely_clean": [
+    0,
+    0,
+    null
+   ],
+   "ai_likely_clean": [
+    22,
+    48,
+    45.8
+   ],
+   "abstained_clean": 0,
+   "labels": {
+    "1": 48
+   },
+   "ge3_by_label": {}
+  },
+  "asap_human": {
+   "docs": 1000,
+   "ge3": 1,
+   "ge10": 0,
+   "ge30pct_union": 0,
+   "ge30pct_one_row": 0,
+   "largest_union_share": 0.011,
+   "largest_one_row_share": 0.011,
+   "auroc_all": null,
+   "human_likely_all": [
+    0,
+    983,
+    0.0
+   ],
+   "ai_likely_all": [
+    0,
+    0,
+    null
+   ],
+   "abstained_all": 17,
+   "auroc_clean": null,
+   "human_likely_clean": [
+    0,
+    982,
+    0.0
+   ],
+   "ai_likely_clean": [
+    0,
+    0,
+    null
+   ],
+   "abstained_clean": 17,
+   "labels": {
+    "0": 1000
+   },
+   "ge3_by_label": {
+    "0": 1
+   }
+  },
+  "bench2026": {
+   "docs": 1000,
+   "ge3": 7,
+   "ge10": 1,
+   "ge30pct_union": 0,
+   "ge30pct_one_row": 0,
+   "largest_union_share": 0.089,
+   "largest_one_row_share": 0.071,
+   "auroc_all": 0.9964,
+   "human_likely_all": [
+    0,
+    489,
+    0.0
+   ],
+   "ai_likely_all": [
+    386,
+    499,
+    77.4
+   ],
+   "abstained_all": 12,
+   "auroc_clean": 0.9964,
+   "human_likely_clean": [
+    0,
+    487,
+    0.0
+   ],
+   "ai_likely_clean": [
+    381,
+    494,
+    77.1
+   ],
+   "abstained_clean": 12,
+   "labels": {
+    "0": 500,
+    "1": 500
+   },
+   "ge3_by_label": {
+    "0": 2,
+    "1": 5
+   }
+  },
+  "bias": {
+   "docs": 925,
+   "ge3": 30,
+   "ge10": 18,
+   "ge30pct_union": 16,
+   "ge30pct_one_row": 16,
+   "largest_union_share": 1.0,
+   "largest_one_row_share": 1.0,
+   "auroc_all": 0.9932,
+   "human_likely_all": [
+    1,
+    393,
+    0.3
+   ],
+   "ai_likely_all": [
+    278,
+    352,
+    79.0
+   ],
+   "abstained_all": 2,
+   "auroc_clean": 0.9934,
+   "human_likely_clean": [
+    1,
+    374,
+    0.3
+   ],
+   "ai_likely_clean": [
+    271,
+    343,
+    79.0
+   ],
+   "abstained_clean": 2,
+   "labels": {
+    "0": 394,
+    "-1": 179,
+    "1": 352
+   },
+   "ge3_by_label": {
+    "0": 19,
+    "-1": 2,
+    "1": 9
+   }
+  },
+  "ellipse": {
+   "docs": 600,
+   "ge3": 0,
+   "ge10": 0,
+   "ge30pct_union": 0,
+   "ge30pct_one_row": 0,
+   "largest_union_share": 0.018,
+   "largest_one_row_share": 0.012,
+   "auroc_all": null,
+   "human_likely_all": [
+    0,
+    600,
+    0.0
+   ],
+   "ai_likely_all": [
+    0,
+    0,
+    null
+   ],
+   "abstained_all": 0,
+   "auroc_clean": null,
+   "human_likely_clean": [
+    0,
+    600,
+    0.0
+   ],
+   "ai_likely_clean": [
+    0,
+    0,
+    null
+   ],
+   "abstained_clean": 0,
+   "labels": {
+    "0": 600
+   },
+   "ge3_by_label": {}
+  },
+  "famous": {
+   "docs": 6,
+   "ge3": 0,
+   "ge10": 0,
+   "ge30pct_union": 0,
+   "ge30pct_one_row": 0,
+   "largest_union_share": 0.0,
+   "largest_one_row_share": 0.0,
+   "auroc_all": null,
+   "human_likely_all": [
+    0,
+    6,
+    0.0
+   ],
+   "ai_likely_all": [
+    0,
+    0,
+    null
+   ],
+   "abstained_all": 0,
+   "auroc_clean": null,
+   "human_likely_clean": [
+    0,
+    6,
+    0.0
+   ],
+   "ai_likely_clean": [
+    0,
+    0,
+    null
+   ],
+   "abstained_clean": 0,
+   "labels": {
+    "0": 6
+   },
+   "ge3_by_label": {}
+  },
+  "fewshot": {
+   "docs": 186,
+   "ge3": 18,
+   "ge10": 1,
+   "ge30pct_union": 0,
+   "ge30pct_one_row": 0,
+   "largest_union_share": 0.033,
+   "largest_one_row_share": 0.033,
+   "auroc_all": null,
+   "human_likely_all": [
+    0,
+    0,
+    null
+   ],
+   "ai_likely_all": [
+    42,
+    186,
+    22.6
+   ],
+   "abstained_all": 0,
+   "auroc_clean": null,
+   "human_likely_clean": [
+    0,
+    0,
+    null
+   ],
+   "ai_likely_clean": [
+    34,
+    168,
+    20.2
+   ],
+   "abstained_clean": 0,
+   "labels": {
+    "1": 186
+   },
+   "ge3_by_label": {
+    "1": 18
+   }
+  },
+  "fullia": {
+   "docs": 29,
+   "ge3": 4,
+   "ge10": 0,
+   "ge30pct_union": 0,
+   "ge30pct_one_row": 0,
+   "largest_union_share": 0.003,
+   "largest_one_row_share": 0.002,
+   "auroc_all": null,
+   "human_likely_all": [
+    0,
+    0,
+    null
+   ],
+   "ai_likely_all": [
+    1,
+    29,
+    3.4
+   ],
+   "abstained_all": 0,
+   "auroc_clean": null,
+   "human_likely_clean": [
+    0,
+    0,
+    null
+   ],
+   "ai_likely_clean": [
+    1,
+    25,
+    4.0
+   ],
+   "abstained_clean": 0,
+   "labels": {
+    "1": 29
+   },
+   "ge3_by_label": {
+    "1": 4
+   }
+  },
+  "gedecmp": {
+   "docs": 529,
+   "ge3": 51,
+   "ge10": 12,
+   "ge30pct_union": 3,
+   "ge30pct_one_row": 3,
+   "largest_union_share": 0.717,
+   "largest_one_row_share": 0.717,
+   "auroc_all": 0.9997,
+   "human_likely_all": [
+    0,
+    55,
+    0.0
+   ],
+   "ai_likely_all": [
+    221,
+    284,
+    77.8
+   ],
+   "abstained_all": 0,
+   "auroc_clean": 0.9997,
+   "human_likely_clean": [
+    0,
+    47,
+    0.0
+   ],
+   "ai_likely_clean": [
+    190,
+    251,
+    75.7
+   ],
+   "abstained_clean": 0,
+   "labels": {
+    "1": 284,
+    "-1": 190,
+    "0": 55
+   },
+   "ge3_by_label": {
+    "1": 33,
+    "0": 8,
+    "-1": 10
+   }
+  },
+  "humdet": {
+   "docs": 300,
+   "ge3": 0,
+   "ge10": 0,
+   "ge30pct_union": 0,
+   "ge30pct_one_row": 0,
+   "largest_union_share": 0.007,
+   "largest_one_row_share": 0.004,
+   "auroc_all": 0.9975,
+   "human_likely_all": [
+    0,
+    150,
+    0.0
+   ],
+   "ai_likely_all": [
+    127,
+    150,
+    84.7
+   ],
+   "abstained_all": 0,
+   "auroc_clean": 0.9975,
+   "human_likely_clean": [
+    0,
+    150,
+    0.0
+   ],
+   "ai_likely_clean": [
+    127,
+    150,
+    84.7
+   ],
+   "abstained_clean": 0,
+   "labels": {
+    "0": 150,
+    "1": 150
+   },
+   "ge3_by_label": {}
+  },
+  "ib": {
+   "docs": 177,
+   "ge3": 4,
+   "ge10": 1,
+   "ge30pct_union": 1,
+   "ge30pct_one_row": 0,
+   "largest_union_share": 0.591,
+   "largest_one_row_share": 0.23,
+   "auroc_all": null,
+   "human_likely_all": [
+    0,
+    128,
+    0.0
+   ],
+   "ai_likely_all": [
+    0,
+    0,
+    null
+   ],
+   "abstained_all": 0,
+   "auroc_clean": null,
+   "human_likely_clean": [
+    0,
+    125,
+    0.0
+   ],
+   "ai_likely_clean": [
+    0,
+    0,
+    null
+   ],
+   "abstained_clean": 0,
+   "labels": {
+    "0": 128,
+    "-2": 49
+   },
+   "ge3_by_label": {
+    "0": 3,
+    "-2": 1
+   }
+  },
+  "kaggle": {
+   "docs": 3709,
+   "ge3": 1429,
+   "ge10": 504,
+   "ge30pct_union": 1,
+   "ge30pct_one_row": 0,
+   "largest_union_share": 0.338,
+   "largest_one_row_share": 0.182,
+   "auroc_all": 0.8514,
+   "human_likely_all": [
+    0,
+    1500,
+    0.0
+   ],
+   "ai_likely_all": [
+    622,
+    2209,
+    28.2
+   ],
+   "abstained_all": 0,
+   "auroc_clean": 0.8116,
+   "human_likely_clean": [
+    0,
+    811,
+    0.0
+   ],
+   "ai_likely_clean": [
+    243,
+    1469,
+    16.5
+   ],
+   "abstained_clean": 0,
+   "labels": {
+    "1": 2209,
+    "0": 1500
+   },
+   "ge3_by_label": {
+    "1": 740,
+    "0": 689
+   }
+  },
+  "mixed": {
+   "docs": 24,
+   "ge3": 3,
+   "ge10": 1,
+   "ge30pct_union": 0,
+   "ge30pct_one_row": 0,
+   "largest_union_share": 0.037,
+   "largest_one_row_share": 0.037,
+   "auroc_all": null,
+   "human_likely_all": [
+    0,
+    0,
+    null
+   ],
+   "ai_likely_all": [
+    0,
+    0,
+    null
+   ],
+   "abstained_all": 0,
+   "auroc_clean": null,
+   "human_likely_clean": [
+    0,
+    0,
+    null
+   ],
+   "ai_likely_clean": [
+    0,
+    0,
+    null
+   ],
+   "abstained_clean": 0,
+   "labels": {
+    "-1": 24
+   },
+   "ge3_by_label": {
+    "-1": 3
+   }
+  },
+  "own": {
+   "docs": 34,
+   "ge3": 2,
+   "ge10": 0,
+   "ge30pct_union": 0,
+   "ge30pct_one_row": 0,
+   "largest_union_share": 0.017,
+   "largest_one_row_share": 0.017,
+   "auroc_all": null,
+   "human_likely_all": [
+    0,
+    0,
+    null
+   ],
+   "ai_likely_all": [
+    10,
+    34,
+    29.4
+   ],
+   "abstained_all": 0,
+   "auroc_clean": null,
+   "human_likely_clean": [
+    0,
+    0,
+    null
+   ],
+   "ai_likely_clean": [
+    10,
+    32,
+    31.2
+   ],
+   "abstained_clean": 0,
+   "labels": {
+    "1": 34
+   },
+   "ge3_by_label": {
+    "1": 2
+   }
+  },
+  "persuade": {
+   "docs": 1000,
+   "ge3": 55,
+   "ge10": 23,
+   "ge30pct_union": 4,
+   "ge30pct_one_row": 4,
+   "largest_union_share": 0.68,
+   "largest_one_row_share": 0.68,
+   "auroc_all": null,
+   "human_likely_all": [
+    0,
+    1000,
+    0.0
+   ],
+   "ai_likely_all": [
+    0,
+    0,
+    null
+   ],
+   "abstained_all": 0,
+   "auroc_clean": null,
+   "human_likely_clean": [
+    0,
+    945,
+    0.0
+   ],
+   "ai_likely_clean": [
+    0,
+    0,
+    null
+   ],
+   "abstained_clean": 0,
+   "labels": {
+    "0": 1000
+   },
+   "ge3_by_label": {
+    "0": 55
+   }
+  },
+  "slop": {
+   "docs": 811,
+   "ge3": 35,
+   "ge10": 25,
+   "ge30pct_union": 22,
+   "ge30pct_one_row": 22,
+   "largest_union_share": 1.0,
+   "largest_one_row_share": 1.0,
+   "auroc_all": 0.9993,
+   "human_likely_all": [
+    1,
+    249,
+    0.4
+   ],
+   "ai_likely_all": [
+    353,
+    361,
+    97.8
+   ],
+   "abstained_all": 0,
+   "auroc_clean": 0.9993,
+   "human_likely_clean": [
+    1,
+    230,
+    0.4
+   ],
+   "ai_likely_clean": [
+    347,
+    355,
+    97.7
+   ],
+   "abstained_clean": 0,
+   "labels": {
+    "1": 361,
+    "-1": 201,
+    "0": 249
+   },
+   "ge3_by_label": {
+    "1": 6,
+    "-1": 10,
+    "0": 19
+   }
+  },
+  "splice": {
+   "docs": 200,
+   "ge3": 38,
+   "ge10": 8,
+   "ge30pct_union": 2,
+   "ge30pct_one_row": 2,
+   "largest_union_share": 0.379,
+   "largest_one_row_share": 0.379,
+   "auroc_all": null,
+   "human_likely_all": [
+    0,
+    0,
+    null
+   ],
+   "ai_likely_all": [
+    0,
+    0,
+    null
+   ],
+   "abstained_all": 0,
+   "auroc_clean": null,
+   "human_likely_clean": [
+    0,
+    0,
+    null
+   ],
+   "ai_likely_clean": [
+    0,
+    0,
+    null
+   ],
+   "abstained_clean": 0,
+   "labels": {
+    "-1": 200
+   },
+   "ge3_by_label": {
+    "-1": 38
+   }
+  },
+  "textbook": {
+   "docs": 79,
+   "ge3": 0,
+   "ge10": 0,
+   "ge30pct_union": 0,
+   "ge30pct_one_row": 0,
+   "largest_union_share": 0.005,
+   "largest_one_row_share": 0.002,
+   "auroc_all": null,
+   "human_likely_all": [
+    0,
+    79,
+    0.0
+   ],
+   "ai_likely_all": [
+    0,
+    0,
+    null
+   ],
+   "abstained_all": 0,
+   "auroc_clean": null,
+   "human_likely_clean": [
+    0,
+    79,
+    0.0
+   ],
+   "ai_likely_clean": [
+    0,
+    0,
+    null
+   ],
+   "abstained_clean": 0,
+   "labels": {
+    "0": 79
+   },
+   "ge3_by_label": {}
+  }
+ },
+ "C1_cache_mismatch": {},
+ "C2": {
+  "n_test": 8217,
+  "ge3": 195,
+  "ge10": 0,
+  "ge20pct_one_row": 0,
+  "max_shared_max": 9,
+  "ge3_by_source": {
+   "ChatGPT-Detector-Bias": 5,
+   "2026-AI-DETECTOR-BENCHMARK": 5,
+   "chatgpt-student-essay-study": 4,
+   "truth-mirror": 2,
+   "ghostbuster-data": 2,
+   "ArguGPT": 1,
+   "frontier": 13,
+   "LLM-AI-Generated-Text-Detection": 45,
+   "Assessing-LLM-Text-Detection-in-Educational-Contexts": 42,
+   "OUTFOX": 15,
+   "ELLIPSE-Corpus": 19,
+   "claude_gen": 38,
+   "redteam": 4
+  },
+  "mixed_rows": 476,
+  "mixed_ge3": 8
+ },
+ "C3": {
+  "threshold_likely_rounded": 2.88845,
+  "held_out_all": {
+   "n": 4883,
+   "auroc": 0.9834,
+   "tpr": [
+    2466,
+    3456,
+    71.4
+   ],
+   "fpr": [
+    14,
+    1427,
+    1.0
+   ]
+  },
+  "held_out_without_ge3": {
+   "n": 4830,
+   "auroc": 0.9833,
+   "tpr": [
+    2432,
+    3408,
+    71.4
+   ],
+   "fpr": [
+    14,
+    1422,
+    1.0
+   ]
+  },
+  "held_out_ids_not_test_rows": 0,
+  "held_out_ge3_rows": 53,
+  "in_distribution_all": {
+   "n": 3334,
+   "auroc": 0.9678,
+   "tpr": [
+    890,
+    1669,
+    53.3
+   ],
+   "fpr": [
+    0,
+    1665,
+    0.0
+   ]
+  },
+  "in_distribution_without_ge3": {
+   "n": 3192,
+   "auroc": 0.9661,
+   "tpr": [
+    822,
+    1585,
+    51.9
+   ],
+   "fpr": [
+    0,
+    1607,
+    0.0
+   ]
+  },
+  "in_distribution_ge3_rows": 142
+ },
+ "C4": {
+  "units": 14957,
+  "units_both": 0,
+  "examples": [],
+  "groups_both_by_group_field": 4
+ },
+ "C5": {
+  "n_eval_docs": 10657,
+  "n_copies": 27,
+  "by": [
+   [
+    "truth-mirror | nonnative.test | label 0 -> bias",
+    13
+   ],
+   [
+    "LLM-DetectAIve | samples | label 0 -> persuade",
+    4
+   ],
+   [
+    "student_academic | essay | label 0 -> IB document 053",
+    3
+   ],
+   [
+    "LLM-AI-Generated-Text-Detection | train_v2_drcat_02 | label 0 -> splice",
+    2
+   ],
+   [
+    "truth-mirror | essay.test | label 0 -> persuade",
+    1
+   ],
+   [
+    "ghostbuster-data | other/bawe | label 0 -> gedecmp",
+    1
+   ],
+   [
+    "OUTFOX | test | label 0 -> splice",
+    1
+   ],
+   [
+    "LLM-AI-Generated-Text-Detection | train_v2_drcat_02 | label 0 -> gedecmp",
+    1
+   ],
+   [
+    "ELLIPSE-Corpus | train | label 0 -> gedecmp",
+    1
+   ]
+  ],
+  "multi_set": [
+   {
+    "id": "truth-mirror:nonnative.test:TOEFL-83",
+    "source": "truth-mirror",
+    "subset": "nonnative.test",
+    "label": 0,
+    "target": "bias",
+    "share": 1.0,
+    "sets_hit": [
+     "bias",
+     "slop"
+    ]
+   },
+   {
+    "id": "truth-mirror:nonnative.test:TOEFL-64",
+    "source": "truth-mirror",
+    "subset": "nonnative.test",
+    "label": 0,
+    "target": "bias",
+    "share": 1.0,
+    "sets_hit": [
+     "bias",
+     "slop"
+    ]
+   },
+   {
+    "id": "truth-mirror:nonnative.test:TOEFL-4",
+    "source": "truth-mirror",
+    "subset": "nonnative.test",
+    "label": 0,
+    "target": "bias",
+    "share": 1.0,
+    "sets_hit": [
+     "bias",
+     "slop"
+    ]
+   },
+   {
+    "id": "truth-mirror:nonnative.test:TOEFL-58",
+    "source": "truth-mirror",
+    "subset": "nonnative.test",
+    "label": 0,
+    "target": "bias",
+    "share": 1.0,
+    "sets_hit": [
+     "bias",
+     "slop"
+    ]
+   },
+   {
+    "id": "truth-mirror:nonnative.test:TOEFL-0",
+    "source": "truth-mirror",
+    "subset": "nonnative.test",
+    "label": 0,
+    "target": "bias",
+    "share": 1.0,
+    "sets_hit": [
+     "bias",
+     "slop"
+    ]
+   },
+   {
+    "id": "truth-mirror:nonnative.test:TOEFL-8",
+    "source": "truth-mirror",
+    "subset": "nonnative.test",
+    "label": 0,
+    "target": "bias",
+    "share": 1.0,
+    "sets_hit": [
+     "bias",
+     "slop"
+    ]
+   },
+   {
+    "id": "truth-mirror:nonnative.test:TOEFL-54",
+    "source": "truth-mirror",
+    "subset": "nonnative.test",
+    "label": 0,
+    "target": "bias",
+    "share": 1.0,
+    "sets_hit": [
+     "bias",
+     "slop"
+    ]
+   },
+   {
+    "id": "truth-mirror:nonnative.test:TOEFL-40",
+    "source": "truth-mirror",
+    "subset": "nonnative.test",
+    "label": 0,
+    "target": "bias",
+    "share": 1.0,
+    "sets_hit": [
+     "bias",
+     "slop"
+    ]
+   },
+   {
+    "id": "truth-mirror:nonnative.test:TOEFL-44",
+    "source": "truth-mirror",
+    "subset": "nonnative.test",
+    "label": 0,
+    "target": "bias",
+    "share": 1.0,
+    "sets_hit": [
+     "bias",
+     "slop"
+    ]
+   },
+   {
+    "id": "truth-mirror:nonnative.test:TOEFL-19",
+    "source": "truth-mirror",
+    "subset": "nonnative.test",
+    "label": 0,
+    "target": "bias",
+    "share": 1.0,
+    "sets_hit": [
+     "bias",
+     "slop"
+    ]
+   },
+   {
+    "id": "truth-mirror:nonnative.test:TOEFL-11",
+    "source": "truth-mirror",
+    "subset": "nonnative.test",
+    "label": 0,
+    "target": "bias",
+    "share": 1.0,
+    "sets_hit": [
+     "bias",
+     "slop"
+    ]
+   },
+   {
+    "id": "truth-mirror:nonnative.test:TOEFL-48",
+    "source": "truth-mirror",
+    "subset": "nonnative.test",
+    "label": 0,
+    "target": "bias",
+    "share": 1.0,
+    "sets_hit": [
+     "bias",
+     "slop"
+    ]
+   },
+   {
+    "id": "truth-mirror:nonnative.test:TOEFL-15",
+    "source": "truth-mirror",
+    "subset": "nonnative.test",
+    "label": 0,
+    "target": "bias",
+    "share": 1.0,
+    "sets_hit": [
+     "bias",
+     "slop"
+    ]
+   }
+  ]
+ },
+ "copies": [
+  {
+   "id": "truth-mirror:nonnative.test:TOEFL-83",
+   "source": "truth-mirror",
+   "subset": "nonnative.test",
+   "label": 0,
+   "target": "bias",
+   "share": 1.0,
+   "sets_hit": [
+    "bias",
+    "slop"
+   ]
+  },
+  {
+   "id": "truth-mirror:nonnative.test:TOEFL-64",
+   "source": "truth-mirror",
+   "subset": "nonnative.test",
+   "label": 0,
+   "target": "bias",
+   "share": 1.0,
+   "sets_hit": [
+    "bias",
+    "slop"
+   ]
+  },
+  {
+   "id": "truth-mirror:nonnative.test:TOEFL-4",
+   "source": "truth-mirror",
+   "subset": "nonnative.test",
+   "label": 0,
+   "target": "bias",
+   "share": 1.0,
+   "sets_hit": [
+    "bias",
+    "slop"
+   ]
+  },
+  {
+   "id": "truth-mirror:nonnative.test:TOEFL-58",
+   "source": "truth-mirror",
+   "subset": "nonnative.test",
+   "label": 0,
+   "target": "bias",
+   "share": 1.0,
+   "sets_hit": [
+    "bias",
+    "slop"
+   ]
+  },
+  {
+   "id": "truth-mirror:nonnative.test:TOEFL-0",
+   "source": "truth-mirror",
+   "subset": "nonnative.test",
+   "label": 0,
+   "target": "bias",
+   "share": 1.0,
+   "sets_hit": [
+    "bias",
+    "slop"
+   ]
+  },
+  {
+   "id": "truth-mirror:nonnative.test:TOEFL-8",
+   "source": "truth-mirror",
+   "subset": "nonnative.test",
+   "label": 0,
+   "target": "bias",
+   "share": 1.0,
+   "sets_hit": [
+    "bias",
+    "slop"
+   ]
+  },
+  {
+   "id": "truth-mirror:nonnative.test:TOEFL-54",
+   "source": "truth-mirror",
+   "subset": "nonnative.test",
+   "label": 0,
+   "target": "bias",
+   "share": 1.0,
+   "sets_hit": [
+    "bias",
+    "slop"
+   ]
+  },
+  {
+   "id": "truth-mirror:nonnative.test:TOEFL-40",
+   "source": "truth-mirror",
+   "subset": "nonnative.test",
+   "label": 0,
+   "target": "bias",
+   "share": 1.0,
+   "sets_hit": [
+    "bias",
+    "slop"
+   ]
+  },
+  {
+   "id": "truth-mirror:nonnative.test:TOEFL-44",
+   "source": "truth-mirror",
+   "subset": "nonnative.test",
+   "label": 0,
+   "target": "bias",
+   "share": 1.0,
+   "sets_hit": [
+    "bias",
+    "slop"
+   ]
+  },
+  {
+   "id": "truth-mirror:nonnative.test:TOEFL-19",
+   "source": "truth-mirror",
+   "subset": "nonnative.test",
+   "label": 0,
+   "target": "bias",
+   "share": 1.0,
+   "sets_hit": [
+    "bias",
+    "slop"
+   ]
+  },
+  {
+   "id": "truth-mirror:nonnative.test:TOEFL-11",
+   "source": "truth-mirror",
+   "subset": "nonnative.test",
+   "label": 0,
+   "target": "bias",
+   "share": 1.0,
+   "sets_hit": [
+    "bias",
+    "slop"
+   ]
+  },
+  {
+   "id": "truth-mirror:essay.test:essay-AAAVUP14319000058021",
+   "source": "truth-mirror",
+   "subset": "essay.test",
+   "label": 0,
+   "target": "persuade",
+   "share": 1.0,
+   "sets_hit": [
+    "persuade"
+   ]
+  },
+  {
+   "id": "truth-mirror:nonnative.test:TOEFL-48",
+   "source": "truth-mirror",
+   "subset": "nonnative.test",
+   "label": 0,
+   "target": "bias",
+   "share": 1.0,
+   "sets_hit": [
+    "bias",
+    "slop"
+   ]
+  },
+  {
+   "id": "truth-mirror:nonnative.test:TOEFL-15",
+   "source": "truth-mirror",
+   "subset": "nonnative.test",
+   "label": 0,
+   "target": "bias",
+   "share": 1.0,
+   "sets_hit": [
+    "bias",
+    "slop"
+   ]
+  },
+  {
+   "id": "ghostbuster-data:other/bawe/308",
+   "source": "ghostbuster-data",
+   "subset": "other/bawe",
+   "label": 0,
+   "target": "gedecmp",
+   "share": 0.655,
+   "sets_hit": [
+    "gedecmp"
+   ]
+  },
+  {
+   "id": "LLM-DetectAIve:script/samples.json:14",
+   "source": "LLM-DetectAIve",
+   "subset": "samples",
+   "label": 0,
+   "target": "persuade",
+   "share": 1.0,
+   "sets_hit": [
+    "persuade"
+   ]
+  },
+  {
+   "id": "LLM-DetectAIve:script/samples.json:11",
+   "source": "LLM-DetectAIve",
+   "subset": "samples",
+   "label": 0,
+   "target": "persuade",
+   "share": 0.961,
+   "sets_hit": [
+    "persuade"
+   ]
+  },
+  {
+   "id": "LLM-DetectAIve:script/samples.json:6",
+   "source": "LLM-DetectAIve",
+   "subset": "samples",
+   "label": 0,
+   "target": "persuade",
+   "share": 1.0,
+   "sets_hit": [
+    "persuade"
+   ]
+  },
+  {
+   "id": "LLM-DetectAIve:script/samples.json:16",
+   "source": "LLM-DetectAIve",
+   "subset": "samples",
+   "label": 0,
+   "target": "persuade",
+   "share": 0.952,
+   "sets_hit": [
+    "persuade"
+   ]
+  },
+  {
+   "id": "student_academic:student_writing_0267",
+   "source": "student_academic",
+   "subset": "essay",
+   "label": 0,
+   "target": "IB document 053",
+   "share": 1.0,
+   "sets_hit": [
+    "ib"
+   ]
+  },
+  {
+   "id": "student_academic:student_writing_0267:x0",
+   "source": "student_academic",
+   "subset": "essay",
+   "label": 0,
+   "target": "IB document 053",
+   "share": 1.0,
+   "sets_hit": [
+    "ib"
+   ]
+  },
+  {
+   "id": "student_academic:student_writing_0267:x1",
+   "source": "student_academic",
+   "subset": "essay",
+   "label": 0,
+   "target": "IB document 053",
+   "share": 1.0,
+   "sets_hit": [
+    "ib"
+   ]
+  },
+  {
+   "id": "OUTFOX:test-216:human",
+   "source": "OUTFOX",
+   "subset": "test",
+   "label": 0,
+   "target": "splice",
+   "share": 1.0,
+   "sets_hit": [
+    "splice"
+   ]
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:7718",
+   "source": "LLM-AI-Generated-Text-Detection",
+   "subset": "train_v2_drcat_02",
+   "label": 0,
+   "target": "gedecmp",
+   "share": 1.0,
+   "sets_hit": [
+    "gedecmp"
+   ]
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:24053",
+   "source": "LLM-AI-Generated-Text-Detection",
+   "subset": "train_v2_drcat_02",
+   "label": 0,
+   "target": "splice",
+   "share": 1.0,
+   "sets_hit": [
+    "splice"
+   ]
+  },
+  {
+   "id": "LLM-AI-Generated-Text-Detection:v2:42178",
+   "source": "LLM-AI-Generated-Text-Detection",
+   "subset": "train_v2_drcat_02",
+   "label": 0,
+   "target": "splice",
+   "share": 0.905,
+   "sets_hit": [
+    "splice"
+   ]
+  },
+  {
+   "id": "ELLIPSE-Corpus:train:548EC5B339E3",
+   "source": "ELLIPSE-Corpus",
+   "subset": "train",
+   "label": 0,
+   "target": "gedecmp",
+   "share": 1.0,
+   "sets_hit": [
+    "gedecmp"
+   ]
+  }
+ ],
+ "test_ge3": [
+  "2026-AI-DETECTOR-BENCHMARK:ai_detection_test:129",
+  "2026-AI-DETECTOR-BENCHMARK:ai_detection_test:247",
+  "2026-AI-DETECTOR-BENCHMARK:ai_detection_test:250",
+  "2026-AI-DETECTOR-BENCHMARK:human_detection_test:323",
+  "2026-AI-DETECTOR-BENCHMARK:human_detection_test:350",
+  "ArguGPT:weccl_2045",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:1111",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:4873",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:5191",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:5196",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:5197",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:5220",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:5234",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:5239",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:5293",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:5316",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:5458",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:5462",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:5472",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:5514",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:6031",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:6043",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:6083",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:6169",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:6174",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:6189",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:6191",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:6248",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:6273",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:6289",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:6551",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:6724",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:6764",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:6777",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:6779",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:6781",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:6782",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:6785",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:6817",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:6838",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:6845",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:7009",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:7010",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:7074",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:7075",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:7136",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:7149",
+  "Assessing-LLM-Text-Detection-in-Educational-Contexts:7174",
+  "ChatGPT-Detector-Bias:CS224N_gpt3PromptEng_145:52",
+  "ChatGPT-Detector-Bias:CS224N_gpt3_145:130",
+  "ChatGPT-Detector-Bias:CS224N_gpt3_145:52",
+  "ChatGPT-Detector-Bias:CollegeEssay_gpt3_31:26",
+  "ChatGPT-Detector-Bias:TOEFL_real_91:85",
+  "ELLIPSE-Corpus:test:01F2F4ACBB52",
+  "ELLIPSE-Corpus:test:412CC8B23027",
+  "ELLIPSE-Corpus:test:6A93CA2C5D9C",
+  "ELLIPSE-Corpus:test:7EADB0041925",
+  "ELLIPSE-Corpus:test:805355D5A94F",
+  "ELLIPSE-Corpus:test:9030EFBD331B",
+  "ELLIPSE-Corpus:test:9287BCFD009E",
+  "ELLIPSE-Corpus:test:9791B50E0F25",
+  "ELLIPSE-Corpus:test:98BD2D5840A1",
+  "ELLIPSE-Corpus:test:A1969089A3ED",
+  "ELLIPSE-Corpus:test:A93716CF3053",
+  "ELLIPSE-Corpus:test:F19B178A98C7",
+  "ELLIPSE-Corpus:train:41641B53F554",
+  "ELLIPSE-Corpus:train:50611B996992",
+  "ELLIPSE-Corpus:train:5C6CE74DEBCB",
+  "ELLIPSE-Corpus:train:A8D0ADC676C0",
+  "ELLIPSE-Corpus:train:CBB0475A89B4",
+  "ELLIPSE-Corpus:train:EAEE04B1F712",
+  "ELLIPSE-Corpus:train:F763D4DB9224",
+  "LLM-AI-Generated-Text-Detection:v2:10038",
+  "LLM-AI-Generated-Text-Detection:v2:10665",
+  "LLM-AI-Generated-Text-Detection:v2:10969",
+  "LLM-AI-Generated-Text-Detection:v2:12242",
+  "LLM-AI-Generated-Text-Detection:v2:12317",
+  "LLM-AI-Generated-Text-Detection:v2:13092",
+  "LLM-AI-Generated-Text-Detection:v2:13320",
+  "LLM-AI-Generated-Text-Detection:v2:13486",
+  "LLM-AI-Generated-Text-Detection:v2:14923",
+  "LLM-AI-Generated-Text-Detection:v2:15218",
+  "LLM-AI-Generated-Text-Detection:v2:17489",
+  "LLM-AI-Generated-Text-Detection:v2:19031",
+  "LLM-AI-Generated-Text-Detection:v2:19139",
+  "LLM-AI-Generated-Text-Detection:v2:19239",
+  "LLM-AI-Generated-Text-Detection:v2:1930",
+  "LLM-AI-Generated-Text-Detection:v2:20648",
+  "LLM-AI-Generated-Text-Detection:v2:23705",
+  "LLM-AI-Generated-Text-Detection:v2:2661",
+  "LLM-AI-Generated-Text-Detection:v2:27116",
+  "LLM-AI-Generated-Text-Detection:v2:27990",
+  "LLM-AI-Generated-Text-Detection:v2:28889",
+  "LLM-AI-Generated-Text-Detection:v2:30983",
+  "LLM-AI-Generated-Text-Detection:v2:3617",
+  "LLM-AI-Generated-Text-Detection:v2:36509",
+  "LLM-AI-Generated-Text-Detection:v2:37336",
+  "LLM-AI-Generated-Text-Detection:v2:37536",
+  "LLM-AI-Generated-Text-Detection:v2:37788",
+  "LLM-AI-Generated-Text-Detection:v2:38807",
+  "LLM-AI-Generated-Text-Detection:v2:39030",
+  "LLM-AI-Generated-Text-Detection:v2:39771",
+  "LLM-AI-Generated-Text-Detection:v2:39786",
+  "LLM-AI-Generated-Text-Detection:v2:40772",
+  "LLM-AI-Generated-Text-Detection:v2:40812",
+  "LLM-AI-Generated-Text-Detection:v2:41115",
+  "LLM-AI-Generated-Text-Detection:v2:41130",
+  "LLM-AI-Generated-Text-Detection:v2:41683",
+  "LLM-AI-Generated-Text-Detection:v2:41697",
+  "LLM-AI-Generated-Text-Detection:v2:41741",
+  "LLM-AI-Generated-Text-Detection:v2:44044",
+  "LLM-AI-Generated-Text-Detection:v2:6881",
+  "LLM-AI-Generated-Text-Detection:v2:7255",
+  "LLM-AI-Generated-Text-Detection:v2:79",
+  "LLM-AI-Generated-Text-Detection:v2:8464",
+  "LLM-AI-Generated-Text-Detection:v2:9202",
+  "LLM-AI-Generated-Text-Detection:v2:9306",
+  "OUTFOX:test-122:outfox_chatgpt",
+  "OUTFOX:test-226:outfox_chatgpt",
+  "OUTFOX:test-285:human",
+  "OUTFOX:test-389:outfox_chatgpt",
+  "OUTFOX:train-10846:chatgpt",
+  "OUTFOX:train-2297:human",
+  "OUTFOX:train-2978:human",
+  "OUTFOX:train-5090:chatgpt",
+  "OUTFOX:train-5573:chatgpt",
+  "OUTFOX:train-7009:human",
+  "OUTFOX:valid-191:human",
+  "OUTFOX:valid-243:text_davinci_003",
+  "OUTFOX:valid-454:human",
+  "OUTFOX:valid-480:chatgpt",
+  "OUTFOX:valid-95:human",
+  "chatgpt-student-essay-study:essay16.txt:ChatGPT-3",
+  "chatgpt-student-essay-study:essay40.txt:ChatGPT-4",
+  "chatgpt-student-essay-study:essay50.txt:Student",
+  "chatgpt-student-essay-study:essay57.txt:ChatGPT-3",
+  "claude_gen:e4_sonnet_test:002:x0",
+  "claude_gen:g5_fable_test:003:x1",
+  "claude_gen:g5_fable_test:008",
+  "claude_gen:g5_fable_test:012",
+  "claude_gen:g5_fable_test:029:x0",
+  "claude_gen:g5_fable_test:031",
+  "claude_gen:g5_fable_test:036:x0",
+  "claude_gen:g5_fable_test:037:x1",
+  "claude_gen:g5_fable_test:038:x0",
+  "claude_gen:g5_fable_test:041",
+  "claude_gen:g5_fable_test:054:x3",
+  "claude_gen:g5_fable_test:058:x3",
+  "claude_gen:g5_fable_test:058:x4",
+  "claude_gen:g5_haiku_test:000",
+  "claude_gen:g5_haiku_test:000:x0",
+  "claude_gen:g5_haiku_test:006:x0",
+  "claude_gen:g5_haiku_test:012",
+  "claude_gen:g5_haiku_test:056",
+  "claude_gen:g5_haiku_test:056:x0",
+  "claude_gen:g5_opus_test:009:x1",
+  "claude_gen:g5_opus_test:028:x2",
+  "claude_gen:g5_opus_test:033:x1",
+  "claude_gen:g5_opus_test:059",
+  "claude_gen:g5_sonnet_test:026:x4",
+  "claude_gen:g5_sonnet_test:035:x1",
+  "claude_gen:g5_sonnet_test:050",
+  "claude_gen:g5_sonnet_test:051:x1",
+  "claude_gen:g5_sonnet_test:055:x0",
+  "claude_gen:opus_paraphrase:003",
+  "claude_gen:opus_paraphrase:004",
+  "claude_gen:opus_paraphrase:007",
+  "claude_gen:opus_paraphrase:008",
+  "claude_gen:opus_paraphrase:010",
+  "claude_gen:opus_paraphrase:027",
+  "claude_gen:opus_paraphrase:030",
+  "claude_gen:opus_paraphrase:031:x0",
+  "claude_gen:opus_paraphrase:033",
+  "claude_gen:opus_paraphrase:034:x0",
+  "claude_gen:redteam_r2_mixed_register:003:x1",
+  "claude_gen:redteam_r2_outline_expand:003",
+  "claude_gen:redteam_r2_outline_expand:003:x0",
+  "claude_gen:redteam_r2_outline_expand:009",
+  "frontier:editlens:test:c8ccf8a6c3df2a3f3afef92f5d3550ee",
+  "frontier:editlens:test_enron:09b7f5f4958cb4d21e482bda1d2ae8b7",
+  "frontier:editlens:test_enron:251aa7f22100b99cf0cab8e73fe254fd",
+  "frontier:humanizerbench:sample:0f9811de-ee5e-4313-9518-bacc6b640b65",
+  "frontier:humanizerbench:sample:1ae99ba3-b0a7-4d62-942d-f178ab7f8e4e",
+  "frontier:humanizerbench:sample:2bb71e5a-9990-4d1e-bdf8-297bb352f574",
+  "frontier:humanizerbench:sample:2e486675-410b-4e7e-a1eb-0a8e27ca8e49",
+  "frontier:humanizerbench:test:0be0dc3a-2fbf-49d7-8777-75e488d67a99",
+  "frontier:humanizerbench:test:1ba73b98-dae4-48cb-a66f-6804b9fca50a",
+  "frontier:humanizerbench:test:2d4c1c26-2973-4e8d-a210-eb6f477db82f",
+  "frontier:humanizerbench:test:3c525a7f-740e-4686-8194-5b28d7c83554",
+  "frontier:humanizerbench:test:ad463dbf-e326-4e72-945f-738cfebf4bc9",
+  "frontier:mirage:orig:466d64eb623139dd",
+  "ghostbuster-data:other/ets/5",
+  "ghostbuster-data:other/ets/716",
+  "truth-mirror:essay.test:essay-AAAOPP13416000106997",
+  "truth-mirror:news.dev:news-4463f5db0a8fef46d34ba2da6b08864f"
+ ],
+ "n_rows_after_excl": 30079
+}

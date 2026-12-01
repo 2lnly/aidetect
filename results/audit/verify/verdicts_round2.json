@@ -1,0 +1,26 @@
+{
+ "round": 2,
+ "bundle": "fe7f223ad4b900ac",
+ "scripts": ["v_round2.py", "v_compare2.py", "v_normcheck.py"],
+ "outputs": ["round2.json", "compare_round2.json", "normcheck.json"],
+ "rule_source": "norm_model, ALIASES, SET_ALIASES and VENDORS transcribed from scripts/audit_m6.py (only those definitions read); all counts, rates, AUROCs, clean subsets and sources from own code",
+ "summary": {"confirmed": 10, "corrected": 0, "refuted": 0, "unverifiable": 0},
+ "claims": {
+  "C1": {"verdict": "confirmed", "rows_checked": 18, "mismatches": 0,
+         "note": "Both columns now match: the union share ('anywhere') and the one-row share, and the >=30% count for each."},
+  "C5": {"verdict": "confirmed", "recomputed": "27 rows; 13 truth-mirror nonnative.test -> bias + slop; the other 8 lines match"},
+  "C6": {"verdict": "confirmed", "recomputed": {"slop -> bias": 375, "bias -> slop": 340, "ellipse -> persuade": 14, "persuade -> ellipse": 14},
+         "note": "Checked over all 18 sets (10,657 documents); no other pair reaches 50%."},
+  "C7": {"verdict": "confirmed", "recomputed": "0 of 10,657 documents 'very likely'; max logit 3.459; threshold 3.56345"},
+  "C8": {"verdict": "confirmed", "rows_checked": 49, "mismatches": 0,
+         "columns": "normalised name, vendor, n, likely, likely clean, possibly, AUROC (n humans), same-model rows, top source and its count",
+         "note": "The rule's outputs are reasonable: GPT-4 Turbo stays apart (191 rows), ChatGPT and gpt-3.5 merge (1,772), gpt4/GPT4 join gpt-4 (347), and size suffixes are no longer merged. kaggle chat-gpt -> gpt-4 is supported by the project's own record (archive/docs/FACTS.md: 'Labels as released: ... chat-gpt = GPT-4'), so I withdraw my round-1 suggestion that it is GPT-3.5. Remaining small approximations, none changing a claimed number materially: bench2026 deepseek-chat stays apart from deepseek-chat-v3/v3.1 (4 rows); kimi-k2 merges kimi-k2-thinking (1 row); humdet 'claude' is still an unversioned label (114 rows)."},
+  "C9": {"verdict": "confirmed", "rows_checked": 17, "mismatches": 0,
+         "note": "Residual mislabels, each 2 or fewer rows of effect: optimus-alpha (1 OOF row, an anonymous stealth model) matches '^opt' and counts as Meta; mgpt (2) counts as OpenAI; mpt/mpt-chat (12) count as other."},
+  "C12": {"verdict": "confirmed", "recomputed": {"fe7f223ad4b900ac": 18, "4f854e83055de7b9": 7},
+          "note": "This claim changed although the coordinator listed it as unchanged. The count reflects the running retraining's evaluation and may keep growing."},
+  "C13": {"verdict": "confirmed", "note": "All 10 distinct fingerprints with held-out views are listed, with matching AUROCs. The results/bundle_*/report.json copies are the same runs and are not listed separately (not a gap)."},
+  "C14": {"verdict": "confirmed", "note": "4 decision commits (incl. 006 15:12:41, 007 15:52:28), 2 reports, the bias first commit and all 18 evaluation-summary mtimes match."},
+  "C16": {"verdict": "confirmed", "note": "This claim changed although it was listed as unchanged: there are 2 new rows. models/qwen3-4b @ 1cfa9a720891 and models/qwen3-8b @ b968826d9c46 (Apache-2.0) match the TSV and the local HF download metadata."}
+ }
+}

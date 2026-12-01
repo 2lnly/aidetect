@@ -1,0 +1,138 @@
+{
+ "bundle": "fe7f223ad4b900ac",
+ "claims_file": "results/audit/claims__fe7f223ad4b900ac.md",
+ "verifier_scripts": ["v_contam.py", "v_models.py", "v_bundle.py", "v_misc.py", "v_units.py", "v_extra.py", "v_dups.py", "v_compare.py"],
+ "verifier_outputs": ["contam.json", "doc_maxshared.json", "models.json", "bundle.json", "misc.json", "extra.json", "dups.json", "compare.json"],
+ "corpus_rows": {"before_exclusion": 30137, "after_58_exclusions": 30079, "train": 21386, "test": 8217, "mixed": 476},
+ "summary": {"confirmed": 11, "corrected": 5, "refuted": 0, "unverifiable": 0},
+ "claims": {
+  "C1": {
+   "verdict": "corrected",
+   "rows_checked": "all 18 sets; every column",
+   "recomputed": "docs, >=3, >=10, AUROC all/clean, human and AI 'likely' all/clean: 0 mismatches in 18 rows. Cached per-document contamination fields match my recomputation for all 10,657 documents.",
+   "mismatches": [
+    {"set": "asap_claude", "column": "largest share in one row", "claim": 0.007, "one_row": 0.006},
+    {"set": "bench2026", "column": "largest share in one row", "claim": 0.089, "one_row": 0.071},
+    {"set": "ellipse", "column": "largest share in one row", "claim": 0.018, "one_row": 0.012},
+    {"set": "fullia", "column": "largest share in one row", "claim": 0.003, "one_row": 0.002},
+    {"set": "humdet", "column": "largest share in one row", "claim": 0.007, "one_row": 0.004},
+    {"set": "ib", "column": "largest share in one row", "claim": 0.591, "one_row": 0.23},
+    {"set": "kaggle", "column": "largest share in one row", "claim": 0.338, "one_row": 0.182},
+    {"set": "textbook", "column": "largest share in one row", "claim": 0.005, "one_row": 0.002},
+    {"set": "ib", "column": ">= 30% of shingles", "claim": 1, "one_row": 0},
+    {"set": "kaggle", "column": ">= 30% of shingles", "claim": 1, "one_row": 0}
+   ],
+   "correction": "The claimed values in the last two contamination columns are the share of a document's shingles found in any training row (the union). They are not the share found in one row. Either relabel the columns ('share of shingles found anywhere in training') or use the one-row values above.",
+   "method": "Own index of the 21,386 non-excluded train rows (detector.textutil.shingles); for each document: max shared count with one row, rows >=3/>=10, union share and best one-row share; AUROC with sklearn on logits (labels 0/1, scored docs); clean = max_shared < 3."
+  },
+  "C2": {
+   "verdict": "confirmed",
+   "recomputed": {"test_rows": 8217, "ge3": 195, "ge10": 0, "ge20pct_one_row": 0, "max_shared": 9},
+   "note": "Not in the claim: 8 of the 476 mixed rows also share >= 3 shingles with a training row.",
+   "method": "Same training index; each test row against all training rows."
+  },
+  "C3": {
+   "verdict": "confirmed",
+   "recomputed": {"likely_threshold_rounded": 2.88845,
+                  "held_out_all": {"n": 4883, "auroc": 0.9834, "tpr": "2466/3456 = 71.4%", "fpr": "14/1427 = 1.0%"},
+                  "held_out_without_ge3": {"n": 4830, "auroc": 0.9833, "tpr": "2432/3408 = 71.4%", "fpr": "14/1422 = 1.0%"}},
+   "note": "Not in the claim: the in-distribution view has 142 such rows (AUROC 0.9678 -> 0.9661, 'likely' TPR 53.3% -> 51.9% without them).",
+   "method": "scores_B_r1.csv view held_out; strict '>' against the threshold rounded to 5 decimals; rows removed = test rows with >= 3 shared shingles from C2."
+  },
+  "C4": {
+   "verdict": "confirmed",
+   "recomputed": {"units": 14957, "units_in_both_splits": 0},
+   "note": "Units are: meta.essay_group if set; otherwise group if it differs from meta.family; otherwise the document (doc_id, or extra_chunk_of/id for generated and student rows). On the raw group field alone, 4 ungrouped families (ghostbuster-data, LLM-AI-Generated-Text-Detection, ELLIPSE-Corpus, redteam_r1_style_mimic) span both splits, as designed. The 3 held-out r1 style_mimic texts imitate test-split ELLIPSE documents only, as SPLITS.json says. The unit count does not capture the 59 opus_paraphrase test rows (in-distribution view): they are paraphrases of training rows from 18 training sources, and 10 of them share >= 3 shingles with training. This is documented as seeded_from_train.",
+   "method": "Per non-excluded row; also traced meta.inputs (128 rows) to the split of each input."
+  },
+  "C5": {
+   "verdict": "corrected",
+   "recomputed": {"eval_documents": 10657, "training_rows_copying": 27},
+   "correction": "The total of 27 holds, but the split 'truth-mirror nonnative.test -> bias: 9 / slop: 4' is a tie-break artefact. Each of the 13 rows copies, at 100%, a document that exists in BOTH bias and slop: the right line is '13 rows -> bias and slop'. Decision 006 itself gives this split as 11/2. These 13 rows are the whole truth-mirror nonnative.test training subset. The other 14 rows match the claim: LLM-DetectAIve->persuade 4; one student-writing document (3 rows) -> IB document 053; DAIGT->splice 2; truth-mirror essay.test->persuade 1; ghostbuster bawe->gedecmp 1; OUTFOX->splice 1; DAIGT->gedecmp 1; ELLIPSE->gedecmp 1.",
+   "method": "Index of all 10,657 frozen evaluation documents; for each training row, the share of the row's own shingles found in a single document; listed every set reaching >= 50%."
+  },
+  "C6": {
+   "verdict": "corrected",
+   "rows_checked": "all 49 rows; vendor, n, likely, possibly, AUROC, n humans, same-model count",
+   "recomputed": "0 numeric mismatches under the stated normalisation rule.",
+   "correction": "The 'same-model training rows' column is wrong for several rows. kaggle chat-gpt: 0, but 631 training rows are named chatgpt/ChatGPT and 968 gpt-3.5-turbo*. bias ChatGPT-3.5: 150, which is only ArGPT's label; there are about 1,772 ChatGPT/gpt-3.5 rows. bias GPT-4: 310 includes 18 gpt-4-1106-preview (GPT-4 Turbo) rows, folded in by the '-<4 digits>' strip, and misses 55 'gpt4'/'GPT4' rows; GPT-4 proper is 347. fewshot llama3.2-3b: 0 vs 1 (llama-3.2-3b-instruct). The digit-dash-digit join also merges size suffixes (llama-3.3-70b -> llama-3.3.70b; qwen3.5-4b -> qwen3.5.4b). The kaggle Google pseudonyms cannot match the PaLM-era training rows (Google-PaLM 36, palm 15, text-bison-001 20). humdet 'claude' 114 counts unversioned older Claude rows (ghostbuster 27, ReMoDetect 30, DAIGT 57).",
+   "framing": "For gedecmp, the 'same-model' rows are same-dataset rows: 356 of the 388 llama-3.3-70b rows and all 378 dated gpt-4o-mini rows come from GEDE, the source of gedecmp. Rates are over all documents, including contaminated ones. Clean-only 'likely': kaggle LLMIT ULM 340B 45.9% -> 29.8% (205 of 399 clean); Bard GLM 87.5% -> 77.8% (27 of 104 clean); chat-gpt 72.1% -> 87.5% (24 of 104 clean); LLMIT ULM 24B 85.3% -> 81.9% (83 of 177 clean). gedecmp llama-3.3-70b: 20 of 100 documents contaminated.",
+   "method": "docs_eval verdicts and logits; AUROC vs scored humans (persuade for fewshot, asap_human for asap_claude); own implementation of the stated normalisation over label-1 train rows."
+  },
+  "C7": {
+   "verdict": "confirmed",
+   "rows_checked": "all 11 vendors, OOF and held-out",
+   "recomputed": "0 mismatches under the stated keyword rule.",
+   "note": "The keyword rule mislabels some generators. EleutherAI GPT-J/Neo/NeoX (184 OOF rows, 0 'likely') and mGPT (2) count as OpenAI. OpenAI text-babbage/curie/ada (109 OOF rows) count as other. QwQ (1 OOF, 12 held-out) counts as other, and Pixtral/Ministral (2) count as other. Corrected: OpenAI OOF 52.5% (n 3827) instead of 49.5% (n 3904); other OOF 28.1% (n 844) with EleutherAI separate at 0.0% (n 184); Alibaba held-out 77.6% (n 76) instead of 79.7% (n 64).",
+   "method": "scores_B_r1.csv label-1 rows, views oof/held_out, generator joined from the corpora by id."
+  },
+  "C8": {
+   "verdict": "confirmed",
+   "rows_checked": "all 29 families; n, AUROC, TPR, FPR for A and B",
+   "recomputed": "0 mismatches. Thresholds: A 2.82875, B 2.88845, each model's own.",
+   "note": "A equals B minus exactly the 1,577 corpus_frontier training rows (160 human, 1,417 AI). The 202 HumanizerBench:seen rows are B's in-distribution test rows. Both A and B train on 796-1,401 rows of each of the same four Claude models, so the claude_gen 'held-out' families hold out prompts, batches and strategies, not generators.",
+   "method": "scores_A_r1.csv / scores_B_r1.csv view held_out grouped by heldout_family."
+  },
+  "C9": {
+   "verdict": "confirmed",
+   "recomputed": {"identical": 30079, "n": 30079},
+   "note": "The superseded r1/r2 pair is also identical (30,079/30,079); the current B_r1 differs from the superseded B_r1 on 17,670 rows. Identical scores mean this repeat measures no run-to-run variance, although CLAUDE.md says training is not bit-reproducible across processes. B_r2's pickle (fingerprint 0431f2e076f034f1) differs byte-wise.",
+   "method": "Exact string comparison of the score column by id."
+  },
+  "C10": {
+   "verdict": "confirmed",
+   "recomputed": {"docs_eval_caches": 18, "fingerprint_in_name_and_content": "fe7f223ad4b900ac", "eval_summaries": 18},
+   "method": "Read every file in results/docs_eval and results/eval."
+  },
+  "C11": {
+   "verdict": "corrected",
+   "recomputed": "The six listed reports reproduce (fingerprints and held-out AUROC 0.9774/0.9834).",
+   "correction": "Omitted: results/smoke/reports/B_smoke.json (fingerprint 34170f58e9da4ea9, held-out AUROC 0.9779, 1,442 human / 1,979 AI). It was written at 13:41, before B_r1, and is gitignored, so it is another run that computed the held-out view. After the claims, the running retraining also added B_r3 (4f854e83055de7b9, 0.9862), B_r4 (4f01d72d258a6308, 0.9862) and A_r2 (b96e92c921f5f4e5, 0.9799).",
+   "method": "Read every report JSON under results/ with a views.held_out entry."
+  },
+  "C12": {
+   "verdict": "corrected",
+   "recomputed": "All 5 hashes and timestamps confirmed with git log --diff-filter=A.",
+   "correction": "First-commit time does not order results: the docs_eval/eval caches are written before they are committed. By file mtime, the bias (14:53:52), humdet (14:57:31) and bench2026 (15:05:10) results existed before decision 005 (15:07:36). Those three, plus slop (15:07:42) and persuade (15:10:55), existed before decision 006 (9f0234b, 15:12:41), which the list omits. Decision 001 (13:30) does precede the B_r1 report (14:50). Decisions 005/006 change only the next bundle.",
+   "method": "Read-only git log and stat mtimes."
+  },
+  "C13": {
+   "verdict": "confirmed",
+   "recomputed": {"schema_version": 3, "n_rounds": 62, "fold_rounds": [229, 45, 52, 156, 62], "booster_trees": 62, "sha256_16": "fe7f223ad4b900ac"},
+   "note": "n_rounds is the median of fold_rounds. bundle/report.json is byte-identical to results/reports/B_r1.json.",
+   "method": "Pickle read with a stub unpickler (no project or library classes executed); tree count from the LightGBM model string."
+  },
+  "C14": {
+   "verdict": "confirmed",
+   "recomputed": "All 8 rows match data/raw/_provenance.tsv. The local Hugging Face download metadata of the 4 models on disk records the same commits.",
+   "note": "The 4 few-shot models were deleted, so their revisions are verifiable only as recorded. Licences were not checked online.",
+   "method": "TSV and models/*/.cache metadata."
+  },
+  "C15": {
+   "verdict": "confirmed",
+   "recomputed": "22 caches; revisions 5fdea974cd42 / 6cba99c003b7; all complete; document counts as claimed.",
+   "note": "Also: every cache's ids equal the frozen ids, all sha256 values match the evaluation texts, and no p_ai is missing. Baselines cover 11 of the 18 sets.",
+   "method": "Read caches; sha256 of the load_set texts."
+  },
+  "C16": {
+   "verdict": "confirmed",
+   "recomputed": "lightgbm 4.7.0, numpy 2.5.5, scikit-learn 1.9.1, torch 2.14.1+cu130, transformers 5.24.1",
+   "note": "The installed .venv versions equal the lock for all 86 pinned packages (importlib.metadata, no imports).",
+   "method": "requirements.lock.txt and importlib.metadata."
+  }
+ },
+ "additional_findings": [
+  {"id": "F1", "title": "slop and bias evaluation sets share their humans",
+   "detail": "All 249 slop human documents, and 126 of its 201 mixed documents, have >= 50% of their shingles in one bias document (TOEFL 91 + 91 polished, Hewlett 88, college 70). Slop's human FPR and AUROC therefore reuse bias's humans, and the two sets are not independent evidence. The 13 truth-mirror training copies hit both sets."},
+  {"id": "F2", "title": "In-distribution sets reported next to held-out ones; contamination hidden in per-generator rates",
+   "detail": "gedecmp is drawn from GEDE, a training source with 734 rows of the same two generators. Kaggle documents share >= 3 shingles with DAIGT training rows (742 documents with its human rows, 391 with its AI rows) and with truth-mirror essay rows (about 716). Clean-only kaggle AUROC is 0.8116 and AI 'likely' 16.5%. C6 does not split by contamination, so the per-generator rates are wrong on clean data (LLMIT ULM 340B 45.9% -> 29.8%)."},
+  {"id": "F3", "title": "Mislabelled human training rows (decision 005) are in B_r1",
+   "detail": "39 RaidarLLMDetect News/Human.json rows, labelled human but containing GPT text, are B_r1 training rows. 31 of the 58 out-of-fold human 'likely' false positives come from them. The claims do not mention them; the new audit excludes 37."},
+  {"id": "F4", "title": "The 'very likely' tier never fires",
+   "detail": "Threshold 3.56345 (FPR 0.001, all training humans). 0 of 10,657 evaluation documents reach it (max logit 3.459); 0 held-out rows; 6 OOF rows. The 'likely' figures are therefore all plain 'likely'."},
+  {"id": "F5", "title": "Name rules misassign generators",
+   "detail": "See C6 (chat-gpt 0 vs about 1,600 rows; GPT-4 Turbo folded into GPT-4; size suffixes merged) and C7 (EleutherAI under OpenAI, older OpenAI models under other; OpenAI OOF 49.5% -> 52.5%)."},
+  {"id": "F6", "title": "More test-set reuse than C10-C12 show",
+   "detail": "A smoke run computed a held-out view before B_r1 (AUROC 0.9779). Evaluation results for 5 sets existed before decisions 005/006 were committed. Three more runs with held-out views (B_r3, B_r4, A_r2) now exist. The claude_gen 'held-out' families share their generators with 796-1,401 training rows each."}
+ ]
+}
