@@ -271,8 +271,9 @@ def compare_slop(o):
     return res
 
 
-def compare_essays(o_by_set, set_names, title_sets):
-    """asap (asap_human + asap_claude), persuade, ellipse, kaggle: ours and the local detectors on the same essays."""
+def compare_essays(o_by_set, set_names, title_sets, human_key=None):
+    """asap (asap_human + asap_claude), persuade, ellipse, kaggle, wi, fce: ours and the local detectors on the same
+    essays; human_key splits the human texts into groups by that meta field as well."""
     items, o_of = [], {}
     for s in set_names:
         for i, _, m in load_set(s):
@@ -286,10 +287,13 @@ def compare_essays(o_by_set, set_names, title_sets):
     for i, m in items:
         if m["label"] == 0:
             groups["human"].append(i)
+            if human_key:
+                groups[f"human ({m.get(human_key)})"].append(i)
         else:
             groups["AI, all"].append(i)
             groups[f"AI ({m.get('generator')})"].append(i)
-    order = ["human", "AI, all"] + sorted(k for k in groups if k.startswith("AI ("))
+    order = ["human"] + sorted(k for k in groups if k.startswith("human (")) + ["AI, all"] + \
+        sorted(k for k in groups if k.startswith("AI ("))
     groups = {k: groups[k] for k in order if k in groups}
 
     class Joined:
@@ -599,6 +603,13 @@ def markdown(res, fp):
              "1,000 ASAP essays from prompt sets 1, 2, 7 and 8 (entity tags filled) and 48 essays written here by four "
              "Claude models for the same prompts; none used for training."),
             ("persuade", "US grades 6-12: PERSUADE 2.0 essays never trained on", "1,000 PERSUADE 2.0 essays."),
+            ("wi", "Learners of English: Write & Improve (CEFR A, B, C) and LOCNESS native essays",
+             "Decision 008: 300 Write & Improve texts per CEFR level (A beginner, B intermediate, C advanced; "
+             "2014-2019) and 50 LOCNESS essays by native English students, at least 150 words, one per writer; "
+             "never trained on."),
+            ("fce", "Learners of English: Cambridge FCE exam answers (2000-2001)",
+             "Decision 008: 500 First Certificate in English exam answers, at least 150 words, one per candidate; "
+             "never trained on."),
             ("ellipse", "English learners, grades 8-12: ELLIPSE essays never trained on", "600 ELLIPSE essays."),
             ("kaggle", "US grades 6-12: the Kaggle 'LLM - Detect AI Generated Text' test essays",
              "All 2,209 released AI test essays (PaLM 2 / Gemini 1.0 / GPT-4 family, written few-shot from real "
@@ -668,12 +679,13 @@ def main():
         o = Ours(s, fp)
         if o.ok:
             res[s] = fn(o)
-    o_by = {s: Ours(s, fp) for s in ("asap_human", "asap_claude", "persuade", "ellipse", "kaggle", "fewshot")}
+    o_by = {s: Ours(s, fp) for s in ("asap_human", "asap_claude", "persuade", "ellipse", "kaggle", "fewshot", "wi",
+                                     "fce")}
     if o_by["asap_human"].ok and o_by["asap_claude"].ok:
         res["asap"] = compare_essays(o_by, ["asap_human", "asap_claude"], "asap")
-    for s in ("persuade", "ellipse", "kaggle"):
+    for s in ("persuade", "ellipse", "kaggle", "wi", "fce"):
         if o_by[s].ok:
-            res[s] = compare_essays(o_by, [s], s)
+            res[s] = compare_essays(o_by, [s], s, human_key="level" if s == "wi" else None)
     if o_by["ellipse"].ok and os.path.isdir(FLAGGED):
         res["flagged_ellipse"] = compare_flagged_ellipse(o_by["ellipse"])
     if o_by["fewshot"].ok and o_by["persuade"].ok:
