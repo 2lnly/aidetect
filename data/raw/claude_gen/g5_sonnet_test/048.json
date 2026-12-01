@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_sonnet_test:048",
+ "batch": "g5_sonnet_test",
+ "task": "048",
+ "text": "**Maria's rye loaf wins the region over**\n\n*Neighbourhood bakery honoured at regional awards as plans for a second shop take shape*\n\nA small bakery that started with one oven and a rye bread recipe has been named a regional award winner, and its owner says the best may still be to come.\n\nMaria, who opened the shop in 2015, received the award this week in recognition of the bakery's quality and its standing in the local community. She said she had not expected to win. \"I was just happy to be on the list,\" she said. \"When they read out our name I think I forgot how to stand up.\"\n\nThe bakery's reputation rests largely on one product. Its rye bread, dense, dark and slightly sour, has become the thing customers travel for, and many say they would not buy it anywhere else. On Saturdays, the queue often stretches out of the door and along the pavement well before the shop opens, with some regulars arriving early to make sure they get a loaf before they sell out.\n\n\"It's become a bit of a ritual for us,\" said one customer, who has been coming every weekend for several years. \"You queue, you chat to whoever is behind you, and you go home with something warm.\"\n\nMaria says the busy Saturdays are both a pleasure and a problem. The shop is small, and on peak mornings it struggles to keep up with demand. That is one reason she has decided to expand. She plans to open a second shop next year, although she has not yet said where it will be.\n\nFor now, she said, the focus is on keeping the quality high. \"People come for the bread, so the bread has to stay the same,\" she said. \"The award is lovely, but tomorrow we still have to get up at four and bake.\"",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Turn these notes into a news article:\n\n- local bakery wins regional award\n- owner Maria, opened 2015\n- famous for rye bread\n- queues every Saturday\n- plans second shop next year",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 313
+}

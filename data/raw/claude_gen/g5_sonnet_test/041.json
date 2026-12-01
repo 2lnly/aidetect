@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_sonnet_test:041",
+ "batch": "g5_sonnet_test",
+ "task": "041",
+ "text": "**Subject:** Refund request for damaged order [order number]\n\nDear Customer Service Team,\n\nI am writing to request a refund for my recent order, number [order number], placed on [date] and delivered on [date].\n\nUnfortunately, the item arrived damaged. [Briefly describe the damage, for example: \"The box was crushed on one corner and the product inside was cracked.\"] I have attached photos of the packaging and the item so you can see the problem clearly.\n\nAs the product is not usable in this condition, I would like a full refund of [amount] to my original payment method. If a refund is not possible, I would be willing to consider a replacement, but my first preference is a refund.\n\nPlease let me know if you need any further information or if I should return the item. I would be grateful if you could confirm receipt of this email and tell me what the next steps are and how long the process is likely to take.\n\nThank you for your help. I look forward to hearing from you.\n\nKind regards,\n[Your name]\n[Phone number, if you'd like to include one]",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write an email to a customer service team about a refund for a damaged order.",
+ "inputs": null,
+ "genre": "email",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 187
+}

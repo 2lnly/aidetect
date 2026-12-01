@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_sonnet_test:040",
+ "batch": "g5_sonnet_test",
+ "task": "040",
+ "text": "**Doors open at last on Eastgate Library after five-year delay**\n\n*Residents queue in the rain as long-awaited building welcomes its first readers*\n\nHundreds of people lined up outside Eastgate Library on Saturday morning as the building finally opened to the public, five years after it was first due to open.\n\nThe £6.2 million library, which includes a children's floor, a community café and a digital skills suite, was originally scheduled to open in 2019. Delays caused by a contractor's insolvency, a redesign of the roof after structural concerns and a series of supply problems pushed the date back repeatedly.\n\nCouncil leader Helen Marsh cut the ribbon at a ceremony attended by local schoolchildren. \"I know many people had given up on this day ever coming,\" she said. \"It took longer than anyone wanted, and I understand the frustration. But what we have now is a building that will serve this community for generations.\"\n\nAmong those at the front of the queue was retired teacher Alan Brewer, 71, who said he had been visiting the site every few months to check on progress. \"I joked that I'd be too old to read by the time it opened,\" he said. \"I'm delighted to be proved wrong.\"\n\nInside, visitors found more than 40,000 books, 30 public computers and a quiet study area with room for 80 people. A dedicated section houses the local history archive, which had been in storage since the old library closed in 2018.\n\nNot everyone was entirely satisfied. Opposition councillor David Okoye said the delays had cost taxpayers an additional £1.4 million and called for an independent review of how the contract had been managed. The council has said it will publish a full report on the project later this year.\n\nFor many families, however, the focus on Saturday was on the future. Nine-year-old Priya Nair, one of the first children through the door, came away with an armful of picture books. \"It smells like new paper,\" she said.\n\nThe library will be open six days a week, with extended hours planned for the summer.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a news article about a new library opening after five years of delays.",
+ "inputs": null,
+ "genre": "news",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 346
+}

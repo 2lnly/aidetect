@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_sonnet_test:036",
+ "batch": "g5_sonnet_test",
+ "task": "036",
+ "text": "Enzymes are biological catalysts, proteins that speed up chemical reactions in living organisms without being used up themselves. One of the most widespread is catalase, which breaks down hydrogen peroxide (H₂O₂), a toxic by-product of metabolism, into water and oxygen. Because catalase works so quickly and its product, oxygen gas, is easy to measure, it is well suited to investigating how enzymes behave under different conditions.\n\nTemperature is one of the main factors affecting the rate of an enzyme-catalysed reaction. As temperature rises, enzyme and substrate molecules gain kinetic energy and collide more often and with more force, so the rate of reaction increases. However, this only holds up to a point. Above a certain temperature, the bonds that maintain the enzyme's three-dimensional shape begin to break. The active site changes shape and the substrate can no longer bind, a process known as denaturation. The temperature at which an enzyme works fastest is called its optimum, and for many enzymes in the human body this is around 37°C.\n\nThis investigation examines how temperature affects the rate at which catalase breaks down hydrogen peroxide. It was hypothesised that the rate of reaction would increase as temperature rose up to about 40°C, because of the greater frequency of collisions, and then fall at higher temperatures as the enzyme began to denature.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Here are my notes. Write an intro for my bio lab report from them, about 200 words.\n\n- enzymes = biological catalysts\n- catalase breaks down H2O2\n- temp affects rate - collisions, denaturation\n- optimum around 37C\n- hypothesis: rate up to 40C then falls",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 219
+}

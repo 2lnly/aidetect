@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_sonnet_test:030",
+ "batch": "g5_sonnet_test",
+ "task": "030",
+ "text": "# Rye Bread Bakery Takes Regional Award\n\n**Queues on Saturdays are expected to grow as Maria's neighbourhood bakery is named best in the region**\n\nA local bakery known for its rye bread has won a regional award, nine years after its owner opened the doors for the first time.\n\nMaria's Bakery was named winner at this year's regional food awards, beating a field of established competitors. The business was founded by owner Maria in 2015 and has since built a loyal following in the area.\n\nThe bakery's rye loaf is the product most often mentioned by customers. Residents say it is the reason they return week after week, and the shop has become a Saturday fixture, with queues regularly forming outside before the morning rush is over.\n\nMaria said the award was a recognition of years of early starts and hard work. \"We opened with a small team and a handful of recipes, and the rye bread was always the one people asked for,\" she said. \"To be recognised for it feels very special.\"\n\nThe success is now feeding into expansion. Maria confirmed that she plans to open a second shop next year, a move she hopes will ease some of the pressure on the original premises and bring her bread to a wider group of customers. Details of the location have not yet been announced.\n\nFor now, regulars say they are simply pleased to see a local business get its moment. Anyone hoping to buy a loaf this Saturday may want to arrive early.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Turn these notes into a news article:\n\n- local bakery wins regional award\n- owner Maria, opened 2015\n- famous for rye bread\n- queues every Saturday\n- plans second shop next year",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 255
+}

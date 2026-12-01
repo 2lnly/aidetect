@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_sonnet_test:042",
+ "batch": "g5_sonnet_test",
+ "task": "042",
+ "text": "Good evening everyone,\n\nThank you for having me up here. I was told I'd have three minutes, and I've been practising in the mirror, so if I speed up it's because I'm nervous.\n\nWhen I was asked to say a few words about volunteers, I did that thing where you google \"what is a volunteer\" like it's an essay question. The dictionary says it's someone who does something willingly, without being paid. Which is true, but it's also a bit like saying a sunset is \"light going down\". It doesn't really cover it.\n\nBecause the thing about our volunteers is that nobody made them do this. Nobody was marking it. Most of the time nobody was even watching. There was a girl in Year 12 who gave up her Saturday mornings to help younger kids with reading, and she did it for a whole year, even in January when it was freezing and honestly I couldn't get out of bed before noon. There were the people who ran the food drive and sorted through about eight hundred tins, some of which had expired in 2019. (Sorry. We know.) There were the ones who stayed behind after the charity fair to stack chairs while everyone else went home.\n\nI think we sometimes assume that the big things matter and the small things don't. But I've started to notice that the small things are what hold everything else up. Someone has to turn up. Someone has to carry the boxes. Someone has to say \"it's okay, you can do it\" to a nervous eight-year-old who's stuck on a long word.\n\nI also want to be honest. Volunteering isn't always glamorous. Sometimes it's boring, and sometimes it's tiring, and sometimes you wonder whether it makes any difference. But I've talked to a lot of you this year, and what I keep hearing is that it does. Maybe not in a dramatic movie way, but in a quiet way, one person at a time.\n\nSo to everyone being recognised tonight, thank you. Thank you for the early mornings, the cold hands and the spreadsheets. Thank you for showing the rest of us what it looks like to care without needing credit.\n\nAnd to everyone else in the room, maybe have a think about what you could give some time to next year. I promise it's less scary than giving a speech.\n\nThank you, and congratulations!",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a speech for an award ceremony for volunteers. make it sound like a sixth-form student wrote it",
+ "inputs": null,
+ "genre": "speech",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 401
+}

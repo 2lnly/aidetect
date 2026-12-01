@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_sonnet_test:053",
+ "batch": "g5_sonnet_test",
+ "task": "053",
+ "text": "The French Revolution of 1789 had many causes. Two of the most important were the country's financial crisis and the influence of Enlightenment ideas, which together made the existing system seem both unsustainable and unjust.\n\n**Cause 1: The financial crisis**\n\nBy the 1780s, the French government was close to bankruptcy. Years of expensive wars, especially French support for the American Revolution, had added enormous debts, and by 1788 around half of the state's income was going on interest payments. The tax system made the problem worse. The First and Second Estates, the clergy and the nobility, were largely exempt from the main tax, the taille, so the burden fell on the Third Estate, which included peasants and the middle class. Attempts at reform by ministers such as Turgot, Necker and Calonne failed because the privileged orders refused to give up their exemptions. This forced Louis XVI to call the Estates-General in 1789 for the first time since 1614, which opened the political space in which the Revolution began. A poor harvest in 1788 and a harsh winter then pushed up the price of bread, so that ordinary people were spending most of their wages on food, which increased anger and unrest.\n\n**Cause 2: Enlightenment ideas**\n\nThe second cause was the spread of new ideas that questioned the authority of the monarchy, the Church and the system of privilege. Thinkers such as Rousseau argued that governments should rest on the will of the people, Montesquieu proposed separating the powers of government, and Voltaire criticised religious intolerance and abuses of power. These ideas were discussed in salons, cafés and pamphlets among the educated middle class, who were growing wealthier but still had little political power. The success of the American Revolution also showed that Enlightenment principles could be put into practice. As a result, many people came to see the old regime not as natural, but as unfair and capable of being changed. This helps explain why the Third Estate declared itself the National Assembly in June 1789 and demanded a constitution, and why the Declaration of the Rights of Man and of the Citizen that followed spoke of liberty and equality.\n\n**Conclusion**\n\nFinancial collapse created the immediate crisis and forced the king to call the Estates-General, while Enlightenment ideas gave people a language and a set of goals with which to challenge the system. Neither would probably have been enough alone: bankruptcy without new ideas might have produced only a reshuffle of ministers, and ideas without a crisis might have stayed in the salons.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Answer this exam question: Explain two causes of the French Revolution. (8 marks)",
+ "inputs": null,
+ "genre": "exam",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 423
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_sonnet_test:033",
+ "batch": "g5_sonnet_test",
+ "task": "033",
+ "text": "I'd be glad to write this, but I don't know which tracker you bought or how it's been going, so I've written a template review with placeholders. Swap in the real details, delete anything that doesn't match your experience, and it'll read like you wrote it.\n\n---\n\n**Fitness Tracker Review: Solid Daily Companion, With a Few Quirks** (4/5 stars)\n\n**Bought:** [month/year] | **Price paid:** [price] | **Used for:** [about X months]\n\nI've now been wearing my [brand/model] for a few months, which feels like enough time to get past the honeymoon phase and see how it actually holds up.\n\n**What I like**\n\n- **Battery life.** I get roughly [X days] between charges with normal use, which is better than I expected. Charging takes about [X minutes].\n- **Step and activity tracking.** Compared with counting steps by hand on a few walks, it was close enough to be useful. I mostly use it to see trends rather than exact numbers.\n- **Sleep tracking.** This is the feature I use most. It's not medical-grade, but seeing the pattern across a week has made me realise how much my sleep suffers when I stay up late on weeknights.\n- **Comfort.** The strap is comfortable enough to wear overnight. [Mention any skin irritation or lack of it.]\n\n**What could be better**\n\n- **Heart rate during workouts.** It's fine for steady activities like walking or cycling, but during interval training it lags and sometimes shows numbers that seem off.\n- **The app.** It's usable, but some of the useful data is hidden behind menus, and [a paid subscription / certain features] feels like it's pushing for an upgrade.\n- **Notifications.** They work, but long messages get cut off, so I still end up pulling out my phone.\n- **Durability.** [Mention scratches, strap wear, water resistance, etc.]\n\n**Who I'd recommend it to**\n\nIf you want something to nudge you into moving more and give you a rough picture of your sleep, it's a good value. If you're a serious athlete who needs precise data, you'll probably want a more specialised device.\n\n**Verdict:** Not perfect, but I'd buy it again at this price. It's changed some small habits, and that's what I wanted from it.\n\n---\n\nIf you tell me the model, how you use it (running, gym, sleep, general health) and what annoys you or surprises you most, I can tailor it properly and make it more specific.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a review of a fitness tracker I bought a few months ago.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 402
+}

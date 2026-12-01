@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_sonnet_test:058",
+ "batch": "g5_sonnet_test",
+ "task": "058",
+ "text": "## Introduction\n\nEnzymes are biological catalysts: protein molecules that speed up the chemical reactions of living cells without being changed by them. Each enzyme has an active site, a region whose shape fits a particular substrate, and it works by lowering the activation energy needed for a reaction to occur. Catalase is one example. It is found in most living tissue, including liver and potato, and it breaks down hydrogen peroxide (H₂O₂), a harmful by-product of cell metabolism, into water and oxygen:\n\n2H₂O₂ → 2H₂O + O₂\n\nSeveral factors affect the rate of an enzyme-controlled reaction, and temperature is among the most important. As temperature increases, the molecules of enzyme and substrate move faster. They collide more frequently and with more energy, so a greater proportion of collisions result in a reaction, and the rate rises. However, this trend does not continue indefinitely. At higher temperatures the hydrogen bonds and other interactions that hold the enzyme in its three-dimensional shape begin to break, altering the active site so that the substrate no longer fits. The enzyme is then said to be denatured, and the rate of reaction falls. Between these two effects there is an optimum temperature at which the rate is highest, which for most human enzymes is around 37°C.\n\nThis experiment investigates the effect of temperature on the activity of catalase by measuring the rate at which it breaks down hydrogen peroxide. It is hypothesised that the rate of reaction will increase as the temperature rises to about 40°C, owing to greater collision frequency, and will then decrease at higher temperatures because of denaturation of the enzyme.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Turn these notes into an intro for my bio lab report:\n\n- enzymes = biological catalysts\n- catalase breaks down H2O2\n- temp affects rate - collisions, denaturation\n- optimum around 37C\n- hypothesis: rate up to 40C then falls",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 269
+}

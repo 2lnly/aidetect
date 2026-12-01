@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_sonnet_test:056",
+ "batch": "g5_sonnet_test",
+ "task": "056",
+ "text": "Dear Hiring Manager,\n\nI'm applying for the barista position at [Café name], because I'd like to work somewhere I'd happily spend my own Saturday mornings, and your café is that place for me.\n\nFor the past year I've worked weekends at [previous workplace, e.g. a bakery / a restaurant / a shop], where I handled the till, served around a hundred customers on a busy day, and learned that most people will forgive a long wait if you look them in the eye and tell them the truth about it. I also learned to carry four plates at once, which I don't recommend doing when you're tired.\n\nI haven't worked in a café professionally, but I've been practising at home. I bought a second-hand espresso machine last spring, and I've spent far too many mornings figuring out why my shots came out sour (grind too coarse, mostly) and why my milk looked like soap (too hot). I can now pour something that resembles a leaf. I'd like to learn to do it properly, from people who know what they're doing.\n\nWhat I can offer is reliability and a sense of humour. I turn up on time, I'm happy to open at six, and I don't mind the mop. I'm also good at remembering regulars: I'll know your order by the third visit, and your dog's name by the fifth.\n\nI'm available [days and hours], and I can start [date]. I'd be glad to come in for a trial shift if that would be easier than reading a letter.\n\nThank you for your time.\n\nBest wishes,\n[Your name]\n[Phone] | [Email]",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a cover letter for a barista position. Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 270
+}
