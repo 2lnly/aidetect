@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_sonnet:029",
+ "batch": "e1_sonnet",
+ "task": "029",
+ "text": "**Should Students Choose Their Own Classes?**\n\nHi! Here is a simple essay for your class. I wrote it with easy words so it is clear and relaxed.\n\n---\n\nSo, should students be allowed to choose their own classes? I think yes, mostly. Students should have a lot of choice, but not total choice. Let me tell you why.\n\nFirst, when you pick your class, you care more. If I choose a cooking class or a music class because I like it, I will come every day and try hard. But if somebody makes me take a class I don't like, I just think, \"When is it finish?\" and I don't learn much. So choice makes students more happy and more motivated.\n\nSecond, choosing classes helps you find out what you like. Many students don't know what they want to do in the future. If they can try different classes, like art, computers, or business, maybe they will find something they are really good at. Maybe a student thinks they hate science, but then they take a biology class and love it. Without choice, they never find out.\n\nThird, it's good practice for real life. When we are adults, we need to make choices all the time, like what job to do or where to live. If school never lets us decide anything, it's hard when we finally have to. Choosing classes is a small way to learn to be responsible for our choices.\n\nBut, I also see some problems. Some students may choose only easy classes, so they don't learn important things like math or reading and writing. Also, students are young and sometimes don't know what is good for them. So I think schools should still have some required classes, like English and math, and then students can choose the rest. And teachers or counselors can give advice, so students don't make a big mistake.\n\nIn conclusion, I believe students should be able to choose many of their classes. It makes school more interesting, helps us find our interests, and teaches us to make decisions. With some help from teachers, it can be good for everyone.\n\n---\n\nIf you want, tell me your grade and I can make it simpler or a little longer.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "my english is not so good, write essay for class about: Should students be allowed to choose their own classes? keep it chill and informal",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 375
+}

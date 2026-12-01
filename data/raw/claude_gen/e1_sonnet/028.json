@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_sonnet:028",
+ "batch": "e1_sonnet",
+ "task": "028",
+ "text": "**Why You Should Ask More Than One Person**\n\nHave you ever had to make a big decision and didn't know what to do? Maybe you were choosing between two sports, or deciding whether to tell a friend something hard. Most of us ask somebody for help. But should we ask just one person, or more than one? I think it is better to ask more than one person. You get different ideas, you can tell if someone's advice is not so good, and you feel more sure about what you choose.\n\nThe first reason is that different people think about things in different ways. Say you are trying to decide if you should try out for the school play. Your mom might say, \"Do it, you'll have fun!\" but your older brother might say, \"It takes up a lot of time, so think about your homework.\" Both of those are good points. If you only asked your mom, you might never think about the homework part. When you ask a few people, you get to see the whole picture and not just one little piece.\n\nThe second reason is that not all advice is good. Sometimes people give advice that is wrong, or that is only good for them. For example, if your friend wants you to join their team, they might tell you it's the best team ever, just so you will join. If you ask someone else too, you can see if they say the same thing. When a lot of people agree, you can trust it more. When they don't agree, you know you should think harder.\n\nThe third reason is that it helps you feel more confident. Making a big decision can be scary. If you have talked to a few different people and they all gave you good reasons, you feel like you did your best to make a smart choice. Then you will not worry as much about it afterward.\n\nSome people say that asking a lot of people can be confusing. If everyone tells you something different, you might not know what to do. That is true, so I think you should only ask two or three people that you trust, like a parent, a teacher, or a good friend. And remember, in the end, you are the one who decides. Advice is just to help you think.\n\nTo sum up, asking more than one person is better because you get more ideas, you can spot bad advice, and you feel more sure. The next time I have a hard choice to make, I will talk to a few people before I decide.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Is it better to ask more than one person for advice when making a decision? Write an argumentative essay, I'm in 7th grade.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 440
+}

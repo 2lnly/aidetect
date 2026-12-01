@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_fable_test:046",
+ "batch": "g5_fable_test",
+ "task": "046",
+ "text": "**Subject:** Refund request for damaged order #[order number]\n\nDear Customer Service Team,\n\nI am writing about order #[order number], which I placed on [date] and received on [date]. Unfortunately, the [item name] arrived damaged. [Briefly describe the damage, e.g. \"The screen is cracked across one corner and the outer box was crushed on one side.\"]\n\nI have attached photos showing the damage to the item and the packaging.\n\nAs the item is not usable in this condition, I would like to request a full refund of [amount] to my original payment method. Please let me know if you need me to return the item, and if so, how you would like me to send it back. I would appreciate a prepaid return label, since the damage occurred before the order reached me.\n\nMy details are below in case you need them:\n\n- Name: [your full name]\n- Order number: [order number]\n- Email on the account: [email address]\n- Delivery address: [address]\n\nI would be grateful if you could confirm receipt of this email and let me know when I can expect the refund to be processed.\n\nThank you for your help.\n\nKind regards,\n[Your name]\n[Phone number, optional]\n\n---\n\nA couple of tips: send it as soon as you can, since many retailers set a time limit for reporting damage, and keep the item and all the packaging until the claim is settled. If you'd prefer a replacement over a refund, just change the third paragraph.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an email to a customer service team about a refund for a damaged order.",
+ "inputs": null,
+ "genre": "email",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 247
+}

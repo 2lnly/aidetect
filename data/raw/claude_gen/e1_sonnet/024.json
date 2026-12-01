@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_sonnet:024",
+ "batch": "e1_sonnet",
+ "task": "024",
+ "text": "**Let Us Sleep: Why School Should Start Later**\n\nOkay, picture this. It's 6:15 in the morning, it's still dark outside, and your alarm is going off. You feel like a zombie, but you've got to catch the bus. Sound familiar? For a lot of students, that's just a normal Tuesday. And I think it's a bad way to start the day. School should start later, and honestly, the science backs me up.\n\nHere's the thing about teenagers: our bodies actually work on a different clock than little kids or adults. During puberty, the brain releases melatonin, which is the hormone that makes you sleepy, later at night. So even if I try to go to bed at 9:30, my body is like, \"Nope, not yet.\" Doctors have said that teens need about eight to ten hours of sleep, but many of us get way less than that. If school starts at 7:30 or earlier, it's almost impossible to get enough rest. It's not that we're lazy. It's biology.\n\nAnd being tired affects everything. When I haven't slept enough, I can barely focus in first period. I'm staring at the board, but my brain is somewhere else, usually thinking about my bed. Some schools have tried moving their start times later, and the results have been pretty cool. In several studies, students had better attendance, fewer were late, and some even had higher grades. There were also fewer car accidents among teen drivers, which makes sense, because sleepy driving is dangerous.\n\nSleep is also tied to mood. When people are exhausted, they get cranky and stressed out much more easily. Researchers have found a connection between lack of sleep and anxiety and depression in teens. A later start could help with that, too.\n\nNow, I know there are some problems. If school starts later, it also ends later, and that could mess up sports practices and after-school jobs. Bus schedules would need to change, and some parents drop off their kids on the way to work, so a later start could be tricky for them. Those are real concerns. But I think schools could figure it out, maybe by adjusting practice times or changing the bus routes. A lot of districts have already done it, so it's possible.\n\nAt the end of the day, the point of school is to learn, and it's hard to learn when half the class is falling asleep. Starting even an hour later could make a big difference for our health, our grades, and our moods. So I say let us sleep. We'll do better, and probably be a lot nicer to be around too.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Essay prompt from my teacher: \"Should the school day start later?\" About 400 words. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 439
+}

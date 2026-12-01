@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_fable_test:051",
+ "batch": "g5_fable_test",
+ "task": "051",
+ "text": "**Subject:** Missed class on Tuesday – Chapter 5 homework and essay question\n\nDear Ms Patel,\n\nI hope you are having a good week.\n\nI am writing to apologise for missing your class on Tuesday. I had a dentist appointment that day, and unfortunately it was not possible to book it outside of school hours. I am sorry for any inconvenience this may have caused, and I want to make sure I do not fall behind on anything the class covered while I was away.\n\nCould you please let me know what homework was set for Chapter 5? I would like to complete it as soon as possible so that I am ready for the next lesson. If there were any worksheets, handouts or notes given out during the class, I would be very grateful if I could collect copies from you, or if you could tell me where to find them online. I am also happy to come and see you at break or after school if it would be easier to explain in person what I missed. I have asked a classmate to share their notes with me as well, so I should be able to catch up on the main points before then.\n\nI also have a quick question about the essay. I was not completely sure what the word count is, and I would like to check before I get too far into writing it. Could you confirm the limit for me? It would also be helpful to know whether the word count includes quotations and the bibliography, and whether there is any allowance for going slightly over or under.\n\nThank you very much for your time and help. I really appreciate it, and I will make sure that all of the work I missed is completed promptly.\n\nKind regards,\n\n[Your name]\n[Your class or form]",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Here are my notes. Write an email from them, about 300 words.\n\n- to: Ms Patel\n- missed class Tuesday, dentist\n- need homework for ch. 5\n- also question about essay word count\n- thanks",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 309
+}

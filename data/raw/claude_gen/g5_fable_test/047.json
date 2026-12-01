@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_fable_test:047",
+ "batch": "g5_fable_test",
+ "task": "047",
+ "text": "**Local Bakery Takes Home Regional Award**\n\nA much-loved local bakery has been named among the best in the region, capping a decade of early mornings and long queues.\n\nThe bakery, which owner Maria opened in 2015, received the regional award this week. It has built a loyal following over the years and is best known for its rye bread, which regularly sells out.\n\nThe bread has become so popular that queues form outside the shop every Saturday, with customers lining up to get a loaf before they are gone.\n\nThe award comes as the business prepares to grow. Maria plans to open a second shop next year, which would bring the bakery's bread to a new part of the area.\n\nFurther details about the second location have not yet been announced.\n\n---\n\nI've stuck to the facts in your notes, so it's short. To make it a full article, you'll want to add:\n\n- The name of the bakery and the town\n- Maria's surname\n- The name of the award and who gives it\n- A quote from Maria, and ideally one from a regular customer\n- Where the second shop will be\n\nSend me those and I'll work them in.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Turn these notes into a news article:\n\n- local bakery wins regional award\n- owner Maria, opened 2015\n- famous for rye bread\n- queues every Saturday\n- plans second shop next year",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 202
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_fable_test:052",
+ "batch": "g5_fable_test",
+ "task": "052",
+ "text": "Sure! Here's an article built from your notes. I've left placeholders in brackets for details I don't have, and I haven't invented any quotes.\n\n---\n\n## Rye and Shine: [Town] Bakery Wins Regional Award\n\n**[TOWN]** — Anyone who has tried to buy a loaf of rye from [Bakery Name] on a Saturday morning knows to get there early. Now the judges of the [name of award] know why.\n\nThe bakery was named a winner at this year's regional awards, a first major honour for a shop that has become a weekend fixture in the neighbourhood.\n\nOwner Maria [surname] opened the bakery in 2015. In the years since, its rye bread has earned a reputation well beyond the surrounding streets, and the Saturday queue that stretches out of the door has become a familiar sight.\n\n[Quote from Maria about winning, e.g. how she felt when she heard the news or what the award means to her and her staff.]\n\nThe win arrives at a busy time for the business. Maria is planning to open a second shop next year, the bakery's first expansion since it began trading.\n\n[Quote from a customer or a judge about the rye bread, if you can get one.]\n\nThe location and opening date of the new shop have yet to be confirmed. Until then, regulars are advised to keep setting their alarms on Saturdays.\n\n---\n\nWant me to tweak the tone? I went for a light local-paper feel, but I can make it more formal or cut the headline pun if that's not your thing.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "can you write a news article from my notes?\n- local bakery wins regional award\n- owner Maria, opened 2015\n- famous for rye bread\n- queues every Saturday\n- plans second shop next year",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 259
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_fable_test:055",
+ "batch": "g5_fable_test",
+ "task": "055",
+ "text": "**Subject:** Idea for a school recycling programme\n\nHi [Principal's name],\n\nI hope your week's going well. My name is [your name] and I'm in [year/class]. I wanted to run an idea past you that a few of us have been talking about: starting a recycling programme at school.\n\nRight now, pretty much everything ends up in the same bins, including paper, plastic bottles and cans. If you look in the bins after lunch, a lot of what's in there could be recycled. It seems like a waste, and I think it's something we could fix without much trouble.\n\nHere's roughly what I had in mind:\n\n- **Recycling bins** in the cafeteria and main corridors, clearly labelled for paper, plastic and cans\n- **A paper tray in each classroom**, since that's where most of the scrap paper comes from\n- **A small student team** to help empty the bins once a week and keep things running\n- **A short assembly or some posters** at the start so everyone knows what goes where\n\nI know cost matters, so we'd be happy to start small, maybe with just the cafeteria for a term to see how it goes. I can also find out whether the local council provides bins or collection for schools, as I've heard some do.\n\nA few friends have already said they'd help out, and [teacher's name] mentioned they'd be willing to supervise if it goes ahead.\n\nWould you have ten minutes sometime in the next couple of weeks to chat about it? I can come by your office whenever suits you.\n\nThanks so much for reading this!\n\nBest,\n[Your name]\n[Year/class]",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an email to the school principal about proposing a recycling programme. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "email",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 272
+}
