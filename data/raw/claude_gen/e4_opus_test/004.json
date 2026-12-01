@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_opus_test:004",
+ "batch": "e4_opus_test",
+ "task": "004",
+ "text": "**A Four-Day School Week Is a Good Idea**\n\nIn most schools, students go to class five days a week, from Monday to Friday. However, some schools in the United States have changed to a four-day week. Students go to school for four longer days and have Friday or Monday off. This idea is becoming more popular, but not everyone likes it. In my opinion, schools should have a four-day week because it gives students more time to rest, it can help schools save money, and it can make teaching a better job.\n\nThe first reason is that students need more time to rest. Many high school students are very tired. They have homework, tests, and sports, and some students also have jobs or take care of younger brothers and sisters. With only two days off, there is not enough time to relax. A three-day weekend would give students one extra day to sleep, study, or spend time with their families. When students are well rested, they can focus better in class and remember more of what they learn.\n\nThe second reason is that a four-day week can save money. When a school is closed one more day each week, it does not need to pay as much for buses, electricity, heating, and some meals. Some small school districts, especially in rural areas, chose a four-day week partly for this reason. The savings are not very big, but even a little extra money can be used for books, computers, or new programs for students.\n\nThe third reason is that a four-day week can be good for teachers. Many schools have trouble finding and keeping enough teachers. A four-day schedule can make the job more attractive, because teachers get an extra day to plan lessons, grade work, or rest. When teachers are less stressed, they usually teach better, and this helps students learn.\n\nOf course, some people disagree with this idea. They say that the school days will be too long and students will be tired in the afternoon. They also worry about parents who have to work on the fifth day and cannot stay home with young children. These are real problems. However, schools can find solutions. For example, they can add short breaks during the long days, and they can offer programs on the day off for families who need childcare.\n\nIn conclusion, a four-day school week has many benefits. It gives students time to rest, helps schools save some money, and makes teaching a better job. Not every school has to change, but I believe schools should think seriously about it. A better schedule can help students be healthier and more successful in school.\n\n---\n\nIf you want, I can make it longer, add more examples, or use simpler words in some parts.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "I am English learner in grade 10. Please write my essay: Should schools have a four-day week?",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 464
+}

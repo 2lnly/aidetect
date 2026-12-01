@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_opus_test:011",
+ "batch": "e4_opus_test",
+ "task": "011",
+ "text": "Learning a Second Language\n\nMy dad grew up in the Philippines and he speaks Tagalog, but he never taught it to me or my sister. When we go to family parties, all my titas and titos talk in Tagalog and laugh at stuff, and I just sit there eating lumpia because I have no idea what's going on. Sometimes someone translates for me but by then the joke is over. That's one of the main reasons I think learning a second language is really important.\n\nThe first reason is family and culture. A lot of people in America have parents or grandparents who speak another language. If you don't learn it, you miss out on part of who you are. My lola (that's my grandma) knows some English but she is way more comfortable in Tagalog. I wish I could have a real conversation with her and hear her stories about when she was a kid. My dad says he regrets not teaching us. Now I'm trying to learn on an app, but it's a lot harder than if I had learned it when I was little.\n\nAnother reason is that it helps you understand things from other countries. I watch a lot of anime and I always use subtitles. But my friend who takes Japanese lessons says the subtitles change a lot of stuff and some of the jokes don't even make sense in English. I think it would be really cool to understand a show the way people in Japan do. It's the same with music and movies and books. When you know the language you get the real version, not the copy.\n\nAlso, learning a language is good for school and for later in life. In high school we have to take a language anyway, and colleges like to see it. When you're older, being bilingual can help you get a job, because a lot of businesses need people who can talk to customers from different places.\n\nSome kids say learning a language in school is pointless because you take two years of Spanish and then forget all of it. I think that happens because people stop using it after the class is over. If you actually keep practicing, like talking to family or watching shows in that language, you remember a lot more.\n\nIn conclusion, I think learning a second language is important because it connects you to your family, helps you understand other cultures, and can help you in the future. I know it's hard because I'm trying right now and I keep forgetting words. But I think it's worth it, and I don't want to be the cousin who just sits there eating lumpia forever.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write an essay for my grade 8 English class. Prompt: Is it important to learn a second language? make it sound like a 8th-grade student wrote it",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 451
+}

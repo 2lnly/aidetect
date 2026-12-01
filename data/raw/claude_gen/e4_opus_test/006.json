@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_opus_test:006",
+ "batch": "e4_opus_test",
+ "task": "006",
+ "text": "Should Schools Have a Four-Day Week?\n\nIf you asked most students whether they want a four day school week they would say yes without even thinking about it, and honestly so would I. A three day weekend every single week sounds amazing. But when I actually think it through, I don't think it's as good of an idea as it sounds.\n\nThe biggest problem is that the days would have to be longer. Schools still have to fit in the same amount of class time, so if you take away Friday then Monday through Thursday probably go until like 4 or 4:30. I already have a hard time paying attention in my last class and adding another hour would make it worse. Also a lot of people have sports or jobs after school, so everything gets pushed later and people would be getting home really late and still have homework to do.\n\nAnother thing is that not every family can handle an extra day off. My little brother is in 4th grade and if he had Fridays off my parents would have to find someone to watch him or pay for daycare, and not everyone can afford that. Some kids also get breakfast and lunch at school, so for them a day off isn't really a break.\n\nI get why people like the idea, teachers are burnt out and students are too. But I think there's better ways to fix that, like starting school later or cutting down on busywork. A four day week sounds good but I think it would cause more problems then it solves.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Essay prompt from my teacher: \"Should schools have a four-day week?\" About 250 words. Can you write it the way a normal 12th-grade student would? Not perfect.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 267
+}

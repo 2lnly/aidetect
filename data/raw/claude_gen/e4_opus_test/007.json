@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_opus_test:007",
+ "batch": "e4_opus_test",
+ "task": "007",
+ "text": "**Everyone Should Learn a Second Language**\n\nLast year a new kid named Mateus joined our class. He had just moved from Brazil and barely spoke any English. For the first few weeks he sat by himself at lunch and hardly said anything in class. Then a girl in our grade, Ana, found out he spoke Portuguese. Her mom is from Portugal, so Ana speaks it at home. She went over and sat with him, and you could see his whole face change. By spring they were best friends and he was helping her with math. That's when I started to think learning a second language is a really big deal. I think every kid should learn one.\n\nThe main reason is that it lets you connect with people you couldn't talk to otherwise. In my town you can hear Spanish, Vietnamese, Arabic, and Haitian Creole just walking through the grocery store. If you only know English, there are a lot of people you can only say \"hi\" to. Even knowing a little bit of someone's language shows them you made an effort. People remember that.\n\nA second language also makes your brain work in a new way. In Spanish class I have to memorize new words, but I also have to figure out rules that don't exist in English. Like how a table is a girl word (\"la mesa\") and a book is a boy word (\"el libro\"). That makes zero sense to me, but I have to know it anyway. My teacher says switching between languages trains your brain to focus better. I believe her, because Spanish is the class where I have to think the hardest all day.\n\nAnother good thing is that you get to enjoy stuff from other places for real. A lot of the music I listen to is in Spanish. Before I took Spanish I just liked how it sounded. Now I can catch some of the words, and a couple of songs turned out to be about totally different things than I guessed. It's like getting a second version of something you already liked.\n\nSome people say it's pointless because English is spoken everywhere. That isn't really true. Most people in the world don't speak English at all, and lots of the ones who do would still rather talk in their own language. If you only know English, you're always making the other person do the hard part.\n\nLearning a language isn't easy. I still can't roll my R's, and I mix up \"ser\" and \"estar\" on pretty much every quiz. But it's worth it. It helps you meet people, it makes you think harder, and it lets you in on things you would totally miss otherwise. And who knows, maybe someday you'll be the one sitting down next to the new kid at lunch.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Is it important to learn a second language? Write a persuasive essay, I'm in 7th grade. Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 472
+}
