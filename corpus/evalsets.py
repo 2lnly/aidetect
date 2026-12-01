@@ -217,6 +217,21 @@ def build_gedecmp():
     return write_set("gedecmp", _all("gede", "gedecmp", lambda d: bool(d["meta"].get("in_mixed_dataset"))))
 
 
+def build_ib():
+    """Public IB documents (anonymised; evaluation only): pre-ChatGPT ones (ground truth human) and post-2022 ones
+    (authorship unknown, reported separately)."""
+    import glob
+    root = os.path.join(os.path.dirname(PROCESSED), "raw", "ib", "docs")
+    rows = []
+    for p in sorted(glob.glob(os.path.join(root, "ib_*.json"))):
+        d = json.load(open(p, encoding="utf-8"))
+        # label -2: authorship unknown (post-2022 documents are reported, never used as ground truth)
+        rows.append({"id": d["id"], "text": d["text"], "label": 0 if d.get("pre_chatgpt") else -2,
+                     "meta": {k: d.get(k) for k in ("doc_type", "subject", "year", "pre_chatgpt", "evidence_date")}})
+    print("ib", len(rows), dict(Counter(r["meta"]["pre_chatgpt"] for r in rows)))
+    return write_set("ib", rows)
+
+
 BUILDERS = {"persuade": build_persuade, "ellipse": build_ellipse, "kaggle": build_kaggle, "asap_human": build_asap_human,
             "slop": build_slop, "bias": build_bias, "humdet": build_humdet, "bench2026": build_bench2026,
-            "gedecmp": build_gedecmp}
+            "gedecmp": build_gedecmp, "ib": build_ib}
