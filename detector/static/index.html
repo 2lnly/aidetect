@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>aidetect: AI-text detector</title>
+<style>
+  :root { --fg: #1d2330; --muted: #5d6575; --line: #d9dde5; --bg: #f6f7f9; --card: #fff;
+          --ai: #b3261e; --mid: #b26a00; --hu: #1f6f43; --accent: #2b59c3; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg: #e6e8ec; --muted: #a0a7b4; --line: #343a46; --bg: #15181e; --card: #1d2129;
+            --ai: #ff8a80; --mid: #ffc56b; --hu: #7fd6a0; --accent: #8fb0ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--fg); background: var(--bg); }
+  main { max-width: 980px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 16px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+  textarea { width: 100%; min-height: 240px; font: 14px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; padding: 10px;
+             border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--fg); resize: vertical; }
+  .row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 10px; }
+  select, button { font: inherit; padding: 6px 10px; border-radius: 6px; border: 1px solid var(--line); background: var(--card); color: var(--fg); }
+  button.primary { background: var(--accent); color: #fff; border-color: var(--accent); cursor: pointer; }
+  button:disabled { opacity: .6; cursor: default; }
+  #scope { color: var(--muted); font-size: 13px; margin-top: 8px; }
+  .verdict { font-size: 20px; font-weight: 600; }
+  .v-ai { color: var(--ai); } .v-mid { color: var(--mid); } .v-hu { color: var(--hu); }
+  .stats { display: flex; flex-wrap: wrap; gap: 24px; margin: 10px 0; }
+  .stat .k { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .03em; }
+  .stat .v { font-size: 18px; font-variant-numeric: tabular-nums; }
+  .hl { white-space: pre-wrap; line-height: 1.7; }
+  .hl span { border-radius: 3px; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  td, th { text-align: left; padding: 4px 8px; border-bottom: 1px solid var(--line); }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .note { color: var(--muted); font-size: 13px; }
+  .err { color: var(--ai); }
+  .legend { display: flex; gap: 8px; align-items: center; font-size: 12px; color: var(--muted); }
+  .legend i { display: inline-block; width: 18px; height: 10px; border-radius: 2px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>AI-text detector</h1>
+  <p class="sub">Focused on school essays and text from current chat models. Runs locally; nothing is sent anywhere.</p>
+
+  <div class="card">
+    <label for="text" class="note">Paste the text (at least 50 words of prose; scores under about 150 words are unreliable)</label>
+    <textarea id="text" spellcheck="false"></textarea>
+    <div class="row">
+      <label for="profile">Writing type</label>
+      <select id="profile" autocomplete="off">
+        <option value="default">General / college / IB coursework (default)</option>
+        <option value="school_essay">School essay, grades 6-12 or English learner</option>
+      </select>
+      <label><input type="checkbox" id="explain"> Show features</label>
+      <button class="primary" id="go">Analyse</button>
+      <span id="status" class="note"></span>
+    </div>
+    <div id="scope">The school-essay profile uses lower thresholds that were calibrated on grade 6-12 and English-learner
+      essays. On essays from other populations it flags more human writing: use the default for college or university
+      work and polished coursework such as IB internal assessments.</div>
+  </div>
+
+  <div class="card" id="result" hidden>
+    <div class="verdict" id="verdict"></div>
+    <div class="stats">
+      <div class="stat"><div class="k">AI-likeness</div><div class="v" id="prob"></div></div>
+      <div class="stat"><div class="k">Human percentile</div><div class="v" id="pct"></div></div>
+      <div class="stat"><div class="k">Chunks flagged</div><div class="v" id="frac"></div></div>
+      <div class="stat"><div class="k">Profile</div><div class="v" id="prof"></div></div>
+    </div>
+    <div class="note" id="notes"></div>
+    <h3>Sentences</h3>
+    <div class="legend"><span>local P(AI):</span><i style="background:rgba(31,111,67,.25)"></i>low
+      <i style="background:rgba(178,106,0,.25)"></i>mid <i style="background:rgba(179,38,30,.3)"></i>high</div>
+    <div class="hl" id="hl"></div>
+    <div id="feat-wrap" hidden>
+      <h3>Features that moved the score</h3>
+      <table><thead><tr><th>feature</th><th>group</th><th class="num">value</th><th class="num">contribution</th></tr></thead>
+        <tbody id="feat"></tbody></table>
+    </div>
+    <p class="note" id="disclaimer"></p>
+  </div>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => s.replace(/[&<>"]/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+function cls(v) {
+  if (v.startsWith("very likely AI") || v.startsWith("likely AI")) return "v-ai";
+  if (v.startsWith("possibly") || v.startsWith("inconclusive")) return "v-mid";
+  if (v.startsWith("likely human")) return "v-hu";
+  return "";
+}
+function colour(p) {
+  if (p >= 0.7) return `rgba(179,38,30,${0.15 + 0.35 * (p - 0.7) / 0.3})`;
+  if (p >= 0.4) return "rgba(178,106,0,.22)";
+  return "rgba(31,111,67,.18)";
+}
+$("go").onclick = async () => {
+  const text = $("text").value;
+  $("go").disabled = true; $("status").textContent = "analysing…"; $("status").className = "note";
+  try {
+    const r = await fetch("/api/analyze", {method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({text, profile: $("profile").value, explain: $("explain").checked, sentences: true})});
+    const j = await r.json();
+    if (!r.ok) throw new Error(j.error || r.statusText);
+    show(j, text); $("status").textContent = "";
+  } catch (e) {
+    $("status").textContent = "error: " + e.message; $("status").className = "err";
+  } finally { $("go").disabled = false; }
+};
+function show(j) {
+  $("result").hidden = false;
+  $("verdict").textContent = j.verdict; $("verdict").className = "verdict " + cls(j.verdict);
+  $("prob").textContent = j.prob_ai == null ? "–" : (100 * j.prob_ai).toFixed(1) + "%";
+  $("pct").textContent = j.human_percentile == null ? "–" : (100 * j.human_percentile).toFixed(1) + "%";
+  $("frac").textContent = j.frac_chunks_flagged == null ? "–" : `${Math.round(100 * j.frac_chunks_flagged)}% of ${j.chunks.length}`;
+  $("prof").textContent = j.profile;
+  const notes = [];
+  if (j.reliability && j.reliability !== "ok") notes.push(j.reliability);
+  if (j.evasion && j.evasion.evasion_suspected) notes.push("Hidden or look-alike characters were found and normalised (a common evasion attempt).");
+  const un = Object.entries(j.unscored_lines || {}).map(([k, v]) => `${v} ${k}`).join(", ");
+  if (un) notes.push("Lines not scored: " + un + ".");
+  notes.push(`Model ${j.model.fingerprint}.`);
+  $("notes").textContent = notes.join(" ");
+  // sentence highlighting over the normalised text's sentences
+  const hl = $("hl"); hl.innerHTML = "";
+  if (!j.sentences.length) { hl.innerHTML = '<span class="note">No sentence scores.</span>'; }
+  for (const s of j.sentences) {
+    const span = document.createElement("span");
+    span.textContent = s.text + " ";
+    span.style.background = colour(s.prob_ai);
+    span.title = "local P(AI) " + (100 * s.prob_ai).toFixed(0) + "%";
+    hl.appendChild(span);
+  }
+  const f = j.top_features || [];
+  $("feat-wrap").hidden = !f.length;
+  $("feat").innerHTML = f.map((x) => `<tr><td>${esc(x.feature)}</td><td>${esc(x.group)}</td>` +
+    `<td class="num">${x.value.toPrecision(3)}</td><td class="num">${x.contribution >= 0 ? "+" : ""}${x.contribution.toFixed(3)}</td></tr>`).join("");
+  $("disclaimer").textContent = j.note;
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+"""Production API (REBUILD.md §5.8-5.9, FACTS §1.12-1.15).
+
+    from detector.api import AIDetector
+    det = AIDetector("bundle")
+    r = det.analyze(text, sentences=True, explain=False, profile=None)
+
+A document's score is the token-weighted mean of its chunk logits. Thresholds and calibration are fitted on single
+chunks, so this is conservative for long documents (FACTS §1.13). Below 50 words of prose the detector abstains
+("insufficient text", logit None).
+"""
+import os
+import warnings
+
+import numpy as np
+
+from .chunking import MAX_TOKENS, chunk_spans, chunk_text  # noqa: F401  (chunk_text re-exported for scripts)
+from .features import direct_features, window_features, windows
+from .model import FPRS, INSUFFICIENT, load_bundle
+from .normalize import normalize
+from .prose import MIN_PROSE_WORDS, RELIABLE_WORDS, ProseView
+
+GROUP_LABELS = {"zs": "zero-shot statistics", "aux": "assistant-context gain", "sty": "stylometry",
+                "lex": "learned lexicon", "probe": "hidden-state probe", "mprobe": "modern hidden-state probe"}
+DISCLAIMER = ("No detector is proof of AI use. Do not use this result as the only basis for an academic-integrity "
+              "decision.")
+
+
+class AIDetector:
+    def __init__(self, bundle=None, device=None, scorer=None, model=None):
+        bundle = bundle or os.environ.get("AIDETECTOR_BUNDLE", "bundle")
+        if model is None:
+            model, fp = load_bundle(bundle)
+        else:
+            fp = getattr(model, "fingerprint", "stub")
+        self.model, self.fingerprint, self.bundle = model, fp, bundle
+        cfg = dict(getattr(model, "scorer_config", {}) or {})
+        if scorer is None:
+            from .scorer import PairScorer
+            want = cfg.get("device")
+            scorer = PairScorer(**{**cfg, "device": device or want})
+            if want and scorer.device.split(":")[0] != str(want).split(":")[0]:
+                warnings.warn(f"bundle features came from device {want}, scoring on {scorer.device}: thresholds may "
+                              "shift slightly")
+        self.scorer = scorer
+        self.max_tokens = cfg.get("max_tokens", MAX_TOKENS)
+
+    def model_info(self):
+        m = self.model
+        return {"fingerprint": self.fingerprint, "schema_version": getattr(m, "schema_version", None),
+                "trained": getattr(m, "trained", None), "name": getattr(m, "name", None),
+                "profiles": m.profiles() if hasattr(m, "profiles") else ["default"]}
+
+    def _features(self, texts, recs):
+        X = {}
+        rows = [direct_features(r, t) for r, t in zip(recs, texts)]
+        for n in self.model.direct_names:
+            X[n] = np.array([row.get(n, 0.0) for row in rows], dtype=float)
+        H = {k: np.stack([r["hid"][k] for r in recs]).astype(np.float32) for k in self.model.probe_keys}
+        L1 = self.model.apply_l1(self.model.l1_models, texts, H,
+                                 [n for n in self.model.feat_names if n not in X])
+        return X, L1
+
+    def analyze(self, text, sentences=True, explain=False, profile=None):
+        thr = self.model.thresholds_for(profile)  # validates the profile first (ValueError on an unknown one)
+        norm, flags = normalize(text)
+        view = ProseView(norm)
+        n_prose = view.prose_words()
+        counts = view.counts()
+        res = {"profile": profile or "default", "model": self.model_info(), "evasion": flags,
+               "n_words": len(norm.split()), "n_prose_words": n_prose,
+               "unscored_lines": {k: v for k, v in counts.items() if k != "prose"},
+               "thresholds": {str(f): thr[f] for f in FPRS}, "note": DISCLAIMER}
+        if n_prose < MIN_PROSE_WORDS:
+            return {**res, "verdict": INSUFFICIENT, "logit": None, "prob_ai": None, "human_percentile": None,
+                    "frac_chunks_flagged": None, "chunks": [], "sentences": [], "top_features": [],
+                    "reliability": f"fewer than {MIN_PROSE_WORDS} words of prose: no verdict"}
+        spans = chunk_spans(norm, self.scorer.tokenizer, self.max_tokens, view)
+        texts = [norm[a:b] for a, b in spans]
+        recs = self.scorer.score(texts)
+        X, L1 = self._features(texts, recs)
+        logits = self.model.decision(X, L1)
+        ntok = np.array([r["n"] for r in recs], dtype=float)
+        logit = float((logits * ntok).sum() / ntok.sum())
+        prob = float(self.model.prob(logit)[0])
+        flagged = logits > thr[FPRS[-1]]
+        res.update({"logit": logit, "prob_ai": prob, "verdict": self.model.verdict(logit, profile),
+                    "human_percentile": self.model.human_percentile(logit),
+                    "frac_chunks_flagged": float(flagged.mean()),
+                    "reliability": "ok" if n_prose >= RELIABLE_WORDS else
+                    f"under {RELIABLE_WORDS} words of prose: the score is unreliable"})
+        cp = self.model.prob(logits)
+        res["chunks"] = [{"start": a, "end": b, "n_tokens": int(r["n"]), "logit": float(l), "prob_ai": float(p),
+                          "verdict": self.model.verdict(float(l), profile)}
+                         for (a, b), r, l, p in zip(spans, recs, logits, cp)]
+        res["sentences"] = self._sentences(spans, texts, recs) if sentences else []
+        res["top_features"] = self._explain(X, L1, ntok) if explain else []
+        return res
+
+    def _sentences(self, spans, texts, recs):
+        wm = getattr(self.model, "window_model", None)
+        if wm is None:
+            return []
+        out = []
+        for (a, _), t, r in zip(spans, texts, recs):
+            wins, sents = windows(t, r)
+            if not wins:
+                continue
+            p = wm.predict(np.stack([window_features(r, ta, tb) for _, _, ta, tb in wins]))
+            acc = np.zeros(len(sents))
+            cnt = np.zeros(len(sents))
+            for (i, j, _, _), pi in zip(wins, p):
+                acc[i:j] += pi
+                cnt[i:j] += 1
+            for k, (s, e, _, _) in enumerate(sents):
+                if cnt[k]:
+                    out.append({"start": a + s, "end": a + e, "text": t[s:e], "prob_ai": float(acc[k] / cnt[k])})
+        return out
+
+    def _explain(self, X, L1, ntok, top=12):
+        contrib = self.model.contributions(X, L1)  # (n_chunks, n_features + 1)
+        w = ntok / ntok.sum()
+        c = (contrib[:, :-1] * w[:, None]).sum(0)
+        M = self.model.matrix(X, L1)
+        vals = (M * w[:, None]).sum(0)
+        order = np.argsort(-np.abs(c))[:top]
+        out = []
+        for j in order:
+            name = self.model.feat_names[j]
+            group = name.split(".", 1)[0]
+            out.append({"feature": name, "group": GROUP_LABELS.get(group, group), "contribution": float(c[j]),
+                        "value": float(vals[j]), "direction": "towards AI" if c[j] > 0 else "towards human"})
+        return out
