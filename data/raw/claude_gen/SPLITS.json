@@ -1,0 +1,44 @@
+{
+ "heldout_batches": [
+  "g5_opus_test",
+  "e4_opus_test",
+  "asap_opus",
+  "g5_sonnet_test",
+  "e4_sonnet_test",
+  "asap_sonnet",
+  "g5_haiku_test",
+  "e4_haiku_test",
+  "asap_haiku",
+  "g5_fable_test",
+  "e4_fable_test",
+  "asap_fable"
+ ],
+ "seeded_from_train": [
+  "opus_paraphrase"
+ ],
+ "evaluation_only": [
+  "asap_opus",
+  "asap_sonnet",
+  "asap_haiku",
+  "asap_fable",
+  "fullia_haiku",
+  "fullia_sonnet",
+  "fullia_opus",
+  "fullia_fable"
+ ],
+ "mixed_private": [
+  "polish_opus",
+  "polish_sonnet",
+  "polish_haiku",
+  "polish_fable"
+ ],
+ "note": "fixed before generation (decision 004); never changed afterwards",
+ "redteam": {
+  "heldout_strategies": [
+   "mixed_register",
+   "narrative_frame",
+   "outline_expand"
+  ],
+  "heldout_extra": "3 r1 style_mimic texts (those imitating test-split human documents)"
+ }
+}
