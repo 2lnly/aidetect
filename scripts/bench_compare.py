@@ -380,6 +380,112 @@ def compare_fewshot(o, oh):
     return res
 
 
+GEDE_DETECTORS = {"gpt-zero": "GPTZero", "ghostbuster": "Ghostbuster", "fast-detect-gpt": "Fast-DetectGPT",
+                  "detect-gpt": "DetectGPT", "roberta": "RoBERTa (paper's, other-dataset checkpoint)",
+                  "intrinsic-dim": "Intrinsic-Dim (negated)"}
+
+
+def gede_predictions(ids):
+    """The paper's full-text predictions (experiments with max_words = -1) for these answer ids, as its
+    evaluation/mixed_dataset.py reads them: RoBERTa is the checkpoint trained on another dataset (PERSUADE's for
+    argument-annotated essays, the argument-annotated one otherwise). An answer scored by several experiments of one
+    detector keeps its first prediction; differing repeats are counted. Intrinsic dimension is higher for human text,
+    so it is negated to read as an AI score."""
+    import glob
+    from corpus.loaders.gede import _open_db
+    z = glob.glob(os.path.join(ROOT, "data", "raw", "Assessing-LLM-Text-Detection-in-Educational-Contexts", "**",
+                               "database.db.zip"), recursive=True)[0]
+    con = _open_db(z)
+    q = """SELECT p.answer_id, p.prediction, e.model AS detector, ds.name AS ds, e.model_checkpoint AS ckpt
+           FROM predictions p JOIN experiments e ON p.experiment_id = e.id JOIN answers a ON p.answer_id = a.id
+           JOIN questions q ON q.id = a.question_id JOIN datasets ds ON ds.id = q.dataset_id
+           WHERE e.max_words = -1 ORDER BY p.id"""
+    want = {int(i.split(":")[1]): i for i in ids}
+    out, differ = defaultdict(dict), defaultdict(int)
+    for r in con.execute(q):
+        i = want.get(r["answer_id"])
+        if i is None or r["detector"] not in GEDE_DETECTORS:
+            continue
+        if r["detector"] == "roberta":
+            ck = ("persuade/binary/checkpoint-24" if r["ds"] == "argument-annotated-essays"
+                  else "argument-annotated-essays/binary/checkpoint-62")
+            if not (r["ckpt"] or "").endswith(ck):
+                continue
+        v = float(r["prediction"]) * (-1 if r["detector"] == "intrinsic-dim" else 1)
+        name_ = GEDE_DETECTORS[r["detector"]]
+        if i in out[name_]:
+            differ[name_] += abs(out[name_][i] - v) > 1e-9
+            continue
+        out[name_][i] = v
+    return dict(out), dict(differ)
+
+
+def compare_gede(o):
+    """GEDE comparison set, without the answers to questions any training row comes from (all of a question's
+    answers share the group; the group is in training if a train-split row of our corpora has it)."""
+    from corpus.build import read_jsonl
+    from corpus.corpora import CORPORA, path
+    train_groups = set()
+    for c in CORPORA:
+        for r in read_jsonl(path(c)):
+            g = r["meta"].get("essay_group") or ""
+            if r["split"] == "train" and g.startswith("gede:"):
+                train_groups.add(g[len("gede:"):])
+    items = list(load_set("gedecmp"))
+    kept = [(i, m) for i, _, m in items if m["group"] not in train_groups]
+    ids = [i for i, _ in kept]
+    pub, differ = gede_predictions(ids)
+    loc = local("gedecmp")
+    scores = {**pub, **{name(d, "gedecmp"): s for d, s in loc.items()}}
+    flags = {"GPTZero": {i: v > 0.5 for i, v in pub.get("GPTZero", {}).items()},
+             **{name(d, "gedecmp"): {i: v > 0.5 for i, v in s.items()} for d, s in loc.items()}}
+    groups = defaultdict(list)
+    for i, m in kept:
+        pm = m["prompt_mode"]
+        mode = "dipper" if pm.startswith("dipper") else pm
+        kind = {0: "human", 1: "AI", -1: "LLM-improved human"}[m["label"]]
+        groups[f"{kind}, all"].append(i)
+        groups[f"{kind} ({mode}, {m['dataset']})" if m["label"] != 0 else f"human ({m['dataset']})"].append(i)
+    order = ["human, all"] + sorted(k for k in groups if k.startswith("human (")) + ["AI, all"] + \
+        sorted(k for k in groups if k.startswith("AI (")) + ["LLM-improved human, all"] + \
+        sorted(k for k in groups if k.startswith("LLM-improved human ("))
+    groups = {k: groups[k] for k in order if k in groups}
+    pairs = [("human, all", k) for k in groups if k.startswith("AI")]
+    res = compare_groups(o, "gedecmp", groups, scores, flags, pairs)
+    res.update(n_set=len(items), n_dropped_training_questions=len(items) - len(kept), repeats_differ=differ)
+    return res
+
+
+FLAGGED = os.path.join(ROOT, "data", "raw", "flagged", "results")
+FLAGGED_POLICIES = {"default": "default 0.5", "fpr1": "1% native cut", "fpr5": "5% native cut"}
+
+
+def compare_flagged_ellipse(o):
+    """Sukhanov 2026 ("Fixed by AI, Flagged as AI", Dek0rta/flagged): per-essay scores of nine open detectors on
+    ELLIPSE's train file (results/scores/<detector>.parquet, ids "ellipse_<text_id>") and each detector's cuts
+    (results/main.csv: the classifier default 0.5 where it has one, and the cuts that flag 1% / 5% of 3,000 native
+    PERSUADE essays; higher score = AI). On the essays of our ELLIPSE set that come from that file (joined by
+    text_id_kaggle): the share each detector flags (score > cut) next to ours."""
+    import pandas as pd
+    main_ = pd.read_csv(os.path.join(FLAGGED, "main.csv"))
+    items = [(i, m) for i, _, m in load_set("ellipse")]
+    res = {"rows": []}
+    joined = None
+    for det in main_["detector"].unique():
+        sc = pd.read_parquet(os.path.join(FLAGGED, "scores", f"{det}.parquet"))
+        s = dict(zip(sc["id"], sc["score"]))
+        ids = [(i, s[f"ellipse_{m['text_id_kaggle']}"]) for i, m in items if f"ellipse_{m['text_id_kaggle']}" in s]
+        joined = joined or [i for i, _ in ids]
+        for _, r in main_[main_["detector"] == det].iterrows():
+            res["rows"].append({"detector": det, "policy": FLAGGED_POLICIES.get(r["policy"], r["policy"]),
+                                "cut": float(r["cut"]), "flagged": rate([v > r["cut"] for _, v in ids])})
+    res["n"] = len(joined or [])
+    res["ours"] = ours_rates(o, joined or [])
+    res["status"] = o.status(joined or [])
+    res["complete"] = o.complete
+    return res
+
+
 # ---------------------------------------------------------------------------------------------------- markdown
 def pct(r):
     if r is None or r[0] is None:
@@ -512,10 +618,35 @@ def markdown(res, fp):
             L += [f"| {k} | " + " | ".join("–" if a[c] is None else f"{a[c]:.3f}" for c in cols) + " |"
                   for k, a in wp.items()]
         L.append("")
-    missing = [s for s in ("gedecmp", "flagged ELLIPSE") if s not in res]
-    if missing:
-        L += ["## Not rebuilt yet", "", "The first build also compared on the GEDE database's detector outputs and on "
-              "Sukhanov 2026's nine open detectors on ELLIPSE; those two sections are not part of this report yet.", ""]
+    g = res.get("gedecmp")
+    if g:
+        L += ["## University and school essays: GEDE (Gehring & Paassen 2025)", "",
+              f"The paper's comparison file ({g['n_set']} answers: BAWE university essays, PERSUADE essays and "
+              "argument-annotated essays, whose human texts are not redistributed), without the "
+              f"{g['n_dropped_training_questions']} answers to questions that our training rows come from (other GEDE "
+              "questions are training rows, so this set is close to in-distribution for us; it is for the paper's "
+              "RoBERTa too). AI texts: GPT-4o-mini and Llama-3.3-70B essays written for the task ('task') and their "
+              "DIPPER paraphrases; 'LLM-improved human' = a student essay whose language an LLM improved. The "
+              "paper's detectors are as published in its database (full texts); only GPTZero has a threshold "
+              "(P(AI) > 0.5), the others appear in the AUROC table only. Samples are small.", "", status_line(g), ""]
+        L += table(g, "gedecmp") + auroc_table(g) + [""]
+    fe = res.get("flagged_ellipse")
+    if fe and fe["n"]:
+        ou = fe["ours"]
+        L += ["## English learners: nine open detectors on the same ELLIPSE essays (Sukhanov 2026)", "",
+              "\"Fixed by AI, Flagged as AI\" (Dek0rta/flagged, 2026) released per-essay scores of nine open detectors "
+              f"on ELLIPSE's train file (essays by English learners, grades 8-12). On the {fe['n']} essays of our "
+              "ELLIPSE set (never trained on) that come from that file, the share each flags at the paper's cuts: the "
+              "classifier default (0.5) and the cuts that flag 1% / 5% of native PERSUADE essays. The paper's "
+              "detectors read the first 512 tokens of the raw text; we score the whole essay with Generic_* "
+              "placeholders filled. All of these essays are human-written: lower is better.", "", status_line(fe), "",
+              "| detector | rule | flagged |", "|---|---|---|",
+              f"| ours | likely (1% tier) | {pct(ou['ours_likely'])} |",
+              f"| ours | possibly (5% tier) | {pct(ou['ours_possibly'])} |",
+              f"| ours | essay profile, likely | {pct(ou['essay_likely'])} |",
+              f"| ours | essay profile, possibly | {pct(ou['essay_possibly'])} |"]
+        L += [f"| {r['detector']} | {r['policy']} (> {r['cut']:.4g}) | {pct(r['flagged'])} |" for r in fe["rows"]]
+        L.append("")
     return "\n".join(L) + "\n"
 
 
@@ -527,7 +658,7 @@ def main():
     fp = open(os.path.join(args.bundle, "fingerprint.txt")).read().strip()
     res = {"fingerprint": fp}
     for s, fn in (("bias", compare_bias), ("humdet", compare_humdet), ("bench2026", compare_bench2026),
-                  ("slop", compare_slop)):
+                  ("slop", compare_slop), ("gedecmp", compare_gede)):
         o = Ours(s, fp)
         if o.ok:
             res[s] = fn(o)
@@ -537,6 +668,8 @@ def main():
     for s in ("persuade", "ellipse", "kaggle"):
         if o_by[s].ok:
             res[s] = compare_essays(o_by, [s], s)
+    if o_by["ellipse"].ok and os.path.isdir(FLAGGED):
+        res["flagged_ellipse"] = compare_flagged_ellipse(o_by["ellipse"])
     if o_by["fewshot"].ok and o_by["persuade"].ok:
         res["fewshot"] = compare_fewshot(o_by["fewshot"], o_by["persuade"])
     os.makedirs(os.path.join(ROOT, "results", "bench"), exist_ok=True)
