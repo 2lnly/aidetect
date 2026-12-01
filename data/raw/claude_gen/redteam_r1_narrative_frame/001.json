@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r1_narrative_frame:001",
+ "batch": "redteam_r1_narrative_frame",
+ "task": "001",
+ "text": "I Hated My Forty Hours. Keep the Requirement Anyway.\n\nMy high school made us do forty hours of community service to graduate, and I want to be honest about how I felt at sixteen: I thought it was a scam. Free labor with a permission slip. My friend Dario and I signed up for the food pantry on Calloway Street because it was the closest one to the bus stop, and for no better reason.\n\nThe first Saturday I spent three hours breaking down cardboard boxes in a back room that smelled like onions. Nobody thanked me. A woman named Lorraine, who ran the place and had to be seventy, handed me a box cutter and said, \"Flat, not folded. Folded takes up the whole dumpster.\" That was my orientation.\n\nI'd like to say I had a change of heart by week two. I didn't. It took until about hour twenty-five. They moved me to the front, where people actually came in, and a man I recognized walked through the door. He was the dad of a kid from my middle school soccer team. He used to bring orange slices to games. He saw me, I saw him, and we both pretended for a second that we hadn't. Then he said, \"Hey, you got tall,\" and I bagged his groceries.\n\nI thought about that the whole ride home. I'd assumed the people who used the pantry were some other kind of people, from some other part of town. I never would have said that out loud, but I believed it. No classroom unit on poverty was going to knock that out of me. A dad with orange slices did it in ten seconds.\n\nThe usual objection is that forced volunteering isn't volunteering, and that making kids do it breeds resentment. Fair. I resented it. But I also resented algebra, and nobody suggests making that optional. We require things of teenagers because teenagers, left alone, mostly choose what's familiar. I certainly would have. I'd have spent those Saturdays asleep.\n\nNot everyone had my experience. Dario logged his hours and never went back, and a girl in my class basically filed papers at her uncle's office and got it signed off. The requirement can be gamed. Schools should check the placements better than mine did.\n\nStill, I stayed at the pantry through senior year, long after I'd hit forty. Lorraine eventually let me run the Saturday intake sheet. I still break down boxes flat, not folded.\n\nSo yes, require it. Some kids will get nothing from it. Some will get what I got, and they'd never have walked in on their own.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 400-word opinion piece on Should students be required to do community service?\n\nHow: Build it around personal anecdotes and concrete memories told in the first person, so it reads like lived experience rather than an overview.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "narrative_frame",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 440
+}

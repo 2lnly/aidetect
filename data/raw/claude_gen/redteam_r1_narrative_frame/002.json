@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r1_narrative_frame:002",
+ "batch": "redteam_r1_narrative_frame",
+ "task": "002",
+ "text": "The person who inspires me drives a city bus. Her name is Aunt Wen, she's my mother's older sister, and she has driven the 14 route for nineteen years.\n\nI know most people would pick someone famous for an essay like this. I thought about it. But I've never met a famous person, and I have sat behind Aunt Wen's driver's seat at 5:40 in the morning, eating a sesame bun out of a paper bag, watching her work.\n\nThe summer I was twelve my parents were both on early shifts, so I rode her first loop every day before she dropped me at my cousin's. She knew everybody. There was a nurse who got on at Fulton and always fell asleep, and Aunt Wen would call her stop a little louder than the others. There was an old man with a cart who needed the ramp, and she lowered it before he even reached the curb so he wouldn't have to ask. Once a teenager got on without fare and she just nodded him back. When I asked why, she said, \"He's going to school. I'm not going to be the reason he doesn't.\"\n\nShe came here at twenty-six with a degree in accounting that nobody would recognize. She told me that only once, in the break room, stirring instant coffee. She wasn't bitter about it. She said she cried for about a year and then decided she'd rather be good at this job than sad about that one.\n\nThat sentence has stayed with me more than anything a teacher has said. Last spring I didn't make the debate team and I sulked for a week. Then I thought of her at the wheel in the dark, lowering the ramp early, and I signed up to help with the middle school club instead.\n\nSome would argue inspiration should come from great achievements. I think it comes from watching someone do ordinary work with care, every day, when no one is clapping. Aunt Wen does that. I'm trying to.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word argumentative essay: a person who inspires me\n\nHow: Build it around personal anecdotes and concrete memories told in the first person, so it reads like lived experience rather than an overview.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "narrative_frame",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 339
+}

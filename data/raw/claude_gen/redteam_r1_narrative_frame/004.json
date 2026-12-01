@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r1_narrative_frame:004",
+ "batch": "redteam_r1_narrative_frame",
+ "task": "004",
+ "text": "My mom used to unplug the console and hide the power cable in her sock drawer. She was sure games were rotting my brain. I get why. From the doorway, I was a kid on a beanbag yelling at a TV.\n\nWhat she couldn't see was what I was actually doing. When I was eleven I got obsessed with Civilization. I didn't know what an aqueduct was, so I looked it up. Same with phalanx, and theocracy, and why you'd want a city near a river. I once corrected my sixth grade teacher about which came first, bronze or iron, and I knew because I'd researched them in that order about forty times. He checked. I was right. Best day of that whole year, honestly.\n\nIt wasn't just the history stuff. In Minecraft, my cousin Theo and I spent a whole weekend trying to build a door that opened with a hidden lever. It kept failing. We drew the circuit on the back of a pizza box to figure out where the signal died. Years later, in a real electronics class, the teacher drew a logic gate on the board and I already knew what it was. I'd built one out of fake red dust.\n\nAnd I learned to type from an online game, because if you typed slow, your team lost. No typing program my school bought ever got me past hunt-and-peck. Getting yelled at by strangers did it in a month.\n\nI won't pretend every game teaches something. I've also put about 300 hours into a football game that taught me nothing except how to be angry at a referee who doesn't exist. And my mom wasn't wrong that I skipped homework to play.\n\nBut the question is whether games can be educational, and I think my own life answers that. The learning stuck because I wanted something. I wanted the door to open. School rarely made me want anything that badly.\n\nShe gave the cable back eventually. She plays Wordle every morning now and calls it \"different.\"",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word argumentative essay: whether video games can be educational\n\nHow: Build it around personal anecdotes and concrete memories told in the first person, so it reads like lived experience rather than an overview.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "narrative_frame",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 340
+}

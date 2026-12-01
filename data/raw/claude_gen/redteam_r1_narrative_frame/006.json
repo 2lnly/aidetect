@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r1_narrative_frame:006",
+ "batch": "redteam_r1_narrative_frame",
+ "task": "006",
+ "text": "When I was ten I pressed my hand flat against the glass of a gorilla enclosure and a female gorilla on the other side looked at it, then looked at me, then turned her back. My class laughed. I didn't. I've thought about that turned back for years, and it's the reason I believe zoos, as most of them exist, are closer to cruelty than conservation.\n\nI grew up twenty minutes from a mid-sized city zoo. We had a family membership, so I went maybe thirty times before I turned fourteen. I knew the place well. I knew the elephant, Rosie, stood in the same corner of her yard and rocked from foot to foot. As a little kid I told my mother she was dancing. My mother said, \"Maybe,\" in a voice that meant no.\n\nThe defense of zoos always comes down to two things: breeding endangered species and teaching the public. I've tried to take both seriously. In eighth grade I did a project on that exact zoo and emailed the education office. A very kind man wrote back and told me about their work with a rare species of turtle. I was impressed, and I still am. But when I asked how many of their animals were part of programs like that, he said a small number. Most were there because people come to see them.\n\nAnd what do people learn? I can only speak for myself. In thirty visits, I learned that flamingos are pink and that the snack bar closed at four. I read almost none of the signs. I watched other families do the same thing we did, which was stand in front of each animal for about a minute, say \"aw\" or \"he's sleeping,\" and move on. I learned more about elephants from one library book than from six years of watching Rosie sway.\n\nI know the counterargument, because my older brother makes it every time. He says kids who never see a tiger won't care if tigers disappear. Maybe. But I saw a tiger thirty times and what I felt was not care, it was the mild interest you'd give a fish tank at the dentist. The caring came later, from reading.\n\nI'm not saying shut every gate tomorrow. The turtle program should be funded, and sanctuaries with real acreage are a different thing entirely. What I'm saying is that the conservation is a small room at the back of a large business, and the business runs on animals like Rosie.\n\nShe died when I was fifteen. The zoo posted a nice tribute. They got a new elephant the following spring.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 400-word argumentative essay: zoos: conservation or cruelty\n\nHow: Build it around personal anecdotes and concrete memories told in the first person, so it reads like lived experience rather than an overview.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "narrative_frame",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 439
+}

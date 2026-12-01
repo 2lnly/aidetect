@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r1_narrative_frame:000",
+ "batch": "redteam_r1_narrative_frame",
+ "task": "000",
+ "text": "My grandfather kept a ration book in the drawer under the telephone. I found it when I was about nine, looking for batteries, and I asked him why he'd saved a booklet of tiny stamps for sugar. He didn't give me a lecture. He just said, \"Because we ran out once,\" and went back to his crossword.\n\nThat was the first time history felt like something that had happened to a person I knew. Before that it was Mr. Okafor's class, third period, a timeline taped above the whiteboard that I copied into my notebook without reading. I got a C+ on the World War II test. I could not have told you what a ration was.\n\nAfter the drawer, I started asking questions at dinner. I learned my grandmother had worked in a factory at seventeen, that her brother never came back, that the family moved twice because of it. Suddenly the dates on that timeline had faces attached. When we got to the postwar unit I already knew why people were so desperate for ordinary things like houses and cars and quiet.\n\nPeople say history is useless because you can look anything up. I used to say it too. But looking up a fact is not the same as understanding why your own family is the way it is, why my grandfather hoarded canned peaches until he died, why my mother still can't throw away bread. I'd have written them off as stubborn. Now I know they were reasonable people responding to things I never had to live through.\n\nLast year I voted for the first time. I stood in the booth reading a ballot measure about school funding and I thought about the fights over the same thing in the 1970s, which I only knew because of a paper I'd grumbled through junior year. I didn't feel smart exactly. I felt less easy to fool.\n\nThat's what history gave me. Not trivia. A longer memory than my own.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word argumentative essay: the value of learning history\n\nHow: Build it around personal anecdotes and concrete memories told in the first person, so it reads like lived experience rather than an overview.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "narrative_frame",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 331
+}
