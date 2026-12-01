@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_sonnet:020",
+ "batch": "e3_sonnet",
+ "task": "020",
+ "text": "A Person Who Changed My Life\n\nThere are many people who gave me influence in my life, but the biggest one is my grandmother. She is the person who teach me what is important in life, and I will never forget her.\n\nMy grandmother live in a small village, far from the city where I am studying now. When I was a child, my parents worked in a factory in another city, so I stayed with her for many years. She was not rich and she never went to high school. But for me, she was the wisest person that I know.\n\nEvery morning she woke up at five o'clock to make breakfast and feed the chickens. I remember I always complained because I wanted to sleep more. She said to me, \"A person who wake up early can catch the good luck.\" At that time I did not understand. Now I think she was teaching me to be diligent. Because of her, I try to study hard every day and I do not give up easily.\n\nShe also taught me to be kind to other people. In our village, many old people lived alone. My grandmother always cooked extra food and sent me to bring it to them. I did not like it at first, because I wanted to play with my friends. But when I see their faces smile, I felt very warm in my heart. She said, \"When you help other people, you are really helping yourself.\" Now when I see someone who need help at school, for example a new student who cannot speak English well, I try to talk to them, because I remember how it feels.\n\nThe most important thing she gave me is the courage to go far from home. When I decided to move to this country for study, many relatives said it was too far and too difficult. My grandmother was sad, I know, because she cried when I left. But she told me, \"A bird must leave the nest to fly high.\" She gave me some money that she saved for many years and said it is for my future. I tried to refuse, but she did not allow me. When I feel lonely here, I think about her words and I keep going.\n\nSometimes my English is not good and I feel afraid in class. At those times I remember her hands, rough from working, and I think if she can work so hard for her whole life, I can do this small thing. She is my example of strength.\n\nIn conclusion, my grandmother had a big influence on my life. She taught me to work hard, to help others, and to be brave. I hope one day I can become a person that she is proud of, and I want to go back to the village and thank her with all my heart.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write an essay like an ESL student in grade 12 would write it. Topic: Describe a person who has had a big influence on your life. Can you write it the way a normal 12th-grade English-learner student would? Not perfect.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 485
+}

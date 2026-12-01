@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_sonnet:016",
+ "batch": "e3_sonnet",
+ "task": "016",
+ "text": "**Should Students Need a B Average to Play Sports or Join Clubs?**\n\nMany schools have a rule that students must keep good grades to play sports or join clubs. Some say you need at least a B average. I think this rule is not a good idea, because it can be unfair to some students, and because clubs and sports can actually help students do better in school.\n\nThe main reason people like this rule is that they think school should come first. If a student is getting bad grades, they might need more time to study instead of going to practice. That makes some sense. Also, students might try harder in class if they know they could lose their spot on the team. For example, if I really loved soccer, I would probably study more so that I could keep playing.\n\nHowever, I think a B average is too high. A B is a good grade, but not every student can get it easily. Some students have a hard time with certain subjects, and others have problems at home that make studying difficult. A student might be getting C's and still be working very hard. It doesn't seem fair to tell that student they can't join the art club or the basketball team just because their grades are not as high.\n\nAnother reason is that sports and clubs help students in many ways. They teach teamwork, and they give students a place where they feel they belong. A student who feels happy at school will probably want to come to school more and try harder. If we take away clubs from students who are struggling, they might feel even worse about school and give up. Sometimes a sport or club is the only reason a student wants to come to school at all.\n\nAlso, practice teaches skills that grades don't show. When you are part of a team, you learn how to be on time, work with others, and keep going when things are hard. These skills are really important in life, too.\n\nI think a better rule would be to ask students to keep a C average or to pass all their classes. If a student's grades go down, the school can give them extra help, like a tutor or a study hall, instead of taking away the activity. That way, students still have a reason to work hard, but they don't lose something that matters to them.\n\nIn conclusion, I do not think students should need a B average to play sports or join clubs. It is better to support students than to punish them. When students have both good support and fun activities, they will be able to do well in school and enjoy it.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write an essay for my grade 6 English class. Prompt: Should students have to keep at least a B average to play sports or join clubs?",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 459
+}

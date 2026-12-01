@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_sonnet:010",
+ "batch": "e3_sonnet",
+ "task": "010",
+ "text": "**Should Students Be Required to Do Community Service?**\n\nCommunity service means to help other people or groups in the place where we live. For example, students can clean parks, help old people, or collect food for families who need it. Some schools make students do community service before they graduate. I think this is a good idea because it helps the community, it teaches students important skills, and it can change how we see the world.\n\nFirst, community service helps many people. There are many problems in every city, such as hunger, dirty streets, and lonely older people. The government and workers cannot solve all of them alone. When students help, even a small action can make a difference. For example, if one hundred students each give ten hours at a food bank, that is one thousand hours of help. That is a lot for an organization that does not have much money.\n\nSecond, community service teaches students useful skills. When we volunteer, we learn to work with a team, to be on time, and to talk to different kinds of people. These skills are very important for jobs in the future. Also, many colleges like to see volunteer work in an application, so service can help students for their future. For students like me who are learning English, volunteering is also a good chance to practice speaking with people outside of school.\n\nThird, community service can make students more kind and understand other people. Sometimes we only think about our own life and our own problems. But when we meet people who have a harder life, we can feel more thankful and more responsible. I think this experience can change a person's heart in a way that a textbook cannot.\n\nHowever, some people disagree. They say that service should be a free choice, and if students are forced, they will not enjoy it or they will only do it to get hours. This is a good point. Also, some students are very busy because they have a job or must take care of family at home. For them, extra service hours can be hard.\n\nI think the school can solve this problem. The requirement can be small, for example twenty or thirty hours in four years, and students can choose the kind of service they like. The school can also give time during school days, and it can accept work that students already do for their families or neighbors.\n\nIn conclusion, I believe students should be required to do community service. It helps the community, teaches skills, and makes students more caring. If the school makes the rules fair and flexible, most students will learn a lot from it and may even continue to volunteer after they graduate.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "I am English learner in grade 11. Please write my essay: Should students be required to do community service?",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 459
+}

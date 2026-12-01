@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_sonnet:012",
+ "batch": "e3_sonnet",
+ "task": "012",
+ "text": "Should Students Wear School Uniforms?\n\nSome schools make students wear uniforms and some don't. I think students shouldn't have to wear school uniforms, but I can see why some people like them.\n\nOne good thing about uniforms is that everybody looks the same, so nobody gets made fun of for their clothes. In my school there are kids who always have the newest shoes and kids who wear the same stuff a lot, and sometimes people say mean things about it. With uniforms that wouldn't happen as much. Uniforms also make mornings easier because you don't have to think about what to wear.\n\nBut I still think uniforms are not a good idea. For one thing, clothes are a way to show who you are. I like wearing band shirts and my green hoodie, and if I had to wear a plain polo every day it would feel kind of boring. Also, uniforms can cost a lot of money. My mom said when my cousin's school got uniforms, she had to buy like five shirts and two pairs of pants, and they only fit for one year because he kept growing. That's not fair for families that don't have a lot of money.\n\nAnother thing is that kids will probably still find stuff to make fun of, like shoes or haircuts or backpacks. So uniforms don't really fix bullying. I think the school should just have rules about what is not allowed, like clothes with bad words or stuff that is too short, and let us pick the rest.\n\nSo in conclusion, I think uniforms aren't really needed. They cost money and take away from being yourself, and they don't stop mean kids anyway. A simple dress code is a better idea.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Essay prompt from my teacher: \"Should students wear school uniforms?\" About 300 words. Can you write it the way a normal 8th-grade student would? Not perfect.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 292
+}

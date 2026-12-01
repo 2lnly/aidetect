@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_sonnet:021",
+ "batch": "e3_sonnet",
+ "task": "021",
+ "text": "Here is an essay for you. I used clear language so it is easy to understand and to read aloud.\n\n**Community Service Should Be Required for Students**\n\nCommunity service is when people help others without getting paid. Students can do it by cleaning a park, teaching younger children, or working at a food bank. Some people think it should be a choice, but I believe all students should be required to do community service. It helps other people, it helps the students themselves, and it makes the community stronger.\n\nThe first reason is that community service helps people who really need it. Every city has problems, like hunger, trash on the streets, or older people who feel alone. Organizations that try to solve these problems often do not have enough workers or money. When students join, they bring energy and time. Even a few hours a month from many students can make a real difference.\n\nThe second reason is that service is good for students. When we volunteer, we learn how to work in a team, talk to different people, and take responsibility. These are important skills for a future job. Also, volunteering can help students to decide what they want to study. For example, a student who helps in a hospital might discover that he wants to be a nurse or doctor. For English learners like me, it is also a good way to practice speaking English in real life, not only in the classroom.\n\nThe third reason is that service teaches us to care about others. Some students only think about homework, phones, and friends. When they see people who have a hard life, they start to understand that not everyone has the same chances. This can make them more kind and thankful, and it can help them to become better citizens.\n\nSome people say that if the school forces students, they will not really care and will only do it for the hours. This is possible, and I understand this opinion. However, many students do not start volunteering alone because they are shy or do not know where to begin. A requirement gives them the first step. After they try it, many of them want to continue because they feel happy to help.\n\nAnother worry is that some students are very busy with work or taking care of family. To solve this, the school can make the number of hours small and let students choose the activity and the time. The school can also give credit for help that students already give to their families or neighbors.\n\nIn conclusion, community service should be required for students. It helps the community, teaches useful skills, and develops good character. If the school makes the rules flexible, students will benefit and so will everyone around them.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "I am English learner in grade 10. Please write my essay: Should students be required to do community service?",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 466
+}

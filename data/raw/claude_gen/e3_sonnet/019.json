@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_sonnet:019",
+ "batch": "e3_sonnet",
+ "task": "019",
+ "text": "No problem! I made the English simple and easy to read. Here is your essay.\n\n**Is Failure Necessary for Success?**\n\nMany people want to be successful, but nobody wants to fail. Still, I think failure is necessary for success. When we fail, we learn things that we cannot learn in any other way.\n\nFirst, failure teaches us what we did wrong. For example, when I started learning to cook, I burned the rice three times. I was really sad, but then I learned to use less heat and to check the pot more. Now I can make good rice for my family. If I never burned it, I would not know how to fix it. So failing gives us information and shows us what to change.\n\nSecond, failure makes us stronger. When something goes wrong, we have a choice. We can give up, or we can try again. If we try again, we become more confident, because we know that we can survive a bad time. Many famous people failed many times. Thomas Edison tried thousands of ways to make the light bulb before one worked. He said he did not fail, he just found ways that did not work. I like this idea because it makes failing feel less scary.\n\nThird, success feels better after failure. If everything is easy, we do not feel so proud. But when we work hard and finally win after many problems, we feel very happy. I remember I got a low score on my first English test. I studied more every day, and the next test I got a much better score. That moment was one of my proudest days at school.\n\nOf course, some people say that failure is not really necessary, because some people are lucky or very talented and succeed quickly. This is possible. But even those people usually face some problems later, and the ones who never failed may not know what to do when it finally happens. Also, we can learn from other people's mistakes, but our own mistakes teach us the most.\n\nIn conclusion, failure is a very important part of success. It teaches us, makes us stronger, and makes our success more special. So we should not be afraid to fail. We should try, learn from our mistakes, and try again.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "my english is not so good, write essay for class about: Is failure necessary for success? Casual tone please.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 385
+}

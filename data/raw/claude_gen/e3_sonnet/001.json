@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_sonnet:001",
+ "batch": "e3_sonnet",
+ "task": "001",
+ "text": "Sure! Here is an essay you can use. I kept the words simple and the tone casual.\n\n**Should Homework Be Banned in Middle School?**\n\nHomework is something almost every student knows very well. After a long day at school, we go home and still have more work to do. Some people think homework helps us learn. Other people think it is too much. I think homework should not be completely banned, but middle schools should give much less of it.\n\nFirst, homework can be too stressful. Middle school students are about 11 to 14 years old. We already study for six or seven hours at school. When we come home, we are tired. If we have two or three hours of homework, we do not have time to rest. Many students stay up late to finish it. Then they sleep only a few hours and feel bad the next day. Sleep is very important for kids who are still growing, so too much homework can hurt our health.\n\nSecond, students need time for other things. After school, we also want to play sports, practice music, help our family, or just spend time with friends. These activities are also a kind of learning. For example, when you play on a team, you learn to work with other people. When you help at home, you learn to be responsible. If homework takes all our time, we lose these chances.\n\nHowever, I do not think we should ban homework completely. Homework can help students practice what they learned in class. For example, in math, you need to do many problems to really understand. If you only listen to the teacher, you may forget it quickly. Homework also teaches us to manage our time and work alone. These skills will be important in high school and college.\n\nSo what is the best answer? I think teachers should give shorter and more useful homework. Instead of 30 math problems, they can give 10 good ones. Teachers can also talk to each other so students do not get big homework from four classes on the same night. Also, weekends could be free from homework so students can rest.\n\nIn conclusion, banning homework completely is not the best idea, but too much homework is a problem. Middle school students need balance between school, rest, and fun. If schools give less homework and make it more meaningful, students can learn well and still be happy.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "I am English learner in grade 11. Please write my essay: Should homework be banned in middle school? Casual tone please.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 407
+}

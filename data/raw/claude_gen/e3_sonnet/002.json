@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_sonnet:002",
+ "batch": "e3_sonnet",
+ "task": "002",
+ "text": "Is Failure Necessary for Success?\n\nEverybody wants to succeed, but nobody really likes failing. I used to think that if you were smart enough or tried hard enough you could just skip the failing part. But the more I think about it, the more I believe failure is actually necessary for success, because it teaches you things you can't learn any other way.\n\nThe first reason is that failure shows you what you're doing wrong. Last year I tried out for the school basketball team and I got cut. I was kind of embarrassed because I thought I was pretty good. When I asked the coach why, he said I couldn't dribble with my left hand and I got scared when people guarded me. I never would have known that if I had just made the team without any problems. So I practiced left-handed dribbling every day that summer, and this year I made the team. Failing told me exactly what to fix.\n\nAnother reason is that failure builds up your confidence in a weird way. When you fail and then get back up, you realize it's not the end of the world. A lot of people are scared to try new things because they're afraid to look dumb. But if you've already failed a couple times and survived, you stop being so scared. A famous example is Michael Jordan, who said he missed thousands of shots and lost hundreds of games. He said that's exactly why he succeeded. If he had given up the first time he missed, nobody would know his name.\n\nFailure also makes success feel better. If everything came easy to you, you wouldn't really care about it. When I finally got a good grade on my science project after bombing the first one, I felt way prouder than when I got an A on something easy. The struggle makes the win mean something.\n\nSome people might say you can learn from other people's mistakes instead of failing yourself. That's partly true, because you can read about people who failed and avoid their errors. But I think it's not the same. Hearing about it isn't like feeling it. You don't really remember the lesson until it happens to you.\n\nIn conclusion, I think failure is necessary for success. It teaches you what to fix, makes you braver, and makes winning feel more real. So instead of being afraid of failing, we should treat it like part of the process of getting better.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Is failure necessary for success? Write a five-paragraph essay, I'm in 10th grade. Write it like a 10th-grade student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 416
+}

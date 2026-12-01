@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_sonnet:029",
+ "batch": "e3_sonnet",
+ "task": "029",
+ "text": "**Should Schools Make Us Join a Club? Honestly, Kinda**\n\nAlright, so the question is whether schools should require every student to do at least one extracurricular. My first thought was \"ugh, no.\" I've got enough going on. But after thinking about it for a bit, I'm landing somewhere in the middle: I think it's a good idea, as long as schools don't make it annoying.\n\nHere's why I like it. Lots of people, and I was one of them, just go to class, go home, and repeat. Nothing at school feels like *yours*. Then in 9th grade my friend dragged me to the first meeting of the film club, mostly because she didn't want to go alone. I thought it'd be lame. It turned out to be the best part of my week. We made dumb short movies, and I ended up becoming friends with people from other grades that I'd never have met otherwise. If I hadn't been pushed (okay, dragged), I wouldn't have found that.\n\nAlso, it's good for you. Studies say that kids who do activities tend to feel more connected to their school, show up more, and are less likely to drop out. That makes sense to me. If there's something you actually look forward to, even a Tuesday feels better. And yeah, it looks good on college apps too, which I guess is a bonus.\n\nBut I have a few concerns. Not everybody can stay after school. Some people have jobs, or have to babysit their little siblings, or take two buses to get home. Making them join something would be kind of unfair, since they'd be stuck either failing a requirement or giving up stuff they actually have to do. Also, if you force someone to join something they don't care about, they'll probably just sit in the corner on their phone. That doesn't help anyone.\n\nSo here's my idea. Make it a requirement, but make it flexible. Have clubs during lunch or a free period so everyone can join. Let people count stuff like a job, volunteering, or taking care of family. And offer a huge variety, not just sports and student council. Like, chess, baking, anime, gardening, whatever. There's got to be something for everyone.\n\nSo yeah, I'd say schools should do it, but with some common sense. The goal is to get people connected, not to give us one more thing to stress about. If they get that right, I think a lot of kids would end up glad they were nudged.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write an essay for my grade 10 English class. Prompt: Should schools require students to take part in at least one extracurricular activity? keep it chill and informal",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 421
+}

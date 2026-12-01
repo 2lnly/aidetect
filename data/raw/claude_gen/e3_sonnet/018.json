@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_sonnet:018",
+ "batch": "e3_sonnet",
+ "task": "018",
+ "text": "**Too Much Homework**\n\nI get home at 3:40. By 4:00 I have a snack. By 4:15 I'm sitting at the kitchen table with a math worksheet, a reading log, and a science question that apparently needs three paragraphs. On most nights I'm done around 7:30, and that's a good night. This is why I think middle schools should ban homework, or at least come very close to it.\n\nStart with the obvious thing: we have already been in school all day. Six hours of classes is a lot for a kid my age. My brain is tired by the last period, and I can tell, because I make silly mistakes in math that I would never make in the morning. Asking me to keep learning for two or three more hours is like asking someone to run another marathon right after finishing the first one. Eventually you're not learning, you're just trying to get to the end.\n\nSome teachers say homework builds good habits. I don't totally disagree. But I think there are better ways to build habits than a worksheet with forty problems that are all the same. Last month I did one whole page of fractions and understood it after the third question. The other thirty-seven were just copying. If I already get it, what's the point? And if I don't get it, I'm stuck at home with no teacher, so I either guess or give up. Neither one helps.\n\nHomework also takes away things that matter. I play the cello, and I'm supposed to practice. I also have a little sister who wants me to play board games, and a dog that needs a walk. Sometimes I just want to stare at the ceiling and think about nothing, which I'm pretty sure is good for you. Kids need time that isn't scheduled. Some research even says that for younger students, there isn't much connection between how much homework they do and how well they do in school. The big benefits show up in high school, not in sixth grade.\n\nThen there's the fairness problem. Not everybody has a quiet table and a parent who knows fractions. A friend of mine shares a room with two brothers, and his mom works nights. His homework takes him twice as long as mine, and sometimes it doesn't get done at all, then he gets a bad grade for something that isn't really his fault.\n\nI'm not saying nobody should ever read at home. Reading for fun is great, and I'd keep doing that. And maybe once in a while a teacher could give a project that's actually interesting, like interviewing a grandparent. But the nightly pile of worksheets? That could go. If school can teach us what we need during the day, then evenings should belong to us.\n\nSo, ban it? For middle school, I say yes. Let us be tired from playing, not from paperwork.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Should homework be banned in middle school? Write an argumentative essay, I'm in 6th grade. Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 486
+}

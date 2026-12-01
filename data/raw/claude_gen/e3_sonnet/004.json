@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_sonnet:004",
+ "batch": "e3_sonnet",
+ "task": "004",
+ "text": "**Summer Projects: Who Should Design Them?**\n\nEvery year, many students get a summer project from their school. Some projects are made by teachers, and some let students come up with their own ideas. Both choices have good points, but I think summer projects should be student-designed, with some help and guidelines from teachers.\n\nOne reason is that students work harder on things they care about. If a teacher assigns a project about a topic I don't like, I might just do the minimum so I can finish it. But if I get to choose something I'm interested in, like building a small robot or writing about my favorite sport, I will want to do a good job. When you are excited about something, you spend more time on it and learn more without even noticing.\n\nAnother reason is that designing your own project teaches important skills. You have to decide what to do, make a plan, and finish it without a teacher watching every day. These skills are called planning and responsibility, and they will help us in high school and later in life. A teacher-designed project tells you every step, so you don't practice thinking for yourself.\n\nStudent-designed projects also let people show their different talents. Not everyone is good at the same thing. One student might love art, while another loves science or music. If every student has to do the same teacher project, some students will have an advantage and others will struggle. When students choose, everyone has a better chance to shine.\n\nHowever, teacher-designed projects have some advantages too. Teachers know what skills students need to learn before the next grade, so their projects can make sure no one forgets important things during the summer. Also, some students may not know what to choose. They might feel lost with too much freedom, or they might choose something too easy. That is a real problem.\n\nBecause of this, I think the best solution is a mix. Teachers can give a list of rules or goals, such as \"write a report of at least two pages\" or \"use math in your project.\" Then students can pick the topic and the way to show it. Teachers can also check the ideas before summer starts to make sure they are good and not too easy.\n\nIn conclusion, summer projects should be mostly student-designed because they help students stay motivated, learn independence, and use their talents. With a little guidance from teachers, students can make summer projects that are both fun and useful.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write an essay for my grade 7 English class. Prompt: Should summer projects be teacher-designed or student-designed?",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 422
+}

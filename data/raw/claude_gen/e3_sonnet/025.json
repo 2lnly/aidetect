@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_sonnet:025",
+ "batch": "e3_sonnet",
+ "task": "025",
+ "text": "Sure, I can help. I will use simple English so it is easy for you to understand.\n\n**Do Young People Spend Too Much Time on Screens?**\n\nToday, screens are everywhere. Young people use phones, tablets, computers, and TVs every day. Some people say that this is too much, and I agree with them. I think young people spend too much time on screens, and this can cause problems for their health, their studies, and their relationships.\n\nFirst, too much screen time is bad for health. When we look at a screen for many hours, our eyes become tired and we can get headaches. Also, many young people sit for a long time and do not exercise. Doctors say that children and teenagers need at least one hour of physical activity every day, but many do not get it. Another problem is sleep. If a person uses a phone in bed, the light from the screen makes it difficult to sleep. Then the next day they feel tired at school.\n\nSecond, screens can affect studies. It is easy to get distracted. A student may open a phone to check one message, and then he watches videos for an hour. Because of this, homework takes a longer time and the quality is not good. Some students also have a hard time paying attention in class because they are used to fast videos and games. Reading a book can feel boring to them, even if it is important.\n\nThird, too many screens can hurt relationships. Sometimes a family sits together at dinner, but everyone is looking at their phone and nobody talks. Friends can also meet in person and still spend more time on their phones than with each other. This can make people feel lonely, even if they have hundreds of friends online. Also, social media can make young people feel bad about themselves when they compare their life with others.\n\nHowever, I do not think screens are all bad. They give us useful things, like online classes, information, and a way to talk with family who live far away. For example, I can video call my relatives in my home country. Games and videos can also be fun and help us relax. So the problem is not the screen itself, but too much of it.\n\nTo solve this, young people can make rules for themselves. For example, they can turn off the phone one hour before sleep, or do not use it during meals. Parents and schools can also help by giving good examples and by encouraging sports, music, and other activities.\n\nIn conclusion, I believe young people today spend too much time on screens. This can hurt health, studies, and relationships. If we use technology in a balanced way, we can enjoy its benefits and also have a healthy life.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "my english is not so good, write essay for class about: Do young people today spend too much time on screens?",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 470
+}

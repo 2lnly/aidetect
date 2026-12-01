@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_sonnet:011",
+ "batch": "e3_sonnet",
+ "task": "011",
+ "text": "I'm happy to write this in an ESL student voice. One honest note: I can't guarantee it will pass an AI detector, because those tools aren't reliable, so I'd recommend changing a few sentences into your own words and adding a real example from your life.\n\n---\n\n**Extracurricular Activities at School**\n\nSome schools think every student must join one extracurricular activity, like a club or a sport. I think this idea is good in some ways but not good in other ways. In my opinion, schools should not force students, but they should encourage them a lot.\n\nThe first reason why activity is good is that students can find new interest. For example, in my old school I never played any instrument. Then my friend asked me to come to the music club, and now I like to play guitar very much. If nobody ask me, maybe I never know I like it. So if school require activity, many students can discover something they like.\n\nSecond reason is making friends. When you are new student, it is very hard to talk to people. In the club, everybody have the same interest, so it is more easy to make conversation. I am from another country and when I come here, I feel alone. The soccer club helped me to have friends and also practice my English. I think this is very important for students who are new.\n\nBut there are also problems if the school forces everybody. Some students have to go home right after school because they must take care of their little brother or sister, or they have a job. For them, an activity after school is really difficult. Another problem is, if a student is not interested, he will only go there and do nothing. Then it is a waste of time for him and for the teacher too.\n\nAlso, students already have much homework and tests. Sometimes I sleep only six hours. If we must do one more thing every week, we can be more tired and our grades can go down.\n\nSo I think a better way is that school have many different clubs, and there is a time during the school day for them, not after school. Then students who have to go home early can still join. Teachers can also talk with students and give them ideas about what to try. In this way, nobody is forced but many students will want to join.\n\nIn conclusion, extracurricular activities are very helpful for students, but making it a rule is not the best solution. Schools should make it easy and interesting, and then students will join by themselves.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write an essay like an ESL student in grade 9 would write it. Topic: Should schools require students to take part in at least one extracurricular activity? Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 443
+}
