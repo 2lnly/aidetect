@@ -52,9 +52,12 @@ by_test_set.csv) rather than what this PC could process:
 - **Held-out test sources (chunk rows):** the first build's counts (by_test_set.csv): Liang 300/300, Russell
   150/150, bench2026 500/500, ai-polished 100 human, essay study 90/180, SlopBench 135/296, EditLens 75/225,
   MIRAGE 120/221, yt-script 20/20 (all available where fewer).
-- **Selection within a cap** is stratified: documents are grouped into strata by (generator, subset, variant), each
-  stratum is ordered by `h(id)`, and strata are taken round-robin until the cap is reached. Groups stay whole where
-  the source has groups (a group's documents are taken together, in group order by `h(group)`).
+- **Selection within a cap** is stratified: each label's documents are grouped into strata by (generator, subset,
+  variant), each stratum is ordered by `h(group)` (or `h(id)` without a group), then by id, and strata are taken
+  round-robin in sorted order until the cap is reached. A candidate that fails the length rule or is a duplicate
+  is skipped and the next one taken. Because every stratum uses the same group order, a group's documents tend to
+  be taken together; splits are by group in any case (clarified before the first build: an earlier wording asked
+  for whole groups, which the caps cannot guarantee).
 - Mixed documents (label -1) are kept only in sources whose mixed class is an evaluation target, with split "mixed";
   they never train.
 
