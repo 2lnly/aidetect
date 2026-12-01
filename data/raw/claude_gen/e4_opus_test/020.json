@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_opus_test:020",
+ "batch": "e4_opus_test",
+ "task": "020",
+ "text": "Here's a five-paragraph essay written at a 6th-grade level:\n\n**Why Schools Should Try a Four-Day Week**\n\nImagine going to school only from Monday to Thursday and getting every Friday off. Some schools in the United States already do this. They make the school days a little longer, and then students and teachers get a three-day weekend every week. I think more schools should have a four-day week because students would get more rest, families would have more time together, and teachers would have time to plan better lessons.\n\nThe first reason is that students need rest. Lots of kids are tired during the week because they stay up late doing homework or go to sports practice after school. When students are tired, it is harder for them to pay attention and remember what they learned. An extra day off would give them time to sleep, relax, and come back on Monday ready to learn. Rested students are usually happier students, too.\n\nThe second reason is that families could spend more time together. Many parents work hard all week, and weekends go by really fast. With a three-day weekend, families could take short trips, visit grandparents, or just hang out at home. Students could also go to doctor and dentist appointments on Fridays, so they would not have to miss class for them. That means students might actually miss less school, not more.\n\nThe third reason is that teachers would have more time to get ready. Teachers do a lot of work besides teaching, like grading papers and planning lessons. Some schools with a four-day week use part of Friday for teachers to work together and prepare for the next week. When teachers are not rushed or stressed, they can make their lessons more fun and interesting.\n\nSome people think a four-day week is a bad idea because the school days would be longer, and some parents would need to find someone to watch their kids on Fridays. These are good points. But schools could offer fun activities or a homework club on Fridays for kids who need a place to go. Even with these problems, I still believe a four-day week would help students, families, and teachers. If schools give it a try, everyone could come to class feeling more rested and ready to learn.\n\n---\n\nTip: If you've ever been really tired at school, or had a great long weekend with your family, adding that story to one of the body paragraphs would make your essay even stronger.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write an essay for my grade 6 English class. Prompt: Should schools have a four-day week?",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 419
+}

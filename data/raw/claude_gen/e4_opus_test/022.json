@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_opus_test:022",
+ "batch": "e4_opus_test",
+ "task": "022",
+ "text": "**Schools Should Teach Us How to Cook**\n\nWhen I was twelve years old, my mom started working in a nail salon until late at night. My dad also work far away, so many evening I was alone at home with my little sister. At first we eat instant noodles almost every day. After some weeks my sister got stomach pain and I felt very bad. So I watch videos on YouTube and learned how to cook rice, fry eggs and make a simple soup. It was not delicious in the beginning, but it was better than noodles. Because of this experience, I think schools should teach cooking to all students.\n\nThe first reason is health. Many students in my school eat chips, energy drinks and fast food every day. I don't think they want to be unhealthy, they just don't know other way. If you never learn to cook, the easiest food is always the one in a package. In cooking class, students can learn that making a healthy meal is not so difficult and not take so long. Now my sister even ask me to make vegetables for her, which I still can't believe.\n\nSecond, cooking can save money. In America eating outside is very expensive. My friend spend almost twenty dollar for one lunch with delivery, and the food comes cold. With the same money my mom can buy food for our family for two or three days. When students go to college or live alone, they need to know how to buy cheap food and cook it. This is a life skill like managing money, and school should prepare us for real life, not only for tests.\n\nAlso, cooking class can help students know each other's culture. In my school there are students from many countries. I think it would be fun if every student bring a recipe from their family. I could teach my classmates canh chua, a sour soup my grandmother make in Vietnam with fish and pineapple. Many people think pineapple in soup is strange, but when they taste it they change their mind. Food is a easy way to start talking with someone who is different from you.\n\nSome people say schools don't have time or money for cooking class, because students already have too many subjects and kitchens cost a lot. This is a fair point. But school does not need a big restaurant kitchen. Some simple stoves and basic tools is enough. Cooking also uses math and science, like measuring and heat, so it can connect to other classes.\n\nFor me, learning to cook was not a choice, I had to do it. But I'm happy I learned. Other students should have this chance too, and they should not have to learn it the hard way like me.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write an essay like an ESL student in grade 10 would write it. Topic: Should schools teach cooking? Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 467
+}

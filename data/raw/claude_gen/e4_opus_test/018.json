@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_opus_test:018",
+ "batch": "e4_opus_test",
+ "task": "018",
+ "text": "Here's a casual version, written how a 10th grader who's still learning English might put it:\n\n**More Grass, Less Cars**\n\nOkay, so here is my opinion first: yes, cities should build more parks and not so many parking lots. I know some people will not agree with me, especially people who drive everywhere. But let me explain.\n\nBehind the supermarket near my apartment there is a really big parking lot. I walk past it almost every day after school. Most of the time it is maybe half empty, honestly sometimes more than half. In summer it gets so hot you can feel the heat coming up from the ground, and there is nothing there. No trees, no benches, nothing. Just white lines and some shopping carts that nobody brought back. Every time I walk there I think, what a waste of space.\n\nBefore I moved here I lived in Izmir, in Turkey. There is a long place next to the sea called Kordon with a lot of grass. In the evening everybody goes there. Families, old men playing backgammon, students, people with their dogs. People sit on the grass, eat sunflower seeds and talk until late. You don't need money to be there. For me this was the best part of the city. Here, I don't really have a place like that close to my house, so mostly I stay inside on my phone. I think a lot of teenagers are like this, not because we are lazy, but because there is no place to go.\n\nParks are also just better for the city. Trees make shade and the air is cleaner. When it rains a lot, the grass can drink the water, but the parking lot just makes big puddles and the water goes everywhere. We learned in science class that cities get hotter than the countryside because of all the concrete and asphalt. So more parks is actually a smart idea, not only a nice idea.\n\nNow, I'm not saying remove every parking lot. People need to park, I understand. Old people or people with disability can't always walk far, and stores are worried that if customers can't park they will go to another store. That's fair. But cities can build parking garages that go up, so they use less ground. Or they can make the lots smaller, because so many are empty anyway. Then the extra space can be a park.\n\nSo yeah, that's what I think. A parking lot is only for cars. A park is for people. If my city changed even the one parking lot behind the supermarket into a small park, I would go there every day, I promise.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write an essay like an ESL student in grade 10 would write it. Topic: Should cities build more parks instead of parking lots? Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 446
+}

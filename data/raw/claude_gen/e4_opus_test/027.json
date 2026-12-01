@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_opus_test:027",
+ "batch": "e4_opus_test",
+ "task": "027",
+ "text": "Here's one written in a natural student voice, right around 250 words:\n\n**Teach Us to Cook**\n\nLast summer my parents went away for a weekend and left me in charge of feeding myself and my younger brother. By Saturday night we had eaten cereal three times, and the only thing left in the freezer was a bag of frozen dumplings. I tried to pan-fry them, set off the smoke alarm, and we ended up eating them half-burnt and half-frozen. My brother still brings it up.\n\nThat weekend convinced me schools should teach cooking. I'm fifteen. I can write a lab report and explain the causes of World War I, but nobody ever showed me how to make a basic meal. That's kind of backwards. Everyone has to eat, every single day, and in a few years a lot of us will be living on our own.\n\nA cooking class would help with health and money too. When you don't know how to cook, you grab whatever is fast, which usually means chips or a drive-thru. That adds up, both for your body and your bank account. Even learning five or six simple meals would make a real difference.\n\nSome people say this is the parents' job. Sometimes it is, but plenty of parents work late or never learned themselves. School is the one place everybody shows up.\n\nIt doesn't have to be fancy. One semester, a few stoves, and some easy recipes would be enough. If my school had offered that, those dumplings might have had a chance.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Essay prompt from my teacher: \"Should schools teach cooking?\" About 250 words. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 258
+}

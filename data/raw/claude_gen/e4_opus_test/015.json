@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_opus_test:015",
+ "batch": "e4_opus_test",
+ "task": "015",
+ "text": "**Should All Students Learn to Code?**\n\nLast year in 7th grade we had computer class one time a week. The teacher show us a program called Scratch, where you move blocks to make a cat walk and talk. At first I think it was a little bit boring, because I didn't understand the English words on the blocks very well. But after two weeks I made a small game where the cat catch apples, and my little brother played it at home like twenty times. I was very proud. Because of this I think all students should learn to code, at least the basic things.\n\nFirst reason is that computers are everywhere now. My father works in a warehouse and even there they use scanners and computer programs for everything. When something is broken he have to wait for a person who understands it. If more people know a little bit of coding, they don't need to wait so much. I am not saying everybody have to become a programmer. But knowing how the programs work is like knowing how to read a map. You don't need to be a driver to use it.\n\nSecond, coding teach you to think step by step. In my country, Colombia, I was good in math but I always rushed and made mistakes. With coding you can't rush. If you forget one step the cat walks into the wall and nothing happen. So you have to go back and find the mistake. My teacher called this \"debugging.\" I think this helps in other classes too, like when I write an essay and I need to put my ideas in order.\n\nAlso, code is the same in every country. This is important for me. When I came here my English was very bad and I felt stupid in many classes. But in computer class the code was the same for me and for the other students. A loop is a loop. For students who are learning English, coding can be one place where they can show they are smart.\n\nSome people say coding is too hard or not everyone likes computers. This is true. My friend Daniela hates it and says she wants to be a nurse so why she need it. But nurses use computers too, and she doesn't have to love it. We also learn science and history even if we don't want to be a scientist or a historian. Schools can make the classes easy at the beginning, like with Scratch, so nobody feels scared.\n\nSo I think all students should learn coding in school. Not because everybody will work at Google, but because it helps you think better and understand the world we live now. Maybe I will not become a programmer. But I still want to know how to make the cat catch the apples.\n\n---\n\nI left a few small grammar mistakes in on purpose so it reads like an 8th grader who is still learning English. Change the details (Colombia, the Scratch game, your friend's name) so they match your real life.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write an essay like an ESL student in grade 8 would write it. Topic: Should all students learn to code? Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 514
+}
