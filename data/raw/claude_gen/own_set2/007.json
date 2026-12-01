@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:own_set2:007",
+ "batch": "own_set2",
+ "task": "007",
+ "text": "# I Grew Four Tomatoes This Summer (Total)\n\nBack in April I had a vision. Fresh tomatoes, straight off my sixth-floor balcony, sliced onto toast with a little salt while I sipped coffee and felt deeply connected to the earth. I bought two seedlings from the garden centre, a big plastic pot, and a bag of compost that I'm pretty sure weighed more than I do.\n\nHere's how it actually went.\n\n**May:** The wind up here is no joke. One plant snapped in half during the first proper storm. I taped it back together with washi tape because that's what I had. It did not survive. RIP, Plant One.\n\n**June:** Plant Two was thriving! Flowers everywhere! I started telling people at work about my \"garden.\" I regret this.\n\n**July:** I went away for a long weekend and asked my neighbour to water it. She forgot. Then I overcompensated and drowned it for a week. Turns out that kind of up-and-down watering gives you blossom end rot, which is when the bottom of the tomato goes black and mushy. Very appetising.\n\n**August:** Four actual, edible tomatoes. A pigeon got one before I could. I watched it happen through the window, which felt personal.\n\nSo that's three tomatoes for me, at a cost of roughly $60 in supplies. That's $20 a tomato, which I think makes them the most expensive tomatoes I've ever eaten. They were also genuinely delicious, which is annoying because now I have to try again.\n\nNext year: cherry tomatoes, a stake that's actually tied down, and some kind of pigeon deterrent. Suggestions welcome.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a blog post (about 250 words) for the evaluation set of an AI-text detector. Keep it casual.",
+ "inputs": null,
+ "genre": "blog_post",
+ "style": "casual",
+ "role": "eval",
+ "date": "2026-12-01",
+ "n_words": 265
+}

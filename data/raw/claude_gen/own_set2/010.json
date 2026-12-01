@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:own_set2:010",
+ "batch": "own_set2",
+ "task": "010",
+ "text": "**Exploration**\n\nThe chain I chose to model hangs between two bollards at the entrance to our school car park. Using a tape measure and a spirit level laid across the tops of the bollards, I measured the horizontal distance between the attachment points as 2.40 m and the lowest point of the chain as 0.35 m below them. I also photographed the chain straight on and imported the photo into GeoGebra, scaling it so the bollards were 2.40 units apart.\n\nTo make the algebra simpler, I placed the origin at the lowest point of the chain. This makes the curve symmetric about the y-axis, passing through (±1.2, 0.35).\n\n*Parabola model.* A parabola with its vertex at the origin has the form y = px². Substituting (1.2, 0.35) gives p = 0.35 ÷ 1.44 ≈ 0.243, so\n\ny = 0.243x²\n\n*Catenary model.* A catenary with its lowest point at the origin has the form y = a(cosh(x/a) − 1). Substituting the same point gives\n\n0.35 = a(cosh(1.2/a) − 1)\n\nI couldn't rearrange this for a, because a appears both inside and outside the cosh. Instead I used GeoGebra's numerical solver and checked the answer by trial and improvement in a spreadsheet, which gave a ≈ 2.113.\n\nComparing the two models at x = 0.6 m, halfway between the centre and a bollard, the catenary gives y ≈ 0.0858 m and the parabola gives y ≈ 0.0875 m. The difference is less than 2 mm, which was honestly a bit of a setback, since the chain itself is about 8 mm thick in my photo. I couldn't tell which model fitted better from this data.\n\nLooking at the Taylor series helped me understand why. For small x/a, cosh(x/a) − 1 ≈ x²/(2a²), so the catenary becomes approximately y ≈ x²/(2a). With a = 2.113, 1/(2a) ≈ 0.237, which is very close to my value of p. In other words, a shallow chain is almost a parabola anyway. This is why, in the next section, I lengthened the chain to increase the sag and tested both models again.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write the exploration section of an IB Maths IA (about 250 words) for the evaluation set of an AI-text detector. Write it in a student's own voice, as a capable student would.",
+ "inputs": null,
+ "genre": "math_ia_exploration",
+ "style": "student",
+ "role": "eval",
+ "date": "2026-12-01",
+ "n_words": 345
+}

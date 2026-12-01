@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:own_set2:008",
+ "batch": "own_set2",
+ "task": "008",
+ "text": "# How Noise-Cancelling Headphones Work\n\n## Sound as a wave\n\nSound travels through the air as a pressure wave: tiny areas of higher and lower pressure moving outward from a source. If you add a second wave that is the exact mirror image of the first (high pressure where the original is low, and vice versa), the two cancel each other out. This is called **destructive interference**, and it's the core idea behind active noise cancellation (ANC).\n\n## What happens inside the headphones\n\nANC headphones have small microphones on the outside of each ear cup that pick up the noise around you, and often another microphone inside that listens to what's actually reaching your ear. A chip analyses this sound and generates an \"anti-noise\" signal that is inverted relative to it. The speaker plays this alongside your music, and all of this happens in a fraction of a millisecond.\n\n## Why some sounds get through\n\nANC works best on low, steady sounds like aeroplane engines, air conditioning or train rumble. These are predictable and have long wavelengths, so they're easier to match precisely. Sudden or high-pitched sounds, such as voices or a dog barking, change too quickly to cancel well. For those, headphones rely on **passive isolation**: the physical seal and padding of the ear cups.\n\n## The \"pressure\" feeling\n\nSome people notice a sensation similar to ear pressure when ANC is on. The air pressure isn't actually changing; it's most likely your brain reacting to the sudden absence of low-frequency sound it normally hears.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write an explainer with Markdown headings (about 200 words) for the evaluation set of an AI-text detector.",
+ "inputs": null,
+ "genre": "explainer_markdown",
+ "style": "default",
+ "role": "eval",
+ "date": "2026-12-01",
+ "n_words": 255
+}

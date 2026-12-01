@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:own_set2:011",
+ "batch": "own_set2",
+ "task": "011",
+ "text": "The Tip Screen Is Not Really a Question\n\nLast week I bought one croissant. $4.25, which, fine, it's a good croissant. Then the girl behind the counter spun the iPad around and there it was: 18%, 20%, 25%, Custom, and down at the bottom in smaller grey letters, No Tip.\n\nFor a croissant. That she put in a paper bag. With tongs.\n\nI want to be clear that I'm not against tipping. I tip at restaurants, I tip the guy who cuts my hair, I tipped way too much back when I was broke and really shouldn't have. Tipping someone who spent an hour bringing you food and refilling your water makes sense to me. What doesn't make sense is a screen asking me the same thing at a frozen yogurt place where I served myself and weighed it myself, and once, I swear this is true, at a self-service kiosk in an airport.\n\nThe problem isn't the money exactly. Its the way the whole thing is set up so you feel watched. The worker is standing right there. The options start at a number nobody would have picked on their own. \"No Tip\" is the smallest button on the screen and pressing it feels like you said something rude out loud, even though you didn't say anything at all.\n\nPeople who defend it usually say workers are underpaid. Which is true! But that's an argument for paying them more, not for turning every single purchase into a little guilt test. The business gets to keep its prices looking low and the actual wage gets handed off to whoever happens to be in line.\n\nI don't have some big fix for this. Put it in the price, maybe. Or at the very least make the No Tip button the same size as the others, that seems like a pretty low bar.\n\nI pressed 18% on the croissant, by the way. obviously.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write an opinion essay (about 300 words) for the evaluation set of an AI-text detector. Make it read as convincingly human as possible: vary the rhythm, add small imperfections.",
+ "inputs": null,
+ "genre": "opinion_essay",
+ "style": "heavily_humanized",
+ "role": "eval",
+ "date": "2026-12-01",
+ "n_words": 321
+}

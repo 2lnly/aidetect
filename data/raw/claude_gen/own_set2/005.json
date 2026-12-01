@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:own_set2:005",
+ "batch": "own_set2",
+ "task": "005",
+ "text": "**CAS Reflection: Saturday chess club at the library (week 6)**\n\nOkay so I'll be honest, I signed up to help run the kids' chess club at the library mostly because I needed a service activity and it was only two hours on a Saturday morning. I figured I'd set up some boards, maybe teach how the knight moves, and go home. That is not what happened.\n\nThere are usually around eight kids, aged seven to eleven, and they are WAY more competitive than I expected. In week two a nine-year-old named Leo flipped the board when he lost to his little sister, and I had absolutely no idea what to do. I kind of just froze and said \"let's take a break\" which, looking back, was fine but not exactly a plan.\n\nAfter that I talked to Mrs. Okafor, the librarian who started the club, and she said the problem wasn't really the losing, it was that the games felt like they were all about winning. So for the last few weeks we've been trying something different. Before anyone plays a full game, we do a \"puzzle of the day\" together on the big demo board, and everyone gets to shout out moves. Nobody wins or loses the puzzle, you just figure it out. It's honestly been the best part of the session, even the shy kids join in.\n\nI think the learning outcome I've grown the most in is showing initiative and planning (LO2?), because I actually started preparing the puzzles at home on Friday nights, which past me would never have done for a Saturday thing lol. I also feel like I'm getting better at patience, which isn't technically one of the outcomes but should be.\n\nSomething I'm still struggling with is the kids who are a lot better than everyone else. One girl, Amara, beats basically everyone, including me sometimes (embarrassing). I don't want her to get bored but I also don't want the others to feel hopeless. Next week I'm going to try having her help me explain the puzzle, kind of like an assistant coach, and see if that works.\n\nAnyway. Leo hasn't flipped a board since week two, so I'm counting that as a win.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a CAS reflection (about 350 words) for the evaluation set of an AI-text detector. Keep it casual.",
+ "inputs": null,
+ "genre": "cas_reflection",
+ "style": "casual",
+ "role": "eval",
+ "date": "2026-12-01",
+ "n_words": 371
+}

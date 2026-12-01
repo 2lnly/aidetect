@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:own_set2:001",
+ "batch": "own_set2",
+ "task": "001",
+ "text": "**Introduction**\n\nOn 13 April 1919, soldiers under the command of Brigadier-General Reginald Dyer opened fire without warning on a crowd gathered in the Jallianwala Bagh in Amritsar, killing 379 people according to the government's own figures and considerably more according to Indian estimates. The massacre is often presented as the moment when educated Indian opinion lost its remaining faith in British good intentions: Rabindranath Tagore renounced his knighthood within weeks, and by late 1920 Gandhi, who had recruited soldiers for the British war effort only two years earlier, was leading the Non-Cooperation Movement. Yet this narrative can obscure how much discontent already existed, fuelled by wartime inflation, the Rowlatt Act and the limited self-government promised in the Montagu Declaration of 1917. This essay therefore investigates the question: *To what extent was the Amritsar massacre a turning point in Indian nationalist attitudes towards British rule between 1917 and 1922?*\n\nThe question also engages with a wider historiographical debate. Nigel Collett's biography of Dyer emphasises individual responsibility, whereas Kim Wagner places the shooting within a broader colonial culture of fear. Drawing on the Hunter Committee report, the Congress Punjab Inquiry and contemporary Indian newspapers, this essay argues that Amritsar accelerated and hardened a shift that was already under way, rather than causing it.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write the introduction of a History Extended Essay (about 200 words) for the evaluation set of an AI-text detector.",
+ "inputs": null,
+ "genre": "ee_history_intro",
+ "style": "default",
+ "role": "eval",
+ "date": "2026-12-01",
+ "n_words": 211
+}

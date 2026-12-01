@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:own_set2:003",
+ "batch": "own_set2",
+ "task": "003",
+ "text": "Evaluation\n\nOverall the method worked better than I expected, but there are a few problems I should be upfront about.\n\nThe biggest one was timing. In my first trial runs I used a stopwatch, and the times for a single magnet were all over the place (1.9 s, 2.4 s, 2.1 s), which was really just my reaction time showing up in the data. Switching to recording the drop on my phone and finding the two sounds in Audacity, the click of the magnet coming off the rim and the thud when it hit the bench, made a huge difference. After that the repeats for each stack were within about ±0.03 s of each other, so I'm fairly confident the random error in the final data is small.\n\nThe bigger issue is the shape of the graph. For 1 to 4 magnets the fall time fits a straight line well, but the 5 and 6 magnet stacks came out faster than the line predicts. My first thought was that the longer stacks were rubbing on the inside of the pipe (I could hear a faint scraping with six), but that would slow them down, not speed them up, so it doesn't explain it. I think the more likely reason is that most of the braking from the eddy currents happens near the ends of the stack, so adding magnets in the middle adds weight without adding much extra drag. I didn't have time to test this, though, so it's a guess.\n\nIf I did this again, I would wrap two small coils around the pipe at the top and bottom and connect them to a data logger, so the magnet times itself as it passes through. I'd also check each magnet with a phone magnetometer first, because I just assumed they were all identical since they came from the same pack.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write the evaluation section of an IB Physics IA (about 250 words) for the evaluation set of an AI-text detector. Make it sound as human as you can, not like AI writing.",
+ "inputs": null,
+ "genre": "physics_eval",
+ "style": "humanized",
+ "role": "eval",
+ "date": "2026-12-01",
+ "n_words": 311
+}

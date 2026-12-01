@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:own_set2:002",
+ "batch": "own_set2",
+ "task": "002",
+ "text": "**Object 2: The out-of-date timetable at the Fairfield Road bus stop**\n\n**IA prompt:** *How can we know that current knowledge is an improvement upon past knowledge?*\n\nThis is a photo I took of the paper timetable cable-tied to the pole at the bus stop outside my school. It still lists the 22, which was cancelled two years ago, and it says the 14 comes every half hour, when it actually runs every twenty minutes now. Someone has stuck a QR code next to it that links to the live tracking app, which is what everyone uses.\n\nAt first this seemed like an obvious case of current knowledge being better. The app updates in real time and the timetable is just wrong. But the more mornings I spent at that stop, the less sure I was. The app is more accurate on average, but I have no way of seeing how it makes its predictions, and \"2 min\" sometimes turns into eight. The timetable was wrong in a way I could check and understand. When the app is wrong, I don't know why. So whether it counts as an improvement depends on whether we care more about accuracy or about being able to see how the knowledge was produced.\n\nIt also isn't an improvement for everyone. My neighbour is in her seventies and doesn't own a smartphone, and she used to plan her week around that sheet of paper. For her, the \"better\" knowledge is less accessible knowledge.\n\nWhat this object made me realise is that we tend to judge past knowledge by present standards. Of course the old timetable looks worse if \"better\" means real-time accuracy, because that is exactly what the new system was built to do. I now think that calling knowledge an improvement only makes sense once we say: an improvement in what, and for whom?",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a TOK exhibition commentary on one object (about 250 words) for the evaluation set of an AI-text detector. Write it in a student's own voice, as a capable student would.",
+ "inputs": null,
+ "genre": "tok_exhibition",
+ "style": "student",
+ "role": "eval",
+ "date": "2026-12-01",
+ "n_words": 309
+}
