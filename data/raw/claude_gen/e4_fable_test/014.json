@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_fable_test:014",
+ "batch": "e4_fable_test",
+ "task": "014",
+ "text": "Sure! Here's an essay with simple, casual language that fits a grade 10 English learner. Feel free to change the examples to games you really play.\n\n**Are Video Games Good or Bad for Young People?**\n\nAlmost every teenager I know plays video games. Some play on a phone, some on a computer, and some on a console. Parents often worry about this. They say games waste time and make kids lazy. But I don't think it is so simple. In my opinion, video games can be good or bad. It depends on how you use them.\n\nLet's talk about the good side first. Games can make your brain work hard. In many games you need to solve puzzles, make a plan, and decide things very fast. This is good training for thinking. Games also help with teamwork. When I play online with my friends, we have to talk to each other and work together to win. If one person plays only for himself, the team loses.\n\nFor me, there is one more good thing: games help my English. Many games are in English, and players from other countries write and speak in English too. I learned a lot of new words this way, like \"inventory\" and \"quest.\" My teacher didn't teach me those!\n\nGames are also just a nice way to relax. School can be stressful. After a long day, playing for an hour makes me feel better.\n\nBut of course there is a bad side too. The biggest problem is time. Games are so fun that it is hard to stop. You say \"five more minutes,\" and then two hours are gone. If you play too much, you don't sleep enough, you don't finish your homework, and you don't move your body. Sitting all day is not healthy. Also, some games are very violent, and some cost a lot of money because you can buy things inside the game.\n\nSo what is my answer? I think video games are like sweets. A little is fine and makes you happy. Too much is bad for you. Young people should play, but they need rules. For example, do homework first, play no more than one or two hours, and go outside sometimes.\n\nIn the end, the game is not the problem. The problem is when we can't stop playing.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "I am English learner in grade 10. Please write my essay: Are video games good or bad for young people? Casual tone please.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 388
+}

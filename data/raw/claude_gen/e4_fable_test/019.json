@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_fable_test:019",
+ "batch": "e4_fable_test",
+ "task": "019",
+ "text": "**Games Aren't the Enemy**\n\nOkay, so every adult in my life has at some point told me that video games are melting my brain. My grandpa says it. My math teacher says it. Even my dentist said it once, which felt kind of random. But I think they're wrong, and I'm going to try to convince you that video games are actually good for young people.\n\nLet's start with the brain-melting thing, because it's just not true. Games are basically one problem after another. In Zelda you're solving puzzles. In Civilization you're managing a whole empire and learning a surprising amount of history while you do it. Even in fast shooter games, you're reading a map, tracking your teammates, and making decisions in like half a second. Scientists have tested this. Researchers have found that people who play action games tend to have quicker reactions and better attention than people who don't. Does that sound like a melted brain to you?\n\nNext, games teach you to deal with failing. Think about it. In a hard game you lose constantly. You die to the same boss fifteen times in a row. And what do you do? You try again, you change your strategy, and eventually you win. That's the exact attitude teachers are always telling us to have about school. Games just make it feel fun instead of feeling like a lecture.\n\nThen there's the friend part. People act like gamers are lonely kids sitting in the dark, but I talk to my friends more when we're playing than I do at lunch. When my best friend moved to another state last year, gaming is how we stayed friends. We play a couple of nights a week and it's like he never left. Without that, we probably would have stopped talking by now.\n\nNow, I know what you're going to say. \"What about kids who play for eight hours and never go outside?\" Yeah, that's bad. I'm not going to argue with that. But that's a problem with how much, not with games. You can overdo anything. If somebody read books for eight hours a day and never slept or did their homework, that would be a problem too, and nobody would blame the books.\n\nAnd about violent games making kids violent, researchers have looked into this for years and haven't found good proof that it's true. Millions of kids play those games and are totally normal people. If your parents don't want you playing a certain game, fine, that's what age ratings are for.\n\nSo here's my point. Video games make you think, they teach you not to give up, and they keep you close to your friends. As long as you do your homework, get some sleep, and see the sun every now and then, gaming is a great thing to have in your life. Somebody please tell my dentist.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Are video games good or bad for young people? Write a persuasive essay, I'm in 8th grade. keep it chill and informal",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 481
+}

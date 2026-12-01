@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_fable_test:017",
+ "batch": "e4_fable_test",
+ "task": "017",
+ "text": "I wrote an essay below with simple words and short sentences. Two honest things first. I can't guarantee what a detector will say, because those tools make mistakes in both directions. And if your teacher knows your English level, the best thing is to read my essay, then write your own version with your own words and your own examples. Small mistakes are okay. That is how you get better, and it will be truly yours.\n\n**Are Video Games Good or Bad for Young People?**\n\nToday many young people play video games every day. Some adults think this is a big problem. Other people say games are a normal hobby. I think video games have a good side and a bad side, but the good side is bigger if you are careful.\n\nFirst, video games are fun and they help people relax. Students have a lot of stress from school and exams. When I play a game for a short time, I forget my problems and I feel better after.\n\nSecond, games can teach you things. In strategy games you must think and plan. In other games you must react quickly. Also, many games are in English. I learned many English words from games because I wanted to understand the story. So a game can be like a teacher sometimes.\n\nThird, games bring people together. My cousin lives in another city, but we play online every weekend and we talk. Without the game, we would not speak so often.\n\nBut video games can be bad too. Some young people play too many hours. They go to sleep very late and they are tired at school. They don't do sports and they don't see their friends in real life. Their eyes hurt and their back hurts. Some games also want you to pay money again and again, and that is not good for children.\n\nSo what should we do? I think young people need limits. One hour or two hours in a day is enough. Homework and sleep must be first. Parents should also know which games their children play.\n\nTo finish, I believe video games are not bad by themselves. They are bad only when a person cannot stop. If we play a little and not too much, games are a good part of life.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "my english is not so good, write essay for class about: Are video games good or bad for young people? Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 385
+}

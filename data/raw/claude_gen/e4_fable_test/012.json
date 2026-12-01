@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_fable_test:012",
+ "batch": "e4_fable_test",
+ "task": "012",
+ "text": "**Jobs During the School Year: Good Idea or Too Much?**\n\nMy older sister started working at an ice cream shop when she was fifteen, and suddenly she had her own money and free ice cream. I was pretty jealous. But I also saw her doing homework at 10:30 at night looking like a zombie. So when people ask if teenagers should have part-time jobs during the school year, my answer is yes, but only if it's a few hours a week.\n\nFirst of all, a job teaches you stuff you can't really learn in a classroom. You have to show up on time, even when you don't feel like it. You have to be nice to customers who are being annoying. If you mess up an order, you can't just ask for extra credit. My sister says she learned more about dealing with people in two months of scooping ice cream than in all of middle school, and I believe her.\n\nSecond, there's the money. When your parents pay for everything, you don't really think about what things cost. When it's your own paycheck, it's different. My sister used to beg for expensive sneakers. After she started working, she figured out those sneakers were like twelve hours of scooping, and she changed her mind real quick. Teens with jobs learn to save up and to think before they spend, and that's going to matter a lot when we're adults.\n\nBut here's the catch. School is already kind of a full-time job. We're there about seven hours a day, and then there's homework, sports, and trying to get enough sleep. If you add fifteen or twenty hours of work on top of that, something is going to fall apart, and it's usually grades or sleep. That's why I think a school-year job should stay small, like one or two shifts on the weekend. If your grades start dropping, that's the sign to cut back.\n\nSo overall, I think part-time jobs are great for teenagers. They teach responsibility and how money works, and it feels good to earn something yourself. You just have to keep it balanced and remember that school comes first. Also, if you can, get a job with free ice cream.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Should teenagers have part-time jobs during the school year? Write a five-paragraph essay, I'm in 8th grade. keep it chill and informal",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 372
+}

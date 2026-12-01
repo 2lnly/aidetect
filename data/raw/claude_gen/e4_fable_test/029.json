@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_fable_test:029",
+ "batch": "e4_fable_test",
+ "task": "029",
+ "text": "Here is an essay written at a level that should suit a grade 11 English learner: clear structure, mostly simple sentences, and some useful academic vocabulary. I'd encourage you to read it carefully and then rewrite parts in your own words, because that is the best way to improve your writing.\n\n**Should Schools Have a Four-Day Week?**\n\nIn recent years, some schools in the United States have changed their schedule from five days a week to four. Students in these schools usually have longer days from Monday to Thursday, and Friday is free. This idea is becoming more popular, but not everyone agrees with it. In my opinion, a four-day school week has some advantages, but the disadvantages are more serious, so schools should keep the five-day week.\n\nTo begin with, I understand why many people like the four-day week. Students would have more time to rest, and they could spend an extra day with their families or on their hobbies. Teachers would also have more time to prepare their lessons. In addition, schools could save some money on electricity and school buses. These are real benefits, and they should not be ignored.\n\nHowever, the first problem is that the school days would become much longer. To have the same number of lessons, students would need to stay at school for eight or nine hours. It is very difficult to concentrate for such a long time. By the last lessons of the day, most students would be too tired to learn well. For students who are learning in a second language, as I am, this is even harder, because we need more energy to understand every lesson.\n\nThe second problem is that a three-day break is too long. When students do not practice for three days, they forget what they learned. Teachers would have to repeat old material on Monday, which wastes time. Language learners especially need to practice every day. If I do not speak or hear English from Thursday afternoon until Monday morning, my progress will be slower.\n\nThe third problem affects families. Many parents work five days a week. If the school is closed on Friday, who will take care of young children? Some families would have to pay for child care, and this is expensive. For poor families, a free Friday is not a gift but a problem. Some children also depend on the school for a healthy lunch, and they would lose one meal each week.\n\nIn conclusion, the four-day school week sounds attractive, and it may work in some small communities. However, longer days, a longer break between lessons, and extra difficulties for working families make it a bad choice for most schools. I believe it is better to keep five days and find other ways to reduce stress for students, such as giving less homework.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "I am English learner in grade 11. Please write my essay: Should schools have a four-day week?",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 472
+}

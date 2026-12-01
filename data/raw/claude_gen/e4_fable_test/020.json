@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_fable_test:020",
+ "batch": "e4_fable_test",
+ "task": "020",
+ "text": "Should Schools Have a Four-Day Week?\n\nIn my country we go to school six days, Monday to Saturday. When I came here I was so happy because it is only five days. Now my teacher ask us if school should be four days. I think yes, it is a good idea, and I will explain why.\n\nFirst reason is students are very tired. I wake up at 6:00 every day and I take the bus. After school I have homework and also I must study more English at home, because it is not my first language and everything take me more time than the other students. On the weekend I help my mother in the house and I sleep a lot. If we have three days free, I can rest one day, help one day, and study one day. I think my grades will be more better.\n\nSecond reason is about family. My parents work very much and I don't see them a lot in the week. My father work on Saturday too. If I have Friday free, I can cook for them and take care of my little brother, so my mother don't need to pay the babysitter that day. Many families from my community have this same situation.\n\nThird, the school can save money. If the school is close one day, they don't use the lights and the buses and the heating. Maybe with this money they can buy more computers, or more books for students who learn English like me.\n\nSome people say four days is bad because the days will be longer. This is true. Maybe we will finish at 4:30 and not 3:15. That is a little hard, I know. Also some parents work on Friday and nobody is in the house with the small kids. But I think the school can open the library on Friday for the students who need a place to go.\n\nIn conclusion, I think schools should have a four-day week. Students will be less tired, families will have more time together, and the school will save money. I hope one day my school will try it.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an essay like an ESL student in grade 8 would write it. Topic: Should schools have a four-day week? Write it like a 8th-grade English-learner student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 357
+}

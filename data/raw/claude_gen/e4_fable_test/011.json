@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_fable_test:011",
+ "batch": "e4_fable_test",
+ "task": "011",
+ "text": "**A for Effort? Yes, but Only Partly**\n\nEverybody knows that one kid who never studies and still pulls a 95 on every test. Everybody also knows the kid who stays after school, redoes every assignment, shows up to tutoring, and still lands a C+. On paper, the first kid is the better student. In real life, I'm not so sure. I think grades should include effort alongside achievement, as long as achievement still counts for most of it.\n\nThe main reason is that effort is the thing school is supposed to be building in the first place. Nobody is going to ask me to find the derivative of anything when I'm thirty. What I'll need is the ability to keep working on something hard when I'm not good at it yet. If grades only reward the final result, then the message to the naturally talented kid is \"you never have to try,\" and the message to the struggling kid is \"trying doesn't matter.\" Both of those are terrible lessons, and both kids are going to find that out the hard way in college or at a job.\n\nGrading effort also keeps people from giving up. I've watched friends decide in October that they're \"just bad at math\" and coast for the rest of the year, because what's the point of working if you'll fail the test anyway? If part of the grade came from things they could control, like turning in the homework, doing test corrections, and showing up for help, they'd have a reason to keep going. And the funny part is that people who keep going usually get better. Effort tends to turn into achievement if you give it enough time.\n\nNow, I get the argument against this. A grade is supposed to tell colleges and employers what you can do. If I get an A in chemistry because I tried really hard but can't balance an equation, that A is basically a lie. Plus, effort is hard to measure. Teachers can't see inside our heads, and the loud kid who asks a lot of questions might look like he's trying harder than the quiet kid who studies for three hours at home. Those are legit problems.\n\nThat's why I'd keep it limited. Something like 80 percent achievement and 20 percent effort, with effort measured by concrete stuff: assignments completed, revisions done, improvement over the semester. That way the grade still mostly shows what you know, but it also shows whether you're the kind of person who does the work. Honestly, colleges would probably like to know that too.\n\nSo yeah, grade the effort. School shouldn't only reward the people who were born good at it. It should reward the people who are getting good at it, because that's the whole reason we're here.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Should students be graded on effort as well as achievement? Write a five-paragraph essay, I'm in 12th grade. Casual tone please.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 466
+}

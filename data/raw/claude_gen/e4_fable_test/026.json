@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_fable_test:026",
+ "batch": "e4_fable_test",
+ "task": "026",
+ "text": "**Parks Over Parking Lots**\n\nEvery city has to decide how to use its land. Too often, open space becomes another parking lot. I believe cities should build more parks instead, because parks improve people's health, protect the environment, and strengthen communities.\n\nFirst, parks keep people healthy. They give children a safe place to play and adults a place to walk, jog, or simply relax. Studies have shown that spending time in green spaces lowers stress and encourages exercise. A parking lot offers none of these benefits.\n\nSecond, parks help the environment. Trees and grass absorb carbon dioxide, clean the air, and soak up rainwater that would otherwise cause flooding. Asphalt does the opposite. It traps heat, which makes cities hotter in the summer, and it sends polluted water into storm drains. Replacing pavement with plants makes a city cooler and cleaner.\n\nThird, parks bring people together. Neighbors meet at playgrounds, picnics, and community events. These shared spaces help people get to know each other and feel proud of where they live. Nobody gathers with friends in a parking lot.\n\nSome people argue that drivers need places to park, and that is true. However, cities can solve this problem with parking garages, which hold many cars on a small piece of land, and with better buses and bike lanes, which reduce the number of cars on the road.\n\nIn conclusion, parks give far more back to a city than parking lots do. When cities choose green space over pavement, they are choosing healthier people, a cleaner environment, and a stronger community.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Essay prompt from my teacher: \"Should cities build more parks instead of parking lots?\" About 250 words.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 260
+}
