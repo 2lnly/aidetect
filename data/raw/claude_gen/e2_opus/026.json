@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_opus:026",
+ "batch": "e2_opus",
+ "task": "026",
+ "text": "**Let Us Sleep: Why School Should Start Later**\n\nAt 6:15 in the morning, most of the world is still dark and quiet. For a lot of middle school students, though, it's time to get up, get dressed, eat something quickly, and rush to catch the bus. I think school should start later, because students would get more sleep, do better in class, and be healthier and happier.\n\nThe biggest reason school should start later is sleep. Sleep experts say that most kids our age need about nine hours of sleep a night. That is hard to get when school starts at 7:30. You might think students should just go to bed earlier, but it's not that simple. As kids get into their teen years, their bodies start releasing melatonin, the hormone that makes you sleepy, later at night. That means a lot of us honestly aren't tired at 9:00 p.m., even when we try to sleep. The American Academy of Pediatrics, a group of children's doctors, has recommended that middle and high schools start at 8:30 a.m. or later so students can get enough rest.\n\nMore sleep would also help students learn. It's hard to pay attention to a math lesson when you can barely keep your eyes open. When I'm tired, I read the same paragraph three times and still can't remember what it said. Students who are well rested can focus better, remember more of what they learn, and are less likely to fall asleep at their desks. Teachers would probably be happier too, since they wouldn't have to teach a room full of yawning kids.\n\nA later start could also help students be healthier and in a better mood. Not getting enough sleep can make people cranky and stressed, and it can even make them more likely to get sick. Kids who are tired all the time might also skip breakfast because they're rushing out the door. With an extra half hour or hour in the morning, students could eat a real breakfast and start the day calmer.\n\nSome people say a later start would cause problems. Parents might have to leave for work before school starts, and sports practices would end later in the evening. Those are real concerns. But schools could open the building early for students who need to be dropped off, with a quiet room where they can read or finish homework. Some places have already made the switch. California passed a law that requires most middle schools to start at 8:00 or later and high schools to start at 8:30 or later, which shows it can be done.\n\nSchool is supposed to help students learn and grow, and it's hard to do either one when you're exhausted. Starting the school day later is a simple change that could make a big difference. Students would be more rested, more focused, and healthier. Let's give students the sleep they need so they can do their best.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write an essay for my grade 7 English class. Prompt: Should the school day start later?",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 492
+}
