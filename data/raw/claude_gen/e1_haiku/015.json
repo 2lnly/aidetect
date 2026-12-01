@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_haiku:015",
+ "batch": "e1_haiku",
+ "task": "015",
+ "text": "The Day I Let Go of the Wheel\n\nI still think about the afternoon my dad handed me the car keys for the first time, because for once I was the one who had to decide. I had been practicing driving in the empty parking lot behind our church for weeks, but this was different. This was the real road, and he was sitting in the passenger seat waiting to see what I would do.\n\nThe choice came about ten minutes into the drive. A car pulled out too fast from a side street, and I had maybe two seconds to decide whether to brake hard or swerve. I braked. The car behind me honked, my hands were shaking, and my dad just said, \"Okay. Breathe.\" Nothing bad happened, but I realized I had made a split-second decision that could have gone very differently.\n\nThat is what made it hard. Nobody tells you that the scariest part of growing up is having to make calls when you are not sure you are ready. Afterward I kept thinking about whether I should have swerved, whether I was being too cautious, and whether my dad was disappointed. He told me that braking was the right move, and that the fact I was thinking about it at all meant I was paying attention.\n\nI did not fully trust myself for a while. For the next few weeks I drove less and asked my dad to come with me more often. Eventually, though, I got comfortable again. I think the lesson I took from that afternoon is that difficult choices do not always feel clear in the moment. You make the best call you can, you learn from it, and you keep going.\n\nNow when I drive, I still feel a little bit of that old nervousness. But I also feel proud that I was able to stay calm when it counted.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an essay for my grade 12 English class. Prompt: Write about a time you had to make a difficult choice. Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 318
+}

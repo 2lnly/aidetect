@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_haiku:018",
+ "batch": "e1_haiku",
+ "task": "018",
+ "text": "Is It Better to Work in a Group or Alone?\n\nAlmost every school year, the teacher announces a group project, and almost every time someone groans. I used to think working alone was always better, because then you don't have to deal with anyone else's mess. But after a few years of group work, I think the answer depends on the kind of work you are doing. Overall, I believe it is better to work alone for most assignments, but groups are useful for certain tasks.\n\nWorking alone has a big advantage: you control everything. You can work at your own speed, you can focus on the parts you care about, and you don't have to argue with people about what to do. When I write an essay by myself, I know exactly what I'm trying to say, and I can fix problems without waiting for someone else to agree. Also, you learn more when you do all the work yourself. If someone else writes half your paper, you don't really learn the material.\n\nOn the other hand, groups can produce better results for some projects. Last year, my group made a science fair project about water pollution, and each person had a different strength. One person was good at graphs, another was good at talking to people, and I was good at writing the report. Together we made something much better than any of us could have made alone. Groups are also good for brainstorming, because when several people throw out ideas, you get more options.\n\nThe problem with group work is that it is not always fair. Sometimes one person does most of the work, and the others get the same grade. This is frustrating, and it can make people hate group projects. Teachers could help by giving each person a specific job and grading individual contributions.\n\nIn conclusion, I think working alone is usually better for learning, but groups are valuable for creative projects and big tasks. The best students know when to work by themselves and when to ask for help.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Is it better to work in a group or alone? Write a five-paragraph essay, I'm in 7th grade.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 345
+}

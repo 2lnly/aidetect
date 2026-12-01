@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_haiku:008",
+ "batch": "e1_haiku",
+ "task": "008",
+ "text": "Who Should Design Summer Projects?\n\nMy teacher asked us whether summer projects should be designed by teachers or by students themselves, and I have actually thought about this more than I expected. Right now most summer projects are teacher-designed. We get a packet with a list of books to read or a project like \"make a poster about the water cycle,\" and we're supposed to do it. Sometimes those are fine. But I think students should have a bigger say, and the best option is probably a mix of both.\n\nThe main reason is that students know what they're interested in. When I got assigned a summer project on Ancient Rome last year, I hated it, because I wanted to learn about how volcanoes work. If I had been able to pick my own topic, I would have actually finished it and maybe even enjoyed it. When people care about what they're doing, they put in more effort and remember more. A student-designed project would probably be more meaningful.\n\nTeachers still have a role, though. Some students would pick something too easy, like watching videos all summer and calling it research. Teachers know what skills students need for the next grade, so they can make sure the project covers important stuff like reading, writing, and math. Without guidance, some kids might not learn much at all.\n\nSo my idea is that teachers should set the basic goals, like \"read two books and make a presentation about one of them,\" and students should choose the books and the topics. Teachers can approve the plan before summer starts. That way students get some freedom, but they still have to meet the standards.\n\nOverall, I think student-designed summer projects with teacher guidance would be better than projects that are completely teacher-designed. Students are more likely to finish something they chose, and that's a pretty good reason to try it.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Essay prompt from my teacher: \"Should summer projects be teacher-designed or student-designed?\" About 400 words. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 316
+}

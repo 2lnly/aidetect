@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_opus:012",
+ "batch": "g2_opus",
+ "task": "012",
+ "text": "**Subject:** Splitting up the work for our [project name] project\n\nHi everyone,\n\nNow that we've all had a look at the assignment brief, I thought it would help to sort out who's doing what early on, so nobody ends up stuck with a huge chunk of work the night before it's due.\n\nHere's a rough split based on the main parts of the project. It's just a starting point, so please suggest changes if something doesn't work for you:\n\n- **[Name 1]:** Research and background section\n- **[Name 2]:** Data collection and analysis\n- **[Name 3]:** Methods and results write-up\n- **[Name 4]:** Presentation slides and visuals\n- **Me:** Introduction and conclusion, plus putting the final document together and checking the formatting\n\nI've tried to make each part roughly equal in effort, but some sections might turn out bigger than they look. If that happens, let's say so early and move things around, rather than leaving one person to deal with it on their own.\n\nA few ideas to keep things fair and on track:\n\n1. **Shared folder:** I've set up [link to Google Drive / shared doc] so we can all see how each section is coming along.\n2. **Internal deadline:** Let's aim to have first drafts of every section done by **[date]**, which gives us time to review and edit before the real deadline on **[date]**.\n3. **Quick weekly check-in:** Maybe 15 minutes on [day/time], in person or on a call, just to see where everyone's at and whether anyone needs a hand.\n4. **Everyone reads the final version:** Before we submit, each of us reads the whole thing, so we're all happy with it and can answer questions on any part.\n\nIf you'd rather take a different section, or you know you've got a busy week coming up (exams, work, etc.), just reply and we'll sort it out. Could everyone let me know by **[day]** whether this split works?\n\nThanks, and looking forward to working with you all!\n\n[Your name]",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write an email to my group project members about dividing up the work fairly.",
+ "inputs": null,
+ "genre": "email",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 333
+}

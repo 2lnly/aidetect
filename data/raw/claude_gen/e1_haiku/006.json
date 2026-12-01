@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_haiku:006",
+ "batch": "e1_haiku",
+ "task": "006",
+ "text": "Should Homework Be Banned in Middle School?\n\nHomework is one of those things that everybody complains about but nobody really knows how to fix. In middle school, a lot of kids get piles of it every night, and some of us end up doing it until 10 or 11 pm. I think homework should not be banned completely, but middle schools should definitely cut back on it.\n\nThe first reason is sleep and stress. Middle schoolers are still growing, and they need enough rest to focus in class. When you have three hours of homework on top of a full school day and sports or clubs, something has to give, and it's usually sleep. My little brother in seventh grade cries sometimes because he's so behind, and that's not what school should feel like.\n\nSecond, a lot of homework is just busywork. Some teachers give twenty math problems when five would show whether you understand the topic. When the work is repetitive, students copy answers from each other or rush through it, so it doesn't actually help them learn. Quality matters more than quantity.\n\nOn the other hand, homework does have some benefits. It helps students practice what they learned, it teaches responsibility, and it gives parents a way to see what their kids are studying. Reading at home is especially important, because kids who read more tend to get better at writing and vocabulary. So banning homework totally might take away something useful.\n\nI think the best solution is to limit homework to around 20 to 30 minutes per subject, focus on meaningful assignments, and give students more time to finish work in class. Teachers could also make sure assignments are not all due on the same night. That way students still get practice without drowning in work.\n\nIn the end, homework is not the enemy, but too much of it is a problem. Middle school should be a time to build good habits, not to burn out. Cutting back would be a smart compromise.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Should homework be banned in middle school? Write a five-paragraph essay, I'm in 10th grade. Can you write it the way a normal 10th-grade student would? Not perfect.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 336
+}

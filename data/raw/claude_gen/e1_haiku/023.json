@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_haiku:023",
+ "batch": "e1_haiku",
+ "task": "023",
+ "text": "Is It Better to Ask More Than One Person for Advice?\n\nAnyone who has faced a big decision knows the feeling of wanting someone to just tell you what to do. I used to ask one person, usually my mom, and then go with whatever she said. But over the last couple of years I have started asking several people, and I think it has made my decisions better. In my view, asking more than one person is usually the smarter move, as long as you still make the final call yourself.\n\nThe biggest benefit is that different people notice different things. When I was deciding whether to switch schools, my mom focused on how far the new school was, my best friend focused on whether I'd still see her, and my older cousin, who went to a similar school, told me about the teachers. None of them gave me the whole picture alone, but together they covered almost everything I needed to think about. Hearing a range of views also helps you spot your own blind spots.\n\nAsking only one person can also be risky, because that person might have their own bias. A parent might want you to be safe, a friend might want you to stay close, and a teacher might push you toward what worked for them. When you hear from several people with different experiences, you can see which opinions are based on real knowledge and which are based on personal preference.\n\nOf course, there is a downside. Too many opinions can be overwhelming and confusing. Sometimes people contradict each other, and you can end up feeling more stuck than before. I learned to pick three or four people I trust, and to think about what each one actually knows about my situation, rather than trying to satisfy everyone.\n\nIn the end, the decision still belongs to you. Advice is helpful, but it is only information. Asking several people gives you more material to work with, and with a clear head you can choose what fits your own life best.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Is it better to ask more than one person for advice when making a decision? Write a persuasive essay, I'm in 12th grade. Casual tone please.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 345
+}

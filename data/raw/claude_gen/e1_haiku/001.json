@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_haiku:001",
+ "batch": "e1_haiku",
+ "task": "001",
+ "text": "Should Students Wear School Uniforms?\n\nIn my country, students do not wear uniform. Everyone wear what they want. When I come to this school, I see the uniform and I think it is very different. My opinion is that students should wear school uniforms, because it can help students in many ways.\n\nFirst, uniforms make everyone equal. When all students wear the same clothes, nobody can say another person is poor or rich by looking at their shirt. In my old school, some kids had new shoes every month and other kids had shoes with holes. The kids with holes felt bad and did not want to talk. With uniform, this problem is smaller.\n\nSecond, uniforms save time and money. In the morning, you do not need to think what to wear. You just put on the uniform and go. My mother says this is good because she does not need to buy many new clothes for school. Parents with many children especially can save a lot of money.\n\nThird, uniforms can help students focus on study. If everybody wear same clothes, students do not compare their clothes or try to show off. They can concentrate on learning and friends, not on fashion.\n\nSome people say uniforms take away freedom and makes students feel like robots. I understand this idea. Students want to express themselves. But they can still express themselves in other ways, like hobbies, music, art, and how they speak. The uniform is only for school, and after school they can wear whatever they like.\n\nIn conclusion, I think school uniforms are a good idea. They make students equal, save time and money, and help students focus. I hope more schools will use uniforms in the future.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "my english is not so good, write essay for class about: Should students wear school uniforms? Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 289
+}

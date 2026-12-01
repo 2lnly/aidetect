@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_haiku:010",
+ "batch": "e1_haiku",
+ "task": "010",
+ "text": "Should Students Need a B Average to Play Sports or Join Clubs?\n\nRight now at my school you can join almost any club or try out for any team without much checking on grades. Some teachers want to change that and require a B average to participate in sports or clubs. I understand why, because schoolwork should come first. But I don't think a B requirement is the right fix. It would probably hurt the students who need these activities the most.\n\nThe main argument for the rule is that school is the priority. If a student is failing classes, it makes sense to ask them to focus on academics before spending hours at practice. Some students use sports as an excuse to skip homework, and a grade requirement would push them to keep up. Having a goal to work toward could also motivate students who are not trying very hard.\n\nBut sports and clubs are often where struggling students find a sense of belonging. A kid who is bad at math might be great at debate, soccer, or art club, and those activities can give them confidence and friends. If they lose that connection because their grades dipped, they may become even more disengaged. Many students who are behind in class need extra structure and support, and extracurriculars can provide it.\n\nA better option might be a support system instead of a punishment. Schools could require students with low grades to attend tutoring sessions while still allowing them to participate. That way the message is \"we will help you improve\" instead of \"you can't do the thing you love until your grades go up.\"\n\nSo I don't think a strict B average requirement is the best idea. Academics matter, but so does belonging. Schools should find ways to support students who are struggling rather than shutting them out of the activities that keep many of them in school.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Essay prompt from my teacher: \"Should students have to keep at least a B average to play sports or join clubs?\" About 250 words.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 319
+}

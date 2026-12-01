@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_haiku:022",
+ "batch": "e1_haiku",
+ "task": "022",
+ "text": "Summer Projects: Teacher-Designed or Student-Designed?\n\nEvery spring, students across the country receive summer assignments that will shape how they spend the months before the next school year. Some of these projects are carefully designed by teachers, while others allow students to choose their own topics. Although teacher-designed projects provide consistency and academic direction, student-designed projects are more likely to inspire genuine curiosity and independent thinking. Therefore, the most effective approach is one in which students design their own projects within clear guidelines set by teachers.\n\nThe main strength of teacher-designed projects is that they target specific skills. Educators know what students must master before the next grade, and they can create assignments that reinforce those competencies. A required reading list, for example, ensures that all students are exposed to the same core texts. Without such direction, summer could pass without meaningful academic growth, particularly for students who would otherwise avoid challenging work.\n\nNevertheless, assignments imposed without student input often produce disengagement. When students have no stake in a project, they tend to complete it superficially or leave it until the last minute. Student-designed projects, on the other hand, encourage ownership. A learner who chooses to investigate local ecosystems, for instance, must formulate questions, gather evidence, and reflect on results, all of which develop critical thinking and self-direction. These skills often prove more valuable in the long term than the specific content of any single assignment.\n\nA combined model addresses the weaknesses of each approach. Teachers could establish broad learning objectives, such as conducting an independent research project or producing a written analysis, while allowing students to select topics and methods. A brief proposal submitted for teacher approval would ensure accountability and quality without eliminating choice.\n\nIn conclusion, neither extreme serves students as well as a collaborative design. By combining teacher expertise with student interest, summer projects can become a meaningful opportunity for learning rather than an obligation to be endured.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a high school English essay (IB / AP level) responding to: Should summer projects be teacher-designed or student-designed?",
+ "inputs": null,
+ "genre": "school_essay:ib_hs",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 320
+}

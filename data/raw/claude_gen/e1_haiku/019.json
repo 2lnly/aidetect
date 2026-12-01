@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_haiku:019",
+ "batch": "e1_haiku",
+ "task": "019",
+ "text": "honestly i think summer projects should be student designed, at least partly. like the teacher can still set the basic stuff but the kid should get to pick the topic and how they do it. i'm not saying teachers are bad, they just don't always know what a kid is into.\n\nmy first year of college i had a summer thing before the semester started, and it was a packet of readings the professor picked. i didn't care about any of them. i read maybe half and skimmed the rest. if i had been allowed to pick something i actually wanted to learn about, like the history of video games or whatever, i probably would've read way more and remembered it better. people usually do the stuff they care about.\n\nbut also the teacher should give some structure, because if it's totally up to the student a lot of people would just do nothing. i know because my friend got to design her own project in high school and she basically watched netflix for three months and then wrote a paragraph the week before school started lol. so there has to be some kind of check, like a plan you have to submit and get approved.\n\nso my answer would be a mix. teachers set the goal (read a certain amount, make something to show what you learned), and students pick the actual topic and how they show it. that way you still learn stuff and you're not stuck with something boring.\n\ni guess it kind of depends on the student too. some people would do great with total freedom and some would need more guidance. but overall i think giving students more say makes the project actually worth doing.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "College composition essay: Should summer projects be teacher-designed or student-designed? Use an academic tone. Write it like a first-year college student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "school_essay:college",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 290
+}

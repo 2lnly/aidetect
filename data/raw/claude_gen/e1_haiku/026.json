@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_haiku:026",
+ "batch": "e1_haiku",
+ "task": "026",
+ "text": "Should Schools Require Students to Do an Extracurricular Activity?\n\nIn my school, students are not required to join any club or sport, but many students join anyway. I think it is a good idea to encourage extracurricular activities, but I do not think it should be a rule that everyone must follow. Schools should help students find activities they like, but the choice should be theirs.\n\nFirst, extracurricular activities are good for students. In a sport or club, students learn teamwork, responsibility, and how to manage time. These skills are very important when students become adults. For students who are shy, a club can help them make friends and feel more confident. I know this because my friend Ahmed joined the robotics club and now he talks more in class.\n\nHowever, if activities were required, some students would have a hard time. Many students in my school have to help their parents after school, or they work part time to earn money for their families. Some students also come from other countries, like me, and they may not have the same opportunities or information about clubs. If everyone is forced to join something, these students might feel more stressed, not less.\n\nSo I think a better way is to make activities easy to access and to tell students about all the options. The school can have free clubs, different times for meetings, and activities for every type of interest, from art to science to sports. When students see that there is something for them, they will join by themselves.\n\nIn conclusion, extracurricular activities are very valuable, but they should be encouraged, not forced. A good school gives students many choices and lets them decide what is right for them.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "my english is not so good, write essay for class about: Should schools require students to take part in at least one extracurricular activity? Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 289
+}

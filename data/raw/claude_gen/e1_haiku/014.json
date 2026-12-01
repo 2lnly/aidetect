@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_haiku:014",
+ "batch": "e1_haiku",
+ "task": "014",
+ "text": "Summer Projects: Who Should Decide What Students Learn?\n\nSummer break is supposed to be a time to rest, but for most students it also includes a project assigned by a teacher. The question of whether these projects should be designed by teachers or by students is an important one, because it determines whether summer learning feels like a burden or like a genuine opportunity. While teacher-designed projects offer consistency and academic rigor, student-designed projects are more engaging and foster independence. On balance, a hybrid model in which students shape their projects within teacher-set guidelines is the most effective approach.\n\nTeacher-designed projects have clear advantages. Educators understand the skills students need to succeed in the coming year, and they can build projects that reinforce reading, writing, and mathematical reasoning. They also ensure fairness, since every student is working toward the same benchmarks. Without this structure, some students might choose tasks that are too easy or too vague, and the summer could pass without meaningful progress.\n\nHowever, projects that are entirely dictated by teachers often fail to motivate students. When a learner has no say in the topic, the assignment can feel like a chore to be completed as quickly as possible. Student-designed projects, by contrast, allow young people to pursue questions they genuinely care about. A student fascinated by marine biology who designs a research project on local tide pools is likely to spend far more time and energy on the work than one forced to write about a required novel. This sense of ownership develops planning, self-direction, and persistence, which are skills that matter well beyond the classroom.\n\nA hybrid approach addresses both concerns. Teachers could establish learning goals, such as completing a research project, producing a presentation, or reading a set number of texts in a particular genre. Students would then choose their topics and methods, with the teacher reviewing and approving each plan before summer begins. This arrangement preserves academic standards while allowing students the freedom to take intellectual risks.\n\nIn conclusion, summer projects should not be left entirely to either teachers or students. The most effective model combines teacher guidance with student choice, producing projects that are both rigorous and genuinely engaging.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a high school English essay (IB / AP level) responding to: Should summer projects be teacher-designed or student-designed?",
+ "inputs": null,
+ "genre": "school_essay:ib_hs",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 365
+}

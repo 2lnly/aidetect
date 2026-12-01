@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_haiku:000",
+ "batch": "e1_haiku",
+ "task": "000",
+ "text": "# Are Young People Spending Too Much Time on Screens?\n\nLet's be honest, almost everyone my age has a phone that is basically glued to their hand. I check mine when I wake up, during lunch, and sometimes even when I'm supposed to be falling asleep. So when adults say kids spend too much time on screens, I get why they say it. But I don't think it's that simple, and I don't think the answer is as obvious as people make it sound.\n\nThe strongest argument for the \"too much screen time\" side is sleep. A lot of kids in middle school and high school stay up way too late scrolling, watching videos, or playing games. When you're tired, you can't focus in class, you get cranky, and you forget stuff. My friend Marcus pulls all-nighters on his tablet during the week and then falls asleep in math. That's a real problem, and it's not just a feeling. Doctors and sleep researchers have pointed out that bright screens late at night can mess with the body's natural sleep rhythm.\n\nScreens also take up time that could go to other things. Hours on a phone are hours not spent reading, playing outside, or hanging out with family. Some of the most fun things I've done were not on a screen, like building a go-kart with my cousins last summer. It's hard to remember those moments when your day is mostly little glowing rectangles.\n\nBut screens aren't only a waste of time. I use my phone to watch a chemistry channel that explained stuff better than my teacher did, and I've learned a ton of random history from documentaries. Online, I've also found people who share my weird hobbies, like making stop-motion animation, when nobody at my school does that. For kids who feel alone or who live in small towns, screens can be a lifeline.\n\nI think the real issue isn't screen time itself, it's what the screen time replaces. If you're watching a good show or talking with friends online, that's different from doom-scrolling until three in the morning. The problem is that apps are designed to keep you hooked, so it takes real effort to stop. That's why I think kids need some help, like phones put away at night and family rules about when devices are allowed.\n\nSo yes, young people do spend too much time on screens, at least a lot of us. But the answer isn't to ban everything. It's to be smarter about how we use them and to make sure screens don't push out sleep, exercise, and real-life connection. That seems like something we can actually do.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Do young people today spend too much time on screens? Write an argumentative essay, I'm in 7th grade. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 444
+}

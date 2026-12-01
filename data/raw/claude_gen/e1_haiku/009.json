@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_haiku:009",
+ "batch": "e1_haiku",
+ "task": "009",
+ "text": "Should Students Wear School Uniforms?\n\nEvery year, the debate about school uniforms comes back, and every year people argue about freedom versus order without ever reaching a clear answer. As an eighth grader, I think uniforms are a good idea for most schools. They reduce bullying based on clothing, they cut down on the pressure to keep up with expensive trends, and they make mornings less stressful. The main objection is that uniforms limit self-expression, but that concern is smaller than it seems.\n\nThe biggest benefit is that uniforms take away a major source of social pressure. Right now, many kids get teased for wearing the wrong brand of sneakers or for not having the newest jacket. A uniform puts everyone on the same level, so students are judged more by who they are than by what their parents can afford. Schools that have adopted uniforms often report fewer fights and less bullying, which suggests the policy has real effects.\n\nUniforms also help families. Clothes for school can be expensive, and some parents are stretched thin trying to buy the latest styles for their kids. A simple uniform policy means fewer shopping trips and less money spent on clothes that will be outgrown in a year. For families with several children, the savings can add up quickly.\n\nPeople who oppose uniforms say they stop students from expressing their identity, and that is a fair point. Clothing is one way teenagers figure out who they are. However, students still have plenty of ways to show personality, through hairstyles, accessories, hobbies, and the way they talk and act. Uniforms only control what you wear during school hours, not what kind of person you are.\n\nIn the end, I believe school uniforms make schools safer and more fair, and they make life easier for students and parents. I would support a policy that requires them, as long as schools allow reasonable room for personal style.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Should students wear school uniforms? Write a persuasive essay, I'm in 8th grade.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 322
+}

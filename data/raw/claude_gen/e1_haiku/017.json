@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_haiku:017",
+ "batch": "e1_haiku",
+ "task": "017",
+ "text": "Should Students Use Phones During School?\n\nIn my school, the phone rule is always changing. Sometimes teachers let us use them for research, and sometimes they make us put them in a box at the front of the room. For me, students should not use phones during class time, but they should be allowed to have them during breaks and lunch. I think this is the best way to balance learning and freedom.\n\nFirst, phones take attention away from the lesson. When my phone is on my desk, I keep looking at it even when I don't want to. A message from a friend or a notification from a game is very hard to ignore. In my math class, I saw many students watching videos under the desk while the teacher was explaining fractions. They missed important things, and then they were confused on the test. Taking phones away during lessons helps students focus on what the teacher is saying.\n\nSecond, phones can be useful in emergencies. If something bad happens, like an accident on the way to school or a family problem, students need to contact their parents. So I think students should keep phones in their bags, but turned off during class. This way they are safe, but they are not distracted.\n\nSome people say phones are needed for learning because we can use translators and dictionaries. This is true, and it is good for students like me who are still learning English. But the teacher can decide when to use phones for work. The problem is when students use them for fun without permission.\n\nIn conclusion, I believe phones should be kept away during classes, but students can use them at lunch and breaks. This rule helps students learn better and still keeps them connected to their families.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "my english is not so good, write essay for class about: Should students be allowed to use their phones during school? Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 301
+}

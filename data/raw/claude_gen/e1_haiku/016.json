@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_haiku:016",
+ "batch": "e1_haiku",
+ "task": "016",
+ "text": "Should the School Day Start Later?\n\nEvery morning I wake up at 6 am, and by second period my brain feels like it's still in bed. I'm not the only one. Most of my friends are the same way, and a lot of them fall asleep in class. That's why I think the school day should start later. It's not about being lazy. It's about how teenagers' bodies actually work.\n\nDuring puberty, teenagers' internal clocks shift. We naturally fall asleep later at night and wake up later in the morning. This is not something we can just decide to change. When schools start at 7:30 or earlier, many students are running on five or six hours of sleep, which is not enough for growing bodies. I've read that doctors recommend teens get around eight to ten hours a night, and almost nobody at my school gets that.\n\nSome people argue that a later start would mess up after-school activities and jobs. That's a fair concern. Sports practices and part-time jobs would need to be rescheduled, and busy parents would have to figure out childcare. But other districts that have moved their start times later have reported that students were more alert and had fewer attendance problems. The schedule can be adjusted if people are willing to plan for it.\n\nI also think students would benefit in ways that are easy to miss. When you're not exhausted, you're less likely to get sick, less irritable, and more able to handle stress. Good sleep also helps memory, which means better grades in the long run, not just more yawning in math class.\n\nSo I think the school day should start around 8:30 or 9. It would take some planning, but the payoff would be huge. Students would be healthier, more focused, and honestly a lot less grumpy.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an essay for my grade 10 English class. Prompt: Should the school day start later? Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 305
+}

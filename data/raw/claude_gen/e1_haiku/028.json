@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_haiku:028",
+ "batch": "e1_haiku",
+ "task": "028",
+ "text": "Should Junk Food Be Sold in School Cafeterias?\n\nWalk into any school cafeteria at lunchtime and you will see the same things on the tray: chicken nuggets, fries, chips, and a chocolate milk. Some people think this is normal, but I think it is a real problem. Junk food should not be sold in school cafeterias. Schools are supposed to help kids grow up healthy and learn good habits, and selling candy and soda right next to the healthy options makes that much harder.\n\nThe first reason is health. Kids who eat a lot of sugar and salty snacks tend to have more energy crashes, trouble focusing, and long-term health risks like obesity and diabetes. Since many students eat at school every day, the cafeteria has a huge influence on what they eat. If the most convenient food is pizza and cookies, that is what most kids will choose. Removing junk food would change the default, and that can make a big difference.\n\nPeople argue that students should have the freedom to choose, and that banning junk food would just make kids buy it somewhere else. That is a fair point. But schools already limit many choices for students, like what time they eat and what they can wear. Also, most kids do not bring money every day, so the cafeteria is their main option. Taking junk food out does not stop anyone from eating it at home; it just makes healthy food the easy option at school.\n\nAnother concern is money. Schools make profit from vending machines and snack sales, and some worry that removing them would cost too much. However, many schools have found that healthy meals can be profitable too, especially when they are popular and well made. Some districts that changed their menus reported that students were eating more fruit and vegetables, and fewer kids were leaving food on their trays.\n\nOverall, I believe junk food should be taken out of school cafeterias. It would help students stay healthier, focus better in class, and form better habits for life. Schools should make healthy food tasty and easy to get, and let the junk food stay at home.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Should junk food be sold in school cafeterias? Write an argumentative essay, I'm in 12th grade. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 361
+}

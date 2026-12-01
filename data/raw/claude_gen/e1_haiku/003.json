@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_haiku:003",
+ "batch": "e1_haiku",
+ "task": "003",
+ "text": "okay so for this one we had to write about a time we had to make a difficult choice, and honestly the first thing that came to mind was the summer I almost quit the swim team.\n\nSo it was last year, right before the big regional meet. I'd been swimming since I was like eight, and I was getting really burnt out. Practice was at 5:30 every morning and I was tired all the time. My grades were slipping and I barely saw my friends. My parents were kind of split on it. My mom said I should stick it out because I'd put so much time in, and my dad said it's my call because it's my life.\n\nI spent a whole week going back and forth. Quitting felt like admitting I failed, which is dumb now that I think about it. But I also kept thinking about how I hated waking up and how I'd stopped enjoying the water. At some point I just sat down with my coach and told him how I felt. I was kind of scared he'd be mad, but he actually said he'd noticed I'd been off for a while and that it was okay to take a break.\n\nIn the end I decided to step back from the team but not quit completely. I switched to one practice a week and mostly just swam for fun. I didn't go to regionals. Some people on the team were disappointed and I kind of was too. But my grades came back up, I started hanging out with my friends again, and honestly I sleep way better.\n\nI don't know if it was the right choice for everybody, but it was the right one for me. Sometimes the hard choice is the one where you stop doing something just because you think you're supposed to keep going. I learned that it's okay to change your mind, even when it's inconvenient, and that it's worth it to listen to what you actually need.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an essay for my grade 12 English class. Prompt: Write about a time you had to make a difficult choice. keep it chill and informal",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 338
+}

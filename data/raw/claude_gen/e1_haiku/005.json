@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_haiku:005",
+ "batch": "e1_haiku",
+ "task": "005",
+ "text": "The Person Who Changed How I See Things\n\nWhen I think about someone who has had a major influence on my life, my mind goes straight to my grandmother, Rosa. She is not famous, and she would be the first to say that she never did anything extraordinary. But she taught me more about patience, resilience, and kindness than anyone else I have known.\n\nMy grandmother raised four children on a factory worker's salary after my grandfather passed away when my mother was only twelve. I have heard stories about the years when they had very little, and how she would stretch a single chicken across a week of meals. She never complained in front of us. Instead, she made sure that every one of her children finished school, and she did it with a quiet determination that I still find astonishing.\n\nHer influence on me became clear when I was struggling in my first year of middle school. I was failing math, and I was convinced I was just \"not a math person.\" I came to her house crying one afternoon, and instead of telling me it would be fine, she sat down with me at her kitchen table and worked through the same problems again and again, until I understood them. She told me that nobody is born knowing something, and that the only real failure is giving up before you have tried every way forward. That lesson has followed me ever since. I still carry it into every difficult class and every challenge I face.\n\nShe has also shown me what it means to take care of others without expecting anything in return. Every Sunday she cooks for neighbors who live alone, and she remembers their birthdays and their children's names. When I asked her why she works so hard for people who are not even family, she simply said, \"Because someone did it for me once.\" That answer changed the way I think about community and responsibility.\n\nLooking back, I realize that the most powerful influences in our lives are often the quietest ones. My grandmother has never given a speech or won an award, but her steady example has shaped who I am. I hope that someday I can offer even a fraction of the patience and generosity she has given me.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an essay for my grade 12 English class. Prompt: Describe a person who has had a big influence on your life.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 387
+}

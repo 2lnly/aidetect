@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_haiku:004",
+ "batch": "e1_haiku",
+ "task": "004",
+ "text": "Choosing the Harder Path: A Lesson in Integrity\n\nEvery decision carries a weight that is not always visible at the time it is made. Some choices appear trivial, while others demand that a person confront competing loyalties, uncertain outcomes, and the discomfort of disappointing someone. The most difficult choice I have faced was whether to report a friend for cheating on a major examination, a decision that tested my understanding of loyalty, fairness, and personal responsibility.\n\nThe situation arose during the midterm examinations in my junior year. I walked past a classmate's desk during the exam and noticed that she had a small sheet of notes hidden beneath her calculator. She had been my closest friend since the sixth grade, and we had shared nearly everything, from childhood secrets to late-night conversations about our futures. When she glanced up and saw me looking, the expression on her face made it clear that she understood the gravity of what she had done. Our eyes met, and I continued walking to my seat with a knot forming in my stomach.\n\nFor the next several days I weighed the options carefully. On one hand, reporting her would almost certainly damage our friendship, and it might cost her a place in the advanced program she had worked so hard to join. On the other hand, remaining silent meant that other students who had studied honestly would be placed at a disadvantage. I also recognized that my silence would make me complicit, even if I had not taken the test myself. The question was not simply whether I wanted to protect my friend, but whether I was willing to accept a version of our friendship built on a compromised foundation.\n\nIn the end, I chose to speak with the teacher, though I did so privately and without exaggeration. I described exactly what I had seen and nothing more. The consequences were painful. My friend received a failing mark on the exam and a formal warning, and for several months our relationship was strained. Yet, over time, she acknowledged that she had been under enormous pressure from her family and that she had been wrong to cheat. We eventually rebuilt our friendship on more honest terms.\n\nThis experience taught me that difficult choices rarely offer a painless solution. Doing the right thing often costs something real, whether it is comfort, reputation, or a relationship. However, I have come to believe that integrity is measured precisely in those moments when the easy path is available and the consequences of the harder one are frightening. The choice I made was not comfortable, but it allowed me to live with myself, and it reminded me that honesty is a form of respect for everyone who plays by the rules.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a high school English essay (IB / AP level) responding to: Write about a time you had to make a difficult choice.",
+ "inputs": null,
+ "genre": "school_essay:ib_hs",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 460
+}

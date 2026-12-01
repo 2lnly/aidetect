@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_haiku:025",
+ "batch": "e1_haiku",
+ "task": "025",
+ "text": "Should Schools Require Extracurricular Activities?\n\nWhen I started sixth grade, I didn't think I'd like any clubs. I figured they'd be boring or a waste of time. But my teacher made me try the school garden club, and now I go every Tuesday. So I know from experience that activities can be good, but I'm not sure they should be required. I think schools should really encourage them, but making them mandatory might not work the way people hope.\n\nThe reason I think activities are important is that they help kids find out what they like. In class, we mostly learn the same things everyone else learns. In the garden club, I found out I'm kind of good at growing things, and I never would have known that from a worksheet. Activities also help kids make friends with people they might not meet otherwise, like older kids or kids from different classes.\n\nOn the other hand, forcing everyone to do one would probably make some kids miserable. Some kids have jobs after school, or they take care of younger siblings, or they just need time to rest. If they have to join something they don't want, they might just sign up for whatever is easiest and do the bare minimum. My cousin has to do a club at her school, and she picked chess club only because she could sit down the whole time.\n\nI think a better idea is to make lots of different options available, including things that are short and cheap, and then let students pick. Teachers could also make sure every kid knows about the choices. That way more students would get involved without feeling trapped.\n\nSo I don't think it should be required, but schools should definitely make activities easy to join and fun to try. Once kids find something they love, they usually stick with it on their own.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an essay for my grade 6 English class. Prompt: Should schools require students to take part in at least one extracurricular activity? Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 315
+}

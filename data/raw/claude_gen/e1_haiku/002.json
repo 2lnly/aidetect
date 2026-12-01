@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_haiku:002",
+ "batch": "e1_haiku",
+ "task": "002",
+ "text": "Group Work vs. Working Alone\n\nEver since elementary school, teachers have been pushing group projects on us, and honestly I have mixed feelings about them. Some of my best work came from groups, and some of my worst grades came from them too. So is it better to work in a group or alone? I think it depends on the task, but if I have to pick one for most school work, I would say working alone is usually better, mostly because you actually learn more.\n\nWhen you work alone, you have to do everything yourself. You read the whole text, you figure out your own argument, and you struggle with the hard parts. That struggle is annoying, but it's where the learning happens. In group projects I've noticed that one or two people end up doing most of the work while the others just put their name on it. Then the people doing the work learn more and the others learn almost nothing. It's not fair, and it doesn't really prepare anybody for real life.\n\nThat said, groups are useful for some things. Last year in biology we had to design an experiment, and my group came up with an idea I never would have thought of alone. Someone was really good at statistics, someone else was great at drawing diagrams, and we argued about stuff in a way that made everyone's thinking sharper. Group work teaches you how to explain your ideas to people who disagree with you, which is a skill you need at jobs and in college too.\n\nStill, I think the best approach is a mix. Brainstorming, for example, is often better in a group because more heads means more ideas. But when it comes to writing, solving hard problems, or really understanding a subject, working alone gives you the space to think without someone else steering you. Teachers could make group work more fair by giving each person a clear job and grading them separately.\n\nSo my answer is that working alone is generally better for deep learning, but groups have real value when you need different skills or fresh ideas. The smartest students know when to do each one.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a high school English essay (IB / AP level) responding to: Is it better to work in a group or alone? Write it like a high school student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "school_essay:ib_hs",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 366
+}

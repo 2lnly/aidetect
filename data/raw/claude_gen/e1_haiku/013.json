@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_haiku:013",
+ "batch": "e1_haiku",
+ "task": "013",
+ "text": "The Night I Had to Choose Between Two Futures\n\nAlmost every important decision I have made came with a moment where I wanted to take the easy way out, and the summer I turned seventeen was the time it mattered most. I had been offered a spot in a summer research program at a university three states away, and at the same time my grandfather needed help running his small hardware store, which he had owned for forty years. I had to choose between chasing my own ambitions and staying close to the family business that had supported us.\n\nOn paper, the research program was the obvious choice. It would look amazing on college applications, and I had been dreaming about science labs since I was twelve. But my grandfather had been having trouble with his heart, and the store was struggling. Every time I pictured leaving, I felt a mix of guilt and selfishness. It did not seem fair to walk away from someone who had given me so much.\n\nI spent a few nights lying awake, going over the pros and cons in my head. I talked with my parents, who told me that the decision was mine, but I could tell they were worried about both sides. Eventually I asked my grandfather what he wanted. He laughed and said that he would never forgive himself if I gave up something big just to babysit a cash register. That conversation was the turning point for me.\n\nI decided to take the research program, but I also made a plan to come home every other weekend and help with the store's books online. My grandfather was not thrilled at first, but he admitted that he was proud of me for going after what I wanted. The summer was exhausting, and there were days I doubted my choice, but I learned more in those eight weeks than I had in the previous year.\n\nLooking back, the hardest part was not the decision itself but accepting that I could not make everyone happy. I learned that difficult choices often involve loss, and that the most respectful thing I could do was be honest about what I wanted and why. My grandfather still runs the store, and I still visit it often. I think of that summer as the moment I realized that I could honor the people who shaped me while also building my own path.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an argumentative essay for my AP Language class: Write about a time you had to make a difficult choice. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "school_essay:ib_hs",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 405
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_haiku:020",
+ "batch": "e1_haiku",
+ "task": "020",
+ "text": "# Are Young People Spending Too Much Time on Screens?\n\nOkay so this is kind of a big question, but I think the honest answer is yes, a lot of kids spend way too much time on screens. I'm in 6th grade and I see it every day. People are on their tablets at breakfast, on their phones in the car, and playing games during every free minute at school. It's not like everyone is doing something terrible, but it does take over a lot of time that could be used for other stuff.\n\nThe biggest problem I see is sleep. My friend Dana texts me at like midnight every single night, and then she is always super tired in the morning. When you look at a bright screen late at night, it makes it harder to fall asleep, and that's not good for kids who are still growing. My mom says kids my age need about nine or ten hours of sleep and most of my friends are getting way less than that.\n\nScreens also replace stuff that's actually fun. Last summer my neighbors and I built a fort out of old boards and blankets in the backyard, and we spent almost the whole day out there. I don't think we would have done that if we'd been playing video games all day. Going outside is just better sometimes, and you learn things like teamwork and problem-solving without even noticing.\n\nBut I don't think screens are all bad. I watch science videos on YouTube sometimes and I learned how volcanoes work from one, which helped me on a test. My grandma also uses video calls to see us when she lives far away, so that's a good use of screens too.\n\nI think the answer is that kids need limits. Phones should be put away at night, and there should be time every day to play outside or read a book. That way screens can still be useful without taking over everything.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Do young people today spend too much time on screens? Write a persuasive essay, I'm in 6th grade. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 333
+}

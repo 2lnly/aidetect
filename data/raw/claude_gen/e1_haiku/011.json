@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_haiku:011",
+ "batch": "e1_haiku",
+ "task": "011",
+ "text": "Should Students Be Allowed to Choose Their Own Classes?\n\nIn my school, students choose some of their classes, but many classes are decided for them. I think students should be allowed to choose more of their classes. When students pick what they study, they are more interested, they work harder, and they learn things they will need in the future.\n\nFirst, when students choose a class, they usually want to learn it. For example, if a student likes music, they will be happy to take a music class. If they are forced to take a subject they do not like, they might not pay attention or might not try. Interest makes learning easier. Students who want to be in the class are also more likely to finish their homework.\n\nSecond, choosing classes helps students plan for their future. Some students want to be doctors, some want to be artists, and some want to be engineers. If they can take classes that connect to their goals, they will be better prepared when they go to college or start a job. It also helps them find out what they like and what they are good at.\n\nSome people say students are too young to make these choices. They think students might pick easy classes or make mistakes. This is true sometimes. But schools can give advice and counseling to help students choose. Students can still have required classes like math and English, and only choose extra classes like art, computer science, or foreign languages.\n\nIn conclusion, I believe students should have more choice in their classes. It makes learning more interesting and helps students prepare for their future. With good guidance from teachers and counselors, students can make smart decisions about their education.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "my english is not so good, write essay for class about: Should students be allowed to choose their own classes?",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 291
+}

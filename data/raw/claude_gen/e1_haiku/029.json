@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_haiku:029",
+ "batch": "e1_haiku",
+ "task": "029",
+ "text": "Should Students Be Allowed to Choose Their Own Classes?\n\nIn my school, we have some choice about our classes, but not very much. Everyone must take math, science, English, and history. We can choose one or two electives, like art or music, and that is all. I think students should be allowed to choose more classes than that. When students pick subjects they like, they learn better, and they also get ready for the future.\n\nThe first reason is that students learn better when they are interested. I am learning English now, and it is hard, but I am more motivated in my English class because I like reading stories. In math, it is harder for me because I do not like it as much. If I could choose an extra class, like a coding class or a drama class, I think I would work harder because I would enjoy it. Interest makes the work feel easier.\n\nThe second reason is that choosing classes helps students think about their future. Some students want to be doctors, some want to be musicians, and some want to be mechanics. If they can take classes that match their dream, they can start building skills early. It also helps them figure out what they are good at, which can be hard to know when you are only twelve or thirteen.\n\nSome teachers worry that students will choose only easy classes. This could happen, and that is why the school should have a counselor who helps students plan. The core classes, like math and English, should still be required because everyone needs those. But for the extra classes, students should have a real choice.\n\nIn conclusion, I think students should have more freedom to choose their classes. It can make school more interesting, help us prepare for our future, and make us want to learn. With good guidance, students can make smart choices.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "I am English learner in grade 8. Please write my essay: Should students be allowed to choose their own classes? make it sound like a 8th-grade English-learner student wrote it",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 318
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_haiku:012",
+ "batch": "e1_haiku",
+ "task": "012",
+ "text": "should students have to do community service?\n\nok so this is the topic for my english class and honestly i went back and forth on it a lot. my first reaction was \"no way, that's forced,\" but after thinking about it i kinda changed my mind. so here's where i ended up.\n\nthe big thing for me is that a lot of us never leave our little bubble. like, i live in a neighborhood where everybody looks the same and has the same kind of life. my cousin volunteered at a food bank last year and she came back saying she had no idea how many families in our city struggle to get groceries. that kind of stuff hits different when you actually see it. community service could help kids see people they'd never meet otherwise.\n\nalso it looks good on college stuff, which i know sounds super shallow, but it's true. colleges want to see that you did something outside of just grades.\n\nnow the counterargument is kind of valid though. if you make it mandatory, a lot of people just do it to check a box and they resent it. my brother had to do hours for his school and he spent most of it on his phone at the shelter. so making it required might actually backfire. like the whole point is that you care, and you can't force caring.\n\ni think maybe the answer is that schools should encourage it and make it easy to find something you're into, instead of forcing everyone into the same thing. like if you love animals you can help at a shelter, if you're into coding you can teach old people how to use email, whatever. the choice part is what makes it meaningful.\n\nso yeah, not required, but definitely something schools should push hard for. idk, that's where i landed.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an essay for my grade 12 English class. Prompt: Should students be required to do community service? keep it chill and informal",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 311
+}

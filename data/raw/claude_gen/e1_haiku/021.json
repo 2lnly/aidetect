@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_haiku:021",
+ "batch": "e1_haiku",
+ "task": "021",
+ "text": "Phones in School: Should We Be Allowed to Use Them?\n\nIn my country, we did not have phones in school. When I moved here, I was surprised that everyone has phone in their pocket, even in class. Now I am 12th grade, and I think about this question a lot. My answer is that students should be allowed to use phones during school, but only for certain things, like learning and emergencies. Not for games or social media.\n\nThe first reason is that phones are very useful for learning. When I first came here, I did not understand a lot of English words. I used my phone to translate and it help me a lot in biology class. Also, many teachers use apps for homework and quizzes, and students cannot do them without phones. If phones are completely banned, students like me lose a tool that could help us learn.\n\nSecond, phones keep students safe and connected. If there is a problem at home or an emergency, students need to call their family. For students who take the bus or walk home alone, a phone can be important. Some parents feel much better when they can text their children during the day.\n\nBut I also see the problem. Many students use their phones for TikTok and games during lessons, and the teachers get very frustrated. This is not fair to the students who want to learn. So I think the best rule is that phones are allowed in class only when the teacher says it is OK. At lunch and in the hallway, students can use them freely.\n\nIn conclusion, phones can be helpful in school, especially for language learners. But they need rules so that they help students learn instead of distracting them. A balance is the best way.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an essay like an ESL student in grade 12 would write it. Topic: Should students be allowed to use their phones during school? Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 300
+}
