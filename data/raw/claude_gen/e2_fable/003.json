@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_fable:003",
+ "batch": "e2_fable",
+ "task": "003",
+ "text": "**Do Young People Today Spend Too Much Time on Screens?**\n\nNowadays, almost every teenager has a smartphone. When I go in the bus in the morning, I see that everybody is looking down to the screen and nobody is talking. In my opinion, young people today spend too much time on screens, and this is a problem for our health and for our relationships. However, I also think screens are not only bad, and we need to find a balance.\n\nFirst of all, too much screen time is bad for the health. Many of my classmates go to sleep very late because they watch videos or play games until 1 or 2 in the night. Next day they are tired in class and they cannot concentrate. I know this because it happened to me also. Last year I was using my phone every night in the bed, and my grades in mathematics went down. The doctors say that the light from the screen makes the brain think it is still day, so it is more difficult to fall asleep. Also, when we sit many hours with the phone, we do not do sport and our eyes and back get hurt.\n\nSecond, screens change how young people communicate with each other. In my country, before I moved here, we were playing outside with the neighbors every day after school. Now I see that many teenagers prefer to send messages than to meet in real life. Even when friends are together in a restaurant, each one is looking on his own phone. I think this is sad. When you talk with someone face to face, you can see his emotions and you understand him better. In a message it is easy to have misunderstanding.\n\nOn the other hand, I must say that screens have also good sides. For me, as a student who is learning English, the phone helps me a lot. I use it for translate the words I don't know, and I watch videos in English to improve my listening. I also talk with my grandmother and my cousins who live far away, and without the screen I could not see their faces. So it is not correct to say that all screen time is a waste of time. It depends what you do with it.\n\nIn conclusion, I believe that young people spend too much time on screens, specially for social media and games. This has bad effects on the sleep, the health and the friendships. But screens are also useful for studying and for keeping contact with family. I think the best solution is that teenagers make a limit for themselves, for example two hours per day for fun, and that parents help them with this. If we control the screen and the screen does not control us, we can enjoy the technology without problems.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an essay like an ESL student in grade 11 would write it. Topic: Do young people today spend too much time on screens?",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 477
+}

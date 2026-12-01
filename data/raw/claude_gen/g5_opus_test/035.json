@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_opus_test:035",
+ "batch": "g5_opus_test",
+ "task": "035",
+ "text": "Honestly, you're in good company here. Pretty much everyone struggles with this, and the fact that you're asking means you're already more self-aware about it than most people.\n\nA few things that actually helped me (after years of pulling all-nighters I swore I'd never do again):\n\n**Make the first step stupidly small.** \"Write my essay\" is a terrible to-do item because your brain sees it as this huge vague monster. \"Open the doc and write one bad sentence\" is way easier to start. Once you've started, keeping going is usually much less painful than starting was.\n\n**Set a timer for 25 minutes.** This is basically the Pomodoro thing. Tell yourself you only have to work until the timer goes off, then you can take a break guilt-free. Half the time you'll just keep going because you're already in it.\n\n**Get your phone out of the room.** Not face down on the desk. Out of the room. I know it sounds dramatic but it makes a ridiculous difference. If you work on a laptop, a site blocker (Cold Turkey, Freedom, LeechBlock, whatever) helps too.\n\n**Figure out what you're actually avoiding.** A lot of procrastination isn't laziness, it's that the task feels confusing or you're worried it won't be good enough. If you're stuck because you don't get the assignment, email the teacher or ask a classmate. If it's perfectionism, give yourself permission to write a garbage first draft. You can't edit a blank page.\n\n**Make fake deadlines.** If something's due Friday, decide your \"real\" deadline is Wednesday and tell a friend so they can bug you about it. Working with someone else in the room (or on a video call) also helps a lot for some people, even if you're doing totally different stuff.\n\n**Don't wait to feel motivated.** This was the big one for me. Motivation usually shows up *after* you start, not before. If you wait until you feel like doing it, you'll be waiting until 11pm the night before.\n\nAnd go easy on yourself when you slip up. Beating yourself up about procrastinating just makes the task feel worse, which makes you want to avoid it more. Just start again with the next small step.\n\nGood luck, you've got this!",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Someone on a forum asked: \"How do I stop procrastinating on assignments?\" Write a helpful reply. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 372
+}

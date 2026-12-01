@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_fable:017",
+ "batch": "e1_fable",
+ "task": "017",
+ "text": "Phones and Driving\n\nToday everybody has a phone and uses it all the time, also in the car. I see it every day when I walk to school. The drivers are stopped in the red light and they look down to the phone, and sometimes the light is green already and they don't move. My opinion is that drivers should not be allowed to use their phones while they are driving. It is too much dangerous.\n\nFirst, driving needs all your attention. I am learning to drive now with my uncle, and I can tell you it is not easy. You have to watch the mirrors, the speed, the other cars, the signs, the people who cross the street. Even without phone I make mistakes. If I look at a message for only three or four seconds, the car is still moving and in this time anything can happen. A kid can run in the street, or the car in front can stop. My driving teacher in the class said that at high speed the car travels like one football field in five seconds. Imagine to drive this distance with closed eyes. This is the same as texting.\n\nSecond, when a driver use the phone, he is not only risking his own life. This is what makes me more angry. If someone wants to do dangerous things alone, okay, is his problem. But in the road there are other people that did nothing wrong. In my country a neighbor of my family was hit by a car when he was on his bicycle, because the driver was writing a message. He was in the hospital for two months and he still doesn't walk normal. The driver said \"sorry, I didn't see him.\" But sorry don't fix a leg.\n\nSome people say they need the phone for the map, or for emergency. I think this is true a little bit. The GPS is useful, I can't say no. But you can put the address before you start to drive and put the phone in a holder, and just listen the voice. And for emergency, you can stop the car in a safe place and then call. It takes only one minute. Also now many cars have the system for talk without hands. So there is not really a good excuse to have the phone in your hand.\n\nOther people say \"I am a good driver, I can do two things.\" I think everybody believes this about himself until the accident happens. Nobody thinks he is the bad driver.\n\nTo finish, I believe the law should not allow drivers to use phones in the hand while driving, and the police should give big fines for it. No message is so important. The person who sent it can wait ten minutes for the answer, but a life can not come back.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "I am English learner in grade 11. Please write my essay: Should drivers be allowed to use their phones while driving? Write it like a 11th-grade English-learner student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 478
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_opus_test:005",
+ "batch": "g5_opus_test",
+ "task": "005",
+ "text": "Protein synthesis takes place in two stages: transcription and translation.\n\n**Transcription (in the nucleus)**\n\n1. The enzyme RNA polymerase binds to the DNA at the start of a gene. The DNA unwinds and the hydrogen bonds between complementary bases break, separating the two strands.\n2. Only one strand, the template (antisense) strand, is copied. Free RNA nucleotides line up opposite the exposed bases by complementary base pairing (A with U, T with A, C with G, G with C).\n3. RNA polymerase joins the RNA nucleotides together by forming phosphodiester bonds, producing a single-stranded molecule of mRNA.\n4. In eukaryotes, the pre-mRNA is spliced to remove introns. The mature mRNA then leaves the nucleus through a nuclear pore and moves to a ribosome in the cytoplasm.\n\n**Translation (at the ribosome)**\n\n5. The mRNA attaches to a ribosome, which reads the sequence one codon (three bases) at a time, beginning at the start codon AUG.\n6. tRNA molecules, each carrying a specific amino acid, bring amino acids to the ribosome. Each tRNA has an anticodon that pairs with the complementary codon on the mRNA, so amino acids are added in the order specified by the mRNA.\n7. The ribosome holds two tRNA molecules at a time, and a peptide bond forms between their adjacent amino acids in a condensation reaction.\n8. The ribosome moves along the mRNA to the next codon. The first tRNA is released and can pick up another amino acid. This continues, lengthening the polypeptide chain, until a stop codon is reached and the completed polypeptide is released.\n\n---\n\n*Tip: this covers more than six marking points on purpose. Mark schemes for \"describe\" questions usually award one mark per correct point up to the maximum, so covering both stages in sequence is the safest way to pick up all six.*",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Answer this exam question: Describe the process of protein synthesis. (6 marks)",
+ "inputs": null,
+ "genre": "exam",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 302
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_fable:001",
+ "batch": "e1_fable",
+ "task": "001",
+ "text": "**Why School Should Start Later**\n\nEvery weekday morning, my alarm goes off at 6:15, and it feels like the middle of the night. I drag myself out of bed, eat half a bowl of cereal, and sit through first period with my eyes barely open. I am not the only one. Lots of students feel this way, and that is why I believe the school day should start later.\n\nThe first reason is that kids need more sleep than they are getting. Doctors say that students our age need about nine to eleven hours of sleep each night. If school starts at 7:45 and you have to wake up at 6:15, you would need to be asleep by 9:00 to get enough. That is hard to do when you have homework, dinner, chores, and sports practice. As kids get older, their bodies also start to feel sleepy later at night, so going to bed early does not always work even if they try.\n\nThe second reason is that students learn better when they are awake and alert. When I am tired, I read the same sentence three times and still do not know what it said. It is harder to pay attention, remember things, and do well on tests. Some schools that moved their start time later found that grades went up and fewer students were late or absent. If school is supposed to help us learn, it makes sense to have it at a time when our brains are ready.\n\nThe third reason is that a later start would be better for our health and our moods. Kids who do not get enough sleep get sick more often and feel grumpy or stressed. With a later start, students would have time to eat a real breakfast instead of rushing out the door. We would come to school in a better mood, which would make the day nicer for teachers too.\n\nSome people say that starting later means school would end later, and there would be less time for sports and homework. That is true, but I think it is worth it. Starting just 45 minutes later would still leave time in the afternoon, and students would get their homework done faster because they would not be so tired.\n\nIn conclusion, starting school later would help students get more sleep, learn more, and feel healthier and happier. Schools should want students who are ready to learn, not students who are half asleep. A later start time is a simple change that could make a big difference.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an essay for my grade 6 English class. Prompt: Should the school day start later?",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 426
+}

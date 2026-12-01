@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_fable:010",
+ "batch": "e1_fable",
+ "task": "010",
+ "text": "Group Work or Alone\n\nIn school the teachers always say \"ok class, today we work in groups.\" Some students are happy when they hear this and some students are not. I am the second kind. I think it is better to work alone, most of the time, and I will explain why.\n\nThe first reason is in a group not everybody work the same. Last month in science class we had a project about volcano. We were four people. One boy did nothing, he just was on his phone, and one girl was absent two days. So me and my friend Daniela did almost everything. But in the end all four people got the same grade. I was angry about this because it is not fair. When I work alone, the grade is mine. If it is good, is because of me, and if it is bad, also because of me.\n\nThe second reason is about my English. When I am in a group with students who speak English very good, they talk so fast and I can't follow all. Sometimes I have a idea but when I find the words to say it, they already are talking about other thing. So I stay quiet and they think I don't have ideas. When I work alone I can take my time. I can use the translator, I can read the question three times and nobody is waiting for me.\n\nAlso alone I can concentrate more. In groups people start to talk about other stuff, like what happened in the weekend or some video. It is fun but then the time is finish and we didn't do nothing.\n\nBut I have to say group work is not always bad. Sometimes I don't understand the homework and a classmate explain me in a easy way, more easy than the teacher. And my mom says that in a job you must to work with other people, you can't choose. She works in a restaurant and she says if one person don't do his part, everybody have problems, so you need to learn how to work together. I think she is right about that.\n\nSo my opinion is that working alone is better for learning and for grades, but working in group is good for practice to be with people. If I can choose, I choose alone. But maybe sometimes the teacher should put us in groups anyway, only please not with the boy with the phone.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an essay like an ESL student in grade 10 would write it. Topic: Is it better to work in a group or alone? Write it like a 10th-grade English-learner student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 413
+}

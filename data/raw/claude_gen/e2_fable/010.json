@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_fable:010",
+ "batch": "e2_fable",
+ "task": "010",
+ "text": "**Should Students Be Allowed to Use Their Phones During School?**\n\nImagine you are in math class and your teacher is explaining fractions. Suddenly, a phone buzzes in someone's pocket. Half the class turns to look, and the teacher has to stop the lesson. This happens in schools every day. I believe students should not be allowed to use their phones during class, but they should be allowed to use them at lunch and in emergencies.\n\nThe first reason is that phones are distracting. When a phone is in your hand or even on your desk, it is hard to think about anything else. A message from a friend or a new video seems more exciting than a lesson on fractions. If students are looking at their phones, they miss what the teacher is saying, and then they do not understand their homework. Phones can also distract other students who are trying to pay attention.\n\nThe second reason is that school is a place to spend time with other people. At recess and in group work, we learn how to talk, share, and solve problems together. If everyone is staring at a screen, nobody is talking. I have seen kids sit right next to each other and not say one word because they were both playing games. Without phones in class, students make more friends and learn to work as a team.\n\nHowever, phones are not all bad. Many parents want their children to have a phone so they can call if something goes wrong. A student might need to tell a parent that practice ended early or that they forgot their lunch. That is why I think phones should be allowed at school, as long as they stay in backpacks or lockers during class. Students could use them at lunch or after the last bell. In a real emergency, a student could ask the teacher for permission.\n\nIn conclusion, phones should not be used during class because they distract students and get in the way of learning and friendships. But students should be able to keep them put away and use them at the right times. This rule would be fair to everyone. Students could stay safe and connected with their families, and classrooms could stay focused on learning.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an essay for my grade 6 English class. Prompt: Should students be allowed to use their phones during school?",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 379
+}

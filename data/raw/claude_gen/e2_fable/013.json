@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_fable:013",
+ "batch": "e2_fable",
+ "task": "013",
+ "text": "**A Few Close Friends or Many Friends?**\n\nSome people seem to know everyone in the hallway, while others stick with the same two or three people every day. Both kinds of people can be happy, but I believe one way is better. Having a few close friends is better than having many friends because close friends know you well, you can trust them, and you have enough time to keep the friendship strong.\n\nFirst, close friends really know you. When you have only a few friends, you spend a lot of time together, so you learn about each other's families, favorite things, and even bad habits. A close friend can tell when you are upset even if you say you are fine. For example, my best friend noticed I was quiet at lunch one day and asked what was wrong, and it turned out I really needed to talk. Someone who is only a casual friend might not have noticed at all.\n\nSecond, you can trust close friends. If you tell a secret to someone you barely know, it might be all over the school by the next day. Close friends keep your secrets and stand up for you when other people are being mean. They are also honest with you. A close friend will tell you the truth, like when you are being unfair to someone, because they care about you and are not just trying to be liked.\n\nThird, friendships take time, and nobody has unlimited time. Between school, homework, sports, and family, there are only a few hours left each week. If you try to be friends with thirty people, you can only spend a few minutes with each one. With a few close friends, you can actually do things together, like have sleepovers, work on projects, or just talk for a long time. That time is what makes a friendship last for years.\n\nOf course, having many friends can be fun. You always have someone to sit with, and you get invited to more parties. However, many of those friendships are not very deep, and those friends might not be there when you are having a hard time. It is fine to be friendly with lots of people, but that is different from having real friends.\n\nIn conclusion, a few close friends are worth more than a big crowd of people you only know a little. Close friends understand you, they can be trusted, and you have time to really enjoy being with them. So I would always choose a small group of true friends.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Is it better to have a few close friends or many friends? Write a five-paragraph essay, I'm in 7th grade.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 429
+}

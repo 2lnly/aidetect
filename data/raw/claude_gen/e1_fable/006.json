@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_fable:006",
+ "batch": "e1_fable",
+ "task": "006",
+ "text": "**More Voices, Better Choices**\n\nImagine you are about to spend all of your savings on a used car. The seller tells you it runs perfectly. Would you take his word for it, or would you also ask a mechanic and maybe a friend who knows about cars? Most people would ask around, and they would be right to. When making a decision, it is better to ask more than one person for advice because different people notice different things, and hearing several opinions helps you avoid one person's mistakes.\n\nFirst, no single person knows everything. Each person you ask has their own experiences, and those experiences are limited. If I were choosing between joining the band and joining the track team, my band-playing cousin would tell me all about concerts and trips, but she could not tell me anything about track. A friend on the track team could fill in that half. By talking to both, I would understand both options instead of only one. The more people you ask, the more complete your information becomes.\n\nSecond, asking several people protects you from bad or one-sided advice. Even people who care about you can be wrong. They might be thinking about what they would want instead of what is best for you, or they might simply be in a bad mood that day. If you only ask one person, you have no way of knowing whether their advice is good. But if you ask four people and three of them say the same thing, you can feel much more confident. And if one of them disagrees, their reason might point out a problem you had not thought about.\n\nSome people believe that asking too many people just makes things confusing. It is true that you may hear opinions that conflict. However, that is not a reason to avoid asking. Conflicting opinions show you which parts of the decision are hard, and those are exactly the parts you need to think about most carefully. Besides, asking for advice does not mean you have to follow all of it. You are still the one who makes the final choice. The advice is only there to help you see clearly.\n\nIn the end, decisions are easier to make well when you have more information, and other people are one of the best sources of information there is. One person can give you one point of view. Several people can give you the whole picture. That is why, when a choice really matters, it is smarter to ask more than one person before you decide.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Essay prompt from my teacher: \"Is it better to ask more than one person for advice when making a decision?\" About 400 words.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 431
+}

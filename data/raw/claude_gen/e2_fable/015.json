@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_fable:015",
+ "batch": "e2_fable",
+ "task": "015",
+ "text": "**Is It Better to Work in a Group or Alone?**\n\nIn school, teachers sometimes say \"make a group of four\" and sometimes say \"work by yourself\". Some students are happy with the group and some students don't like it. In my opinion, work in a group is better than work alone, but not always.\n\nFirst, when we work in a group we have more ideas. One person can not know everything. For example, in my history class we made a poster about ancient Egypt. I am good in drawing, so I drew the pyramids. My classmate Sofia is good in writing, so she wrote the text. Another boy found the informations on the internet. Our poster was very nice and we got a good grade. If I did it alone, I think it would be not so good, because my writing in English is still weak.\n\nSecond, group work helps me to learn English. When I came to this country two years ago, I was very shy and I didn't speak with nobody. In the group I must to speak, because the others ask me questions. At the beginning it was difficult for me and I was afraid to make mistakes. But my classmates were patient and they helped me with the words. Now I can speak much more better. When I work alone, I only think in my language and I don't practice.\n\nThird, work in a group is more fun. The time goes fast when you are with other people. You can laugh a little and also you make new friends.\n\nBut group work has some problems too. Sometimes one student does all the work and the others do nothing. This is not fair. Also, sometimes the group talks about other things, like games or TikTok, and they don't finish the work. When I study for a test, I prefer to be alone in my room, because I need quiet to remember the things.\n\nIn conclusion, I think to work in a group is better for projects and for learning the language, because we share ideas and help each other. But for study before the exam, alone is better. So both ways are good, it depends what we need to do.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an essay like an ESL student in grade 9 would write it. Topic: Is it better to work in a group or alone?",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 373
+}

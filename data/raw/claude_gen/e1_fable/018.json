@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_fable:018",
+ "batch": "e1_fable",
+ "task": "018",
+ "text": "**Learning From Home: A Good Idea With Limits**\n\nThanks to computers and the internet, students no longer have to be inside a school building to go to class. With distance learning, a student can log in from the kitchen table and watch a teacher give a lesson over video. Some people think this is the future of school. Others think it is a poor replacement for the real thing. I believe distance learning is a good option to have for certain situations, but it is not a good idea for most students most of the time.\n\nDistance learning does have real benefits. The biggest one is that it lets students keep learning when they cannot get to school. A student who is sick for two weeks or recovering from surgery would normally fall far behind. With online classes, that student can keep up. The same is true during snowstorms or other emergencies when the building has to close. Distance learning can also help students who live far away from school or who want to take a class that their school does not offer. For these students, learning from home is much better than not learning at all.\n\nHowever, for everyday school, learning from home has serious problems. First, it is much harder to pay attention. At home there are many distractions, such as the TV, pets, video games, and a bed that is only a few steps away. In a classroom, the teacher can see when a student is confused or not paying attention and can help right away. Over a video call, it is easy to turn off the camera and stop listening without anyone noticing.\n\nSecond, students miss out on being around other people. School is not only about math and reading. It is also where we make friends, work in groups, and learn how to get along with people who are different from us. Eating lunch together, playing at recess, and joking around in the hallway are all part of growing up. A student sitting alone in front of a screen all day does not get any of that, and it can be very lonely.\n\nThird, distance learning is not fair to everyone. Not every family has fast internet or a computer for each child. Some students do not have a quiet place to work, or their parents are at work all day and cannot help them when something goes wrong. These students can fall behind through no fault of their own.\n\nIn conclusion, distance learning is a helpful tool, but it should not replace going to school. It is a good idea when a student is sick, when the weather is bad, or when a class is not available any other way. For regular school days, though, students learn better and are happier when they are in a classroom with their teachers and friends.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an essay for my grade 7 English class. Prompt: Is it a good idea for students to attend classes from home through distance learning?",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 478
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_fable:008",
+ "batch": "e1_fable",
+ "task": "008",
+ "text": "Here is an essay you can use. I kept the words simple so it fits how you write, and you should change any part that does not sound like you.\n\n**Should Junk Food Be Sold in School Cafeterias?**\n\nIn my school cafeteria, the longest line is not for the hot lunch. It is for the small counter that sells chips, cookies and soda. I stand in that line too sometimes. But when I think about it carefully, I believe schools should stop selling junk food.\n\nMy first reason is health. Chips and candy have a lot of sugar, salt and fat, and almost no vitamins. A student who eats them every day can gain weight and get problems with teeth. Later in life the problems are bigger, like diabetes. Teenagers do not think about this. I don't think about it either when I am hungry at 12 o'clock.\n\nThere is also the problem of the afternoon. After a lunch of soda and cookies, I feel full of energy for maybe thirty minutes. Then I get tired. In my history class, which is after lunch, half of the students look like they want to sleep. Real food, like rice, chicken or a sandwich, keeps you awake longer. So junk food is bad for learning, not only for the body.\n\nSome students say, \"It is my money and my choice.\" I understand this. Nobody likes when adults decide everything. But school is a place for education, and what the school sells is also a kind of lesson. If the teacher tells us in health class to eat vegetables, and then the same school sells us candy in the next room, what are we supposed to believe? The school is saying two different things.\n\nOther people say that students will just bring junk food from home or buy it in a shop outside. Yes, some will. But many will not, because it takes more effort. When the chips are right in front of you, you buy them. When they are not there, you eat what is there. I saw this myself. Last year the soda machine in our school was broken for two months, and my friends and I drank water the whole time. Nobody died.\n\nI do not say that students should never eat a cookie. A birthday or a school party is fine. What I am against is selling it every single day in the place where we are supposed to eat a real meal.\n\nFor these reasons, I think school cafeterias should sell healthy food and leave the junk food out. Students can make their own choices outside of school. Inside, the school should make the good choice the easy one.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "my english is not so good, write essay for class about: Should junk food be sold in school cafeterias? Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 451
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_fable_test:006",
+ "batch": "e4_fable_test",
+ "task": "006",
+ "text": "**Are Video Games Good or Bad for Young People?**\n\nAsk a parent about video games and you'll probably hear that they rot your brain. Ask a kid and you'll hear that parents just don't get it. So who's right? Honestly, a bit of both. But if I have to pick a side, I'd say video games are mostly good for young people, as long as nobody goes overboard.\n\nLet's start with the good stuff. Games make you think. If you've ever tried to build something complicated in Minecraft or survive the last circle in a battle royale, you know you can't just mash buttons. You have to plan, react fast, and change your strategy when it stops working. Some studies have even found that people who play action games are better at paying attention to several things at once. That's a real skill, and it's one you practice without noticing.\n\nGames are also a way to hang out. A lot of adults picture a kid sitting alone in a dark room, but that's not really how it works anymore. Most of the time you're on a headset with your friends, laughing and arguing about whose fault it was that the team lost. For kids who are shy or who live far from their friends, that can mean a lot. During the pandemic, gaming was pretty much the only way some of us got to see each other.\n\nAnd don't forget that games are just fun. Kids have stressful lives too. After a long day of classes and homework, playing for a while is a good way to relax, the same way adults watch TV.\n\nNow for the other side, because it does exist. Games are designed to keep you playing, and it's very easy for \"one more round\" to turn into three hours. When that happens, sleep, homework, and exercise are the first things to go. Some games are also violent or have chat full of rude strangers, which isn't great for younger kids. Those problems are real.\n\nBut notice that the problem in all of those cases is too much gaming, or the wrong game for your age. That's true of lots of things. Pizza is fine. Pizza for every meal is not.\n\nSo here's my answer: video games are good for young people when they're one part of life and not the whole thing. Set a time limit, pick games that fit your age, get outside sometimes, and finish your homework first. Do that, and games are a pretty great hobby.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Essay prompt from my teacher: \"Are video games good or bad for young people?\" About 400 words. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 423
+}

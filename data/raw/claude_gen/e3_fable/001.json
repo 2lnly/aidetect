@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_fable:001",
+ "batch": "e3_fable",
+ "task": "001",
+ "text": "Here's an essay you can work from. I made up the details (the soccer tournament and the cousin's quinceañera), so change them to a real choice you had to make so it's actually your story.\n\n**Sometimes You Have to Pick Family**\n\nLast spring I had to make the hardest choice of my life so far. My soccer team made it to the championship game, and it was on the exact same day as my cousin Daniela's quinceañera. I could only go to one. I picked the quinceañera, and I think when you have to choose between something for yourself and something for your family, you should pick your family.\n\nFirst of all, some things only happen once. A quinceañera is when a girl turns 15 and it's a really big deal in my family. Daniela is only going to turn 15 one time. There's going to be more soccer games. Even if we didn't make the championship again, I still get to play next season and the season after that. But if I missed her party I could never go back and be there. My mom said \"you can't rewind a day,\" and that kind of stuck in my head.\n\nSecond, your family is there for you so you should be there for them. Daniela came to like every one of my games when I was little, even when it was raining and we lost 6 to 0. She taught me how to do a throw in. It would feel pretty bad if she did all that and then I skipped the most important day for her because of a game.\n\nSome people might say I let my team down. I get that, and honestly I felt really guilty about it. My coach wasn't that happy. But a team has 14 players and Daniela only has one me. My friend Marcus played my position and he did fine. They lost 2 to 1, and I still wonder sometimes if I could of helped. But I don't think one person is the whole team.\n\nThe party was really fun and Daniela cried when she saw me because she thought I wasn't coming. That's when I knew I was right.\n\nSo if you ever have to choose between something you want and being there for your family, you should choose your family. The game ends but your family is still going to be there after.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write about a time you had to make a difficult choice. Write a persuasive essay, I'm in 6th grade. Write it like a 6th-grade student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 403
+}

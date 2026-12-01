@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_fable:010",
+ "batch": "e3_fable",
+ "task": "010",
+ "text": "**A Few Close Friends Are Better**\n\nSome people have so many friends that they can't walk down the hallway without saying hi to ten people. Other people have just two or three friends that they do everything with. Both kinds of people can be happy, but I believe it is better to have a few close friends than many friends. Close friends know you better, they are there when you need them, and you get to spend more time with each one.\n\nFirst, close friends really know you. When you have only a few friends, you learn a lot about each other. A close friend knows your favorite food, what scares you, and what makes you laugh. They can even tell when you are sad without you saying anything. If you have thirty friends, you probably only know small things about each of them, like what sport they play. It feels good to have someone who understands you.\n\nSecond, close friends are there when you need help. If you forget your lunch, a close friend will share theirs. If someone is being mean to you, a close friend will stand up for you. People with lots of friends might find out that most of those friends disappear when there is a problem. A friend who helps you on a bad day is worth more than twenty friends who only show up for the fun days.\n\nThird, you can spend more time with a few friends. There are only so many hours after school and on weekends. If you have many friends, you have to split up your time, and you might only see each person once in a while. With a few friends, you can have sleepovers, build things, and make up inside jokes together. That time is what makes a friendship strong.\n\nSome people say having many friends is better because you always have someone to play with. That is a good point, and it is nice to be friendly to everyone. But being friendly with someone is not the same as being close friends. You can be nice to the whole class and still have two or three best friends.\n\nIn conclusion, a few close friends are better than many friends. They know you well, they help you when things are hard, and you get to spend real time together. How many friends you have is less important than how good they are.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Is it better to have a few close friends or many friends? Write a five-paragraph essay, I'm in 6th grade.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 405
+}

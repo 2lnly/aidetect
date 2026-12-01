@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_fable_test:008",
+ "batch": "e4_fable_test",
+ "task": "008",
+ "text": "I can't promise anything about a detector. Those tools are unreliable, and no wording I choose will guarantee a result either way. The safest and most honest way to use this is as a model: read it, then rewrite it in your own words with your own examples. That will also help your English more than handing in my version. I kept the vocabulary and sentences at a level that fits grade 10.\n\n**Should Teenagers Have Part-Time Jobs During the School Year?**\n\nMany teenagers want to earn their own money. Some want to buy clothes or a phone, and some need to help their families. But school already takes a lot of time. So, should teenagers work during the school year? In my opinion, a part-time job is a good idea if the hours are short.\n\nFirst, a job teaches things that school does not teach. At work you must arrive on time, listen to your boss, and be polite to customers even when they are rude. If you make a mistake, you have to fix it. Nobody gives you a second chance like a teacher does. These lessons are useful for all your life.\n\nSecond, a job teaches you about money. When your parents give you money, it is easy to spend it. When you work five hours to earn it, you think more carefully. You start to ask, \"Do I really need this?\" I think teenagers who work understand the value of money better than teenagers who don't.\n\nThird, for students who are still learning English, like me, a job can be good practice. In a shop or a restaurant you have to speak with many different people. You hear real English, not textbook English. It is scary at first, but you learn fast.\n\nOf course, there is a danger. If a student works too many hours, there is no time for homework and sleep. Then grades go down, and the student is tired in class. School must come first, because a good education brings better jobs in the future. For this reason I think teenagers should work only about ten hours a week, and mostly on weekends.\n\nIn conclusion, I believe a part-time job is good for teenagers during the school year. It teaches responsibility, the value of money, and communication. But students must keep the hours low and remember that school is their main job.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "I am English learner in grade 10. Please write my essay: Should teenagers have part-time jobs during the school year? Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 399
+}

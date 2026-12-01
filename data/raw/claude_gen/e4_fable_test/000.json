@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_fable_test:000",
+ "batch": "e4_fable_test",
+ "task": "000",
+ "text": "Here's a draft. I made up the details (a science fair, a partner named Devin), so swap in something that really happened to you. A true story will always sound more like you than anything I invent.\n\n**Quitting Is Not the Same as Losing**\n\nLast year I almost quit the science fair two days before it started, and I think everybody should fail at something in front of other people at least once. I know that sounds like a strange thing to argue for. But it's the only reason I found out what kind of person I am when things go wrong.\n\nMy partner Devin and I built a water filter out of sand, gravel, and charcoal. For three weeks it worked. Dirty water went in the top, and mostly clear water came out the bottom. Then, on the Tuesday before the fair, I dropped the whole thing carrying it down the stairs. The bottle cracked, the layers mixed together, and our \"after\" water came out looking worse than the \"before\" water.\n\nI wanted to quit. I told my mom I had a stomachache, which was sort of true. I told Devin we should just take the zero. What I didn't tell anyone was the real reason: I was scared of standing next to a broken project while judges walked by. I had always thought of myself as someone who was good at school, and I didn't want proof that I wasn't.\n\nDevin wouldn't let me. He said we still had the data from the first three weeks and we could rebuild the filter in one night if we stopped feeling sorry for ourselves. So we did. The new one was ugly. It leaked on the table. We didn't win anything, not even an honorable mention.\n\nHere is what I learned, though. I learned that my first reaction to a problem is to hide from it. That's not fun to know about yourself, but it's useful. Now when I feel that stomachache feeling before a hard test or a tryout, I recognize it. I know it means \"you're scared of looking bad,\" not \"you're actually sick.\"\n\nSome people say kids should be protected from failing because it hurts their confidence. I disagree. My confidence before the science fair was fake, because it had never been tested. It only worked when everything went right. The confidence I have now is smaller, but it's real, because I know I can stand next to a leaking filter and still explain my project.\n\nSo if you get the chance to try something you might fail at, take it. Sign up for the thing. Stay in when it breaks. You might not win, but you'll find out who you are, and that's worth more than a ribbon.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write about an experience that taught you something about yourself. Write a persuasive essay, I'm in 8th grade. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 462
+}

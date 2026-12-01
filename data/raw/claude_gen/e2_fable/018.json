@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_fable:018",
+ "batch": "e2_fable",
+ "task": "018",
+ "text": "Here is an essay you can use. I kept the words simple and the ideas concrete. One suggestion: change the examples to things from your own school and your own life (your teacher's rule, something that really happened in your class). An essay sounds most like a real person when the details are true, and you will also be able to talk about it if your teacher asks.\n\n**Phones at School**\n\nIn my school, the rule about phones changes with every teacher. My science teacher collects them in a box by the door. My history teacher doesn't care at all. So I have seen both ways, and I think students should be allowed to bring phones to school but not use them during lessons.\n\nLet me start with what happens in history class. About half of the students have the phone under the desk. They think the teacher can't see, but everybody can see. A boy who sits next to me plays a football game for the whole hour. When the test comes, he asks me for my notes. I don't think he is lazy. The phone is just more interesting than the French Revolution, and it is right there in his hand.\n\nScience class is different. The first week, people complained about the box. Now nobody thinks about it. We talk more to each other and we finish the experiments faster. I also noticed that I feel calmer when I can't check my messages. I don't wait for anything.\n\nBut I don't agree with schools that ban phones completely. My mother works until late, and sometimes she writes me that I have to pick up my little sister. If I had no phone, she would need to call the school office, and the office is not always answering. Phones are useful for learning too. I am still learning English, and I use a dictionary app maybe twenty times a day. When the teacher says a word I don't know, I can find it in five seconds. With a paper dictionary I would miss the next three sentences.\n\nThere is also the question of trust. If a school takes all phones away, it tells students \"we think you can't control yourself.\" Maybe that's true for some of us! But we will have phones for our whole life, at university and at work, and nobody will put them in a box there. School is a good place to practice.\n\nSo my idea is simple. Phones stay in the bag during the lesson, on silent. At break and lunch, students can use them. If a teacher wants us to use the phone for a task, like looking up a word or taking a photo of the board, the teacher says so. And if somebody uses the phone when it is not allowed, the teacher keeps it until the end of the day.\n\nThis is not a perfect rule. Some students will still hide the phone in their sleeve. But I think it is fair, and it is better than a box in every room or no rule at all.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "my english is not so good, write essay for class about: Should students be allowed to use their phones during school? Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 517
+}

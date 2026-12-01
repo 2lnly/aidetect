@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_fable:011",
+ "batch": "e1_fable",
+ "task": "011",
+ "text": "Should the School Day Start Later?\n\nIn my school the first class starts at 7:30 in the morning. To arrive on time I must wake up at 5:45 because the bus comes at 6:30. In winter it is still dark when I go out from my house. Many students in my school have the same problem, and I think the school day should start later, for example at 9:00.\n\nThe first reason is that teenagers need to sleep more. I read in an article that teenagers need around eight or nine hours of sleep every night. But it is very difficult for us to go to bed early. We have homework, some students have a part-time job, and also our body does not feel tired at 9 pm. So most of students sleep only six hours or less. If the school starts later, we can sleep more without changing all our life.\n\nThe second reason is that we can learn better. In the first class I see many students who put their head on the table. They are not lazy, they are just tired. I also feel like this sometimes. When the teacher explains something in English, I need to pay a lot of attention to understand, because it is not my first language. If I am sleepy, I lose many words and then I don't understand the lesson. I think if we start later, the students will be more awake and get better grades.\n\nAnother reason is the breakfast. Now I don't have time to eat in the morning, so I only take a juice or sometimes nothing. Then in the third class my stomach is making noises and I can't concentrate. With a later start, students can eat a good breakfast with their family before go to school.\n\nOf course there are some problems with this idea. If the school starts later, it also finishes later. Then the students who do sports or work after school will arrive at home very late. Also some parents need to go to work early and they can't bring their children to school at 9:00. These are real problems. But I think the schools can find solutions, for example to change the bus schedule or to make the sports practice shorter.\n\nIn conclusion, I believe that the school day should start later. The students will sleep more, learn better and be more healthy. A school is for learning, and it is hard to learn when your eyes are closing.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an essay like an ESL student in grade 10 would write it. Topic: Should the school day start later?",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 417
+}

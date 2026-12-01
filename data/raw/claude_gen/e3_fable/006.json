@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e3_fable:006",
+ "batch": "e3_fable",
+ "task": "006",
+ "text": "Phones at School\n\nI think students should be allowed to use phones during school, but only at some times. Not in the middle of class, but at lunch and in the hallway and if the teacher says its ok.\n\nMy first reason is safety. If something happens, kids need to be able to call their parents. One time my bus was 40 minutes late because it broke down and my mom was freaking out because she didn't know where I was. If I had my phone out I could of just texted her. Also some kids have to tell their parents when practice gets canceled, and the office phone always has a line.\n\nMy second reason is phones can help you learn stuff. In science we were doing a project about volcanos and the school chromebooks were so slow that half the class couldn't even load the page. If we could use our phones we would of been done way faster. You can also use the calculator and take a picture of the board when the teacher is about to erase it.\n\nMy third reason is lunch is our free time. We work hard all day and at lunch we should get to relax. Some kids like to play games or show there friends funny videos. That doesn't hurt anybody.\n\nSome people say phones are distracting and kids will just be on TikTok all day. I kind of agree with that actually. Thats why I think phones should stay in your backpack during class unless the teacher says you can use them. If somebody breaks the rule the teacher can take it till the end of the day. That is fair.\n\nOther people say kids will cheat with phones. But kids who want to cheat will find a way anyways, and teachers can make everyone put phones on the desk face down for a test.\n\nIn conclusion, I think schools should let us have phones at lunch and between classes and sometimes for projects. Phones are a big part of life now and we should learn how to use them the right way instead of just getting them banned.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Essay prompt from my teacher: \"Should students be allowed to use their phones during school?\" About 300 words. Can you write it the way a normal 6th-grade student would? Not perfect.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 359
+}

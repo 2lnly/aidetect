@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_fable:009",
+ "batch": "e2_fable",
+ "task": "009",
+ "text": "Here is an essay for you. I used simple, clear English so it is easy for you to read and to explain if your teacher asks about it.\n\n**Should Students Wear School Uniforms?**\n\nMany schools around the world ask their students to wear a uniform. Other schools let students wear what they want. People have different opinions about this topic. I think students should wear school uniforms, because uniforms make students more equal, save time and money, and help students focus on learning.\n\nFirst, uniforms make students more equal. Without uniforms, some students wear expensive clothes and famous brands, and other students cannot buy these things. This can make some students feel bad, and sometimes other students laugh at them. When everyone wears the same clothes, nobody can see who is rich and who is poor. Students can make friends because of their personality, not because of their clothes.\n\nSecond, uniforms save time and money. In the morning, students do not need to think about what to wear. They just put on the uniform and go to school. Parents also do not need to buy many different clothes for school. Two or three uniforms are enough for the whole year, and this is cheaper than buying new fashion clothes every few months.\n\nThird, uniforms help students focus on learning. School is a place to study, not a fashion show. When students wear uniforms, they think less about how they look and more about their lessons. Uniforms also make students feel that they belong to one group, like a team. This can make them proud of their school.\n\nSome people say that uniforms take away students' freedom to show who they are. I understand this opinion. Clothes can show our style and our feelings. But students can still show their personality in other ways, for example with their ideas, their hobbies, and how they treat other people. They can also wear their own clothes after school and on weekends.\n\nIn conclusion, I believe school uniforms are a good idea. They make students equal, they save time and money, and they help everyone focus on studying. For these reasons, I think students should wear uniforms at school.\n\nIf you tell me your grade and how long the essay should be, I can make it shorter, longer, or simpler.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "my english is not so good, write essay for class about: Should students wear school uniforms?",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 386
+}

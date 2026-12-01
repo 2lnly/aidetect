@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_fable:013",
+ "batch": "e1_fable",
+ "task": "013",
+ "text": "**A B Average to Play? That's Asking Too Much**\n\nOkay, so here's a question that gets people arguing pretty fast: should you have to keep at least a B average to play a sport or be in a club? I get why some adults like the idea. School is supposed to be about school. But honestly, I think a B average is too high of a bar, and it would end up hurting more students than it helps.\n\nFirst off, let's talk about what a B average actually means. A C is literally defined as \"average.\" So this rule would be saying that if you're an average student, you don't get to be on the soccer team or in the robotics club. That seems kind of harsh. Not everybody is good at the same things. I know people who study for hours and still get C's in algebra, and I know people who barely open the book and get A's. The rule doesn't measure effort. It just measures results, and results aren't always in your control.\n\nSecond, activities are a big reason a lot of kids even like school. Think about it. If the best part of your day is band practice or wrestling, that's what gets you out of bed in the morning. It's also where your friends are, and where there's a coach or teacher who notices if something's off with you. Take that away from someone with a 2.7 GPA and what happens? They don't magically start studying more. They probably just go home, feel bad, and care about school even less. You'd be removing the thing that was keeping them connected.\n\nThird, there's already a rule, and it works fine. At most schools you have to be passing your classes to stay eligible. That makes sense to me. If you're failing, you need to fix that before you worry about Friday's game. But there's a huge gap between failing and getting a B. A kid with straight C's is doing okay. They're passing. They're learning stuff. Kicking them off the team is fixing a problem that doesn't really exist. If schools want those kids to do better, a required study hall before practice would help way more than a ban.\n\nSo yeah, I understand the thinking behind the B average idea, and I agree grades matter. But making it the price of admission for sports and clubs goes too far. It punishes average students for being average and takes away the stuff that makes school worth showing up for. Keep the \"you have to pass\" rule, add some extra help for people who are struggling, and let everybody else play.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Should students have to keep at least a B average to play sports or join clubs? Write a five-paragraph essay, I'm in 9th grade. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 444
+}

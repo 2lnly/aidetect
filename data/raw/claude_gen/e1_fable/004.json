@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_fable:004",
+ "batch": "e1_fable",
+ "task": "004",
+ "text": "Is Failure Necessary for Success?\n\nThe first time I tried out for the basketball team, I didn't make it. I checked the list taped outside the gym twice, as if my name might show up the second time. It didn't. I went home and told my dad I was done with basketball, and he just shrugged and said, \"Okay. What went wrong, though?\" I hated that question. I also couldn't stop thinking about it.\n\nWhat went wrong was pretty obvious once I was honest. I could shoot fine when nobody was guarding me, but I couldn't dribble with my left hand at all, and the coach had noticed in about four minutes. So that summer I practiced left-handed in the driveway until the neighbors probably wanted to move. The next year I made the team. I wasn't a starter, but I was on it.\n\nI think failure is necessary for success, at least for the kind of success that's worth anything. The reason is simple: failing tells you things that nothing else will. Before tryouts, I thought I was good. Nobody had told me otherwise because I'd only ever played with my friends. Getting cut was the first accurate information I'd ever gotten about my game. Without it, I would have kept practicing the things I was already good at, which is what most people do.\n\nIt isn't only me. James Dyson built over five thousand prototypes of his vacuum before one worked. Each bad one showed him something specific to change. If the first one had worked by luck, he wouldn't have understood why, and he probably couldn't have improved it later.\n\nSome people would say that plenty of successful people never really fail. Maybe a few get lucky. But I'd argue that someone who has never failed just hasn't tried anything hard enough yet. If you pass every test easily, the tests are too easy for you. Sooner or later you'll run into something difficult, and if you've never failed before, you won't know how to handle it. The kid who gets straight A's without studying often struggles the most when a class finally gets hard, because he never learned how to be bad at something and keep going.\n\nThat's really the other thing failure teaches. Besides showing you what to fix, it shows you that failing isn't the end of the world. The list outside the gym felt like a disaster in the moment. A year later it was just the reason I could dribble with my left hand.\n\nSo yes, I think failure is necessary. Not because it feels good, but because it's the only teacher that's completely honest with you.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Essay prompt from my teacher: \"Is failure necessary for success?\" About 400 words. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 445
+}

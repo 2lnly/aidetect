@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_fable:002",
+ "batch": "e1_fable",
+ "task": "002",
+ "text": "Phones in School: Good or Bad?\n\nNowadays almost every student have a smartphone. In my school, the rule says we must keep the phone in the bag during the class, but many students use it anyway under the desk. Some people think phones should be allowed in school and other people think they should be forbidden completely. In my opinion, students should be allowed to use phones in school, but only in some times and with some rules.\n\nFirst, the phone is very useful for learning. For me, as a student who is still learning English, the phone helps me a lot. When the teacher says a word that I don't understand, I can look it in the dictionary app very fast. Before, I had to ask my classmate and this was disturbing him. Also we can search informations for a project, take a picture of the board when there is no time to write everything, and use the calculator in math class. The phone is like a small computer, and it is a pity to not use it.\n\nSecond, phones are important for the safety. Many parents want to contact their children during the day. For example, last year my mother was sick and she went to the hospital. My father sent me a message at lunch time to tell me that she is okay. If I did not have my phone, I would be worried all the day and I could not concentrate in my lessons. In emergency situations, a phone can be really necessary.\n\nHowever, I understand why teachers don't like phones. Some students are playing games or watching videos when the teacher is explaining. They don't listen and after that their grades become bad. Also, some students use phones for cheating in the tests, or they take photos of other people without permission, which is not respectful. These are real problems and I don't want to say they are not exist.\n\nBecause of this, I think the best solution is in the middle. Students can use phones in the break, in lunch time, and in the class only when the teacher gives permission for some activity. If a student uses the phone in a wrong moment, the teacher can take it until the end of the day. In this way, we learn to be responsible. In the future, when we will have a job, nobody will take our phone away, so we need to learn how to control ourselves now.\n\nIn conclusion, phones have advantages and disadvantages in school. They help us to learn and to stay in contact with family, but they can also distract us. I believe that with clear rules, students should be allowed to use their phones during school, because the phone is not the problem. The problem is how we use it.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an essay like an ESL student in grade 11 would write it. Topic: Should students be allowed to use their phones during school?",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 471
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_opus_test:013",
+ "batch": "g5_opus_test",
+ "task": "013",
+ "text": "**Reflection: Group Project on Climate Change**\n\nFor our group project on climate change, we divided the work at the start so that each person would research one area and contribute to the final presentation. On paper it was a fair split. In practice, it didn't work out that way.\n\nOne member of the group never replied to any of our messages. At first the rest of us assumed they were busy and would catch up, so we carried on with our own sections and waited. By the time it was clear they weren't going to respond at all, we were only a few days from the deadline, and their part of the work, including the slides, hadn't been started. I ended up making the slides myself. That meant pulling everyone's material together into a consistent format, filling in the gaps as best I could, and working later than I would have liked on the last couple of evenings.\n\nLooking back, the real problem wasn't only that one person didn't contribute. It was that we had no way of noticing early enough to do anything about it. We had agreed on a single final deadline and nothing in between, so there was never a moment when it became obvious that something was wrong. If we had set earlier internal deadlines, such as sharing a rough draft of each section a week in, we would have spotted the gap while there was still time to redistribute the work fairly or to raise it with our teacher.\n\nThe main thing I learned is to set deadlines early and make them specific. \"Get it done before the presentation\" isn't really a plan. I also realised that waiting quietly and hoping someone will come through doesn't help anyone. It just pushes the problem onto whoever is left at the end, which in this case was me.\n\nNext time, I would make two changes. First, I would set up a shared document at our very first meeting, so that everyone's progress is visible to the whole group. Nobody would need to chase anyone for updates, and an empty section would stand out straight away. Second, I would suggest a short weekly check-in, even ten minutes, where each person says what they've done and what they're stuck on. Together, these would make the group's progress much more transparent and give us the chance to fix problems while they are still small.\n\nAlthough the project was frustrating at times, I think it taught me more about working in a team than a project where everything went smoothly would have.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Here are my notes. Write a reflection from them, about 400 words.\n\n- group project on climate\n- one member never replied\n- I ended up doing slides\n- learned to set deadlines early\n- next time: shared doc + weekly check-in",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 431
+}

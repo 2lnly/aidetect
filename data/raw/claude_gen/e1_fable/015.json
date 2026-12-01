@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_fable:015",
+ "batch": "e1_fable",
+ "task": "015",
+ "text": "The Hardest Choice I Ever Made\n\nLast year I had to make a really hard choice. It was between my best friend's birthday party and my soccer team's championship game. They were on the same day at the same time, and I could not do both.\n\nMy best friend's name is Maya. We have been friends since first grade. She was having her birthday party at the trampoline park, and she only got to invite five people. I was one of them. She told me about it weeks before and she was so excited. I was excited too.\n\nThen my coach told us that our team made it to the championship game. We had never made it that far before! But then he said the day, and my stomach dropped. It was Saturday at 2:00. That was the exact same time as Maya's party.\n\nI didn't know what to do. If I went to the party, I would let down my team. I play defense and we only had one sub, so they really needed me. But if I went to the game, I would hurt Maya's feelings, and she is my best friend. I thought about it for days. I couldn't even fall asleep one night because I kept thinking about it.\n\nFinally I asked my mom. She didn't tell me what to pick. She said, \"Which one can you make up for later?\" That made me think. I couldn't replay the championship game. But maybe I could do something special with Maya on a different day.\n\nSo I decided to go to the game. Telling Maya was the worst part. I was so nervous that my hands were sweaty. She was quiet at first and I could tell she was sad. I said I was really sorry and asked if she wanted to have a sleepover the next weekend, just us. She said okay, but she still looked kind of disappointed.\n\nWe lost the game 2 to 1. I was pretty upset, and for a minute I thought I picked wrong. But my team played really hard, and I was glad I was there with them. The next weekend Maya slept over and I gave her a present and we stayed up until midnight watching movies. She said it was almost as fun as the trampoline park.\n\nI learned that sometimes there is no perfect choice, and somebody might be sad no matter what you pick. But if you are honest and try to make it right, it can still turn out okay. Maya and I are still best friends, and that is what matters most to me.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an essay for my grade 6 English class. Prompt: Write about a time you had to make a difficult choice. make it sound like a 6th-grade student wrote it",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 440
+}

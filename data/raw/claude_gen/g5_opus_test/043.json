@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_opus_test:043",
+ "batch": "g5_opus_test",
+ "task": "043",
+ "text": "Of course! Here's a draft:\n\n---\n\n**Introduction**\n\nHydrogen peroxide (H₂O₂) is produced as a by-product of many metabolic reactions, but it is toxic to cells if it is allowed to build up. To prevent this, most living organisms produce catalase, an enzyme that rapidly breaks hydrogen peroxide down into harmless water and oxygen (2H₂O₂ → 2H₂O + O₂). Catalase is one of the fastest-acting enzymes known, which makes it a useful enzyme for studying how environmental conditions affect reaction rate.\n\nLike all enzymes, catalase acts as a biological catalyst. It speeds up a reaction by providing an alternative pathway with a lower activation energy, and it is not used up in the process, so a single enzyme molecule can catalyse the same reaction many times. The reaction takes place at the enzyme's active site, which has a specific shape that the substrate fits into.\n\nOne of the main factors that influences the rate of an enzyme-controlled reaction is temperature. Increasing the temperature gives the molecules more kinetic energy, so enzyme and substrate molecules collide more frequently and with more energy, and the rate of reaction rises. However, if the temperature becomes too high, the bonds holding the enzyme's structure together begin to break. This changes the shape of the active site so the substrate can no longer bind, and the enzyme is denatured. As a result, each enzyme has an optimum temperature at which it works fastest. For many enzymes in the human body this is around 37°C.\n\nThe aim of this experiment is to investigate how temperature affects the rate at which catalase breaks down hydrogen peroxide. It is hypothesised that the rate of reaction will increase as the temperature increases up to 40°C, due to the greater number of successful collisions, and will then decrease at higher temperatures as the enzyme becomes denatured.\n\n---\n\nFeel free to tweak the wording so it matches your own writing style, and if your teacher wants references, the background on enzymes and catalase can be cited from your textbook.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "can you write an intro for my bio lab report from my notes?\n- enzymes = biological catalysts\n- catalase breaks down H2O2\n- temp affects rate - collisions, denaturation\n- optimum around 37C\n- hypothesis: rate up to 40C then falls",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 337
+}

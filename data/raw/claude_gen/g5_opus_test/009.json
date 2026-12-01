@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_opus_test:009",
+ "batch": "g5_opus_test",
+ "task": "009",
+ "text": "Here's a cover letter you can adapt. Replace the bracketed sections with your own details.\n\n---\n\n[Your Name]\n[Street Address]\n[City, State ZIP]\n[Phone Number] | [Email Address]\n\n[Date]\n\n[Hiring Manager's Name]\n[Title]\n[Library Name]\n[Library Address]\n\nDear [Mr./Ms. Last Name],\n\nI am writing to apply for the Library Assistant position at [Library Name], as advertised on [website/job board]. I have long valued the role public libraries play in giving people free access to information, and I would welcome the chance to help your patrons find what they need, whether that's a novel for the weekend, help with a job application, or a quiet place to study.\n\nIn my current role as [Job Title] at [Company/Organization], I [assist customers at a busy front desk / handle a high volume of inquiries each day / maintain inventory and records]. This experience has taught me to stay patient and courteous under pressure, to explain things clearly to people with very different needs, and to keep accurate records without letting details slip. I am also comfortable with [Microsoft Office / Google Workspace / database or inventory systems], and I learn new software quickly, which I expect would make it easy to get up to speed on your integrated library system.\n\nI am particularly drawn to [Library Name] because of [a specific detail: for example, your summer reading program, your digital literacy workshops for older adults, or your local history collection]. I would be glad to support programs like these, whether by helping set up events, assisting patrons with computers and e-readers, or making sure materials are shelved correctly so they can be found when someone is looking for them.\n\nI am organized and dependable, and I enjoy work that combines routine tasks with helping people. I am available [days/hours, including evenings and weekends if applicable] and would be happy to discuss how I could contribute to your team.\n\nThank you for considering my application. I look forward to the opportunity to speak with you.\n\nSincerely,\n\n[Your Name]\n\n---\n\n**A few tips to make it stronger:**\n\n- **Be specific about the library.** One concrete detail about their programs or community shows you've done your homework and aren't sending the same letter everywhere.\n- **Match the job ad.** If the listing mentions circulation, shelving, children's programming or technology help, mirror that language and give a quick example of when you've done something similar.\n- **Mention relevant extras** such as a second language, experience with kids or older adults, or coursework toward a library science degree.\n- **Keep it to one page.**\n\nIf you share the job posting and a bit about your background, I can tailor the letter to fit.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a cover letter for a library assistant position.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 445
+}

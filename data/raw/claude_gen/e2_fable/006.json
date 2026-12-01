@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_fable:006",
+ "batch": "e2_fable",
+ "task": "006",
+ "text": "**Phones and Driving**\n\nI think drivers should not be allowed to use their phones while driving. It is very dangerous and many people can die because of this.\n\nFirst, when you drive you need to look the road all the time. If you look at your phone, even for two or three seconds, you don't see what is in front of you. Maybe a kid is crossing the street, or the car in front stops very fast. In two seconds a car goes very far. My science teacher told us that if the car is going fast, it moves like a whole football field while you read one message. That is scary for me.\n\nSecond, I saw this problem with my own eyes. My uncle drives me to school sometimes and he always check his phone at the red light. One time the light became green and he didn't see, and the car behind us was honking a lot. Then he started to drive but he was still looking the phone and he almost hit a man on a bicycle. My heart was beating so fast. After that day my aunt was very angry with him and now he puts the phone in the back seat.\n\nSome people say that they are good drivers and they can do two things in the same time. I don't think this is true. Nobody can read and drive together. Your eyes can only look one place. Other people say they need the phone for the map. I understand this, but you can put the address before you start to drive and then the phone talks to you. You don't need to touch it.\n\nAlso, I think one message is not more important than a life. If somebody texts you \"where are you\", you can answer after ten minutes when you arrive. Nothing bad will happen. But if you have an accident, you can't change it after.\n\nIn conclusion, drivers should not use phones when they are driving. It is dangerous for the driver and for other people too, like kids and people who walk. I think the police should give big tickets for this, so people will stop doing it. When I will be old enough to drive, I will put my phone in my bag.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an essay like an ESL student in grade 9 would write it. Topic: Should drivers be allowed to use their phones while driving? Write it like a 9th-grade English-learner student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 383
+}

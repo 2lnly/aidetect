@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_fable_test:002",
+ "batch": "e4_fable_test",
+ "task": "002",
+ "text": "**Should Schools Have a Four-Day Week?**\n\nImagine waking up on a Friday morning and realizing you don't have to go to school. For students in hundreds of school districts across the United States, this is normal. Their schools run Monday through Thursday, with slightly longer days to make up the time. I believe more schools should switch to a four-day week because it gives students time to rest, helps families, and saves schools money.\n\nFirst, a four-day week gives students a real chance to recharge. Many students my age are tired all the time. We wake up early, sit in classes for seven hours, go to practice or clubs, and then do homework at night. A two-day weekend often gets filled with chores, sports games, and more homework. With a third day off, students could catch up on sleep and still have time for the things they enjoy. A rested student pays better attention in class than one who is half asleep at their desk.\n\nSecond, the extra day helps families. Doctor and dentist appointments usually happen during school hours, which means students miss class. If Friday were free, families could schedule appointments then, and students would not fall behind. The extra day could also be used for family time, part-time jobs for older students, or working on big projects without rushing.\n\nThird, schools can save money. When a school closes for one more day each week, it spends less on buses, electricity, heating, and cafeteria costs. That money could be used for things students need, such as new books, better technology, or more teachers. Some districts have also found that a four-day week makes it easier to hire teachers, because many teachers like the schedule.\n\nSome people argue that a four-day week makes each school day too long. It is true that the days would be about an hour longer, and that could be tiring, especially for younger children. Parents who work on Fridays might also have trouble finding child care. These are fair concerns. However, schools can solve them by adding breaks during the longer days and offering optional Friday programs for families who need them.\n\nIn conclusion, a four-day school week would give students more rest, make life easier for families, and help schools use their money wisely. The schedule is not perfect, but its benefits are greater than its problems. Schools should give it a try, and students would be glad they did.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an essay for my grade 7 English class. Prompt: Should schools have a four-day week?",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 407
+}

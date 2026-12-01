@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_opus_test:041",
+ "batch": "g5_opus_test",
+ "task": "041",
+ "text": "Sure! Here's a cover letter based on your notes. Just fill in the bracketed parts.\n\n---\n\n[Your Name]\n[Your Address]\n[Email] | [Phone]\n\n[Date]\n\n[Hiring Manager's Name]\n[Library Name]\n[Library Address]\n\nDear [Hiring Manager's Name],\n\nI am writing to apply for the Library Assistant position at [Library Name]. As a student of English Literature with two years of volunteer experience in my school library, I would love the chance to bring my organisational skills and enthusiasm for reading to your team.\n\nDuring my time volunteering at [School Name]'s library, I helped with a wide range of everyday tasks, including shelving and reorganising books, processing returns, and keeping displays tidy and up to date. This experience taught me how much a well-organised library matters to the people who use it, and I take pride in making sure everything is easy to find. I am comfortable keeping track of details and staying on top of routine work, even when things get busy.\n\nI also really enjoy working with children. At school, I often helped younger students find books that matched their interests and reading level, and I found it rewarding to see them get excited about a story. I would be glad to support your children's activities, story times or reading programmes in any way that would be useful.\n\nStudying English Literature has given me a strong appreciation for books across many genres, as well as good communication skills that I think would help me assist library visitors with their questions and recommendations.\n\nI am available to work weekends, and I am happy to be flexible around the library's needs. I would welcome the opportunity to discuss how I could contribute to [Library Name]. Thank you for taking the time to consider my application.\n\nYours sincerely,\n\n[Your Name]\n\n---\n\nIf you can add one specific example (like a display you set up, or a time you helped a child or ran a reading event), it'll make the letter stand out even more.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "can you write a cover letter from my notes?\n- applying: library assistant\n- 2 yrs volunteering at school library\n- organised, good with kids\n- available weekends\n- studying English lit",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 330
+}
