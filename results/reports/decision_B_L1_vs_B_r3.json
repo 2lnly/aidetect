@@ -1,0 +1,66 @@
+{
+ "candidate": "B_L1",
+ "baseline": "B_r3",
+ "criteria": [
+  {
+   "criterion": "OOF AUROC >= baseline + 0.005",
+   "met": false,
+   "candidate": 0.9435070129536209,
+   "baseline": 0.9409794590299131
+  },
+  {
+   "criterion": "OOF TPR at matched 1% FPR >= baseline + 0.03",
+   "met": true,
+   "candidate": 0.724801718440185,
+   "baseline": 0.6553205551883675
+  },
+  {
+   "criterion": "OOF 'very likely' TPR >= 0.05",
+   "met": true,
+   "candidate": 0.4241573033707865,
+   "baseline": 0.29411764705882354
+  },
+  {
+   "criterion": "no human subset (n >= 50) above 'likely' > 4%",
+   "met": true,
+   "candidate": [
+    "student_academic | lab report",
+    264,
+    0.03409090909090909
+   ],
+   "baseline": [
+    "student_academic | thesis",
+    198,
+    0.020202020202020204
+   ]
+  }
+ ],
+ "adopt": false,
+ "worst_subsets": [
+  [
+   "student_academic | lab report",
+   264,
+   0.03409090909090909
+  ],
+  [
+   "truth-mirror | raid.dev",
+   71,
+   0.028169014084507043
+  ],
+  [
+   "DNA-GPT | reddit_eli5",
+   100,
+   0.01
+  ],
+  [
+   "school_essays | train_v2_drcat_02",
+   1110,
+   0.007207207207207207
+  ],
+  [
+   "school_essays | valid",
+   150,
+   0.006666666666666667
+  ]
+ ]
+}

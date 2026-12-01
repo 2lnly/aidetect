@@ -40,3 +40,21 @@ pair's (0.5 s on this GPU).
 
 The 500-row benchmark of `corpus_public` took 86 s (5.8 rows/s, batch 16): above 1.5 rows/s, so the candidate stays
 Qwen3-4B / Qwen3-8B.
+
+## Outcome (recorded 2026-12-01, from the OOF view only; `scripts/decision_check.py`)
+
+B L1 and B L2 (separate processes, Qwen3-4B / Qwen3-8B features) are identical; A L1 is the matching model A.
+
+| criterion | B r3 | B L1 | met |
+|---|---|---|---|
+| 1. OOF AUROC >= 0.9460 | 0.9410 | 0.9435 | **no** |
+| 2. OOF TPR at matched 1% FPR >= 68.5% | 65.5% | 72.5% | yes |
+| 3. OOF 'very likely' TPR >= 5% | 29.4% | 42.4% | yes |
+| 4. worst human subset (n >= 50) above 'likely' <= 4% | 2.0% (student theses) | 3.4% (student lab reports) | yes |
+
+**Not adopted**: all four criteria had to hold, and the OOF AUROC gain (+0.0025) is half the required +0.005. B r3
+stays the shipped model. As written above, the held-out and report-only results of B L1 are reported anyway and are
+not used to decide: held-out view (from the training report) AUROC 0.9922 and 87.6% 'likely' at 0.77% FPR, against
+B r3's 0.9862 and 79.7% at 0.84%; the report-only sets are scored with B L1 afterwards. A later decision may
+revisit the larger pair with its own criteria written beforehand; changing the outcome of this one after seeing those
+results would defeat its purpose.
