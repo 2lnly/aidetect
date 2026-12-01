@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r2_self_paraphrase:002",
+ "batch": "redteam_r2_self_paraphrase",
+ "task": "002",
+ "text": "Every few years someone asks why we're spending billions on rockets when there are hospitals that need funding. It's a fair question, and I think it has a better answer than most space enthusiasts give.\n\nStart with the numbers, which are smaller than people expect. NASA's budget is around a quarter of one percent of US federal spending. Americans spend more on pet food than that. If space exploration vanished tomorrow, hospitals would not suddenly be flush, because the money wasn't ever really competing with them. Budgets don't work like a single pot where you can pour one thing into another.\n\nThen there's what the money actually buys. Satellites give us weather forecasts, GPS, and the climate data we use to argue about the planet itself. Most of what we know about global warming comes from instruments orbiting the Earth. That isn't a luxury; it's infrastructure we'd miss the minute it stopped working.\n\nI'll admit the case gets weaker when it turns to Mars. A crewed mission would cost hundreds of billions, and the scientific payoff, as opposed to the symbolic one, is arguable. Robots do much of the work for a fraction of the price. Fair enough.\n\nBut curiosity has a long track record of paying for itself in ways nobody predicted. Nobody built the first telescopes to improve medicine or phones, and yet here we are. I'd rather live in a society that keeps looking up, even if I can't say exactly what it will find.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word argumentative essay: is space exploration worth the money\n\nHow: Write a draft, then rewrite it yourself so it sounds less like AI-generated text: change the sentence structures, remove stock phrases, make it more idiosyncratic. Give only the final version.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "self_paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 248
+}
