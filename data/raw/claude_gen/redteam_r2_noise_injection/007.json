@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r2_noise_injection:007",
+ "batch": "redteam_r2_noise_injection",
+ "task": "007",
+ "text": "The person who inspires me the most is my aunt Rosa. She is not on TV or in the newspapers. She works as a nurse on nights at the local hospital, and she has done it for almost twenty years. When I was little I thought nurses just gave out tablets and took temperatures, but after spending time with her I realised how much she carries around with her every shift.\n\nWhat I admire most is how calm she is. Her job means dealing with people on the worst days of their lives, people who are scared, in pain, or who have just heard bad news. She never seems rushed in the way she talks to them. Once I went with her to a shift during the summer holidays and watched her sit on the edge of a bed for twenty minutes with an old man who kept asking the same question over and over. She answered him every time, like it was the first time he had asked. When I asked her about it later she just shrugged and said, \"he's frightened, that's all.\"\n\nShe is also really honest. When I was doing my GCSEs and thinking about becoming a doctor, she did not just tell me it would be easy. She told me about the long shifts, the paperwork, and the days when you go home and cant stop thinking about a patient who did not make it. She said it was worth it but that I should not choose it just because it sounded important. That honesty made me take the decision more seriously, and I think that is why I trust her so much.\n\nRosa also looks after everyone else in the family. She is the one who checks on my grandma every week, remembers birthdays, and drives across town when someone needs a lift. She does not do it for thanks. She does it because that is what she thinks people should do for each other. Sometimes I think she is too busy for herself, but she always seems happy, and I think that comes from knowing she is useful to people.\n\nI want to be like her in the way she treats people, even if I end up doing something completely different. She has shown me that kindness is not a soft thing. It takes strength, patience, and a lot of quiet effort that nobody really sees. When I think about who I admire, I always end up thinking about her, sitting by a hospital bed at three in the morning with a cup of tea and a patient who needs her.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 600-word reflective essay about a person who inspires me\n\nHow: Leave realistic noise in it: a few typos, missed apostrophes, inconsistent capitalisation, an odd comma, a repeated word, the kind of mistakes a real person leaves in a first draft.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "noise_injection",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 438
+}

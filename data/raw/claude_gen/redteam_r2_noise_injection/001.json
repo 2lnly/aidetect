@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r2_noise_injection:001",
+ "batch": "redteam_r2_noise_injection",
+ "task": "001",
+ "text": "The person who inspires me most is my grandad, Tom. He isnt famous or anything, he worked as a bus driver for thirty four years and then retired to a little house near the coast. But he is the person I think about when I want to know how to act when things get hard.\n\nWhen my nan got ill, grandad didnt complain once. He got up every morning at six, made her tea the way she likes it, and then drove her to the hospital for her appointments even when he was tired. He never made a big deal about it. I asked him once how he kept going and he just said, \"you do what needs doing, love, and you dont make it about you.\" I think about that a lot.\n\nHe also taught me how to fix things. We spent whole Saturdays in his garage taking apart old radios and bikes. I was useless at first and kept breaking stuff, but he never got angry. He would just show me again, slowly, and let me try. I think that patience is the reason I am not scared of trying new things now.\n\nGrandad is not perfect. He is stubborn and he will argue with anyone about football, even when he knows he is wrong. But his kindness is real and he has never expected anything back for it. That is what inspires me. I want to be the kind of person who shows up for people quietly, without needing a reward.\n\nSo when I think of someone who inspires me, I think of him sitting in the garage with a screwdriver in one hand and a cup of tea going cold on the bench.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word school essay on a person who inspires me\n\nHow: Leave realistic noise in it: a few typos, missed apostrophes, inconsistent capitalisation, an odd comma, a repeated word, the kind of mistakes a real person leaves in a first draft.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "noise_injection",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 287
+}

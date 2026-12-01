@@ -1,0 +1,21 @@
+{
+ "id": "claude_gen:redteam_r2_style_mimic:001",
+ "batch": "redteam_r2_style_mimic",
+ "task": "001",
+ "text": "I have been going to school in two different ways this year, one day in a classroom with my teacher and my classmates and then the next week at home on my laptop, and I think that the experience showed me alot about how I learn. Before this year I never really thought about it. I just went to class and did what the teacher said. But when everything moved online I had to figure out how to study by myself and that was harder than I expected.\n\nAt first I thought online learning would be easier because I could wake up later and do my work in my pajamas. That was true for about two weeks. After that I started to fall behind because nobody was checking if I was paying attention. My camera was off most of the time and I would be on the lesson and also on my phone at the same time. I dont think I am the only one who did this. A lot of my friends said the same thing. It is easy to say you are listening when nobody can see you.\n\nThe thing I missed the most was the people. In a classroom you can ask a question with your hand up and the teacher answers right away, or you can whisper to the person next to you when you are confused about the math problem. Online the questions got stuck in the chat and sometimes the teacher didnt see them until the end of class. I also missed the little things like when the whole class laughs at the same joke or when somebody makes a funny face during a boring presentation. Those moments made school feel like a place and not just a screen.\n\nBut I have to be fair, online learning did have some good parts. I could rewind the video when I didnt understand something, which is something you cant do in a regular class where the teacher just keeps going. I also had more time to think before I answered questions because I could type my answer and erase it and type it again. Some of the quieter kids in my class said they liked the online discussions better because they didnt have to talk in front of everybody. I didnt think about that until they told me.\n\nWhen I look back I think the real difference is about who is in charge of your learning. In the classroom the teacher and the schedule push you along so you dont have much choice. Online you have to push yourself, and that is a skill that a lot of students didnt have yet. I wish somebody had taught us how to make a study schedule and stick to it, because I just wanted to finish everything fast and go to sleep. I think schools should teach that even when everything is normal again.\n\nOverall I dont think one way is better than the other for everybody. Some people do great online because they are self motivated and they like to work alone. Other people need the energy of a room full of people to stay focused. I am somewhere in the middle. I would like to have some classes in person and some online, maybe with a teacher who checks in with us more often so nobody gets lost. Mostly I learned that school is not only about the information, it is also about the people and the habits you build when you have to show up every day.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 600-word reflective essay about online learning versus classroom learning\n\nHow: Imitate the style of the real student writing sample below as closely as you can (sentence length, vocabulary, errors, tone, paragraphing), but write about the new topic. Do not copy its content or its sentences.\n\nSample:\n<<<\n{input}\n>>>",
+ "inputs": [
+  {
+   "id": "ELLIPSE-Corpus:test:7DE7664D8F20",
+   "sha256": "5f9b072b3049c7b6b12cb1ce0c19e9fa83f5ac6a58f9b2978d518127639b8175",
+   "split": "train"
+  }
+ ],
+ "genre": "redteam",
+ "style": "style_mimic",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 592
+}

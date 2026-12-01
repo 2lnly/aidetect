@@ -18,11 +18,29 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GEN = os.path.join(ROOT, "data", "raw", "claude_gen")
 REJ = os.path.join(ROOT, "data", "raw", "private_gen", "rejected")
 PRIV = os.path.join(ROOT, "data", "raw", "private_gen")
+INPUTS = os.path.join(ROOT, "data", "raw", "claude_gen_inputs")
+COPY_SHINGLES = 25  # decision 004: a generation sharing >= 25 shingles with an embedded human text is not committed
 FAMILY = {"opus": "claude-opus", "sonnet": "claude-sonnet", "haiku": "claude-haiku", "fable": "claude-fable"}
 
 
+def embedded_inputs(batch):
+    """{task: embedded text} of a seeded batch, from its private full-prompt task file."""
+    p = os.path.join(INPUTS, batch, "_tasks.jsonl")
+    if not os.path.exists(p):
+        return {}
+    out = {}
+    for line in open(p, encoding="utf-8"):
+        t = json.loads(line)
+        if t.get("inputs"):
+            full, tmpl = t["prompt"], t["prompt"]
+            out[t["task"]] = full
+    return out
+
+
 def collect(batch, private=False):
+    from detector.textutil import shingles
     d = os.path.join(PRIV if private else GEN, batch)
+    embedded = embedded_inputs(batch)
     st = os.path.join(d, "staging")
     tasks = [json.loads(l) for l in open(os.path.join(d, "_tasks.jsonl"), encoding="utf-8")]
     models = {}
@@ -53,6 +71,11 @@ def collect(batch, private=False):
             bad = f"reported model {model!r} is not {FAMILY[t['alias']]}"
         elif len(text.split()) < 30:
             bad = "under 30 words"
+        elif not private and t["task"] in embedded and t.get("inputs") and any(
+                i.get("split") or i.get("id") for i in t["inputs"]):
+            k = len(shingles(text) & shingles(embedded[t["task"]]))
+            if k >= COPY_SHINGLES and t.get("genre") != "paraphrase":
+                bad = f"shares {k} 8-word shingles with the embedded human text (kept private)"
         if bad:
             os.makedirs(os.path.join(REJ, batch), exist_ok=True)
             json.dump({**doc, "rejected": bad}, open(os.path.join(REJ, batch, f"{t['task']}.json"), "w"), indent=1)

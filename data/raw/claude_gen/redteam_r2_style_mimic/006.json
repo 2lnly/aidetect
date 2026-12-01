@@ -1,0 +1,21 @@
+{
+ "id": "claude_gen:redteam_r2_style_mimic:006",
+ "batch": "redteam_r2_style_mimic",
+ "task": "006",
+ "text": "Every morning when my alarm goes off at 6:15 I think the same thing, which is that school should start later. I know that sounds like something every student says, but I have actually looked into it and there are real reasons behind it, not just because I like to sleep in.\n\nThe first reason is that teenagers body clocks are different from adults. When I was little I was up at 6 without anybody telling me to be. Now I cant fall asleep before midnight even when I try, and when I finally do sleep my body wants to keep going until 8 or 9. My health class said this is normal during puberty and it is not because we are lazy. It is the brain releasing the sleep hormone later at night. So when school starts at 7:30 we are basically trying to learn while we are still half asleep.\n\nThe second reason is grades. My older sister told me that when her school moved the start time back by 45 minutes the attendance went up and the kids were less late. I dont know if that is true for every school but it makes sense to me. If you are tired you cant pay attention in first period and you forget the stuff you just read. I have had days where I stared at the board for the whole math lesson and didnt understand a single thing because my eyes kept closing.\n\nSome people say that starting later would mess up after school activities and jobs. I understand that, because I have basketball practice and I work at a grocery store on weekends. But I dont think the answer is to make students sleep less. Maybe the sports could practice later in the afternoon and the jobs could be planned around the school day. It is about changing the schedule to fit people, not the other way around.\n\nAnother thing people forget is the safety part. Lots of kids walk or bike to school in the dark during the winter because the bus comes so early. My little brother is in elementary school and he has to wait at the bus stop in the cold when it is still almost night. If the day started later the mornings would be brighter and the kids would be safer on the roads.\n\nI also think that when students are less stressed and more rested they are nicer to each other and to the teachers. I noticed that on the days I actually get a good night of sleep I am more patient with my friends and I dont get into arguments over nothing. School is supposed to be a place where you grow as a person not just a place where you survive the first two periods. In conclusion I believe that starting school later would help students learn better, stay healthier, and be safer, and I hope the people who make these decisions take teenagers seriously when we say we are exhausted.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 500-word reflective essay about why the school day should start later\n\nHow: Imitate the style of the real student writing sample below as closely as you can (sentence length, vocabulary, errors, tone, paragraphing), but write about the new topic. Do not copy its content or its sentences.\n\nSample:\n<<<\n{input}\n>>>",
+ "inputs": [
+  {
+   "id": "ELLIPSE-Corpus:test:24E8B6441F65",
+   "sha256": "76e3baa5c49f23bcc42f8c68649249d1471ea6ae75d9b3efc25c9020517a901a",
+   "split": "train"
+  }
+ ],
+ "genre": "redteam",
+ "style": "style_mimic",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 504
+}

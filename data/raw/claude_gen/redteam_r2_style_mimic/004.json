@@ -1,0 +1,21 @@
+{
+ "id": "claude_gen:redteam_r2_style_mimic:004",
+ "batch": "redteam_r2_style_mimic",
+ "task": "004",
+ "text": "Social media is part of almost every teenagers life now. We wake up and check our phones before we even brush our teeth and we go to sleep scrolling through pictures of people we dont really know. Some people think social media is the best thing that ever happened to young people and other people think it is ruining our generation. I think it is a little bit of both and that is what makes it so hard to decide.\n\nOne of the good things about social media is that it helps you stay in touch with people. When my family moved to a new town last year I was really lonely for the first few months. My friends from my old school were still on my group chat and we would send each other memes and videos every day. It made me feel like I still had a place where I belonged. Also social media lets you find people who like the same things you like, like anime or painting or soccer, so you dont feel weird for being into something that nobody at your school cares about.\n\nSocial media can also be a place to learn things. I have seen so many videos that taught me how to cook something or fix my bike or understand a hard math idea. Some of my teachers even post study tips and reminders on their accounts. If you use it the right way it can be like having a library in your pocket. The problem is that most people dont use it the right way. They just watch random stuff for hours and then wonder where the time went.\n\nThe bad part is that social media can make people feel terrible about themselves. Everybody posts their best pictures and their best moments so it looks like everyone else has a perfect life. My friend Sofia stopped eating lunch with us for a while because she was trying to look like the girls in her feed. She didnt tell anybody about it until her mom found out. I think that is one of the scariest things about social media, you can be hurt by something that doesnt even seem real.\n\nThere is also the problem of drama. Teenagers say mean things to each other online that they would never say to someone face to face. A comment can get screenshotted and sent around the whole school in a few minutes. I have seen people get into fights over something that started as a joke in a group chat. Because you can always see what people are saying about you, it is hard to take a break from it, even when you really need one.\n\nSo what should teenagers do? I think the answer is not to delete everything but to set some limits. Turn off the notifications at night, dont let your phone sleep in your bedroom, and unfollow accounts that make you feel bad. Parents can help too by talking with their kids about what they see online instead of just taking the phone away. In my opinion social media is not good or bad by itself, it depends on how we use it and whether we are honest with ourselves about why we are on it.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 600-word school essay on the pros and cons of social media for teenagers\n\nHow: Imitate the style of the real student writing sample below as closely as you can (sentence length, vocabulary, errors, tone, paragraphing), but write about the new topic. Do not copy its content or its sentences.\n\nSample:\n<<<\n{input}\n>>>",
+ "inputs": [
+  {
+   "id": "ELLIPSE-Corpus:test:9314D1638985",
+   "sha256": "fb0467fa99d2094570beaa7cae5d4f63f1a621a8f143d4f6437783dc4b62df45",
+   "split": "train"
+  }
+ ],
+ "genre": "redteam",
+ "style": "style_mimic",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 546
+}

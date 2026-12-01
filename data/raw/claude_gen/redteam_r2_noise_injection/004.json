@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r2_noise_injection:004",
+ "batch": "redteam_r2_noise_injection",
+ "task": "004",
+ "text": "I used to think space was a waste of money. Honestly i thought it was something rich people argued about on TV while the rest of us paid for it. Then I went to a talk at my local library where a woman who works on satellite data showed us pictures of the coast after a flood, and it changed my mind a bit. She said the same satellites that take those pictures are the ones that help the emergency services know where to send people. That was the first time I thought about space in a way that felt connected to my actual life.\n\nI still think the money question is a fair one. There are loads of things here on earth that need funding, like the hospital near my nan's house that has been waiting for a new roof for ages. When I see a rocket launch on the news and then hear that the bus service is getting cut, its hard not to feel angry. I dont think people are wrong to ask why we spend so much on something that seems so far away.\n\nBut I dont think the answer is just to stop. A lot of the stuff we use every day came from space research, including the GPS on my phone and the weather app I check before I go out. Those things are not glamorous but they are useful. And honestly some of the best science comes from missions nobody expected to find anything, like the telescope pictures of galaxies that are older than the earth itself.\n\nIm not sure exactly what the right amount is. Maybe the government should spend less on big showy projects and more on the boring stuff that helps people, like satellites for farming and disaster warnings. Thats just my opinion though. What I do know is that the talk changed how I think about it. Space is not just about going to Mars, its also about looking back at our own planet and seeing what is happening to it.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word reflective essay about is space exploration worth the money\n\nHow: Leave realistic noise in it: a few typos, missed apostrophes, inconsistent capitalisation, an odd comma, a repeated word, the kind of mistakes a real person leaves in a first draft.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "noise_injection",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 342
+}

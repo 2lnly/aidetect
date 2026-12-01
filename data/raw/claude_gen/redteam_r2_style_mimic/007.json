@@ -1,0 +1,21 @@
+{
+ "id": "claude_gen:redteam_r2_style_mimic:007",
+ "batch": "redteam_r2_style_mimic",
+ "task": "007",
+ "text": "Is homework useful? This is a question that I ask myself almost every night when I am sitting at the kitchen table with a pile of worksheets and my brain is already tired. Some people think homework is the only way to really learn something and others think it is just extra work that nobody needs. I think the answer is somewhere in the middle but it depends on the kind of homework.\n\nWhen homework is practice it helps a lot. In math for example if you only do the problems in class you might understand them while the teacher is showing you but then you forget them a week later. When I do ten or fifteen problems at home it makes the steps stick in my head. I also learned that I was making mistakes that I didnt notice until I did them alone. So in that way homework is useful because it lets you practice without the teacher standing there.\n\nBut some homework is just busy work. I have had worksheets where you copy the same sentence twenty times or write a summary of a chapter that you already read in class. That doesnt teach you much except that your hand gets tired. My friend Kayla says her teacher gives them a reading packet every weekend that takes four hours and nobody even checks it. I think that kind of homework makes students hate school and it doesnt help them learn anything new.\n\nAnother problem is that not everybody has the same amount of help at home. Some kids have parents who can explain the math or a quiet room with a desk and a good internet connection. Other kids are working after school or taking care of their younger brothers and sisters. If homework counts for a big part of the grade then the kids with less support are going to fall behind, even if they are just as smart. That doesnt seem fair to me.\n\nSo what should teachers do? I think they should give less homework but make it better. Maybe a few good problems that really make you think, or a project that you can do with something you like. They could also check it quickly the next day so the students know it matters. In conclusion homework can be useful when it has a purpose, but when it is just more of the same it is a waste of time for everybody.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word reflective essay about Is homework useful?\n\nHow: Imitate the style of the real student writing sample below as closely as you can (sentence length, vocabulary, errors, tone, paragraphing), but write about the new topic. Do not copy its content or its sentences.\n\nSample:\n<<<\n{input}\n>>>",
+ "inputs": [
+  {
+   "id": "ELLIPSE-Corpus:test:1510B46771BE",
+   "sha256": "e58c7b2acb80f991047c9dcfa411a2be046fb84843f8ec819d012cbcf4b5de0d",
+   "split": "train"
+  }
+ ],
+ "genre": "redteam",
+ "style": "style_mimic",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 409
+}

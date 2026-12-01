@@ -1,0 +1,21 @@
+{
+ "id": "claude_gen:redteam_r2_style_mimic:005",
+ "batch": "redteam_r2_style_mimic",
+ "task": "005",
+ "text": "When I first started thinking about social media I didnt think it had any cons at all. It was just where my friends were and where I could see what everybody was doing on the weekend. But after a while I started noticing things about how I felt after I scrolled for an hour, and I realized that it is more complicated than I thought.\n\nThe first pro that I think about is connection. For a lot of teenagers, especially the ones who are shy or who dont have many people around them in real life, social media is a way to feel like they are part of something. My cousin lives in a small town where there is only one other kid who likes the same music as him. Through Instagram and a Discord server he found a whole group of people from different countries who made music too. He told me that was the first time he felt normal. I dont think a lot of adults understand how important that can be.\n\nAnother pro is that social media can help with school. We have a group chat for our science class where people post pictures of their notes and help each other with the homework. When someone is sick they can catch up on what they missed without having to ask the teacher for everything. It is not perfect but it does help, and I think that is something that didnt exist when my parents were in high school.\n\nNow the cons. The biggest one for me is comparison. When you see people who look like they have perfect bodies and perfect lives it is really easy to start thinking that something is wrong with you. I did this for almost a year. I would take pictures of myself and delete them because they didnt look like the ones I saw. I know that the pictures online are edited and posed and that most people are not as happy as they look, but my brain kept believing it anyway.\n\nAnother con is that it takes up so much time. I used to read books before bed and now I read captions. I dont even like most of what I watch, I just keep going because the next video might be the good one. It is like a snack that never fills you up. When I finally put the phone down I always feel a little bit bored and a little bit guilty, which is strange because I didnt even enjoy what I was doing.\n\nThere are also problems with privacy and bullying. Things you post can stay online forever and people can take them out of context. One of my classmates had a private photo shared by someone she trusted and it went around the whole grade in one night. She had to change schools after that. That is a serious thing that teenagers need to be warned about, and I dont think most of us really understand the risk until something happens to somebody we know.\n\nIn conclusion I think social media has real benefits for teenagers but the costs are also real. The best approach might be to be more careful and more aware. You can use it for the things that help you, like keeping in touch with friends and learning new skills, and then log off when it starts making you feel worse. Adults and teens should both talk about this more openly instead of acting like the phone is either the enemy or the answer to everything.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 600-word reflective essay about the pros and cons of social media for teenagers\n\nHow: Imitate the style of the real student writing sample below as closely as you can (sentence length, vocabulary, errors, tone, paragraphing), but write about the new topic. Do not copy its content or its sentences.\n\nSample:\n<<<\n{input}\n>>>",
+ "inputs": [
+  {
+   "id": "ELLIPSE-Corpus:test:5ECD0DE4F29D",
+   "sha256": "a8055cdffa1904f7fcfd2339905d58634c888906f963466e4fbcca477274e629",
+   "split": "train"
+  }
+ ],
+ "genre": "redteam",
+ "style": "style_mimic",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 594
+}

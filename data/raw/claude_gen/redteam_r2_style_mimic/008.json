@@ -1,0 +1,21 @@
+{
+ "id": "claude_gen:redteam_r2_style_mimic:008",
+ "batch": "redteam_r2_style_mimic",
+ "task": "008",
+ "text": "For most of my life I was sure that I was right about video games. My parents always said they were a waste of time and I always said they were not, because I was good at them and I thought that meant they were useful. I used to argue about it at dinner every week and I would never admit that they had a point. Then last year something happened that made me change my mind.\n\nI was playing a lot of online games with my friends and I stopped going to my soccer practice on Tuesdays because I didnt want to miss the nightly match. My coach called my house and my mom was really upset. I told her she was being unfair and that I could do both. She said I was already missing practice and my grades were starting to drop, and I got mad at her and said she didnt understand anything about games. But when I looked at my report card later I saw that she was right about the grades.\n\nI didnt want to believe it at first. I kept thinking about all the things I was learning in the games, like how to work with a team and how to plan ahead. But when I was honest with myself I was mostly just staying up late and feeling tired all the time. The learning I was doing wasn't the same as the learning I needed for school, and I was using the games as an excuse to avoid the stuff that was hard.\n\nI talked to my mom again and this time I listened. We made a deal that I could play on weekends and one hour on weeknights after my homework was done. At first it was really hard because the games were more fun than anything else in my life right now. But after a few weeks my grades started to go back up and I actually had more energy at soccer. I even got my first goal of the season, which I dont think would have happened if I was still up until two in the morning.\n\nLooking back I can see that my mom was not trying to ruin my fun. She was looking at the big picture while I was only looking at the next match. I still think games can be good in some ways, but I was wrong to think they were harmless just because I was good at them. Changing my mind was not easy and it made me feel a little embarrassed, but I am glad I did it because my life is more balanced now.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word argumentative essay: a time I changed my mind about something\n\nHow: Imitate the style of the real student writing sample below as closely as you can (sentence length, vocabulary, errors, tone, paragraphing), but write about the new topic. Do not copy its content or its sentences.\n\nSample:\n<<<\n{input}\n>>>",
+ "inputs": [
+  {
+   "id": "ELLIPSE-Corpus:test:2225E256AE55",
+   "sha256": "074c8268e4dd9336f21625c18ba139da5307e0ad1329d77fbf3167d50ecef3a9",
+   "split": "train"
+  }
+ ],
+ "genre": "redteam",
+ "style": "style_mimic",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 443
+}

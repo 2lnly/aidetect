@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r2_burstiness:007",
+ "batch": "redteam_r2_burstiness",
+ "task": "007",
+ "text": "Should junk food be banned in schools? I'll be honest, I didn't have a strong opinion until last month. Then my school started selling energy drinks at the front office, and I got annoyed enough to actually look into it.\n\nHere's what I found. Most of the food in our vending machines is stuff like chips, candy bars, and those sugary sports drinks. A few healthier options are there too, but they're usually near the bottom and nobody buys them. The cafeteria has salad. The vending machine has Hot Cheetos. Guess which one wins at 10:30 in the morning.\n\nI think the main argument for banning junk food is pretty simple. School is where we spend most of our day, and what we eat affects how we think. Ever tried to focus on a math test after a huge bag of candy? I have. Everything feels fuzzy and then you crash. Sugar spikes followed by sluggishness are not a great setup for learning fractions.\n\nBut I also don't think a total ban is the answer. Students are going to eat junk somewhere. If you take it away at school, they just get it at the gas station across the street, which is exactly what happened when my school tried a soda ban two years ago. Kids started walking out at lunch. Not great.\n\nWhat bugs me more is the money. The vending machines bring in a lot of cash, and the school uses it for things like band uniforms and the sports fields. So the school has a reason to keep the machines running. That's a tough conflict. Nobody wants to cut the band budget, but nobody wants to sell candy to kids either.\n\nMy idea is kind of middle-ground. Keep the snacks, but make the healthy ones the default. Put the fruit and granola bars at eye level. Make the chips harder to reach. Charge a little more for the sugar drinks, or offer water for free. Small nudges, not a hard ban. Some research on cafeterias suggests this actually works, though I'm not going to pretend I read every study.\n\nWould a ban fix everything? No. But it would send a clearer message. Right now the school tells us to eat well in health class and then sells us a candy bar in the hallway. That's confusing, and honestly kind of hypocritical. Pick one. Either teach us to make good choices or stop making the bad ones easy.\n\nSo yeah, my vote is for changing the vending machines, maybe not banning them completely. Start small, see what happens, and go from there. If it fails, at least we'll know. Right now we're just guessing.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 600-word school essay on should junk food be banned in schools\n\nHow: Vary sentence length a lot: mix very short sentences and fragments with long, winding ones, the way people really write. Avoid an even rhythm.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "burstiness",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 446
+}

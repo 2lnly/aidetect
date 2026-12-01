@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r2_noise_injection:008",
+ "batch": "redteam_r2_noise_injection",
+ "task": "008",
+ "text": "Cities have been built around cars for so long that it can feel impossible to imagine them any other way. But more and more places are asking whether the centre of a city should belong to people instead of traffic. I think it should, and I dont think a full ban is as crazy as it sounds.\n\nThink about what the centre of most cities looks like. The roads are packed, the air is full of exhaust fumes, and pavements are often too narrow for the number of people trying to use them. Parents cant let their kids walk to school safely, and older people struggle to cross roads that seem designed to be as fast as possible for drivers and as hard as possible for everybody else. Removing cars from the busiest streets would give people back a lot of space that is currently just used for parking and driving through.\n\nSome people say a ban would hurt shops and businesses. I understand why they worry. But places like Copenhagen and parts of Paris have shown that pedestrian areas can be very good for trade. When people walk around slowly, they stop, look in windows and buy more. A street full of cafes and benches often does better than a street where people just rush past in a car.\n\nThe obvious objection is that some people really need their cars. Disabled people, tradespeople and anyone carrying heavy shopping might find a ban difficult. That is a fair point, and any plan would have to make exceptions and provide good alternatives. Buses, trams and bike lanes would need to be improved first, otherwise people would just be stuck. A ban should not be a sudden punishment, it should be part of a bigger plan to make getting around without a car easy.\n\nOverall I think cities should move towards banning cars from their centres, but they should do it step by step. Start with a few streets, see how they work, and listen to what people say. If the city centre becomes somewhere people want to spend time in, rather than somewhere they just pass through, then the ban will have done its job.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 400-word opinion piece on should cities ban cars from their centres\n\nHow: Leave realistic noise in it: a few typos, missed apostrophes, inconsistent capitalisation, an odd comma, a repeated word, the kind of mistakes a real person leaves in a first draft.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "noise_injection",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 364
+}
