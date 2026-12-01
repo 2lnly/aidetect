@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_fable_test:008",
+ "batch": "g5_fable_test",
+ "task": "008",
+ "text": "Here's a draft. I've written it plainly, the way most people write to customer service, but I can't promise how any detector will score it, since those tools are unreliable in both directions. The surest thing is to put your own details in and reword bits so it sounds like you.\n\n---\n\n**Subject:** Order #[number] arrived damaged – refund request\n\nHello,\n\nI ordered a [item] from you on [date] and it was delivered yesterday. When I opened the box, the [item] was damaged: [say what's wrong, e.g. the screen is cracked across one corner / the lid has snapped off at the hinge]. The outer box was dented on one side as well, so I think it happened in transit.\n\nI haven't used it, and I still have all the original packaging. I've attached three photos, one of the box as it arrived and two of the damage.\n\nI'd like a full refund of £[amount] to my original payment method, please. I'd prefer that to a replacement. Could you also let me know how you want me to return it, and confirm that I won't have to pay the postage?\n\nMy details:\n\n- Order number: [number]\n- Name on the order: [name]\n- Delivery date: [date]\n\nIf you need anything else from me, you can reach me at this address or on [phone number].\n\nThanks,\n[Your name]",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an email to a customer service team about a refund for a damaged order. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "email",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 227
+}

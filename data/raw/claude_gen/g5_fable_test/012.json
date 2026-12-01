@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_fable_test:012",
+ "batch": "g5_fable_test",
+ "task": "012",
+ "text": "Here's a cover letter you can adapt. I've used placeholder experience that's typical for an intern applicant, so swap in your own projects and numbers, and change the bracketed parts to fit the company.\n\n---\n\n[Your Name]\n[City, Postcode] · [Email] · [Phone] · [LinkedIn URL]\n\n[Date]\n\n[Hiring Manager's Name]\n[Company Name]\n[Company Address]\n\nDear [Hiring Manager's Name],\n\nI'm applying for the Marketing Intern position at [Company Name], which I saw advertised on [where you found it]. I'm in my [second/third] year of a [degree] at [University], and I've followed [Company Name] since [a specific campaign, product launch or piece of content you liked and one sentence on why it worked]. I'd like to learn how campaigns like that are put together, and to help with the next one.\n\nOver the past year I've run social media for my university's [society/club]. I planned and wrote three posts a week on Instagram and TikTok, and our following grew from [X] to [Y] in two terms. The most useful thing I learned was to check the numbers before deciding what to post next. When I noticed that short behind-the-scenes videos were getting about twice the engagement of our event posters, I shifted most of our content to video, and attendance at our events rose by [Z]%.\n\nMy course has given me a grounding in market research and consumer behaviour. For a module last term, my group surveyed 120 students about a local café and presented a repositioning plan to the owner, who adopted two of our recommendations. I'm comfortable with Canva, Google Analytics and Excel, and I've completed [any certificate, e.g. Google's Digital Marketing fundamentals].\n\nI'm organised, I write quickly and carefully, and I don't mind the unglamorous jobs, whether that's scheduling posts, updating spreadsheets or proofreading copy. I'd bring that attitude to your team, along with plenty of ideas when they're wanted.\n\nI'm available from [date] for [duration], and I'd be glad to talk through my application at an interview. Thank you for your time.\n\nYours sincerely,\n\n[Your Name]",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write a cover letter for a marketing intern position.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 338
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_fable_test:031",
+ "batch": "g5_fable_test",
+ "task": "031",
+ "text": "Here's a draft you can adapt. I've put square brackets where you need to add your own details, and I've guessed at A-level sciences, so change anything that doesn't fit.\n\n---\n\nDear [Name of hiring manager, or \"Sir or Madam\"],\n\nI am writing to apply for the lab assistant position at [organisation], which I saw advertised on [where you saw it]. I'm currently in Year 12 at [school], studying Chemistry, Biology and Maths at A-level, and I'm looking for a chance to get some proper experience in a working lab.\n\nChemistry is my favourite subject, mostly because of the practicals. So far this year we've done titrations, made up standard solutions and done some chromatography, and I've found that I really like the careful side of it. I'm the person in my group who double-checks the burette reading and writes everything down as we go, which I think would be useful in this job. I also know how important it is to follow safety rules, as our teacher is very strict about goggles, labelling and clearing up properly, and to be honest I've come to agree with her.\n\nI haven't worked in a lab outside school before, so I know I'd have a lot to learn. But I pick things up quickly and I don't mind asking questions if I'm not sure about something, because I'd rather ask than get it wrong. I'm also happy to do the less exciting jobs like washing glassware, restocking and tidying, since I know that's a big part of the role.\n\nOutside of lessons I [add something here, e.g. help at the Year 8 science club / have a Saturday job at ___ / play for a team], which has taught me to turn up on time and be reliable even when I'd rather be in bed.\n\nI'm available [days and times], and I could start from [date]. I've attached my CV, and my Chemistry teacher, [name], has said she is happy to give a reference.\n\nThank you for taking the time to read my application. I'd really like the chance to come in and talk about it.\n\nYours sincerely, [use \"Yours faithfully\" if you started with \"Sir or Madam\"]\n\n[Your name]\n[Phone number and email]\n\n---\n\nIf you tell me your actual subjects, any jobs or clubs you've done, and where the position is, I can make it sound more like you.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write a cover letter for a lab assistant position. Write it like a sixth-form student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 399
+}

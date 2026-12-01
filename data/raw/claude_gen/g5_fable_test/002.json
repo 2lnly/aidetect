@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_fable_test:002",
+ "batch": "g5_fable_test",
+ "task": "002",
+ "text": "I don't know which tracker you have or how you've found it, so I've written this for a generic mid-range band and left the brand as a blank. Swap in your own details where mine are wrong (battery life, price, what annoyed you).\n\n**3.5/5 – decent, but I don't think it changed my life**\n\nSo I bought the [brand/model] back in September, mostly because I'd just started uni and told myself I was going to be a gym person now. It was about £45 which felt like a lot at the time considering I was also buying saucepans.\n\nGood stuff first. The battery is actually really good, I charge it maybe once a week and usually only because I remember, not because it's dead. The step counter seems pretty accurate, I tested it by counting 200 steps in the corridor like a weirdo and it said 204. It's also comfy enough that I forget I'm wearing it, and it survived the shower and one very rainy walk back from a night out so the waterproofing is fine.\n\nThe sleep tracking is the thing I use most which I did not expect. It's kind of horrifying seeing \"4h 52m\" written down after a deadline night. I don't know how accurate it is, it once said I was asleep when I was definitely just lying there watching a lecture recording, but the general pattern seems right.\n\nNow the not so good. The heart rate thing is a bit all over the place when I'm actually exercising, on the treadmill it said 178 and then 96 about ten seconds later, so either it's wrong or I should see a doctor. The app also keeps trying to get me to pay for premium, every time I open it there's a popup. And the strap has started to go a bit grubby looking even though I've washed it.\n\nAlso the notifications buzz for EVERYTHING until you go into settings and turn them off, my flat group chat nearly vibrated it off my wrist in the first week.\n\nDid it make me fitter? Not really if I'm honest, I went to the gym a lot in October and then less. But I do walk more because I get annoyed when I'm at 9,000 steps and it's nearly midnight. So it does something.\n\nWould I buy it again, yeah probably, for the price. Just don't expect it to do the exercise for you.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write a review of a fitness tracker I bought a few months ago. Write it like a first-year university student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 406
+}

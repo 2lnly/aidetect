@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_opus:020",
+ "batch": "g4_opus",
+ "task": "020",
+ "text": "The body's first line of defence stops pathogens from entering in the first place. The skin acts as a tough physical barrier, while mucous membranes in the airways trap microorganisms, which are then swept away by cilia. Chemical defences such as hydrochloric acid in the stomach and the enzyme lysozyme in tears and saliva destroy many pathogens before they can cause infection.\n\nIf a pathogen does get into the body, the non-specific response begins. Damaged cells and mast cells release histamine, which causes inflammation: blood vessels dilate and become more permeable, so more blood, white blood cells and plasma proteins reach the infected area. Phagocytes such as neutrophils and macrophages are attracted to the site. They recognise the pathogen as foreign because of the antigens on its surface and engulf it by phagocytosis. The pathogen is enclosed in a vesicle called a phagosome, which fuses with a lysosome, and hydrolytic enzymes then digest it. Macrophages go on to display the pathogen's antigens on their own surface, becoming antigen-presenting cells.\n\nThis triggers the specific immune response. T helper cells with receptors complementary to the presented antigen bind to it and become activated. They divide by mitosis (clonal expansion) and release cytokines, which stimulate phagocytes, B cells and cytotoxic T cells. Cytotoxic T cells destroy body cells that have been infected by the pathogen, for example by releasing perforin, which makes holes in the infected cell's membrane. This is the cell-mediated response.\n\nIn the humoral response, a B cell whose antibodies are complementary to the antigen binds to it and, with stimulation from T helper cells, is selected to divide rapidly (clonal selection). Most of the resulting clones become plasma cells, which secrete large amounts of specific antibodies. These bind to the antigens to form antigen–antibody complexes. Antibodies can cause agglutination, clumping pathogens together so that phagocytes can engulf several at once; they can neutralise toxins; and they mark pathogens so that phagocytes recognise and destroy them more easily.\n\nFinally, some B and T cells become memory cells, which remain in the body for a long time. If the same pathogen infects the body again, memory cells recognise it quickly and trigger a secondary response that is faster and produces far more antibodies than the first. The pathogen is usually destroyed before any symptoms appear, which is why a person becomes immune, and this is also the principle behind vaccination.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Answer this exam question: Explain the role of the immune system in fighting infection. (8 marks)",
+ "inputs": null,
+ "genre": "exam",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 398
+}

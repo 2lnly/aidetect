@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_fable_test:032",
+ "batch": "g5_fable_test",
+ "task": "032",
+ "text": "Here's a speech that runs about three to four minutes. Swap in your own names and numbers where you see brackets.\n\n---\n\nGood evening, everyone, and thanks for coming. Please, grab a seat, grab a drink, and get comfortable. I promise I'll keep this short, because I know the food is back there and I can see some of you looking at it.\n\nSo, I was asked to say a few words about our volunteers. A few words. That's a tough brief, because I tried adding up what you've all done this year and I ran out of fingers very quickly. Between you, you've given more than [number] hours. That's [number] hours of early mornings, late evenings, and Saturdays you could have spent doing absolutely anything else.\n\nAnd here's what gets me. Nobody made you do it. Nobody's paying you. Most of the time, nobody's even watching. You just turn up.\n\nYou turn up when it's raining. You turn up when the heating's broken. You turned up that one weekend in [month] when only half the tables arrived and we had to borrow chairs from the church next door. I still don't know who sorted that out, but I suspect it was [name], because it usually is.\n\nI want to tell you a quick story. A few months ago, a woman came up to me at [event or place]. She'd been coming to us for a while, and she said, \"You know why I keep coming back? It's because someone here always remembers my name.\" That stuck with me. It wasn't the big things she noticed. It was that one of you looked up, smiled, and said hello like you meant it.\n\nThat's what volunteering really is, I think. Sure, there's the lifting and the sorting and the endless washing-up. But mostly it's showing somebody that they matter. You do that every week, and you probably don't even notice you're doing it.\n\nTonight we've got a few awards to hand out, and the people getting them have earned every bit of the applause. But I want to be clear about something. If your name isn't called tonight, that's only because we have a limited number of trophies and a very limited budget. Every single person in this room has made a difference this year, and we know it.\n\nSo before we get to the awards, I'd like to try something. Have a look at the person next to you. Go on. That person gave up their time for somebody they may never meet again. Give them a round of applause.\n\n[Pause for applause]\n\nLovely. Right, thank you, all of you, from me, from the team, and from everyone you've helped this year. We couldn't do any of this without you, and honestly we wouldn't want to.\n\nNow, let's hand out some awards. First up...\n\n---\n\nIf you tell me the organisation, a couple of real names, and one true story from the year, I can work them in so it feels like it could only be about your group.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write a speech for an award ceremony for volunteers. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "speech",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 509
+}

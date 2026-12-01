@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_fable_test:018",
+ "batch": "g5_fable_test",
+ "task": "018",
+ "text": "Subject: Absence on Tuesday and catching up on Chapter 5\n\nHi Ms Patel,\n\nI wanted to let you know why I wasn't in your lesson on Tuesday. I had to go to the dentist, and the only slot they could offer me was during the school day. Sorry about that. I know it isn't ideal to miss a lesson at this point in the term.\n\nSo that I can catch up before our next class, would you mind telling me what the homework is for Chapter 5? I've read through the chapter on my own, but I don't know which questions or exercises you set, or when they're due. If you went over anything in class that isn't in the textbook, I'd be grateful if you could point me to it, or let me know if there are slides I can look at online. I can also drop by your classroom at break if you'd like to hand me anything on paper.\n\nWhile I'm emailing, there's one more thing I've been meaning to ask. For the essay, how many words are we supposed to write? I've heard two different numbers from people in the class and I'm not sure which is right. It would also help to know if we're allowed to go a little over or under, and by how much, as my plan is currently looking quite long.\n\nI'll make sure the Chapter 5 work is done as soon as I know what it is, and I won't need any extra time unless the deadline has already passed.\n\nThanks so much for your help with this.\n\nBest wishes,\n[Your name]\n[Form/class]",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Here are my notes. Write an email from them, about 250 words.\n\n- to: Ms Patel\n- missed class Tuesday, dentist\n- need homework for ch. 5\n- also question about essay word count\n- thanks",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 273
+}

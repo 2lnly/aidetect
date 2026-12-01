@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_fable_test:000",
+ "batch": "g5_fable_test",
+ "task": "000",
+ "text": "Honestly, the thing that made the biggest difference for me was giving up on reading lists over and over. It feels like studying, but almost nothing sticks. What works is forcing yourself to pull the word out of your head, so anything where you see the English and have to produce the target word (not the other way round, that's too easy).\n\nA few things I'd do:\n\n**Use spaced repetition.** Anki is free and does the scheduling for you. It shows you a word right before you'd forget it, so you're not wasting time on stuff you already know. 15-20 minutes a day beats a three-hour cram on Sunday by a mile. The catch is you have to do it daily, because the reviews pile up fast if you skip.\n\n**Learn words in a sentence, not alone.** \"To miss\" on its own is forgettable. \"I missed the bus again\" is a little picture in your head, and you get the grammar for free. If your exam has a writing or speaking part, this is doubly useful because you'll have ready-made chunks to drop in.\n\n**Group by topic.** Exams usually go by theme (school, environment, health, travel...), so learn them that way. When the question's about holidays, the whole cluster comes back together.\n\n**Make up dumb mnemonics for the ones that won't stick.** The sillier the better. There's always that stubborn 10% of words that refuse to go in, and a ridiculous mental image usually sorts them out.\n\n**Say them out loud and write them by hand.** Feels a bit daft, but it helps, especially for spelling and gender.\n\nAnd don't add 50 new words a day. Ten or fifteen is plenty if you're keeping up with reviews. How long have you got until the exam? If it's a couple of weeks vs a couple of months, I'd tweak the plan a bit.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Someone on a forum asked: \"What's the best way to memorise vocabulary for a language exam?\" Write a helpful reply. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 312
+}

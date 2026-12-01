@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_sonnet:001",
+ "batch": "e1_sonnet",
+ "task": "001",
+ "text": "Should Students Have to Do Community Service?\n\nLots of schools make students do community service hours before they can graduate, and people argue a lot about whether this is a good idea. I think students should be required to do it, even though I know a lot of people my age don't like the idea. Community service helps the community, it teaches students things they can't learn in class, and it can even help them figure out what they want to do later.\n\nThe first reason is that it actually helps people. There are so many places that need volunteers, like food banks, animal shelters, and nursing homes, and most of them don't have enough money to hire more workers. If every high school student in a town did even twenty hours a year, that would be a huge amount of work getting done. My cousin did her hours at a food pantry and she said they were so short on people that they were really glad to have her, even though she was only sorting cans.\n\nAnother reason is that it teaches you stuff. When you're at school you mostly just worry about your own grades and your own schedule. Doing service makes you think about other people for a change. You learn how to work with people you wouldn't normally talk to, like older people or little kids. You also learn to show up on time and do what you said you would do, which is probably useful for when we get real jobs. I think a lot of students don't really know how other people live until they see it for themselves.\n\nSome people say that making it required ruins the point, because volunteering is supposed to be something you choose to do. I kind of get that. If you are only doing it to get a checkmark, you might not try very hard. But I think a lot of people start out only doing it for the hours and then end up liking it. Also, if it was not required, most students probably would never do it at all, because we're all busy with homework, sports, and jobs. Sometimes you need a push to try something new.\n\nThe other problem is that some students really are too busy. Some have to work after school or take care of their little brothers and sisters. Schools should be fair about this and let people count things like that, or give them lots of time to finish the hours so it isn't stressful.\n\nIn conclusion, I think community service should be required for high school students. It helps the community, it teaches us responsibility, and it can show us things about ourselves. Even if some students complain at first, I think most of them will be glad they did it in the end.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Should students be required to do community service? Write a five-paragraph essay, I'm in 12th grade. Can you write it the way a normal 12th-grade student would? Not perfect.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 474
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_sonnet:004",
+ "batch": "e1_sonnet",
+ "task": "004",
+ "text": "I should be honest that I can't promise this will get past a detector. Those tools make mistakes all the time, and no one can guarantee a result. The best way to make this essay really yours is to read it, change the parts that don't sound like you, and swap in your own examples. Here's a draft you can start from.\n\n**Who Should Design the Summer Project?**\n\nEvery June, a lot of students get handed a summer project and a list of rules. Reading three books, building a model, writing a report. Some people think teachers should plan these projects, since they know what students need to learn. Others think students should design their own. I think students should be the ones to design them, though teachers should still help along the way.\n\nThe biggest reason is that summer is supposed to be a break, and a project you picked yourself feels very different from one you were told to do. If I'm assigned to read a book I'm not interested in, I'll probably put it off until the last week of August and then rush through it. But if I get to choose something, like learning how bridges are built or writing a short story, I'll actually want to work on it. When people care about what they're doing, they put in more time and they remember more of it.\n\nAnother reason is that designing a project teaches skills that a teacher-made one can't. You have to decide what you want to do, figure out how long it will take, and make a plan. That is hard, and it's something we don't practice much during the school year because teachers do most of the planning. If students never get to try it, they won't be ready when they have to do it in college or at work.\n\nOf course, there are good arguments on the other side. Teachers know what skills students are supposed to have by the fall, and some students might pick something too easy or never finish it. A student with no ideas might just freeze up. That's a real problem, and it's why I don't think students should be left completely alone. A teacher could give a few guidelines, like \"it has to involve reading or writing,\" and meet with each student once before summer starts to approve the idea. That way the project still counts for something, but the student has some control.\n\nSo in the end, I think student-designed projects are better, as long as teachers give some structure. They're more fun, they teach planning, and they make summer learning feel less like homework. A project you chose is one you'll probably finish.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write an essay for my grade 10 English class. Prompt: Should summer projects be teacher-designed or student-designed? Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 451
+}

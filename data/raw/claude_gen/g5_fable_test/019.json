@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_fable_test:019",
+ "batch": "g5_fable_test",
+ "task": "019",
+ "text": "Dear Hiring Manager,\n\n**Re: Library Assistant vacancy**\n\nPlease accept this letter as my application for the Library Assistant role. I have loved libraries for as long as I can remember, and for the past two years I have been helping to run one.\n\nSince [year], I have volunteered in the library at [school name]. My regular duties include issuing and returning books at the desk, reshelving, repairing damaged covers, and setting up displays for events such as World Book Day. Our librarian trusted me to reorganise the junior fiction section last year, which meant relabelling several hundred books and making sure each one ended up where a child could find it. I enjoy that kind of work. I like things to be in their proper place, and I am happiest with a system and a list to work through.\n\nI also get on well with children. A large part of volunteering has been helping pupils aged five to eleven pick something to read, and I run a short story time for the youngest classes on Thursday afternoons. Keeping twenty five-year-olds listening for fifteen minutes has taught me a good deal about patience and about choosing the right book.\n\nI am now studying English Literature at [college/university], which means I read widely and can talk to borrowers of any age about what they might enjoy next.\n\nMy studies take up my weekdays, but I am free every Saturday and Sunday and would be glad to work either or both.\n\nI have enclosed my CV and can provide a reference from the school librarian. I would be delighted to come in and meet you at a time that suits you.\n\nYours faithfully,\n\n[Your name]\n[Phone number]\n[Email address]\n\n---\n\nI've left gaps for names and dates, and the junior fiction and story time details are examples I added to flesh out your notes, so replace them with things you did.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Turn these notes into a cover letter:\n\n- applying: library assistant\n- 2 yrs volunteering at school library\n- organised, good with kids\n- available weekends\n- studying English lit",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 318
+}

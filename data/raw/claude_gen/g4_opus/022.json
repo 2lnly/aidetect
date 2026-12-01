@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_opus:022",
+ "batch": "g4_opus",
+ "task": "022",
+ "text": "**Summary: The 2024 Minimum Wage Increase**\n\nIn 2024 the minimum wage rose by 10%, and the early effects have been mixed. On the positive side, wages went up for low earners, which was the main aim of the policy. There were costs, however: some small firms responded by cutting workers' hours, and teen employment fell slightly.\n\nThese outcomes feed into a long-running debate about which model of the labour market best describes reality.\n\nIn a **competitive labour market**, a minimum wage set above the equilibrium wage raises the cost of labour, so firms demand less of it. The model predicts lower employment, particularly among less experienced workers such as teenagers, whose productivity may not justify the new wage. The cuts to hours and the dip in teen employment are consistent with this view.\n\nThe **monopsony model** makes a different prediction. Where one employer, or a small number of employers, has the power to set wages, workers can be paid less than the value of what they produce. In that situation a minimum wage can raise pay without reducing employment, and may even increase it, because the employer no longer gains from holding wages and hiring down.\n\nThe 2024 evidence doesn't fit either model perfectly. The fall in employment was small, which suggests some low-wage labour markets have an element of monopsony power, but the reduction in hours shows the increase was not cost-free for every firm. The overall impact is likely to depend on the size of the increase, the type of business and conditions in the local labour market.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Turn these notes into a summary for my economics class:\n\n- minimum wage up 10% in 2024\n- some small firms cut hours\n- teen employment slightly down\n- but wages up for low earners\n- debate: monopsony vs competitive markets",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 260
+}

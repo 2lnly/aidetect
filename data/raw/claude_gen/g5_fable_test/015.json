@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_fable_test:015",
+ "batch": "g5_fable_test",
+ "task": "015",
+ "text": "Since I don't know which model you bought or how it's gone, I've written a general review with blanks for the specifics. If you tell me the brand, what you paid and anything you particularly liked or disliked, I'll tailor it.\n\n---\n\n**★★★★☆ Cleaner teeth and great battery, but the replacement heads add up**\n\nI've been using the [brand and model] twice a day for about [three] months now, which seems long enough to give a fair verdict.\n\n**Cleaning.** This is the reason to buy it, and it delivers. My teeth feel smooth after every brush in a way they only used to after a visit to the hygienist, and at my last check-up the dentist commented that there was less plaque along the gumline than usual. The two-minute timer, which pulses every 30 seconds to tell you to move to the next part of your mouth, has done more for my brushing than I'd like to admit. It turns out I was previously stopping after about a minute.\n\n**Battery.** Excellent. I get roughly [two weeks] from a full charge, so I took it on a week's holiday without the charger and had no trouble.\n\n**Pressure sensor.** A light comes on if you press too hard. I set it off constantly in the first week and hardly ever now, so it has changed how I brush.\n\n**What I don't like.** Replacement heads are expensive at around [£X] each, and you're meant to change them every three months. Compatible own-brand ones are cheaper, but the one I tried felt rougher. The brush is also louder than I expected, and gunk collects around the base of the handle and in the charging stand unless you rinse and dry them regularly. The [app/extra modes] I tried once and haven't touched since; the standard mode does everything I need.\n\n**Verdict.** A clear improvement on a manual toothbrush, and I wouldn't go back. If you're deciding between this and a more expensive model with more modes and a travel case, I'd save the money and spend it on brush heads. Four stars, with one knocked off for the running costs.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write a review of an electric toothbrush I bought a few months ago.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 355
+}

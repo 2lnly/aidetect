@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_fable_test:001",
+ "batch": "g5_fable_test",
+ "task": "001",
+ "text": "**Subject:** Missed class on Tuesday – Chapter 5 homework and essay question\n\nDear Ms Patel,\n\nI hope you are having a good week. I am writing because I was absent from your class on Tuesday. I had a dentist appointment that could not be moved to a time outside school hours, and I am sorry for missing the lesson.\n\nI would like to make sure I do not fall behind, so could you please let me know what homework was set for Chapter 5? If there were any worksheets or handouts given out during the lesson, I would be happy to collect them from you before or after class, or at lunchtime, whichever is easiest for you. I will also ask a classmate if I can copy up their notes from Tuesday so that I am ready for the next lesson.\n\nI also have a quick question about the essay. I was not sure what the word count is supposed to be, and I wanted to check before I get too far into my draft. Could you tell me the limit, and whether it includes quotations and the title? I would rather ask now than find out later that I have written far too much or too little.\n\nIf it would be simpler to go through any of this in person, I can come and see you whenever suits you.\n\nThank you very much for your help, and I apologise again for my absence.\n\nKind regards,\n\n[Your name]\n[Your class]",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Here are my notes. Write an email from them, about 250 words.\n\n- to: Ms Patel\n- missed class Tuesday, dentist\n- need homework for ch. 5\n- also question about essay word count\n- thanks",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 250
+}

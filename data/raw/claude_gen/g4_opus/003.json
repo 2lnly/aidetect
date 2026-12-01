@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_opus:003",
+ "batch": "g4_opus",
+ "task": "003",
+ "text": "**Sports Day Opening Speech**\n\nGood morning, everyone!\n\nStudents, staff, parents, grandparents, and anyone who's wandered over from the car park wondering what all the noise is about: welcome to [School Name] Sports Day!\n\nBefore we get going, a few thank-yous. To our PE department, who have spent weeks marking out lanes, counting beanbags and somehow tracking down every last relay baton: thank you. To the staff who are giving up their day to be judges, timekeepers and first-aiders: thank you. And to all the families who've come along to cheer, the students might pretend to be embarrassed, but believe me, they're glad you're here.\n\nToday is about a lot of things. It's about running, jumping, throwing, and at least one spectacular egg-and-spoon disaster. It's about house points, and yes, I know some of you have been planning your victory celebrations since September. That's fine. Competition is good. Wanting to win is good. Go out there and give it everything you've got.\n\nBut Sports Day is about more than the final scoreboard.\n\nIt's about the person who has never thought of themselves as \"sporty\" lining up for the 100 metres anyway. It's about the relay team that drops the baton, picks it up, and keeps running. It's about cheering just as loudly for the runner who comes last as for the one who comes first, because finishing something hard, in front of everyone, takes real courage.\n\nSo here's what I'm asking of you today.\n\nTry your best. Not someone else's best. Yours.\n\nBe a good sport. Shake hands, congratulate your opponents, and accept the judges' decisions gracefully, even the ones you're absolutely certain are wrong.\n\nLook after each other. Drink plenty of water, put on your sun cream, find some shade between events, and if you see someone struggling, help them out.\n\nAnd most importantly, enjoy yourselves. Years from now, you might not remember who won the long jump. But you will remember your friends shouting your name as you crossed the finish line.\n\nNow, I've been warned that if I talk for much longer, Year 7 will start the sack race without me. So, athletes, take your marks...\n\nLet the games begin!",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a speech for the opening of a sports day.",
+ "inputs": null,
+ "genre": "speech",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 362
+}

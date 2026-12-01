@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_opus:032",
+ "batch": "g4_opus",
+ "task": "032",
+ "text": "**Phones Are Out at Larkhill High (Well, During School Hours Anyway)**\n\nBig change coming for students at Larkhill High: starting next month, phones are officially banned for the whole school day.\n\nThe school sent the news home in a letter last week, and yeah, it's pretty much been the main topic at every bus stop and dinner table since.\n\n**So what's actually happening?**\n\nFrom the first Monday of next month, students will drop their phones into a lockbox in their form room at registration. The boxes get locked, and phones come back out at the final bell. No checking them at lunch, no \"just texting my mum\" between lessons, nothing.\n\nGet caught with your phone out and it goes to the front office until a parent comes in to pick it up. Do that three times and you're looking at a detention.\n\n**Why now?**\n\nHead of school Tom Achterberg says this has been building for a while.\n\n\"Honestly, we've tried softer rules and they just haven't stuck,\" he said. \"Teachers were spending half their energy on phone policing. We'd rather they spent it teaching.\"\n\nHe also said a lot of the falling-outs between students that end up on his desk start in group chats during the day, so cutting that off is part of the idea too.\n\n**What are students saying?**\n\nPretty much what you'd expect. Lots of groaning.\n\n\"It's a bit much,\" said Year 10 student Maya Reid. \"Like, I get not using them in class. But lunch? Come on.\"\n\nNot everyone's against it, though. Kofi Mensah, in Year 8, was surprisingly into it.\n\n\"Lunch is kind of boring now because everyone's just on their phones,\" he said. \"Maybe people will actually play football again.\"\n\n**And parents?**\n\nBit of a mixed bag. Some are thrilled. Others are worried about not being able to get hold of their kids.\n\n\"I'm all for less screen time,\" said Dawn Fletcher, whose daughter is in Year 9. \"But she walks home on her own, and I like knowing she can text me if her plans change.\"\n\nThe school says parents can still ring the front desk if something urgent comes up, and students with medical needs or caring responsibilities can apply for an exception.\n\n**Will it actually work?**\n\nToo early to say. Loads of schools have tried similar bans, and the results are kind of all over the place. Some say focus and behaviour got better, others say not much changed at all.\n\nMr Achterberg admits it's a bit of an experiment, and the school plans to look back at how it went at the end of the year.\n\n\"If it's a disaster, we'll own that,\" he said. \"But we think it's worth a go.\"\n\nFor now, students have about four weeks left of scrolling through lunch. Make 'em count.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a news article about a school introducing a phone ban. keep it chill and informal",
+ "inputs": null,
+ "genre": "news",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 467
+}

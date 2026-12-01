@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_opus:027",
+ "batch": "g4_opus",
+ "task": "027",
+ "text": "Footfall was measured at eight sites along a transect running outward from the town centre, using a ten-minute count at each location, and the results show a clear overall pattern of distance decay. The highest count was recorded at the market square, where 412 pedestrians passed in ten minutes, and footfall generally fell at each site further from the centre. This pattern is consistent with the Burgess concentric zone model, which places the Central Business District (CBD) at the core of the urban area. As the most accessible point in the town, the CBD contains the greatest concentration of shops, services and offices, and therefore attracts the largest number of people on foot. Bid-rent theory helps to explain this: because accessibility is greatest at the centre, land values are highest there, so the CBD becomes dominated by retail and commercial uses that generate high pedestrian flows. Moving outward, land use shifts towards residential areas that give people fewer reasons to be on the street, which accounts for the steady decline in counts. However, Site 6, located near the railway station, did not fit this trend. Its footfall was noticeably higher than would be expected for its distance from the centre, making it an anomaly in the data. The most likely explanation is that the station acts as a transport node, generating its own pedestrian flows from commuters and travellers regardless of how far it is from the CBD. It is also possible that the count coincided with the arrival of a train, which would have produced a short burst of people and inflated the result. This anomaly highlights a key limitation of the Burgess model, which was developed in the 1920s using Chicago as its example and assumes a single centre, without accounting for transport routes or secondary centres of activity. Later models, such as Harris and Ullman's multiple nuclei model, recognise that cities can have several centres of activity and may better explain why footfall rises again around the station. Overall, therefore, the results only partly support the Burgess model: the general decline in footfall with distance from the centre matches its predictions, but the anomaly at Site 6 shows that pedestrian movement is also shaped by factors the model does not consider. Since each site was counted only once, repeat counts at different times of day would be needed to confirm how consistent this pattern is.\n\nIf you have the actual count for Site 6, or calculated a Spearman's rank correlation between distance and footfall, add those figures in. Specific numbers will make the analysis noticeably stronger.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Here are my notes. Write a paragraph for my geography IA from them, about 400 words.\n\n- footfall counts at 8 sites\n- highest at market square (412/10min)\n- drops with distance from centre\n- anomaly site 6 near station\n- supports Burgess model partly",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 429
+}

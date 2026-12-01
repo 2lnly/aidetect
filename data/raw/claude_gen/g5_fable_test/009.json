@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_fable_test:009",
+ "batch": "g5_fable_test",
+ "task": "009",
+ "text": "[Your name]\n[Your address]\n[Email] | [Phone]\n[Date]\n\n[Hiring manager's name]\n[Library name]\n[Library address]\n\nDear [Hiring manager's name],\n\nI am writing to apply for the position of Library Assistant at [Library name]. I am currently studying English Literature, and I have spent the last two years volunteering in my school library, so I would come to the role already familiar with the day-to-day work of keeping a library running.\n\nAs a volunteer, I shelved and catalogued returns, helped students find books and resources, and kept the reading areas tidy and welcoming. The work taught me to be careful and methodical. A book put back in the wrong place is effectively lost, and I took pride in making sure the shelves were in order at the end of every shift.\n\nMuch of my time was spent with younger students. I helped them choose books, listened to them read, and assisted with lunchtime reading clubs. I found that I am patient with children and good at working out what will catch a reluctant reader's interest, and seeing a child come back to ask for the next book in a series was the most rewarding part of the job.\n\nMy degree has deepened my love of reading and widened the range of books I can recommend, from children's classics to contemporary fiction. I would enjoy sharing that enthusiasm with your visitors.\n\nI am available to work weekends and could start immediately.\n\nThank you for considering my application. I would welcome the chance to discuss it with you in an interview.\n\nYours sincerely,\n\n[Your name]",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Turn these notes into a cover letter:\n\n- applying: library assistant\n- 2 yrs volunteering at school library\n- organised, good with kids\n- available weekends\n- studying English lit",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 262
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_sonnet:009",
+ "batch": "e1_sonnet",
+ "task": "009",
+ "text": "**The Choice Between Two Teams**\n\nMost of the choices I make each day are small and easy, like what to eat for lunch or which show to watch. But last spring, I faced a decision that was much harder, and it forced me to think about what I really valued. I had to choose between staying on the swim team I had been part of for six years and joining the school play, which I had always secretly wanted to try.\n\nThe problem was that the two activities took place at the same time. Swim practice was every afternoon, and rehearsals were also every afternoon. I could not do both, and the deadline to sign up for the play was only a week away. Swimming was familiar. I was one of the best on my team, my coach counted on me, and my teammates were some of my closest friends. Acting, on the other hand, was a complete unknown. I had never been on a stage, and I was not even sure I would be any good.\n\nFor several days, I could not stop thinking about it. I made a list of pros and cons, but it did not help much, because every item seemed to cancel out another. I asked my parents, and my mother said that she would support me either way. My coach was disappointed when I mentioned it, and he reminded me that the team needed me for the regional meet. That made me feel guilty, and for a while I decided I would stay. I felt like I would be letting people down if I left.\n\nWhat changed my mind was a conversation with my older brother. He asked me a simple question: \"If nobody would be upset with you, which one would you pick?\" I realized right away that I already knew the answer. I wanted to try the play. I had been staying on the team mostly because it was comfortable and because I was afraid of disappointing others, not because I was excited about it anymore.\n\nThe next day, I told my coach. It was one of the hardest conversations I have ever had, and my voice shook the whole time. He was quiet for a moment, then said he understood, and that he was glad I had told him honestly. A few of my teammates were upset at first, but most of them came to see the show and told me afterward that I was good.\n\nLooking back, I learned that a hard decision is often hard because we are trying to please everyone. Sometimes you have to listen to what you want, even if it means disappointing people for a while. I still swim for fun on weekends, but I am glad I took the chance. If I had stayed on the safe path, I would never have discovered how much I love being on stage.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write about a time you had to make a difficult choice. Write a five-paragraph essay, I'm in 10th grade.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 486
+}

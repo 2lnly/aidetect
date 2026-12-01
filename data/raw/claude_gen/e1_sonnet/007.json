@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_sonnet:007",
+ "batch": "e1_sonnet",
+ "task": "007",
+ "text": "**The Person Who Taught Me to Keep Going**\n\nWhen people ask who has influenced me most, I think they expect an answer like a famous scientist or a president. Mine is much closer to home. It is my grandmother, who moved to this country at forty-three with two suitcases, a limited vocabulary of English, and three children to feed. Watching her build a life from almost nothing has shaped how I think about hard work, kindness, and what it means to keep going.\n\nMy grandmother's first job here was cleaning offices at night. She would leave after dinner and come home when it was nearly morning, then get us ready for school before finally going to sleep. As a child, I did not understand how tired she must have been. I only knew that she was always there at the door when I got home, with a snack ready and a question about my day. It was only years later, when I tried to stay up through a single night to finish a project, that I understood what she had been doing for years.\n\nWhat impressed me most was that she never complained. When something went wrong, such as a rude boss, a broken heater, or a bill she could not afford, she would sit at the kitchen table for a minute, take a breath, and then ask, \"So, what can we do?\" That question became a kind of family motto. It taught me that being upset is natural, but staying upset does not solve anything. When I failed a math test last year and wanted to give up on the subject, I heard her voice asking what I could do. I started going to tutoring twice a week, and my grade went from a D to a B-plus.\n\nShe also taught me about generosity. Even when money was tight, she cooked extra food and shared it with neighbors who were struggling. She told me that having less did not give you an excuse to stop helping others, because everyone needs someone at some point. I try to remember this when I have the chance to help a classmate or volunteer, even if it takes time I would rather spend on myself.\n\nPerhaps the most important thing she gave me is a sense of perspective. When I feel stressed about grades or friendships, I think about what she faced and how she handled it with patience. My problems do not disappear, but they feel more manageable. I know that I come from someone who kept going when it would have been easier to stop.\n\nMany people shape our lives, but few do it so completely and so quietly. My grandmother never gave speeches about perseverance. She just lived it every day, and I learned by watching. I hope that one day, someone will be able to say the same thing about me.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Essay prompt from my teacher: \"Describe a person who has had a big influence on your life.\" About 400 words.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 482
+}

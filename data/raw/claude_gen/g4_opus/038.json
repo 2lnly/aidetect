@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_opus:038",
+ "batch": "g4_opus",
+ "task": "038",
+ "text": "**Subject:** Splitting up the project work\n\nHey everyone,\n\nHope you're all doing okay! I wanted to get us sorted on who's doing what for the project, since we've got about [three weeks] left and I'd really rather we didn't end up scrambling the night before (been there, not fun).\n\nHere's a rough idea for how we could split it. Totally open to changes:\n\n- **[Name]** – background research + the intro\n- **[Name]** – the data/analysis section\n- **[Name]** – slides and making everything look consistent\n- **[Name]** – conclusion, references and a final proofread\n- **Me** – I'll take [section], and I'm happy to pull everything together into one doc at the end\n\nI tried to make the chunks roughly even, but some parts might turn out bigger than they look. If yours ends up being way more work than expected, just say so and we'll shift things around. Nobody should get stuck doing half the project on their own.\n\nA couple of other things:\n\n- Could we aim to have first drafts in the shared doc by [date]? That gives us time to read each other's bits and fix anything that doesn't fit together.\n- If anyone's got a crazy week coming up (exams, work, whatever), just give the group a heads-up early and we'll work around it.\n\nIf you'd rather do a different part, reply here or drop it in the group chat and we can swap. Also happy to jump on a quick call if that's easier than going back and forth over email.\n\nThanks, all!\n\n[Your name]",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write an email to my group project members about dividing up the work fairly. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "email",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 262
+}

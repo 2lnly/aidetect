@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_fable_test:035",
+ "batch": "g5_fable_test",
+ "task": "035",
+ "text": "Here's a reflection based on your notes:\n\n---\n\nFor our group project on climate, things did not go quite the way I expected. We split up the work at the start and everyone seemed happy with their part, but one member of the group never replied to any of our messages after that. We waited for a while, hoping they would get back to us, and by the time it was clear they weren't going to, we were close to the due date.\n\nBecause of this, I ended up making the slides myself. It was more work than I had planned for, and I felt frustrated at the time, partly with the person who had gone quiet and partly with myself for not noticing the problem sooner. Looking back, we had no way of knowing who had done what until it was almost too late, and we had never agreed on when each part should be finished.\n\nThe main thing I learned is to set deadlines early. If we had agreed on dates for each section in the first week, we would have spotted the missing work much sooner and had time to share it out fairly. I also learned that waiting and hoping is not much of a plan when someone isn't responding.\n\nNext time, I will suggest two things at the start of the project. The first is a shared document, so everyone can see the work as it develops and it is obvious if a section is still empty. The second is a weekly check-in, even a short one, so that problems come up while there is still time to fix them. I think these two changes would have made this project less stressful and the workload more equal.\n\n---\n\nI kept it fairly general since I only had the notes to go on. If you add what the presentation was about, how it went on the day, or how you felt once it was done, it'll read as more personal. Let me know if you need it longer or in a set structure like Gibbs' cycle.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "can you write a reflection from my notes?\n- group project on climate\n- one member never replied\n- I ended up doing slides\n- learned to set deadlines early\n- next time: shared doc + weekly check-in",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 350
+}
