@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_opus:051",
+ "batch": "g4_opus",
+ "task": "051",
+ "text": "Here's a paragraph you can work from:\n\nPedestrian footfall was recorded at eight sites at increasing distances from the town centre, and the results show a clear pattern of distance decay. The highest count was at the market square, with 412 pedestrians in ten minutes, which reflects its position at the core of the central business district, where shops, services and public space are most concentrated. Moving outwards, footfall generally declined, suggesting that the pull of the CBD weakens as accessibility and the intensity of land use decrease. This broadly supports Burgess's concentric zone model, which places the most intensively used land at the centre, with activity diminishing through successive rings. However, site 6 did not fit this trend: despite being further from the centre, it recorded noticeably higher footfall than the sites around it. The most likely explanation is its proximity to the railway station, which acts as a secondary node, generating its own flow of commuters, shoppers and visitors arriving in the town. This anomaly exposes a key limitation of the Burgess model, which was developed from 1920s Chicago and assumes a single dominant centre, taking no account of how transport infrastructure creates localised hotspots of activity. Models that allow for several centres, such as Harris and Ullman's multiple nuclei model, may therefore describe the town's pattern more accurately. Overall, the data supports the Burgess model only partly: it captures the general decline in activity away from the centre but cannot explain the peak around the station.\n\nIf you add the actual count for site 6 and the distances of each site from the centre, you could make this stronger by quoting the figures directly, or by backing up the distance-decay trend with a Spearman's rank correlation.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "can you write a paragraph for my geography IA from my notes?\n- footfall counts at 8 sites\n- highest at market square (412/10min)\n- drops with distance from centre\n- anomaly site 6 near station\n- supports Burgess model partly",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 289
+}

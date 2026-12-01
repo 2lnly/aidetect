@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_opus:046",
+ "batch": "g4_opus",
+ "task": "046",
+ "text": "Hello, everyone. I'm [Your name], and I've known [Name] for about twelve years, which means I've seen most of the haircuts. The photographic evidence is on my phone, and I've been told by [Partner] that it's staying there. Mostly.\n\nWe met in the first week of university. [Name] knocked on my door at about eleven at night holding a bottle of wine and asked if I had a corkscrew. I didn't. Neither did anyone else on the corridor. So [Name] took off a shoe, put the bottom of the bottle in it, and started tapping it against the wall, because they'd seen it done online. I said it wouldn't work. It did work. The cork came out, the wine was fine, and the shoe, a brand-new trainer, never recovered.\n\nThat's [Name] summed up pretty well. They'll try the ridiculous thing, they'll somehow pull it off, and they'll be completely cheerful about losing a shoe in the process.\n\nThe first time [Name] mentioned [Partner], it was very casual. \"I've been chatting to someone from the climbing wall.\" Fine. The next week it was, \"Oh, [Partner] said this really funny thing.\" The week after that I got a ten-minute review of a restaurant they'd been to together, including what [Partner] ordered and whether it was worth it. By about week four I'd stopped hearing about football altogether, and that's when I knew.\n\nI'm not going to pretend [Name] turned into a different person. The mugs are still everywhere. Ask [Partner] how many are in the car right now. But some things did change. [Name] started turning up on time, or at least closer to it. [Name] learned to cook something other than pasta. It's a curry, and annoyingly, it's good.\n\nAnd a couple of years ago, when work was really grinding [Name] down, I rang one evening to check in. [Partner] picked up and said, \"They're asleep. They're okay. I've got this.\" I believed that completely, and I stopped worrying. There aren't many people you can say that about.\n\nSo, [Partner], thank you. For the curry lessons, for that phone call, and for being someone all of [Name]'s friends trust with them. Also, good luck with the mugs.\n\nI'm not going to give anyone marriage advice. I'm not qualified, and you've heard the shoe story, so you know what my judgement is like. What I will say is that neither of you has had to become someone else to make this work. [Name] is still [Name]. Just happier, and a lot better fed.\n\nSo if you could all get a glass in your hand and stand up with me. To [Name] and [Partner].\n\n---\n\nA few notes: I've used \"they\" for your friend, so change the pronouns to suit. The corkscrew story and the phone call are placeholders, and real stories of your own will land much better, so swap them in wherever you can. Read aloud at a relaxed pace, this runs to about three minutes.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a speech for a friend's wedding. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "speech",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 495
+}
