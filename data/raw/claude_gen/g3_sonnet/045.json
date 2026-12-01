@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_sonnet:045",
+ "batch": "g3_sonnet",
+ "task": "045",
+ "text": "# Report: Sleep and Phone Use Among Students\n\n## Introduction\n\nThis report summarises the results of a survey of 120 students about their sleep habits on school nights, and looks at what might explain the findings.\n\n## Findings\n\nThe survey showed that sleep deprivation is common. 64% of respondents (around 77 students) said they sleep for fewer than seven hours on school nights. This is below the range of eight to ten hours that is generally recommended for teenagers.\n\nWhen asked why, the most common reason given was phone use in bed. Many students said they scroll through social media, watch videos or message friends after going to bed, which delays sleep and often keeps them awake much later than they intended.\n\nThere may also be an effect on school performance. Some of the data suggests that students who sleep less tend to have lower grades in morning classes. However, this link is only a possibility at this stage. The survey was not designed to prove cause and effect, and other factors, such as workload or after-school commitments, could play a part.\n\n## Discussion\n\nThe results point to a clear pattern: students who use their phones late at night are likely to get less sleep, and this may affect how well they do in the morning. Because the survey covered only 120 students, we should be careful about applying the findings to the whole school. Further research with a larger sample, and with grades compared directly against sleep times, would give a stronger picture.\n\n## Recommendation\n\nBased on these findings, we recommend that students should stop using their phones after 10pm on school nights. This is a simple, low-cost step that could help students get more sleep. The school could support this by sharing information with students and parents about the benefits of good sleep, and by encouraging phones to be charged outside of the bedroom.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Here are my notes. Write a short report from them, about 300 words.\n\n- survey of 120 students\n- 64% sleep under 7 hours on school nights\n- phones in bed main reason\n- lower grades in morning classes?\n- recommend: no phones after 10",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 316
+}

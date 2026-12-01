@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_sonnet:009",
+ "batch": "g3_sonnet",
+ "task": "009",
+ "text": "Here's a cover letter you can adapt. Replace the bracketed details with your own, and tweak the examples so they match your real experience.\n\n---\n\n[Your Name]\n[Your Address] | [Phone] | [Email] | [LinkedIn/Portfolio]\n\n[Date]\n\n[Hiring Manager's Name]\n[Company Name]\n[Company Address]\n\nDear [Hiring Manager's Name],\n\nI am writing to apply for the Junior Data Analyst position at [Company Name]. With a degree in [subject] and hands-on experience in cleaning, analysing and presenting data, I am keen to contribute to your team and to keep growing as an analyst.\n\nDuring my studies at [University], I developed a strong foundation in statistics and data analysis. For my final-year project, I analysed [a dataset, e.g. 50,000 rows of customer survey data] using Python and SQL to identify the factors that most influenced [outcome]. I cleaned and structured the data with pandas, built visualisations in Tableau, and presented my findings to a panel of lecturers, who commended the clarity of my recommendations.\n\nI also gained practical experience during my internship at [Company/Organisation], where I supported the [team] by automating a weekly reporting process in Excel and SQL. This reduced the time needed to produce the report from four hours to under one, and it taught me how important it is to understand what stakeholders actually need from the data, not just what they ask for.\n\nWhat attracts me to [Company Name] is [a specific reason, e.g. your focus on using data to improve customer experience / your recent project on ...]. I like that you value evidence-based decisions, and I would welcome the chance to work with experienced analysts and learn from them.\n\nMy key strengths include:\n\n- Technical skills: SQL, Python (pandas, matplotlib), Excel, and Tableau or Power BI\n- Attention to detail: I check my results carefully and document my methods\n- Communication: I enjoy turning numbers into a clear story for non-technical audiences\n- Curiosity: I am always keen to ask \"why\" and look for patterns that others might miss\n\nI would be delighted to discuss how my skills could support your team. Thank you for your time and consideration, and I look forward to hearing from you.\n\nYours sincerely,\n[Your Name]\n\n---\n\nA few tips: keep it to one page, mention one or two specific results with numbers if you can, and use keywords from the job advert. If you share the advert and your background, I can tailor it more closely.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a cover letter for a junior data analyst position.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 404
+}

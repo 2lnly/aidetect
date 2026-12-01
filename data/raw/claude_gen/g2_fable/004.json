@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_fable:004",
+ "batch": "g2_fable",
+ "task": "004",
+ "text": "**Subject:** Splitting up the project work\n\nHi all,\n\nBefore we get any further I think we should agree on who's doing what. Right now I'm not sure any of us knows, and I'd rather sort it out this week than find out the night before the deadline that two of us wrote the same section.\n\nHere's my rough idea. Tell me if it doesn't work for you.\n\n- **Research and sources:** [Name]\n- **Writing the main report:** [Name] and me, half each\n- **Slides and design:** [Name]\n- **Editing, references, final check:** [Name]\n\nI tried to make the parts about the same size, but I was guessing. If yours looks bigger than everyone else's, say so and we'll move things around. Same if you'd rather swap. I don't mind which part I get.\n\nTwo other things. Can we set our own deadline of [date], a few days before the real one, so there's time to fix problems? And could everyone reply by [day] with either \"fine\" or what you'd change? If it's easier to talk it through, I'm free after class on [day].\n\nThanks,\n[Your name]\n\n---\n\nFill in the names and dates and it's ready to send. One suggestion: if you already know what each person is good at or has asked for, change my split to match before sending, since a specific plan gets quicker replies than an open question.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an email to my group project members about dividing up the work fairly. Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "email",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 232
+}

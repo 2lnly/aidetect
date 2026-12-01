@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_sonnet:052",
+ "batch": "g3_sonnet",
+ "task": "052",
+ "text": "The short answer: sunlight looks white, but it's actually a mix of all the colours of the rainbow, and the air scatters the blue part of it all around the sky much more than the other colours.\n\nHere's the longer version, step by step.\n\n**1. Sunlight contains every colour.**\nThe light from the Sun looks white or yellowish, but it's really all the colours mixed together. You can see this in a rainbow, or when light passes through a glass prism and splits into red, orange, yellow, green, blue and violet.\n\n**2. Light travels in waves, and each colour has a different wave size.**\nRed light has long waves. Blue and violet light have short waves. This difference is the key to the whole thing.\n\n**3. The air is full of tiny molecules.**\nThe atmosphere is made of gases, mostly nitrogen and oxygen. These molecules are incredibly small, much smaller than the waves of light.\n\n**4. Small things scatter short waves much more.**\nWhen sunlight hits these molecules, it bounces off in all directions. This is called scattering. Short waves, like blue light, are scattered far more strongly than long waves, like red. Blue is scattered roughly ten times more than red.\n\nYou can picture it like throwing balls at a field of small posts. Small, quick, bouncy balls (blue) get knocked about in all directions, while big, heavy ones (red) mostly carry on straight.\n\n**5. So blue light gets sent everywhere.**\nDuring the day, sunlight travels through the air, and the blue part gets bounced all over the sky. When you look up at any part of the sky, not just toward the Sun, some of that scattered blue light ends up going into your eyes. So the whole sky looks blue.\n\n**Why not violet?**\nViolet has an even shorter wavelength than blue, so it scatters even more. But the Sun gives out less violet light, some of it is absorbed high in the atmosphere, and our eyes aren't very sensitive to violet. So we see blue.\n\n**Why are sunsets red and orange?**\nAt sunset, the Sun is low, and its light has to travel through much more air to reach you. Along the way, most of the blue is scattered away, so what is left is mostly the reds and oranges.\n\n**Why isn't the sea or space the same?**\nIn space there's no air to scatter the light, so the sky looks black, even in the daytime. The sea looks blue partly because it reflects the sky, and partly because water absorbs red light more than blue.\n\nSo in one sentence: the sky is blue because air scatters blue light more than any other colour, and that scattered light comes to us from every direction.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Can you explain why the sky is blue to someone with no background?",
+ "inputs": null,
+ "genre": "explainer",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 457
+}

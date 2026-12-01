@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_sonnet:032",
+ "batch": "g3_sonnet",
+ "task": "032",
+ "text": "Here's a casual-toned introduction you can build on. Check the details against your own sources, and change the argument to match your thesis.\n\n---\n\n**Introduction**\n\nIf you ask most people in Britain who won women the vote, you'll probably hear one name: Emmeline Pankhurst. Maybe a mention of Emily Davison and the Derby. It's a good story, with chained railings, hunger strikes and window smashing, and it's easy to see why it sticks. But the more I looked into it, the more I wondered whether it's the full picture, or whether it's just the most dramatic one.\n\nThat's what got me interested in this question: **How important was the role of women in the success of the suffrage movement in Britain?** On the surface it seems like a weird thing to ask, since the movement was literally made up of women. But \"women's role\" covers a lot. There were the suffragists of Millicent Fawcett's NUWSS, who spent decades on petitions, meetings and patient lobbying. There were the suffragettes of the WSPU, who got fed up with waiting and turned to militant action from 1905. And then there was everything that was not strictly campaigning, like women's work during the First World War, which many historians think changed attitudes towards them.\n\nOn the other side, there were things women couldn't control. Votes were passed by men in Parliament, and the politics of the time, such as the Liberal government's worries about the Irish question, party advantage and the war, played a huge part in when and how the vote came. The Representation of the People Act in 1918 gave the vote to women over 30 with property qualifications, and equal voting rights with men only arrived in 1928. So what really made it happen?\n\nIn this essay I'll look at the contribution of the suffragists and suffragettes, the impact of women's war work, and the political context that men controlled. I'll use historians who disagree with each other, like Martin Pugh and Sandra Stanley Holton, as well as primary sources such as Pankhurst's speeches and government records from the time. My argument is that women's activism was essential in keeping the issue alive, but that it wasn't enough on its own to win the vote.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write the introduction to my Extended Essay in History. RQ: How important was the role of women in the success of the suffrage movement in Britain? Casual tone please.",
+ "inputs": null,
+ "genre": "ib_ee",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 374
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_sonnet:030",
+ "batch": "g3_sonnet",
+ "task": "030",
+ "text": "# I Quit Sugar for 30 Days. Here's What Happened.\n\nA few weeks ago I decided to cut sugar out completely for a month. I wasn't chasing a miracle. I was just curious what my body would do without the constant drip of biscuits, sweetened coffee and \"just one\" chocolate bar at 3pm.\n\n## The first week was rough\n\nI'd read that the first few days could be unpleasant, but I didn't expect headaches quite that bad. For about five days I had a dull, nagging ache behind my eyes, and the cravings were relentless. I'd walk past a bakery and feel personally attacked. Every time I reached for a snack, I had to stop and check the label, and I was shocked how much sugar hides in things like pasta sauce, bread and yoghurt.\n\nIf you're thinking about trying this, be ready for that first week. Drink lots of water, eat enough protein, and don't beat yourself up for being grumpy.\n\n## Week two was the turning point\n\nSomewhere around day eight or nine, things shifted. The headaches faded, and the cravings got quieter. What I noticed most was my energy. I stopped hitting that mid-afternoon wall where I'd normally need a snack just to get through the rest of the day. My energy felt steadier, without the spikes and crashes I'd gotten used to.\n\n## What about my skin?\n\nThis is the one I'm least sure about. By the end of the month my skin looked a bit better, with fewer breakouts and less redness. But I can't say for certain the sugar was the cause. I was also drinking more water and sleeping slightly better, so it might have been a mix of things. I'll call it a \"maybe, and a nice bonus.\"\n\n## Would I do it again?\n\nYes, but not so strictly. Cutting out sugar entirely was hard to keep up around friends, at restaurants and on social occasions, and it started to feel like the rules were running my life. If I did it again, I'd aim for cutting down rather than cutting out: less sugar in my drinks, fewer processed snacks, and a treat now and then without guilt.\n\nThe biggest thing I got from the month wasn't a health result. It was awareness. I now notice how often I eat sugar out of habit rather than hunger, and that's something I'll keep.\n\nHave you ever tried going sugar-free? I'd love to hear how it went for you.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Turn these notes into a blog post:\n\n- tried no sugar for 30 days\n- first week headaches, cravings\n- week 2 more energy\n- skin better?\n- would do again but not so strict",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 415
+}

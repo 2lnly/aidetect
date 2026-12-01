@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_sonnet:026",
+ "batch": "g3_sonnet",
+ "task": "026",
+ "text": "# 30 Days Without Sugar: What I Learned\n\nI did something a little silly last month: I gave up sugar for 30 days. No sweets, no fizzy drinks, no sneaky sugar hidden in sauces and bread. Here's how it went.\n\n## The rough start\n\nThe first week was rough. I had headaches almost every day, and the cravings hit hard, especially in the afternoon when I'd normally reach for a biscuit or a chocolate bar. I was cranky, tired, and honestly wondering why I'd put myself through it. If you're thinking about trying this, be warned: the beginning is not fun.\n\n## The turning point\n\nThen in week two, something changed. The headaches faded, and I noticed I had more energy than usual. I wasn't dragging myself through the afternoon anymore, and I was getting out of bed more easily. It was a nice surprise, and it kept me going.\n\n## Other changes\n\nI also think my skin looked better by the end of the month, though I'm not convinced it was only the sugar. I was also drinking more water and cooking more at home, so it's hard to say what made the difference. I'll give it a \"possibly\".\n\nOne thing I did notice for sure was how much sugar is in things you wouldn't expect. Reading labels showed me that even savoury foods can have a surprising amount.\n\n## Would I do it again?\n\nYes, but with a more relaxed approach. Being so strict was hard, especially when I had to say no to cake at a friend's party or to dessert at dinner. Food is partly about enjoying time with people, and I didn't like feeling left out.\n\nNext time, I'd cut out the obvious things, like sugary drinks and snacks, but allow myself the odd treat without guilt. I think that's much easier to keep up, and I'd still get most of the benefits.\n\nSo, was it worth it? Definitely. If you're curious, give it a go, but be ready for a tough first week. After that, it gets much easier.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Here are my notes. Write a blog post from them, about 400 words.\n\n- tried no sugar for 30 days\n- first week headaches, cravings\n- week 2 more energy\n- skin better?\n- would do again but not so strict",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 345
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_fable:019",
+ "batch": "g2_fable",
+ "task": "019",
+ "text": "Many Germans never accepted the Treaty of Versailles of 1919, and their anger at it became one of the most useful weapons available to Hitler. The treaty's war guilt clause made Germany take the blame for starting the First World War, and on that basis the Allies demanded reparations of £6.6 billion. Since Germany had been given no say in the terms, the settlement was widely condemned as a \"diktat\", something imposed on the country by force, and it left a deep feeling of national humiliation. The economic consequences made matters worse. Germany's economy was already fragile after the war, the burden of reparations weakened it further, and in 1923 hyperinflation made the currency practically worthless. Hitler took advantage of this bitterness. In speech after speech he attacked the treaty as the source of Germany's suffering, which helped him to gain an audience among people who felt their country had been treated unjustly.\n\nA small suggestion: if your essay question asks about the rise of the Nazis, you could add a final sentence that links back to it directly, for example on how far Versailles mattered compared with other factors such as the Depression.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Turn these notes into a paragraph for my history essay:\n\n- Treaty of Versailles 1919\n- war guilt clause, reparations £6.6bn\n- Germans felt humiliated (\"diktat\")\n- economy weak, hyperinflation 1923\n- Hitler used it in speeches",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 194
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_opus:030",
+ "batch": "g1_opus",
+ "task": "030",
+ "text": "Here's a casual review. I filled in some typical details, so swap in your desk's actual brand, size and anything that doesn't match your experience.\n\n---\n\n**Electric standing desk, 4 months in: worth it, with a few asterisks**\n\n**Rating: 4/5**\n\nSo I finally caved and bought an electric standing desk after months of my lower back complaining every evening. I went with a dual-motor frame and a 140×70 cm top, mostly because the single-motor ones kept getting reviews about wobble. Here's how it's actually gone.\n\n**The good stuff**\n\n- **Setup was easier than I expected.** Took me about an hour and a half on my own. The hardest part was flipping the thing right-side up once the legs were on. Seriously, grab a second person for that bit.\n- **The motor is quiet.** Not silent, but I can raise it during a video call and nobody notices.\n- **Memory presets are the feature I didn't know I needed.** I've got one sitting height and one standing height saved, and switching is one button. If I had to hold a button and guess the height every time, I'd have stopped using it within a week.\n- **My back genuinely feels better.** I'm not standing all day, more like 20–30 minutes every hour or so, but just switching positions has made a noticeable difference.\n\n**The less good stuff**\n\n- **A bit of wobble at full height.** Mostly side to side. Fine for normal typing, but if I'm hammering the keyboard my monitor jiggles a little. Not a dealbreaker, just mildly annoying.\n- **Cable management is on you.** It came with a flimsy cable tray that I replaced with a cheap mesh one. Also, make sure your cables have enough slack for the full height range, or you'll yank something out the first time you stand up. (Yes, I learned this the hard way. RIP my desk lamp.)\n- **Standing in socks on a hard floor hurts after a while.** I ended up buying an anti-fatigue mat, and it made a bigger difference than I expected. Budget for one.\n\n**Would I buy it again?**\n\nYeah, honestly. The novelty wore off after a couple of weeks and for a while I kind of forgot it went up at all. Once I set a little reminder to stand after lunch, it turned into a habit. If you spend most of your day at a desk and can stretch to a dual-motor model, I'd go for it. Just don't expect the desk to fix your posture by itself. You still have to actually stand up.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a review of a standing desk I bought a few months ago. Casual tone please.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 429
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_opus:029",
+ "batch": "g1_opus",
+ "task": "029",
+ "text": "**Region Swelters as Heatwave Smashes Temperature Records**\n\nTemperatures across the region reached an all time high on Tuesday, as a heatwave that began last week continued to get worse, with the weather station at Millbrook recording 39.4°C in the early afternoon.\n\nThe previous record of 38.1°C was set in 2019, which means the old record was beaten by more than a whole degree, which experts say is pretty unusual.\n\n\"Normally when a record gets broken it's only by a fraction of a degree,\" said Dr. Helen Marsh, a climate researcher at the local university. \"To go past it by over a degree tells you something has really shifted.\" She added that heatwaves like this are becoming more frequent and more intense because of climate change, and that the region should expect to see more of them in the future.\n\nThe heat has caused problems all over the area. Several train services were cancelled on Tuesday afternoon because of concerns that the tracks could buckle in the heat, which left lots of commuters stuck at stations. One commuter, Jordan Pike, 24, said he had been waiting on the platform for nearly an hour. \"There's no shade and no one is telling us anything,\" he said. \"It's honestly ridiculous.\"\n\nHospitals have also reported a rise in people coming in with heat-related illnesses, mostly elderly people and young children. A spokesperson for the regional health service told people to stay indoors during the hottest part of the day, drink plenty of water and to check on vulnerable neighbours and relatives.\n\nSome local businesses however have been doing well out of the hot weather. Ice cream shops and garden centres said sales were way up, with one café owner on the high street saying she had \"basically run out of everything frozen\" by lunchtime.\n\nNot everyone is happy though. Farmers in the area say the heat, along with weeks without any proper rain, is damaging their crops, and the local water company has announced a hosepipe ban that will start on Friday. Some farmers said they were worried about losing a big part of this year's harvest.\n\nForecasters say temperatures should start to drop by the weekend, with thunderstorms possible on Saturday, but they warned that it is likely to stay hotter than average for the rest of the month.\n\nFor now residents are being told to take the heat seriously. As Dr. Marsh put it: \"This isn't just a nice sunny day. Extreme heat can be really dangerous, especially for people who are already vulnerable.\"",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a news article about a heatwave breaking temperature records in the region. Can you write it the way a normal first-year university student would? Not perfect.",
+ "inputs": null,
+ "genre": "news",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 422
+}

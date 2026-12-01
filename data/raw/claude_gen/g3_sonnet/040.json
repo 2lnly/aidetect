@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_sonnet:040",
+ "batch": "g3_sonnet",
+ "task": "040",
+ "text": "The immune system is the body's defence against pathogens like bacteria and viruses. It has a few different parts which work in different ways.\n\nFirst there are the barriers that try to stop the pathogens getting in at all. The skin is a barrier, and things like stomach acid and mucus in the nose also kill or trap germs. But if the pathogen gets past these, the immune system needs to deal with it inside the body.\n\nThe first thing that happens is that white blood cells called phagocytes find the pathogen and engulf it. This is called phagocytosis. They take the pathogen into themselves and then digest it using enzymes. This is non-specific, which means it works on lots of different pathogens, not just one kind.\n\nThe second part is the specific response, which uses lymphocytes. Every pathogen has antigens on its surface, which are proteins that the body sees as foreign. When a lymphocyte meets an antigen that fits, it gets activated. B lymphocytes then divide and make plasma cells, and these make antibodies. The antibodies are a specific shape to fit the antigen, so they stick to the pathogens and make it easier for phagocytes to find them, or make them clump together. T lymphocytes are also important because some of them (T helper cells) help to activate the B cells, and others (T killer cells) kill body cells that have been infected by a virus.\n\nAfter the infection is over, some of the lymphocytes stay in the body as memory cells. This means that if the same pathogen comes back, the body can make antibodies much faster and in bigger amounts, so you usually don't get ill the second time. This is called immunity, and it's how vaccines work too, because they give you the antigen without making you ill so you make memory cells.\n\nSo overall the immune system fights infection by stopping germs getting in, destroying them with phagocytes, making specific antibodies, killing infected cells and remembering the pathogen for next time.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Answer this exam question: Explain the role of the immune system in fighting infection. (8 marks) Write it like a high school student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "exam",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 338
+}

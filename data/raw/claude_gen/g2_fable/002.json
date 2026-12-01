@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_fable:002",
+ "batch": "g2_fable",
+ "task": "002",
+ "text": "Here's a speech you can adapt. I've used placeholder names (Maya for your friend, Daniel for their partner) and put brackets where a real story of yours should go, since the personal details are what make a wedding speech land.\n\n---\n\nGood evening, everyone. For those I haven't met yet, I'm [your name], and I've had the privilege of being Maya's friend for [number] years.\n\nWhen Maya asked me to say a few words tonight, I said yes straight away, and then spent about three weeks wondering what I'd got myself into. How do you sum up someone you've known that long in a few minutes? You can't. So I'm going to tell you one story instead.\n\n[Tell a short story here: how you met, or a moment that shows who Maya is. For example: \"The first time I met Maya, she was standing in the rain outside our halls, trying to coax a stray cat into a cardboard box. She was late for an exam. She took the cat to the vet anyway.\"]\n\nThat's Maya. She shows up. When my [car broke down / dad was ill / life fell apart a bit], she was the first person at my door, and she brought food. She remembers your birthday, your sister's name, and the thing you said you were worried about two months ago. Being her friend has made me a better one.\n\nSo when she told me she'd met someone, I'll admit my standards for this person were high.\n\nThen I met Daniel.\n\n[Add your first impression of Daniel, or the moment you knew he was right for her. For example: \"The first time the three of us had dinner, Maya told a story I've heard a dozen times, and Daniel listened as if it were the first. He laughed in all the right places. I looked at him and thought, okay, you'll do.\"]\n\nWhat I've noticed since is how much they bring out in each other. Maya is calmer around Daniel. Daniel, I'm told, is tidier around Maya, though I've seen the car and I have my doubts. They make each other laugh, they argue about directions, and they look after each other in a hundred small ways that most people would never notice.\n\nDaniel, thank you for making my friend so happy. You've gained a wife today, and I'm afraid you've also gained me, because I come with her.\n\nMaya, I'm so proud of you, and I can't wait to see what the two of you build together.\n\nWould everyone please raise a glass. To Maya and Daniel: may your home be full of laughter and your years together be long and happy.\n\nTo the bride and groom!\n\n---\n\nA few tips: this runs to about three minutes once your stories are in, which is a good length. Keep the stories kind (nothing about exes), and practise it out loud a couple of times so you can look up from the page. If you tell me a bit about your friend and how you know each other, I can write the stories in properly.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write a speech for a friend's wedding.",
+ "inputs": null,
+ "genre": "speech",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 518
+}

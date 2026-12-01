@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_sonnet:023",
+ "batch": "g3_sonnet",
+ "task": "023",
+ "text": "# I Quit Sugar for 30 Days. Here's What Happened.\n\nA month ago I decided to give up sugar. Not just the obvious stuff like sweets and fizzy drinks, but anything with added sugar, which, I quickly found out, is in almost everything. Bread, pasta sauce, yoghurt, even the \"healthy\" granola bars I thought were a good choice. Thirty days later, I have some thoughts.\n\n## Week 1: Not great\n\nI'm not going to pretend it was pleasant. The first few days I had a headache that wouldn't go away, and I felt grumpy and tired. The cravings were the worst part. Around 3 pm every day, my brain would start insisting that a biscuit was the only thing that could save me. I stared at the vending machine at work more than I'd like to admit.\n\nReading labels became my new hobby. I was stunned to learn how much sugar was hiding in things that aren't even sweet. It made me realise how much of my daily intake I'd never noticed.\n\n## Week 2: Something shifted\n\nThen, somewhere around day ten, the headaches stopped. And I noticed that I had more energy. No more 3 pm slump, no more reaching for coffee number three. I was sleeping better, too, and waking up before my alarm, which has never happened to me in my life.\n\nThe cravings didn't vanish completely, but they became much easier to ignore. Fruit started to taste really sweet, which was a bit of a surprise. An apple felt like dessert.\n\n## The rest of the month\n\nBy weeks three and four, it had become a routine. I'd also say that my skin looked better, although I'm honestly not sure about that. It might be the sugar, or it might be that I was drinking more water and eating more vegetables, or even that I just wanted to see a difference. I'd say it's a \"maybe\", not a \"definitely\".\n\n## Would I do it again?\n\nYes, but not quite in the same way. The strict, no-exceptions approach worked for a month, but I wouldn't want to live like that for good. Skipping a friend's birthday cake or turning down a meal that someone cooked for me felt a bit sad, and food is also about enjoying things with other people.\n\nSo my plan is to keep sugar as an occasional treat, and not an everyday habit. I'll read labels, skip the sugary drinks, and save the dessert for when it's actually worth it. That feels like a balance I can keep up.\n\nIf you're thinking about trying it, my advice is to expect a rough first week, get through it, and see how you feel after that. The second week was well worth it.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Here are my notes. Write a blog post from them, about 400 words.\n\n- tried no sugar for 30 days\n- first week headaches, cravings\n- week 2 more energy\n- skin better?\n- would do again but not so strict",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 458
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_fable:003",
+ "batch": "g2_fable",
+ "task": "003",
+ "text": "Here's an answer that covers the mark-worthy points while keeping the tone relaxed:\n\n---\n\nWhen a pathogen (a bacterium or virus, say) gets into your body, the immune system's job is to spot it, destroy it, and remember it for next time. It does this in a few stages.\n\nFirst up are the phagocytes. These are white blood cells that respond to pretty much anything foreign. They're attracted to the site of infection, engulf the pathogen, and digest it using enzymes. This response is non-specific, meaning phagocytes treat every invader the same way and don't need to have seen it before. It's quick, but on its own it often isn't enough.\n\nThat's where lymphocytes come in, and their response is specific. Every pathogen has molecules on its surface called antigens, and your body recognises these as \"not mine\". Some lymphocytes carry receptors that happen to match the shape of a particular antigen. When one of them meets its match, it gets activated and divides over and over, so you end up with a whole army of cells aimed at that one pathogen.\n\nB lymphocytes make antibodies. These are proteins with a shape that's complementary to the antigen, so they lock onto it. Antibodies can clump pathogens together, which makes it much easier for phagocytes to engulf them, and they can also mark pathogens for destruction. Some white blood cells also release antitoxins, which neutralise the poisons that bacteria give off. T lymphocytes help too: some of them kill body cells that have already been infected by a virus, and others help switch the B cells on.\n\nAll of this takes a few days to get going, which is why you feel ill the first time you catch something. The pathogen has a head start.\n\nThe clever bit is what happens afterwards. Some of the lymphocytes stick around as memory cells. If the same pathogen turns up again, they recognise the antigen straight away and antibodies get made much faster and in much bigger amounts. The pathogen is usually wiped out before you get any symptoms, and that's what being immune means. It's also how vaccines work: they show your immune system the antigen without giving you the disease, so the memory cells are ready in advance.\n\n---\n\nThat hits the main points an 8-mark scheme usually wants: phagocytosis, antigens, the specific lymphocyte response, antibodies and how they help, antitoxins, and memory cells with the faster secondary response. One caution: \"casual\" is fine for revision, but in the actual exam keep the key terms exactly as they are here, because those are what the marks are attached to.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Answer this exam question: Explain the role of the immune system in fighting infection. (8 marks) Casual tone please.",
+ "inputs": null,
+ "genre": "exam",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 437
+}

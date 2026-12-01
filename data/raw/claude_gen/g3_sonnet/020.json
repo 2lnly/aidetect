@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_sonnet:020",
+ "batch": "g3_sonnet",
+ "task": "020",
+ "text": "**Why do we dream?**\n\nHonestly, nobody knows for sure why we dream, which I found kind of surprising when we covered it in psychology. There are a few main theories though, and they all sort of make sense in different ways.\n\nFirst, there's Freud. He said dreams are basically our unconscious desires coming out, stuff we don't want to admit to ourselves, so it gets hidden in weird symbols. So like, dreaming about falling teeth would \"mean\" something deeper. Most people don't really take this seriously now, because there's no way to test it and it's very vague. But it's still famous, so you have to know it for the exam.\n\nThen there's the activation-synthesis theory, from Hobson and McCarley. This one is more biological. The idea is that during REM sleep, the brainstem sends out random signals, and the cortex tries to make sense of them by building a story. That's why dreams are often strange and jump around so much. The brain is basically doing its best with random noise. The problem is that it doesn't really explain why dreams are sometimes meaningful or why we have the same themes again and again.\n\nAnother idea is that dreaming helps with memory. When we sleep, the brain seems to replay things from the day and move them from short-term to long-term storage. There's research showing that people who sleep after learning something do better on tests than people who stay awake. So dreams might just be a side effect of this process, or maybe even part of it. I find this one the most convincing, because it fits with how important sleep is for studying (which is annoying, because it means all-nighters really do not work).\n\nThere's also the threat simulation theory, which says dreams are a way of practising dealing with danger, like a sort of safe rehearsal. That might explain why so many dreams involve being chased or being late for something. It's a cool idea, but it's hard to prove, and lots of dreams are totally boring and not scary at all.\n\nAnd finally some people think dreams help us process emotions. Studies have shown that REM sleep is when the brain deals with emotional memories, and people who are stressed or upset often have more intense dreams. So maybe dreaming is like therapy for your brain.\n\nI think the answer is probably a bit of everything, and that dreams might not have just one purpose. The research is still going on, and we only really started studying sleep scientifically in the 1950s, when REM was discovered. So hopefully we'll understand more in the future. For now, I'd say it's most likely that dreaming is connected to memory and emotions, and the weirdness is just the brain doing its thing with not much logical control.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Explain why we dream. Can you write it the way a normal sixth-form student would? Not perfect.",
+ "inputs": null,
+ "genre": "explainer",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 469
+}

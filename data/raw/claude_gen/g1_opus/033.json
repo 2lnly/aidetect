@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_opus:033",
+ "batch": "g1_opus",
+ "task": "033",
+ "text": "Pedestrian footfall was recorded at eight sites along a transect running outward from the town centre, and the results show a clear overall pattern of distance decay. The highest count was at the market square (Site 1), where 412 pedestrians passed in ten minutes, and counts generally fell as distance from the centre increased (Figure [X]). This is consistent with the Burgess concentric zone model, which places the Central Business District at the core of the urban area as its most accessible and commercially intense zone, drawing the greatest number of people. However, the pattern was not perfectly regular. Site 6, located near the railway station, recorded a noticeably higher footfall ([insert count]) than its distance from the centre would predict, making it an anomaly within the otherwise declining trend. This can be explained by the station acting as a secondary node of activity, generating pedestrian flows from commuters and travellers independently of the CBD. Because the Burgess model assumes a single centre and does not account for transport routes, it only partly explains the distribution of footfall in this town; models that recognise the influence of transport corridors, such as Hoyt's sector model, or of several activity centres, such as Harris and Ullman's multiple nuclei model, may offer a more complete explanation. Overall, the data partly support the hypothesis that footfall decreases with distance from the town centre.\n\n---\n\nA couple of things to fill in or consider:\n\n- Add the actual count for Site 6 and refer to your graph or map. Giving the number makes the anomaly much more convincing.\n- If you've calculated a Spearman's rank correlation between distance and footfall, put the result after the second sentence. It would turn \"generally fell\" into a statistically supported claim.\n- Strictly speaking, Burgess describes land-use zones rather than pedestrian numbers, so you're using footfall as a proxy for CBD activity. It's worth stating that once, somewhere in your methodology or analysis, so the examiner can see you understand the link.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Turn these notes into a paragraph for my geography IA:\n\n- footfall counts at 8 sites\n- highest at market square (412/10min)\n- drops with distance from centre\n- anomaly site 6 near station\n- supports Burgess model partly",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 333
+}

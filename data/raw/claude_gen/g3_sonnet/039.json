@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_sonnet:039",
+ "batch": "g3_sonnet",
+ "task": "039",
+ "text": "**Start-up wants your dead phones, and promises to pay for them**\n\n*Scheme offers cash and a postal bag for handsets most people leave in drawers*\n\nA small company in [city] has started collecting old mobile phones from households, hoping to keep some of the millions of unused handsets out of landfill and the bin.\n\nLoop Return, which launched on Monday, sends customers a free prepaid envelope. People post in any working or broken phone, and the company pays between £2 and £60 depending on the model and condition. Phones that still work are wiped and sold on. The rest are taken apart for their metals, including gold, copper and cobalt.\n\nThe firm's founder, Priya Nair, said the idea came from clearing out her parents' house. \"We found nine phones in one kitchen drawer,\" she said. \"None of them had been used in years. Nobody threw them away because it feels wrong, but nobody knew what else to do with them.\"\n\nHer estimate is not far from the national picture. Research by recycling groups has suggested that UK households are sitting on tens of millions of unused phones. Many contain materials that are costly to mine and harmful to extract, and phones that are thrown in general waste can leak chemicals and are a fire risk in bin lorries.\n\nLoop Return is a team of six, and it says it has spent most of the past year working out how to make the sums add up. Resale margins on old handsets are thin, and shipping costs are high. The company has agreements with two refurbishers and one metal recovery plant, which it says processes the components in the UK.\n\nSome experts welcomed the launch but urged caution. \"Anything that gets phones out of drawers is good,\" said Dr Alan Whitcombe, a researcher in waste policy at [university]. \"But the bigger issue is that we replace phones too often. Recycling is better than dumping, and it is still worse than keeping the device for longer.\"\n\nThere are also questions about data. Customers will be asked to reset their phones before posting, and the company says that every device it receives is wiped using certified software. Privacy campaigners advise people to back up and remove SIM cards and memory cards as well.\n\nMs Nair accepted the point about repair and reuse. \"We'd be happy if people kept their phones for five years,\" she said. \"But for the ones that aren't, we'd like to be an option.\"\n\nThe scheme is open to anyone in the UK. The company said it hopes to collect 50,000 handsets in its first year, and it is in talks with two schools about running collection days.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a news article about a startup launching a recycling scheme for old phones. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "news",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 447
+}

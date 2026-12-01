@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_opus:041",
+ "batch": "g1_opus",
+ "task": "041",
+ "text": "Dear [Hiring Manager's name],\n\nI'm applying for the Junior Software Developer role at [Company].\n\nLast year, the climbing gym where I work weekends was still taking class bookings on a clipboard behind the front desk. About once a week two people turned up for the same slot, and someone went home annoyed. I offered to build something better, partly to help and partly because I wanted an excuse to finish a real project. The result is a small booking app with Django and PostgreSQL on the back end and a bit of React for the calendar. It has been running for eleven months and around 300 members use it.\n\nIt taught me things no tutorial did. In the first week, three people couldn't log in because I'd treated email addresses as case-sensitive. A month later the owner asked for a waitlist, and I found out the hard way that I hadn't designed the database to make that easy. I rewrote that part, added the tests I should have written in the first place, and now I think about how data might change before I commit to a structure. Small lessons, but they stuck.\n\nMy degree is in physics, which I finished at [University] in [year]. My final-year project turned into mostly Python: cleaning noisy sensor data and fitting models to it. Somewhere in there I noticed that the part of the day I looked forward to was the code, not the physics. Since graduating I've been filling in the gaps a physics degree leaves, like data structures, Git workflows and writing code that other people can read. I've also had two small pull requests merged into an open-source library I use. One fixed a date-parsing bug. The other was documentation, which I've learned is where most projects need help anyway.\n\nI'll be straight about what I haven't done yet. I've never worked in a large codebase with a team, been through proper code review, or shipped on a release schedule. That's a big part of why I want this job. [One or two sentences on why this company in particular: something in their product, their stack, or how they describe supporting junior developers.]\n\nI'd be glad to walk you through the booking app, including the parts I'd build differently now.\n\nBest,\n[Your name]\n[Phone] · [Email] · [GitHub link]\n\n---\n\nSwap the climbing gym story for a project you've actually built. The specific details, like the bug you shipped or the thing you'd redo, are what make a letter read like a real person wrote it.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a cover letter for a junior software developer position. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 426
+}

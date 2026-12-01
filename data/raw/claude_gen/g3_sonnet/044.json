@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_sonnet:044",
+ "batch": "g3_sonnet",
+ "task": "044",
+ "text": "**Coffee grinder review, a few months in**\n\nOkay, so I've had my grinder (a conical burr hand grinder, nothing fancy) for about four months now, and I figured it was time to actually say something about it.\n\n**Short version:** it's good. Really good, actually, for the money. I'd buy it again.\n\n**What I like**\n\nThe difference in my coffee is honestly ridiculous. I used to buy pre-ground and thought it was fine. It was not fine. Fresh ground beans smell amazing, and my morning cup went from \"caffeine delivery system\" to something I actually look forward to.\n\nIt's also quite consistent. The grind is even enough that I'm not getting that bitter-and-sour combo that I got with my old blade grinder. I mostly make pour-over and the occasional French press, and it handles both without any drama. The adjustment dial clicks, which makes it easy to get back to a setting that worked.\n\nIt's solid, too. Feels sturdy and no wobbling or rattling, and the burrs haven't dulled at all.\n\n**What's annoying**\n\n- **It's a hand grinder.** That's on me, I knew what I was buying. But at 7am when I'm half asleep, cranking for a minute is not my favourite thing. It's a bit of a workout if you're making coffee for two.\n- **Cleaning.** Coffee dust gets everywhere, and it takes a little while to take it apart and brush it out. I do it every couple of weeks, and I'm not always great at remembering.\n- **The grounds catcher is a bit fiddly.** The lid doesn't stay on perfectly, and I've spilled grounds on the counter more than once.\n- **Getting the grind right takes practice.** For the first week I was basically guessing. Don't give up if your first few cups are bad.\n\n**Who it's for**\n\nIf you're someone who cares about taste, makes one or two cups a day, and doesn't mind a bit of effort, this is great. If you want push-button convenience or you're making a big pot every morning, get an electric one.\n\n**Verdict:** 4 out of 5. It's one of the few things I've bought that has actually made my day-to-day better. Would recommend, just maybe get a small brush for the cleaning.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a review of a coffee grinder I bought a few months ago. keep it chill and informal",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 372
+}

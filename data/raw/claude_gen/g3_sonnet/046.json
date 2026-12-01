@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_sonnet:046",
+ "batch": "g3_sonnet",
+ "task": "046",
+ "text": "**Phones locked away from first bell as Ashbourne High begins ban**\n\nStudents at Ashbourne High School handed their phones to staff on Monday morning, as a school-wide ban began that will keep the devices out of reach for the whole school day.\n\nUnder the new policy, every pupil from Year 7 to Year 11 must place their phone in a locked pouch on arrival. The pouches stay with the students, but can only be opened at the end of the day using a magnetic unlocker at the gate. Sixth-formers may use phones in the common room.\n\nHeadteacher Rachel Doyle said the decision followed a term of complaints about distraction and bullying. \"Teachers were spending the first five minutes of too many lessons asking for phones to be put away,\" she said. \"And a lot of the problems that ended up on my desk had started on someone's screen at lunchtime.\"\n\nThe school consulted parents in the spring. Of 640 who replied, just over two thirds backed a ban. Some had reservations. A few said they wanted to be able to reach their children in an emergency, and the school has said that parents can still ring the main office, which will pass on urgent messages.\n\nReactions among students at the gate on Monday were mixed. \"It's annoying, honestly,\" said Josh, 14. \"I used to listen to music on the bus, and now I can't until I'm out.\" Another pupil, 12-year-old Amara, said she did not mind. \"At lunch we actually talk to each other now. It was a bit weird at first but it was okay.\"\n\nEvidence on school phone bans is not clear-cut. A 2023 UNESCO report called for limits on phones in schools, citing concerns about learning and wellbeing. But some researchers have found little change in grades or mental health in schools that adopted bans, and say the effect depends on how the rules are enforced.\n\nThe government has issued guidance supporting schools that restrict phones, although it has stopped short of making a ban law.\n\nMs Doyle said the school would review the policy after a term, looking at attendance, behaviour records and surveys of staff and students. \"We're not claiming this fixes everything,\" she said. \"But we think it's worth finding out.\"\n\nNot everyone is convinced. One parent, who asked not to be named, said she worried about a child who travels alone on public transport. \"I understand why they're doing it. I just want to know she can ring me if the bus breaks down.\"\n\nThe school says pupils can ask to retrieve their phones in emergencies, and that any student who tries to get around the ban will have their phone kept until a parent collects it.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a news article about a school introducing a phone ban. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "news",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 454
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_fable:015",
+ "batch": "g2_fable",
+ "task": "015",
+ "text": "Sure! Here's a summary based on your notes:\n\n**Summary: Effects of the 2024 Minimum Wage Increase**\n\nIn 2024, the minimum wage rose by 10%. The results so far have been mixed. On the positive side, low earners saw their wages go up, which was the goal of the policy. On the negative side, some small firms responded to the higher labour costs by cutting their workers' hours, and employment among teenagers fell slightly. Teenagers are usually the first group affected because they tend to have the least experience and work in the lowest-paid jobs.\n\nThese outcomes link to a wider debate in economics about how labour markets work. In a competitive market, wages are set by supply and demand, so a minimum wage above the equilibrium level raises the cost of labour and leads firms to hire fewer workers or offer fewer hours. The reduced hours and lower teen employment support this view. In a monopsony, by contrast, employers have power over wages because workers have few alternative places to work, so pay is held below the competitive level. In that situation a higher minimum wage can raise pay with little or no loss of jobs. The fact that wages rose for low earners while teen employment fell only slightly supports this view.\n\nOverall, the 2024 increase suggests that both models explain part of what happened: the policy raised incomes for low-paid workers, with some cost in hours and jobs for certain groups.\n\nIf you need it longer or want me to add a diagram description (like the monopsony graph), just let me know.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "can you write a summary for my economics class from my notes?\n- minimum wage up 10% in 2024\n- some small firms cut hours\n- teen employment slightly down\n- but wages up for low earners\n- debate: monopsony vs competitive markets",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 264
+}

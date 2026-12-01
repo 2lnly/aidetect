@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_sonnet:047",
+ "batch": "g3_sonnet",
+ "task": "047",
+ "text": "Here are the things that usually make the biggest difference, roughly in order of how much they help.\n\n## 1. Upgrade to an SSD (if you haven't already)\n\nIf your laptop still has a traditional hard drive (HDD), this is by far the most effective upgrade. Swapping to an SSD can make a laptop from 2012 feel almost new. They're cheap now, around $30 to $60 for 256 to 500 GB. You can clone your existing drive to the new one or do a fresh install.\n\n## 2. Add more RAM\n\nIf you have 4 GB, going to 8 GB makes a real difference, especially with a lot of browser tabs. Check whether your RAM is upgradeable first, since some laptops have it soldered to the board. Search for your model number plus \"RAM upgrade.\"\n\n## 3. Clean up what runs at startup\n\n- **Windows:** Press Ctrl+Shift+Esc, go to the *Startup* tab, and disable anything you don't need.\n- **Mac:** System Settings, then General, then Login Items.\n\nAlso open the Task Manager or Activity Monitor and see what's using CPU or memory. Sometimes one app is the culprit.\n\n## 4. Uninstall what you don't use\n\nRemove old programs, toolbars and trial software. Free up disk space, because a drive that is almost full slows things down, especially an SSD.\n\n## 5. Scan for malware\n\nRun a scan with Windows Security, or Malwarebytes if you want a second opinion. Adware and cryptominers can slow a computer down a lot.\n\n## 6. Reduce browser load\n\nBrowsers use a lot of memory. Remove extensions you don't use, close tabs, or try a lighter browser. Using an ad blocker also helps.\n\n## 7. Update, or switch to something lighter\n\nMake sure the system and drivers are up to date. If the machine is really old and struggling, you could install a lightweight Linux distribution like Linux Mint XFCE or Xubuntu, or use ChromeOS Flex. These run much better on old hardware.\n\n## 8. Clean the inside\n\nDust blocks the fans and makes the CPU throttle because of heat. If you're comfortable opening the laptop, blow out the vents with compressed air. Replacing dried-out thermal paste can also help on older machines.\n\n## 9. Fresh install\n\nIf nothing else works, back up your files and do a clean reinstall of the operating system. It removes years of accumulated junk.\n\n**Where to start:** if you only do two things, get an SSD and make sure you have enough RAM. If you tell me your laptop model, its RAM, and whether it has an HDD or SSD, I can give you more specific advice.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Someone on a forum asked: \"How can I make my old laptop run faster?\" Write a helpful reply.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 437
+}

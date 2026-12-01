@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_sonnet:027",
+ "batch": "g3_sonnet",
+ "task": "027",
+ "text": "Globalisation is when countries are more connected through trade, money and technology. I think it has helped developing countries in some ways but not all, so it depends on which country you look at.\n\nOne way it has helped is by making jobs. For example in Bangladesh there are lots of clothes factories which make clothes for shops in Europe and America. This gives jobs to millions of people, a lot of them women, who might not have had a job before. China is another example. After it opened up to trade, lots of people stopped being poor because factories were built and they sold things to the whole world. So globalisation can help a country get richer.\n\nIt also helps with things like technology. In Kenya lots of people use phones to send money (M-Pesa) because they don't have bank accounts. This came from global companies sharing technology, so it is a good thing for ordinary people. Also foreign companies can bring money into a country and build new factories, which helps the economy grow.\n\nBut there are also bad things about it. Some of the factory jobs have really bad conditions and low pay. In 2013 a clothes factory called Rana Plaza collapsed in Bangladesh and over 1,000 people died, which shows that companies sometimes don't care about safety because they want cheap clothes. So it's not always fair to workers.\n\nAnother problem is that rich countries and big companies often get most of the profit. For example, Ghana grows cocoa but most of the money from chocolate goes to the companies that make and sell it in other countries. Also small farmers in poor countries can't compete with cheap food from rich countries, because those countries give their farmers money (subsidies). So some people lose their jobs because of globalisation.\n\nAlso, globalisation can make inequality worse inside a country. In India, cities like Bangalore got richer from the IT industry, but many people in villages are still poor. So the benefits don't go to everyone.\n\nIn conclusion, I think globalisation has benefited some developing countries a lot, like China and Vietnam, but others have not gained as much, especially ones that only sell raw materials. It also depends on how the government manages it. So I partly agree with the statement, but it is not true for all developing countries, and the benefits are not shared equally.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Answer this exam question: Evaluate the view that globalisation has benefited developing countries. (15 marks) Write it like a 9th-grade student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "exam",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 400
+}

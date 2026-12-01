@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_sonnet:019",
+ "batch": "g3_sonnet",
+ "task": "019",
+ "text": "I don't know which e-reader you've got, so I wrote this with placeholders in [brackets]. Swap in your real model and details, and change anything that doesn't match your experience.\n\n---\n\n# My e-reader, a few months in: honestly, I should have bought one years ago\n\n**Rating: 4.5/5**\n\nOkay, so I got my [Kindle Paperwhite / Kobo Clara / whichever one] about four months ago, and I wasn't sure it would stick. I already had a phone and a tablet. Did I really need another screen? Turns out, yes, but it's barely a screen at all, and that's the whole point.\n\n## The screen\n\nThis is the thing. It looks like paper. Not \"sort of like paper\" but actually like paper, with no glare and no eye strain. I read outside on my balcony in full sun, which is impossible on a phone, and in bed with the warm light on, which feels much easier on the eyes at night. My eyes used to be tired after an hour of reading on my tablet. Now I can go for a few hours and I'm fine.\n\n## Battery\n\nI charged it once when I got it, and I think I've charged it twice since. I just don't think about it. That might be the best thing I can say about it.\n\n## Reading experience\n\nPage turns are quick enough that I stopped noticing them. I like being able to change the font size, which my mum loves too, so she's now borrowing it half the time. Looking up words is great: you just press and hold, and it gives you the definition. Highlighting passages works fine, but I won't pretend typing notes on it is fun, because it isn't.\n\n## The little annoyances\n\n- Shopping for books is a bit clunky on the device itself. I usually do it on my phone and send the book over.\n- PDFs are a mess. Small text, awkward zooming, and I gave up trying to read anything with tables.\n- It doesn't come with a case, and I had to buy one separately. It's not a big deal, but the price adds up.\n- Some books are still cheaper as paperbacks, and I do miss the look of a physical bookshelf.\n\n## What changed for me\n\nThis is the unexpected bit: I'm reading more. I'm getting through about three or four books a month, compared to maybe one before. Part of it is just that it's always in my bag, and part of it is that there's no notification to pull me away. I'll sit down meaning to read for ten minutes and look up an hour later.\n\n## Verdict\n\nIf you read regularly, especially on commutes or travelling, I'd say get one. If you only read a couple of books a year, then maybe not. But for me, it's one of the best things I've bought in a long time, and I'd happily buy it again.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a review of an e-reader I bought a few months ago. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 493
+}

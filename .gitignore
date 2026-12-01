@@ -23,3 +23,5 @@ __pycache__/
 logs/
 # local tool state (oh-my-claudecode)
 .omc/
+# writer agents' drafts before collection (scripts/gen_collect.py)
+data/raw/claude_gen/*/staging/

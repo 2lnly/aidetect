@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_sonnet:031",
+ "batch": "g3_sonnet",
+ "task": "031",
+ "text": "Here's an introduction in a casual, conversational tone. You may want to tighten it up a bit for the formal register your examiner will expect, and add your specific text references.\n\n---\n\n**Introduction**\n\nPretty much everyone knows *1984*, even people who've never read it. Big Brother is watching you, Room 101, \"war is peace\". These phrases have escaped the book and ended up in everyday arguments about surveillance and politics. But what I find interesting is that Orwell's world isn't actually controlled mainly by cameras or guns. It's controlled by words.\n\nThat's the idea I want to explore in this essay. When I first read the novel, I was struck by how much of the horror comes from small details about language: the way the Party shrinks vocabulary, renames ministries with the opposite of what they do, and gets people to say contradictory things without noticing. The Ministry of Truth produces lies. The Ministry of Love tortures people. It's almost funny until you realise how well it works.\n\nOrwell himself was obsessed with this. In his essay \"Politics and the English Language\" (1946), he argued that sloppy, vague writing makes it easier to hide ugly truths, and that thought and language shape each other. *1984*, published three years later, feels like that argument turned into a story. Winston's job is literally rewriting old newspapers so that the past matches what the Party says today, and the appendix on Newspeak explains how the Party plans to make rebellion impossible by removing the words you'd need to think it.\n\nSo my research question is: **How does Orwell use language to show control in *1984*?** I'm going to look at three main areas. First, Newspeak and the way it limits thought. Second, doublethink and slogans, which show language being used to make people believe contradictions. Third, the way Orwell's own style, with its flat, bureaucratic tone, helps put the reader inside this controlled world.\n\nI'll mostly focus on the text of the novel, plus the Newspeak appendix, and I'll use Orwell's essay as supporting evidence for his views on language. I'm not trying to say that language is the only way the Party keeps control, because obviously fear, surveillance and violence matter a lot too. My argument is that language is what makes the other methods work, because it shapes what people are able to think in the first place.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write the introduction to my Extended Essay in English. RQ: How does Orwell use language to show control in 1984? Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "ib_ee",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 397
+}

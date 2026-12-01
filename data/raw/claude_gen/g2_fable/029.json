@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_fable:029",
+ "batch": "g2_fable",
+ "task": "029",
+ "text": "The immune system protects the body from pathogens like bacteria and viruses, and it does this in a few different stages.\n\nThe first line of defence isn't really part of the immune response itself but it stops most pathogens getting in. The skin is a physical barrier, and mucus in the airways traps pathogens. Stomach acid also kills most of the ones we swallow.\n\nIf a pathogen does get in, the non-specific response happens first. Phagocytes (a type of white blood cell) recognise the pathogen as foreign, engulf it by endocytosis and digest it using enzymes from lysosomes. This is called non-specific because phagocytes do the same thing to any pathogen, it doesn't matter which one. It is fast but it isn't always enough.\n\nThe specific response is slower but targeted. Every pathogen has antigens on its surface, which are molecules the body recognises as \"non-self\". Phagocytes that have digested a pathogen present its antigens to helper T cells. The helper T cells then activate the B lymphocytes that have the right antibody for that specific antigen. These B cells divide many times by mitosis to make clones. Most of the clones become plasma cells, which produce large amounts of antibodies.\n\nAntibodies are proteins that are specific to one antigen. They bind to the antigens on the pathogen and this helps destroy it in several ways, for example by clumping pathogens together (agglutination) so phagocytes can engulf them more easily, or by neutralising toxins.\n\nSome of the B cell clones become memory cells instead of plasma cells. These stay in the body for a long time after the infection is gone. If the same pathogen infects again, memory cells recognise the antigen and divide quickly, so antibodies are made much faster and in bigger amounts (the secondary response). Usually the pathogen is destroyed before the person even gets symptoms, which is what being immune means. This is also how vaccines work.\n\n---\n\nThat should cover the 8 marks: barriers, phagocytosis, antigens, T cell activation, clonal expansion of B cells, plasma cells and antibodies, what antibodies do, and memory cells. If your syllabus version doesn't need helper T cells in that much detail, you can cut that sentence down.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Answer this exam question: Explain the role of the immune system in fighting infection. (8 marks) Write it like a IB Diploma student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "exam",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 368
+}

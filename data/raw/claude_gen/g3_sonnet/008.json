@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_sonnet:008",
+ "batch": "g3_sonnet",
+ "task": "008",
+ "text": "Since I don't know your friend's name or your stories, I've written this with placeholders in brackets. Swap in real names and memories, because those are what make a wedding speech work. It should take about three minutes to deliver.\n\n---\n\nGood evening, everyone.\n\nFor those who don't know me, I'm [your name], and I've had the privilege of being [groom/bride's name]'s friend for [number] years. I've been asked to say a few words today, and I've been warned that I have to keep it clean, keep it short, and not tell the story about [embarrassing incident]. So that's the story I'm going to start with.\n\nJust kidding. Mostly.\n\nWhen [name] first told me about [partner's name], I knew straight away that something was different. Usually when we talked, it was about work, or football, or whatever disaster had happened that week. But this time there was a certain look, and a lot of smiling at the phone. I remember thinking, \"Oh no, they've fallen for someone.\"\n\nAnd then I met [partner's name], and I understood completely.\n\n[Partner's name], you are kind, you are funny, and you have the patience of a saint, which, having known [name] as long as I have, you'll certainly need. But seriously, since you came into [name]'s life, I've seen them become happier, calmer, and more themselves. That is the best thing a friend can say about anyone.\n\n[Name], you've been there for me through [a specific memory, e.g. a hard time, a trip, a moving day], and I'll never forget it. You are the person I call when things go well and when they don't, and I know that [partner's name] has found someone just as loyal and generous in return.\n\nMarriage, I'm told, is about a lot of things: love, trust, compromise, and agreeing on what to watch. I'm sure you'll have the first three sorted. The last one might take a few years.\n\nSo I'd like to ask everyone to raise a glass. To [name] and [partner's name]: may your home be full of laughter, may your disagreements be small, and may you always find your way back to each other.\n\nTo the happy couple!\n\n---\n\nTips: add one real, specific story in place of the bracketed memory, keep it to about three minutes, and practise it aloud once or twice. If you tell me more about your friend and the couple, I can tailor it.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a speech for a friend's wedding.",
+ "inputs": null,
+ "genre": "speech",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 404
+}

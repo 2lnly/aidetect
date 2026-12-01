@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_sonnet:001",
+ "batch": "g3_sonnet",
+ "task": "001",
+ "text": "**Opening Speech for Sports Day**\n\nGood morning, everyone: students, teachers, parents, and our guests.\n\nWelcome to Sports Day!\n\nLook around you for a moment. The track is marked, the flags are up, and the sun is (mostly) cooperating. Every year, this is one of my favourite days on the school calendar, and I think it's because it's one of the few days when we all get to be in the same place, doing something together, with no exams hanging over our heads.\n\nToday is about a lot of things, but I'd like to mention three.\n\nThe first is **effort**. Some of you were born to run and some of you, let's be honest, were born to cheer. Both matter. The student who crosses the line in first place and the student who crosses it last but never stopped trying have shown the same thing: courage. It's easy to try when you know you'll win. It takes something more to try when you're not sure you will.\n\nThe second is **teamwork**. Whether you're in a relay, a tug-of-war, or the dreaded egg-and-spoon race, you'll find that nobody wins alone. Even in individual events, there are coaches, friends, and family who helped you get here. So when you see someone drop the baton or stumble in the sack race, remember that the best thing you can do is encourage them. Everyone remembers kindness on the sports field far longer than they remember times and distances.\n\nThe third is **fun**. I know that sounds obvious, but it's easy to forget. Win or lose, I hope you'll laugh a lot today, get a little muddy, and go home tired in the best possible way.\n\nI'd also like to thank the people who made today possible: our PE staff, who have been planning for weeks; the teachers and volunteers who will be timing, measuring, and refereeing; the parents who gave up their mornings to be here; and our caretakers, who got up very early to mark the lines on the field.\n\nTo the athletes: play fair, play hard, and look after one another. To the spectators: cheer loudly, and cheer for everyone. To the judges: please be gentle with us.\n\nAnd now, without any further delay, I declare this year's Sports Day officially open. On your marks, get set...\n\nLet the games begin!",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a speech for the opening of a sports day.",
+ "inputs": null,
+ "genre": "speech",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 388
+}

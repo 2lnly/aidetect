@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_sonnet:050",
+ "batch": "g3_sonnet",
+ "task": "050",
+ "text": "Been there! An old laptop can usually be made a lot snappier without spending much. Here's what I'd try, starting with the stuff that helps most.\n\n**1. Swap the hard drive for an SSD**\n\nIf it's still got a spinning hard drive, this is the big one. An SSD costs about $30-50 and honestly makes an old laptop feel brand new. Boot times drop from minutes to seconds.\n\n**2. More RAM**\n\nIf you've only got 4GB, bumping to 8GB helps a ton, especially if you're a tab hoarder. Look up your laptop model first to see if the RAM is upgradeable, because some are soldered on.\n\n**3. Kill the startup junk**\n\nHit Ctrl+Shift+Esc to open Task Manager, click the Startup tab, and disable anything you don't need on boot. Things like Spotify, Skype, updaters and random manufacturer stuff all slow things down.\n\n**4. Uninstall stuff you don't use**\n\nOld programs, trial software, toolbars, you name it. Get rid of it. And make sure you've got a decent chunk of free space on your drive, at least 15-20%.\n\n**5. Check for malware**\n\nRun a scan with Windows Defender, or grab Malwarebytes for a second opinion. Adware can really bog things down.\n\n**6. Go easier on your browser**\n\nChrome eats RAM. Close tabs you aren't using, ditch extensions you don't need, or try something lighter like Firefox or Edge. An ad blocker also helps pages load faster.\n\n**7. Clean out the dust**\n\nIf the fans are loud and the laptop gets hot, it's probably throttling itself. Open it up and blow out the dust with compressed air. It's a bit of a faff but it can make a real difference.\n\n**8. Try a lighter OS**\n\nIf it's really struggling, a fresh install helps, and switching to something like Linux Mint or ChromeOS Flex can breathe new life into older hardware.\n\nIf you tell me the make, model, how much RAM it has, and whether it's got an SSD or HDD, I can give you more specific tips. Good luck!",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Someone on a forum asked: \"How can I make my old laptop run faster?\" Write a helpful reply. Casual tone please.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 337
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_sonnet:036",
+ "batch": "g3_sonnet",
+ "task": "036",
+ "text": "It can be, but it depends on what you want out of it. Here's how I'd think about it.\n\n**Reasons it's worth it**\n\n- **It builds a skill that carries over.** Latin is a heavily inflected language, so you have to pay attention to word endings, cases and sentence structure to work out what a sentence means. That's good practice in close reading and logical thinking, and many people find it makes grammar in other languages (including English) clearer.\n- **It helps with vocabulary.** A huge share of English words, especially the longer, more academic ones, come from Latin. You also get a good head start on Spanish, French, Italian, Portuguese and Romanian.\n- **It's useful for certain careers and degrees.** Law, medicine, biology, history, classics, linguistics and theology all use Latin terms, and some universities like to see it. It's rarely required, but it can make you stand out.\n- **You get access to primary sources.** If you enjoy history, reading Caesar, Cicero, Ovid or Virgil in the original is quite different from reading a translation.\n\n**Reasons it might not be**\n\n- **It's a lot of work.** Memorising declensions and conjugations takes real effort, and it can feel like a puzzle more than a language.\n- **You won't speak it.** If you want to talk to people, a modern language is a more practical choice.\n- **There's an opportunity cost.** If your school only gives you room for one language, you might get more everyday use out of Spanish, Mandarin or German.\n- **Teaching quality varies.** A good teacher makes a big difference, and a bad Latin class can be a grind.\n\n**My suggestion**\n\nAsk yourself two questions: do you enjoy puzzles and analysing language, and do you have a use in mind, like a subject you want to study later? If the answer to either is yes, go for it. If you just feel you should because it looks impressive, I'd choose something you'll actually enjoy, since you'll learn more from it.\n\nIf you're unsure, try a taster lesson or a free resource like Duolingo-style apps or Latin textbooks such as *Wheelock's Latin* to see how you feel about it. You can also ask students a year ahead what the course is really like.\n\nWhat do you hope to study or do after high school? That might help narrow it down.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Someone on a forum asked: \"Is it worth learning Latin in high school?\" Write a helpful reply.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 393
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_sonnet:053",
+ "batch": "g3_sonnet",
+ "task": "053",
+ "text": "Here's a paragraph you can adapt. I've kept the figures from your notes, and left a couple of spots in brackets for details you'll want to confirm from your own data.\n\n---\n\nPedestrian counts were taken at eight sites to investigate how footfall changes with distance from the centre of the town. At each site, the number of people passing was recorded over a ten-minute period, which gave a standardised measure that could be compared between locations. The highest footfall was found at Market Square, where 412 pedestrians were counted in ten minutes. This is what would be expected for a site in the Central Business District (CBD), as it is the area with the most shops, services and public transport links, and therefore the greatest concentration of people. Moving away from the centre, the counts fell steadily, which suggests that pedestrian flows decrease with distance from the core. This pattern is consistent with the idea that land values and accessibility are highest in the centre, so that the busiest commercial functions are located there, and that sites further out are used by fewer people and have less retail activity. Site 6 was an exception to this trend. Despite being [distance] from the centre, it had a much higher footfall than other sites at a similar distance, [insert count]. A likely explanation is its proximity to the railway station, which brings large numbers of commuters and travellers through the area regardless of its distance from the CBD. This suggests that factors such as transport nodes can override the effect of distance. Taken together, these results partly support the Burgess concentric zone model. The decrease in footfall outwards from the centre fits the model's idea of zones that change in character and intensity of use with distance from the CBD. However, the anomaly at Site 6 shows that the model is too simple to explain every pattern, since it does not take into account the effect of transport routes or other local features. The results therefore support the model only partly, and a larger sample of sites, and counts taken at different times of day, would give a more reliable conclusion. It should also be noted that a single ten-minute count at each site might not be representative, because pedestrian flows can vary a lot during the day and from one day to another.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Here are my notes. Write a paragraph for my geography IA from them, about 400 words.\n\n- footfall counts at 8 sites\n- highest at market square (412/10min)\n- drops with distance from centre\n- anomaly site 6 near station\n- supports Burgess model partly",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 393
+}

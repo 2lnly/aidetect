@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_opus:034",
+ "batch": "g1_opus",
+ "task": "034",
+ "text": "The footfall data collected across the eight sites largely support the expectation that pedestrian activity is concentrated in the centre of the town and declines towards its edges. The market square recorded by far the busiest count, with 412 pedestrians in ten minutes, and from there the figures fell away as the sites moved further from the centre. Since footfall can be treated as an indicator of commercial activity, this decline suggests that the town has a distinct central core surrounded by zones of less intensive land use, broadly matching the concentric pattern described by Burgess (1925). The main exception was Site 6. Although it lies some distance from the centre, its position near the railway station meant it recorded a higher count than the sites around it, breaking the steady downward trend. This anomaly highlights a limitation of the Burgess model: it assumes that accessibility peaks at a single central point, whereas in reality transport infrastructure creates additional pockets of high accessibility. The station, as the main entry point for commuters and visitors arriving by rail, produces a localised rise in footfall that the model cannot predict. As a result, the Burgess model can only be said to partly explain the pattern observed, accounting well for the general decline in activity with distance but less well for the irregularities created by specific land uses and transport links.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Turn these notes into a paragraph for my geography IA:\n\n- footfall counts at 8 sites\n- highest at market square (412/10min)\n- drops with distance from centre\n- anomaly site 6 near station\n- supports Burgess model partly",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 228
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_sonnet:042",
+ "batch": "g3_sonnet",
+ "task": "042",
+ "text": "Congrats on getting to the apartment-hunting stage! Having done this a couple of times and made a couple of mistakes, here's what I'd pay attention to.\n\n**The money part**\n\n- Work out the real monthly cost, not just the rent. Add utilities, internet, renter's insurance, parking, and any fees for things like trash or amenities. Ask what's included.\n- Check the deposit and any move-in fees. Ask when and how the deposit gets returned.\n- A common rule of thumb is that rent should be about a third of your income or less. It's not a law, but it helps.\n\n**The lease**\n\nRead the whole thing, even if it's boring. Look at the length, what happens if you need to leave early, how much notice they need before you move out, whether rent can go up at renewal, and what the policy is on pets and guests.\n\n**Things to look at in person**\n\n- **Water pressure.** Turn on the shower and the taps. It's a good test and it takes 30 seconds.\n- **Signs of damp or mould.** Look in corners of the ceiling, under sinks and behind furniture. Notice any musty smell.\n- **Windows and heating.** Do they close properly? Is there good heating and cooling? Ask what winter bills are like.\n- **Phone signal and wifi.** Walk around the apartment with your phone. Dead zones are more annoying than you'd think.\n- **Outlets and appliances.** Check that there are enough outlets, and that the appliances work.\n- **Noise.** Visit at different times, ideally evening and weekend. Listen for neighbours, traffic and anything nearby, like a bar.\n- **Pests.** Ask directly, and look for droppings or traps.\n\n**The area**\n\nThink about your commute, how safe it feels at night, and where the grocery store and public transit are. A cheap place that adds an hour of commuting a day isn't really cheap.\n\n**The landlord or property manager**\n\nSearch reviews online and, if you can, talk to current tenants. A landlord who takes weeks to fix a broken heater will become your main problem.\n\n**Practical tips**\n\n- Take photos and video of everything on move-in day and send them to the landlord in writing, so you don't get blamed for existing damage.\n- Don't hand over money before you've seen the place and the lease, and be wary if someone asks for a deposit via a wire transfer or gift cards. That's a scam.\n- Ask about laundry, storage, and where you can put your bike.\n\nAnd don't be afraid to walk away. If something feels off, there are other apartments. What city are you looking in and what's your budget? I can be more specific if you tell me.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Someone on a forum asked: \"What should I look for in a first apartment?\" Write a helpful reply. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 450
+}

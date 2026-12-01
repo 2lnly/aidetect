@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_sonnet:004",
+ "batch": "g3_sonnet",
+ "task": "004",
+ "text": "I don't know which phone you bought, so I've written this as a template with realistic details you can swap for your own. Replace the bracketed parts and adjust anything that doesn't match your experience.\n\n---\n\n# Budget Smartphone Review: Great Value, With a Few Compromises\n\n**Rating: 4 out of 5 stars**\n\nI picked up the [phone name] a few months ago for around [price], mostly because my old phone had finally given up. After several months of daily use, here is my honest take.\n\n## Design and Build\n\nFor the price, it feels better than I expected. The plastic back is a bit slippery, so I put a case on it right away, but the screen feels solid and I've dropped it twice without any damage. It's a little heavy, which I put down to the large battery.\n\n## Display\n\nThe screen is a [6.5-inch LCD] with decent colours and good viewing angles. Outdoors in direct sunlight it can be hard to read at lower brightness, but that's pretty much what you'd expect at this price. Videos and social media look perfectly fine.\n\n## Performance\n\nEveryday tasks like messaging, browsing, music and maps are smooth. Switching between several apps sometimes causes a short pause, and heavier games need the graphics settings turned down. If you're after a gaming phone, look elsewhere. If you mostly use it for the basics, you won't be bothered.\n\n## Battery\n\nThis is the best part. I get a full day and a half with normal use, and sometimes two days if I'm careful. Charging is not fast, though: a full charge takes about two hours.\n\n## Camera\n\nIn good light, photos are sharp and colours are pleasant. In the evening or indoors, they get noisy and soft, and the night mode is just OK. The selfie camera is perfectly adequate for video calls. Video recording is limited and lacks good stabilisation.\n\n## Software\n\nThe software is clean, with a couple of pre-installed apps that I deleted. Updates have been slow, though, and I'd say it's worth checking how long the manufacturer promises security patches.\n\n## Pros\n\n- Excellent battery life\n- Good value for money\n- Decent screen\n- Headphone jack and expandable storage\n\n## Cons\n\n- Average low-light camera\n- Slow charging\n- Occasional lag under heavy use\n\n## Verdict\n\nIf you want a reliable phone for everyday use and don't want to spend a lot, this is a very good choice. It won't impress anyone who is used to a flagship, but it does the job well, and after a few months I have no regrets. I would recommend it to students, parents, or anyone looking for a dependable second phone.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a review of a budget smartphone I bought a few months ago.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 449
+}
