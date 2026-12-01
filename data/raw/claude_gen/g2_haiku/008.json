@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:008",
+ "batch": "g2_haiku",
+ "task": "008",
+ "text": "# Thirty Days Without Sugar: What Happened\n\nI'll be honest, I started this because a friend said she'd done it and felt amazing. I didn't go in expecting miracles. I just wanted to see what would happen if I stopped reaching for sweets every afternoon.\n\nThe first week was rough. I had headaches almost every day, the kind that make you squint at your screen, and the cravings were constant. I kept thinking about biscuits. I drank a lot of water and ate more nuts than I ever have, mostly because I needed something to do with my hands.\n\nSomewhere around the second week, things shifted. The headaches faded, and I noticed I wasn't crashing at 3pm the way I used to. I had more energy for walks, and I actually wanted to cook dinner instead of ordering takeaway. I can't say for sure whether this was the sugar or just getting into a routine, but I'll take it.\n\nMy skin is the one I'm least sure about. A few people commented that I looked well, and I did notice fewer breakouts around my jaw, but I know that could be coincidence. I'm not going to claim it as a result.\n\nBy the end of the month I'd decided I didn't want to keep it up as strictly. Fruit is back in my life, and so is the occasional dessert when we go out. I think the real lesson for me is that I'd been eating sugar out of habit more than hunger. Cutting it out for a month made that obvious.\n\nWould I do it again? Yes, but probably in a looser form, maybe a couple of sugar-free weeks a few times a year. Strict rules never lasted long for me, and this one at least taught me something.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "can you write a blog post from my notes?\n- tried no sugar for 30 days\n- first week headaches, cravings\n- week 2 more energy\n- skin better?\n- would do again but not so strict",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 300
+}

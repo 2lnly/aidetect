@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:000",
+ "batch": "g2_haiku",
+ "task": "000",
+ "text": "I bought the Vexa A12 about four months ago, mostly because it was the cheapest phone I could find that still had a decent screen. I wasn't expecting much. Honestly, I'm still a bit surprised at how well it's held up.\n\nThe screen is the best part. It's a 6.5-inch LCD with a 90Hz refresh rate, which is rare at this price. Scrolling through group chats and news feeds feels smooth, and outdoors it's bright enough that I rarely have to crank it up. Colours are a little cool out of the box, but you can fix that in the settings menu, and I'd recommend doing so.\n\nBattery life is good, not great. On a normal day, with a lot of messaging, some video, and maybe an hour of maps, I get to the evening with about a third left. Heavy gaming drains it faster than I'd like. The charger is slow, around 18W, so a full charge takes a while. I've learned to plug it in at my desk and forget about it.\n\nThe camera is where you feel the price. In daylight it takes perfectly usable photos, and the main lens is fine. Indoors and at night it gets soft and noisy, and the portrait mode edges can look a bit smudgy around hair. I wouldn't buy this phone for photography, but I don't regret it for everyday snaps.\n\nSoftware is clean, with only a few preinstalled apps, and I've had two updates so far. The fingerprint sensor is quick and reliable, which I didn't expect from a phone at this level.\n\nThe downsides are the plastic back, which picks up fingerprints, and the lack of water resistance beyond a light splash. I dropped it once onto a tiled floor and the corner chipped a little, though the screen survived.\n\nSo, would I buy it again? Yes, if I needed a phone on a tight budget and didn't care much about the camera. If you want something you can rely on for photos or heavy games, spend more. For me, it does what I need and leaves money in my account, which I think counts for something.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a review of a budget smartphone I bought a few months ago. Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 359
+}

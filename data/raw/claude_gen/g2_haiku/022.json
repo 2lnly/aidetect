@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:022",
+ "batch": "g2_haiku",
+ "task": "022",
+ "text": "**Old Town Goes Car-Free as Council Approves Sweeping Traffic Ban**\n\nBy a margin of seven votes to two, the city council on Tuesday approved a plan to ban private cars from the historic old town district beginning next spring, a move that supporters say will restore the area's narrow streets to pedestrians and that critics warn will hurt local businesses.\n\nUnder the scheme, vehicles will be prohibited from entering the district between 8 a.m. and 8 p.m. on weekdays and all day on weekends, except for residents with permits, delivery vehicles at set times, and emergency services. Two multi-storey car parks on the district's edge will be expanded, and a free shuttle bus will run every ten minutes between the car parks and the central square.\n\n\"The old town was built for people walking, not for cars squeezing past café tables,\" said council member Helen Varga, who sponsored the proposal. \"We have lost too much space to traffic, and this is a chance to give it back.\"\n\nSupporters point to a 2021 pilot in which a single street was closed to vehicles for a summer. Air quality monitors on that street recorded a measurable drop in nitrogen dioxide, and a council survey found that most residents who responded wanted the restriction extended. Shops on the pilot street reported higher footfall on weekends, although some traders said weekday takings had fallen.\n\nThat mixed record is what worries the Old Town Traders' Association. Its chair, Dev Mahoney, said many members rely on customers who arrive by car, particularly older shoppers and those carrying heavy goods. \"Nobody is against cleaner air or more space for people,\" he said. \"But you can't just take away access and hope the customers come on foot. We want to see the shuttle bus work before anything is locked down.\"\n\nThe council has agreed to review the scheme after twelve months. Officials said the review would examine air quality, business turnover, and accessibility for disabled residents, a point raised by several members of the public during the consultation.\n\nWork on the car park expansions is due to begin in January. The ban itself will take effect in April, with a three-month period of warnings and no fines.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a news article about a city banning cars from its old town.",
+ "inputs": null,
+ "genre": "news",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 369
+}

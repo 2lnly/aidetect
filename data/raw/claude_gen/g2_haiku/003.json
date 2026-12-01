@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:003",
+ "batch": "g2_haiku",
+ "task": "003",
+ "text": "Okay so the big question in this area is whether standardised tests actually measure intelligence, or whether they just measure how good you are at standardised tests. Which, if you've ever sat one, you'll know is a bit of a different thing.\n\nThe starting point for most people is that intelligence tests and achievement tests are related but not the same. Researchers like Carroll tried to map out the structure of cognitive ability, and the general factor, often called g, shows up across a lot of different test batteries. That's reasonably strong evidence that *something* is being captured. The trouble is that g is a statistical summary, and it's not obvious that it's the thing people mean when they say \"intelligent.\"\n\nThen there's the fairness side. Critics like Gould argued that early intelligence testing was shaped by the assumptions of the people who designed it, and modern debates ask whether SAT or GCSE-style results reflect schooling, money, and access to tutoring as much as ability. A lot of the research finds that scores predict later academic performance fairly well, which is useful, but prediction isn't the same as measurement. If two kids with the same underlying ability get different scores because one had more practice with multiple-choice questions, the test is telling you something about practice.\n\nSome people argue the opposite: that a good standardised test is one of the fairest tools we have, because it treats everyone the same way on the same day, and that subjective judgements (teacher grades, interviews) carry more bias. I think there's something to that, though it sort of assumes the test is measuring the right thing in the first place.\n\nMy honest read of the literature is that standardised tests measure a mix of reasoning ability, prior knowledge, and test-taking skill, and the mix varies a lot between people. So they're useful for some purposes, like comparing large groups or spotting patterns, but I'd be cautious about treating a single score as a clean measure of intelligence. For the module, I'd want to focus on how different groups are affected and on what construct the test is actually built to capture.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a short literature review on whether standardized testing measures intelligence for my university module. keep it chill and informal",
+ "inputs": null,
+ "genre": "lit_review",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 358
+}

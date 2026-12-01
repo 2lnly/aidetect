@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:045",
+ "batch": "g2_haiku",
+ "task": "045",
+ "text": "Conclusion\n\nThe database solution developed for the bakery meets the main requirements set out at the start of this investigation. It records customer orders, stores product and pricing information, and produces a daily summary of items to be prepared. Compared with the paper order book the bakery used previously, the system removes the duplicate entries and handwriting errors that were causing mistakes in the morning production plan. Testing with a set of 60 sample orders showed that all of them were stored correctly and that the daily summary matched the expected totals in every case.\n\nThe solution does have limitations. The current design only supports a single user at a time, so two staff members cannot enter orders simultaneously without risking conflicting edits. The interface was built for a desktop computer and would be awkward to use on a tablet in a busy kitchen. In addition, the system does not yet handle custom cake orders with multiple tiers or special dietary notes, since these were outside the scope of the original brief and would have required a more complex data model.\n\nSeveral improvements would be worth pursuing. Adding user accounts with separate permissions would allow more than one person to work on orders at the same time, and a web-based interface would make the system usable on any device in the shop. Extending the data model to record ingredients and recipe quantities would also allow the bakery to estimate stock needs automatically, which was identified as a key pain point during the initial interviews with the owner.\n\nOverall, the project achieved its core aim of replacing an error-prone paper process with a reliable digital record. The bakery now has a clear, searchable history of its orders, and the solution provides a foundation that can be developed further as the business grows.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "I'm doing my IB Computer Science internal assessment on \"Create a database solution for a small bakery's orders\". Can you write the conclusion? Around 500 words.",
+ "inputs": null,
+ "genre": "ib_ia",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 301
+}

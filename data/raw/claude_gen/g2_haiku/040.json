@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:040",
+ "batch": "g2_haiku",
+ "task": "040",
+ "text": "Thirty Days Without Sugar: What Happened\n\nI decided to cut out added sugar for a full thirty days. Not fruit, not the sugar that's naturally in milk, just the stuff added to food and drinks. I didn't set out to become a health person. I was mostly curious, and a bit tired of feeling like I needed a biscuit every afternoon.\n\nThe first week was rough. I got headaches on most days, usually in the late morning, and the cravings were intense. I'd walk past the bakery on my way to work and feel almost angry about it. I drank more water and tried to eat a bit more protein at breakfast, which helped a little, but I won't pretend it was easy.\n\nSomewhere around the second week things changed. The headaches stopped, and I noticed I had more energy in the afternoons. I wasn't crashing at 3pm the way I used to. I also stopped reaching for sweets in the evenings, which I didn't expect at all.\n\nMy skin looked better too, or at least I thought so. I'm not sure if that's real or if I was just paying more attention to it, but several people commented on it without me saying anything, so I'm inclined to believe there was something there.\n\nBy the end of the month I'd lost a little weight, but honestly that wasn't the main thing I cared about. What I found most useful was learning how much sugar I'd been eating without thinking about it. Sauces, bread, yoghurt, drinks I'd assumed were healthy. It was a lot.\n\nI'd do it again, though I'd be less strict this time. I think a month of full abstinence taught me what I needed to know. Now I'm aiming for a much smaller amount, mostly in things I actually enjoy, rather than pretending I'll never have a biscuit again.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Here are my notes. Write a blog post from them, about 300 words.\n\n- tried no sugar for 30 days\n- first week headaches, cravings\n- week 2 more energy\n- skin better?\n- would do again but not so strict",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 312
+}

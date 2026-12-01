@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:006",
+ "batch": "g2_haiku",
+ "task": "006",
+ "text": "MEMO\n\nTo: School Board\nFrom: Student Council (Cafeteria Committee)\nRe: Cutting down on plastic stuff in the cafeteria\n\nWe want to propose that the school starts cutting back on single-use plastic in the cafeteria. Right now basically everything comes in plastic. The trays, the forks and knives, the little bottles of juice, the film on top of the sandwiches. The bins are full by lunch on most days and a lot of it can't even be recycled properly, so it just goes to landfill.\n\nThere are a few things we think could work. First, switch to reusable or compostable forks and cups, maybe starting with the younger grades and then going up. It would cost some money at the start but we think the school would save on buying all the disposable stuff in the long run. Second, put in water refill stations and get rid of the bottled drinks from the vending machines. Most of the vending stuff is fizzy drinks anyway, which the school already limits, so it shouldn't hurt sales too much. Third, talk to the food suppliers about getting rid of the plastic trays. This one would take longer and we aren't sure they'd agree, but it's worth asking.\n\nWe'd suggest doing the first two straight away and starting the conversation with suppliers at the same time. We know the budget is tight, so we tried to keep the early costs as low as possible. We can help with the rollout too, like running a sign-up or asking the year groups which cups they'd actually use.\n\nThanks for reading this. We're happy to come and talk about it at the next meeting if that helps.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a policy memo on reducing single-use plastics in the cafeteria for the school board. Write it like a college student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "memo",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 279
+}

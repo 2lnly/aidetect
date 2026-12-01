@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:053",
+ "batch": "g2_haiku",
+ "task": "053",
+ "text": "The coastal management scheme introduced along the town's beach in the early 2010s has had a measurable effect on erosion, although its success has been partial. Between 2008 and 2019, the beach lost an average of 1.2 metres of width per year before the scheme was built. Since the installation of rock groynes and the replenishment of sand, the rate of loss has dropped to around 0.3 metres per year, a reduction of about three quarters. This suggests that the management measures have slowed the process of erosion considerably, though they have not stopped it.\n\nThe groynes work by interrupting the longshore drift that carries sand along the coast. Sand builds up on the updrift side of each structure, widening the beach there, and this sediment is then available to nourish the sections further along. However, the groynes have also starved the downdrift beach of sand in some places, and the section immediately south of the last groyne has continued to erode at close to its earlier rate. This is a common side effect of hard defences and shows that protecting one stretch of coast can shift the problem elsewhere.\n\nSand replenishment has helped to restore the width of the beach in summer months, but the added sand is gradually removed by winter storms. Without regular top-up work, the benefit fades within a few seasons. The scheme therefore depends on ongoing maintenance, and its long-term costs need to be weighed against the value of the beach to tourism and local homes.\n\nOverall, the evidence suggests that coastal management has protected the beach from erosion to a significant degree, but not completely. The strongest protection occurs where groynes and replenishment work together, while the areas at the ends of the scheme remain vulnerable. A fuller assessment would need longer monitoring records and a clearer account of how sediment moves along the whole coastline.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Can you write a body section (about 500 words) for my Geography extended essay on the question \"To what extent has coastal management protected the local beach from erosion?\"?",
+ "inputs": null,
+ "genre": "ib_ee",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 312
+}

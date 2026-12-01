@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:031",
+ "batch": "g2_haiku",
+ "task": "031",
+ "text": "Subject: Request for Friday off next week\n\nHi Dana,\n\nI'd like to ask for a day off next Friday, the 12th, if that's possible. It's for a family matter that I can't move, and I'm sorry for the short notice on this one.\n\nI've checked the team calendar and I don't think there are any deadlines or client meetings that day. I'm happy to finish the Thursday report early and flag anything that might come up while I'm out. I can also be reachable by phone for anything urgent, though I'd rather not have to be.\n\nIf Friday doesn't work, let me know what would and I'll adjust. I'd really appreciate it either way.\n\nThanks,\nPriya",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an email to my manager about requesting a day off next Friday. Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "email",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 116
+}

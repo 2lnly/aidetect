@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:044",
+ "batch": "g2_haiku",
+ "task": "044",
+ "text": "Can new knowledge change established values or beliefs?\n\nI think this question is kind of interesting because at first it seems like yes, obviously, but then when you think about it more you realise values might be different from beliefs. Like a belief is something you think is true and a value is something you think is important. So new knowledge can change what you think is true pretty easily but changing what you think is important is harder?\n\nFor this essay I'm going to use two areas of knowledge, history and natural sciences.\n\nIn history, when people learn new things about the past it can change what they believe about it. For example when historians found more evidence about the Holocaust after the war, lots of people who had doubted it changed their minds. That's a belief changing because of new knowledge. But I'm not sure it changed their values. Like they might have still believed in freedom or whatever they believed before, they just now had facts that showed what had happened to people who didn't have freedom.\n\nIn natural sciences, the knowledge is more about how the world works. When scientists discovered that the earth goes round the sun, people had to change what they believed about the universe. A lot of people were upset about it because the church had taught them something else. That might have changed some values too, like how people saw their place in the world, but I don't think it changed everything.\n\nSo my answer is that new knowledge can definitely change beliefs, and sometimes it can change values too, but it depends on the person. Some people just take new information and fit it into what they already care about. Others get really shaken up and change their whole outlook. I think the key is that knowledge only changes values when the person is willing to let it, which is kind of a human thing and not a rule about knowledge itself.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "TOK essay, title: Can new knowledge change established values or beliefs?. Use two areas of knowledge. Can you write it the way a normal 9th-grade student would? Not perfect.",
+ "inputs": null,
+ "genre": "tok",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 332
+}

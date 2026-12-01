@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:049",
+ "batch": "g2_haiku",
+ "task": "049",
+ "text": "Summary: The Effects of the 2024 Minimum Wage Increase\n\nIn 2024 the minimum wage rose by 10 per cent, and the change has generated a lot of discussion about its effects on employment and earnings. The evidence so far points to a mixed picture. Wages for the lowest-paid workers have increased, which was the policy's main aim, but some small firms have responded by cutting working hours, and employment among teenagers has fallen slightly. Taken together, these outcomes show that a single policy can produce both gains and costs, and that the balance between them depends on the wider labour market.\n\nThe most visible benefit is higher pay for people on the lowest wages. Workers who remained in their jobs received a direct income boost, which may also have reduced the number of people relying on income support. This is the outcome the policy was designed to achieve, and it is the one most often cited by supporters.\n\nThe costs are less evenly spread. Some small businesses, particularly in retail and hospitality, reported reducing shifts or hours to manage their wage bills. Teenage employment dipped slightly, which is consistent with the idea that the youngest and least experienced workers are most sensitive to changes in the cost of labour. Because these effects are modest, it is difficult to separate them from other factors affecting the economy at the same time.\n\nThe debate among economists centres on why these effects occurred. Under a competitive market model, a minimum wage above the market rate should reduce employment, since employers hire fewer workers when labour is more expensive. Under a monopsony model, where a single large employer has power over wages, a higher minimum can increase both pay and employment, because the employer had been holding wages below what workers would accept. The evidence from 2024 does not clearly favour either model, which suggests that employers may have operated somewhere between these two extremes.\n\nIn conclusion, the 2024 increase appears to have raised incomes for low earners while producing modest reductions in hours and youth employment. Whether the overall effect is positive depends on how one weighs these outcomes, and on how long the effects last. Further data over several years will be needed before firm conclusions can be drawn.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Here are my notes. Write a summary for my economics class from them, about 500 words.\n\n- minimum wage up 10% in 2024\n- some small firms cut hours\n- teen employment slightly down\n- but wages up for low earners\n- debate: monopsony vs competitive markets",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 377
+}

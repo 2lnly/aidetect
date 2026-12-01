@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:052",
+ "batch": "g2_haiku",
+ "task": "052",
+ "text": "The immune system protects the body against infection by pathogens such as bacteria, viruses and fungi. It has two main parts. The innate immune system responds quickly to any invader and acts in a general way. Its barriers include the skin and mucous membranes, and its cells include phagocytes such as neutrophils and macrophages, which engulf and destroy pathogens. The innate response also triggers inflammation, which increases blood flow to the infected area and brings more immune cells to the site.\n\nThe adaptive immune system is slower to respond but highly specific. B lymphocytes produce antibodies that bind to particular antigens on the surface of a pathogen, marking it for destruction or neutralising it directly. T lymphocytes include helper T cells, which coordinate the response by releasing chemical signals, and cytotoxic T cells, which destroy infected body cells. Once the adaptive response has been activated, memory cells remain in the body, so that a second infection by the same pathogen can be dealt with much more quickly.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Answer this exam question: Explain the role of the immune system in fighting infection. (8 marks)",
+ "inputs": null,
+ "genre": "exam",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 167
+}

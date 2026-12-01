@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:005",
+ "batch": "g2_haiku",
+ "task": "005",
+ "text": "Advertising and Children: A Short Literature Review\n\nChildren are among the most heavily targeted audiences for commercial advertising, and a substantial body of research has examined how they respond to it. This review considers three themes: the developmental capacity of children to recognise persuasive intent, the effects of advertising on food preferences and consumption, and the policy responses adopted in different jurisdictions.\n\nRecognising persuasive intent\n\nResearch on children's understanding of advertising suggests that the ability to recognise commercial persuasion develops gradually. Roedder John's influential review of consumer socialisation argued that children below around the age of eight tend to accept advertising claims at face value, while older children develop more sophisticated defences. However, this developmental account has been challenged. Some studies find that even young children can identify advertisements as distinct from programmes, though they may still trust the content. The distinction between recognising an advertisement and understanding its persuasive purpose is therefore important.\n\nEffects on food preferences\n\nThe strongest evidence concerns food. Experimental studies have repeatedly found that exposure to food advertising is associated with higher short-term preference and selection of advertised products, particularly among younger children. Longitudinal evidence on body weight is more mixed, and it is difficult to separate advertising from other influences such as family diet and physical activity. Nonetheless, the consistency of the experimental findings has driven many of the regulatory debates in this area.\n\nPolicy responses\n\nSeveral countries restrict advertising of high-fat, high-sugar foods during children's television viewing hours, and some have extended restrictions to digital media. The effectiveness of these measures is still being evaluated. Early studies suggest reductions in exposure, but the translation into population-level dietary change is less clear.\n\nConclusion\n\nThe literature indicates that children's capacity to resist advertising is limited, particularly for food, and that exposure can influence short-term preferences. Gaps remain in long-term outcome research and in understanding how digital and influencer marketing differ from traditional advertising. Future work should address these gaps with designs that track children over time.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a short literature review on the influence of advertising on children for my university module.",
+ "inputs": null,
+ "genre": "lit_review",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 331
+}

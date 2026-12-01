@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:004",
+ "batch": "g2_haiku",
+ "task": "004",
+ "text": "MEMORANDUM\n\nTo: School Board Members\nFrom: Office of Student Services\nSubject: Reducing Single-Use Plastics in the Cafeteria\nDate: [Insert date]\n\nPurpose\n\nThis memo recommends a phased reduction in single-use plastics in the school cafeteria, beginning in the next academic year. It outlines the environmental and operational case for change, the options available, and the costs and risks associated with each.\n\nBackground\n\nThe cafeteria currently serves approximately 1,200 meals per day across lunch periods. Most beverages are served in single-use plastic bottles or cups, cutlery is disposable, and food is packaged in plastic trays with film covers. Waste audits conducted in the last two years suggest that plastic packaging makes up roughly a third of the cafeteria's non-food waste by weight. Much of it is not recyclable under our contracted waste collector's current programme.\n\nOptions\n\nThe district has three realistic options:\n\n1. Replace disposable cutlery and cups with reusable or compostable alternatives, with a phased rollout by grade level. Estimated annual cost: $18,000 to $24,000, offset in part by lower purchasing costs for disposables.\n\n2. Introduce a water refill station program and remove single-use bottled beverages from vending. Estimated capital cost: $9,500 for stations and filters. Revenue impact from vending would be modest, as most sales are soft drinks that are already restricted under the district's nutrition policy.\n\n3. Renegotiate packaging with food suppliers to move away from plastic trays and film. This option has the highest potential impact but depends on supplier cooperation and may take up to two years to fully implement.\n\nRecommendation\n\nStaff recommend Options 1 and 2 implemented together in the first year, with Option 3 pursued through procurement during the same period. This combination addresses the largest sources of waste while keeping early costs within the current budget.\n\nNext Steps\n\nIf the board approves this approach, the Office of Student Services will prepare a detailed implementation plan, consult with cafeteria staff and student council, and return with a costed proposal for the November meeting.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a policy memo on reducing single-use plastics in the cafeteria for the school board.",
+ "inputs": null,
+ "genre": "memo",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 328
+}

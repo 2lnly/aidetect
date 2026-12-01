@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:027",
+ "batch": "g2_haiku",
+ "task": "027",
+ "text": "Advertising and kids: a lit review\n\nSo this is about how advertising affects children, which i think is pretty important because kids are basically the main target for loads of ads now. This review kind of looks at 3 things: whether kids can tell when an ad is trying to sell them something, whether ads change what they eat, and what governments have done about it.\n\nFirst, can kids recognise ads? Roedder John's review is a classic one on this. The basic idea is that younger kids (under about 8) tend to just believe what the ad says, while older kids get better at spotting the sales pitch. But some newer studies say even little kids know an ad is an ad, they just still trust it. So it's not as simple as they can't tell.\n\nSecond, food. This is where the evidence is strongest. Loads of experiments show that when kids see ads for sugary cereal or snacks, they end up liking those products more and picking them when they get the choice. The weight stuff is less clear though, because lots of other things are going on, like what families eat and how much kids move about, so it's hard to say how much is the ads.\n\nThird, the policy side. Some countries have banned junk food ads during kids' TV times and some have gone further. The problem is nobody's really sure yet if it changes what kids eat long term, and the newer stuff like influencers and online targeted ads is harder to control and hasn't been studied as much.\n\nSo overall, kids are pretty easy to influence with ads, especially about food, and there are gaps in what we know, mostly long term and with online stuff. I think future research needs to follow kids over a longer time to figure it out properly.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a short literature review on the influence of advertising on children for my university module. Write it like a high school student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "lit_review",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 309
+}

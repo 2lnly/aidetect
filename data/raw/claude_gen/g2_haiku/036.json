@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:036",
+ "batch": "g2_haiku",
+ "task": "036",
+ "text": "Honestly, yeah, probably worth it, but not for the reason most people give. If you're hoping to become fluent, it's a long road and you probably won't get there in high school alone. But Latin is a weirdly good way to get your head around grammar in general. Once you've done case endings and verb conjugations for a few years, English grammar stops feeling like random rules and starts making sense.\n\nIt also helps with vocabulary more than people expect. Loads of English words are Latin roots in disguise, so if you know that \"aqua\" means water, suddenly \"aquarium\" and \"aquatic\" and \"aqueduct\" are less mysterious. Same with medical words, legal words, and a lot of science. If you're thinking about medicine or law or anything with lots of technical terms, that's a real advantage.\n\nThe downsides: it can feel dry, the texts are often old and a bit weird, and if your school makes you memorise tables without ever reading anything interesting, it'll feel pointless. A good teacher makes a huge difference. Some schools also do it as a short course, which is fine too.\n\nIf your school lets you choose and you're torn, I'd say take it if you enjoy puzzles or like language stuff, and skip it if you're really set on a subject you'll use every day. It's not going to ruin your options either way. Good luck with the decision!",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Someone on a forum asked: \"Is it worth learning Latin in high school?\" Write a helpful reply. keep it chill and informal",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 235
+}

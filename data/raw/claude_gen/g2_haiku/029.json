@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:029",
+ "batch": "g2_haiku",
+ "task": "029",
+ "text": "The lift stopped between the fourth and fifth floors with a jolt that threw Marisol against the mirrored wall. The lights went out a second later. Not flickered. Went out, all at once, and the silence afterwards had a weight to it.\n\n\"Okay,\" said the man in the corner. His voice was calm in a practised way. \"Okay. Power cut. It'll come back.\"\n\n\"You don't know that.\"\n\n\"No. I don't.\"\n\nShe found her phone and the screen gave her two bars of nothing and a clock reading 6:42. The torch function worked, which was something. The beam went up the wall, over the cracked emergency panel and the little sticker that said MAX 8 PERSONS, and came to rest on the man's shoes. Expensive, scuffed at the toe. A work bag at his feet, unzipped.\n\n\"Are you hurt?\" she asked.\n\n\"Just my pride. I was on my way to my daughter's recital. Eight minutes late now, probably, if the thing even starts on time.\" He laughed, short and surprised at himself. \"Sorry. You don't need my life story.\"\n\n\"I don't mind.\"\n\nOutside, somewhere far off, a siren wound up and then faded. Neither of them mentioned it.\n\nThey tried the intercom, which buzzed and then gave back nothing. Marisol pressed the alarm button and counted to thirty before she let go. The man tried it too, then sat down on the floor with his back against the wall, and after a moment she did the same. The metal was cold through her coat.\n\n\"I'm Teodor, by the way,\" he said. \"Since we're going to be stuck with each other.\"\n\n\"Marisol.\"\n\n\"Marisol.\" He tried the name out. \"That's a good name for a lift.\"\n\nShe didn't know what that meant, and didn't ask. They sat there for a while, listening to the building make small noises around them, pipes ticking, a door somewhere banging twice and going quiet.\n\nAt 7:10 the emergency light by the floor button came on, a dim orange glow that made them both look older. Teodor exhaled through his nose.\n\n\"Well,\" he said. \"At least it's not dark anymore.\"\n\nIt was dark again twenty minutes later, when the battery gave out, but by then they had told each other about their mothers and their jobs and the single worst meal either had ever cooked, and the dark felt less like a problem.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a short story about two strangers stuck in a lift during a blackout.",
+ "inputs": null,
+ "genre": "story",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 395
+}

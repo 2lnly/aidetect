@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:011",
+ "batch": "g2_haiku",
+ "task": "011",
+ "text": "Okay, so the electoral college sounds like it should be something complicated, but really it's just a two-step way of picking a president. Let me walk you through it.\n\nWhen you vote for president in the US, you're not directly voting for the candidate's name on the ballot. You're voting for a group of people called electors, who have promised to support that candidate. Each state gets a certain number of electors, and that number equals its members of Congress: two senators plus however many House members it has. Add up all the states plus Washington D.C., and you get 538 electors in total. To win, a candidate needs 270.\n\nMost states use a winner-takes-all system. Whoever gets the most votes in the state gets all of its electors. So if a candidate wins Florida by a single vote, they take every one of Florida's electors. Maine and Nebraska are the exceptions, splitting some electors by congressional district.\n\nWhy does this exist? The founders were wary of letting the public choose directly, and they also wanted to give smaller states some weight, since a pure popular vote would favour the most populous areas. It was a compromise between Congress choosing the president and a straight national vote.\n\nThe result is that the popular vote winner doesn't always become president. That has happened five times, most recently in 2016. People argue about whether that's a feature or a flaw. Supporters say it keeps campaigns focused on a range of states. Critics say it makes some votes count far more than others, and that a few swing states decide everything.\n\nSo in short: you vote, your state's votes go to electors, the electors cast their votes for president, and whoever reaches 270 wins. It's odd, but once you see the logic behind it, it makes a bit more sense.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Can you explain how the electoral college works to someone with no background? Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "explainer",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 307
+}

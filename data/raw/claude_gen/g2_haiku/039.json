@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:039",
+ "batch": "g2_haiku",
+ "task": "039",
+ "text": "So I got this water bottle around march, mostly because I kept buying plastic ones from the campus shop and felt bad about it. It's a 750ml stainless steel one with a screw-top lid and a little flip spout, and it's been basically my constant companion since.\n\nIt keeps things cold really well. I left iced coffee in it during a 6 hour lecture day and it was still cold at the end, which honestly impressed me more than I expected. Hot drinks are fine too, although the lid gets a bit warm if you pour something very hot in. Not a dealbreaker.\n\nThe downsides are that it's heavy when full, and the flip spout leaks if you don't close it properly. I've had it leak in my bag twice, which was annoying but not disastrous. The bottle itself has a bit of a dent now from where I dropped it on the stairs, but it still works, so I'm not too bothered.\n\nIt fits in most cup holders, which matters more than you'd think when you're doing a bus commute and need one hand free. Cleaning is easy, just a bottle brush and some hot water. I only had to give the lid a proper soak once, when the smell got a bit funky after a week of forgetting it.\n\nWould I buy it again? Yeah, probably. It's not perfect and it cost more than the cheap one I had before, but I drink way more water now and I haven't bought a bottle from the shop since I got it, so it's paid for itself already, I think.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a review of a reusable water bottle I bought a few months ago. Write it like a college student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 270
+}

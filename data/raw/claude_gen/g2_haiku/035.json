@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:035",
+ "batch": "g2_haiku",
+ "task": "035",
+ "text": "Subject: Broken heater in flat 3B, still not fixed after two weeks\n\nHi Mr Okafor,\n\nI'm writing about the heater in my living room, which stopped working about two weeks ago. I reported it through the online form on the 3rd and got an automated confirmation, but nobody has been out to look at it yet. I've also left a voicemail with the office on the 7th and haven't heard back.\n\nThe flat is getting quite cold, especially in the evenings, and the bedroom heater is only partly working, so it's not something I can easily put off. Could you let me know when someone will be coming to repair it? If it's going to take longer than a few days, I'd be grateful for a rough timeline so I can plan around it, and for a temporary heater if that's possible.\n\nI'm home most weekday afternoons and can let a contractor in at any time that suits. Please feel free to call me on 07700 900123 or reply to this email.\n\nThank you,\nHannah Brandt\nFlat 3B",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an email to my landlord about a broken heater that hasn't been fixed for two weeks. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "email",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 178
+}

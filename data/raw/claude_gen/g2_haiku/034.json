@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:034",
+ "batch": "g2_haiku",
+ "task": "034",
+ "text": "The gig economy and workers' rights\n\nThe gig economy has grown a lot over the last decade, mostly because of apps that connect people who need a driver or a delivery with people who have a car or a bike and some free time. It's convenient for customers and it gives people flexibility. But the question of whether these workers get proper rights is one that a lot of researchers have been looking at, and the answers aren't really clear yet.\n\nA big part of the argument is about classification. Most gig platforms call their workers independent contractors, which means they don't get things like minimum wage guarantees, paid holiday, sick pay or pension contributions. Some workers argue that they are actually employees in all but name, because the company sets the prices, controls the ratings system and can deactivate someone without much explanation. Courts in some countries have agreed. The UK Supreme Court ruled in 2021 that Uber drivers were workers, which gave them some basic protections, but that ruling doesn't apply everywhere and the situation is still messy.\n\nResearch on this tends to find that the flexibility people like is real but limited. Many gig workers depend on the income and can't easily afford to turn down jobs, which means the \"freedom\" is less free than it looks. There's also evidence that pay per hour can fall once you count time spent waiting for jobs and travelling between them, which doesn't always show up in the headline figures.\n\nOn the other side, some economists argue that heavy regulation could push platforms to cut back or make the work less flexible, and that some people would lose the only source of income they can access. That's a fair concern, and I don't think it should be dismissed. But it does seem to assume that the current arrangement is fixed, when in practice the platforms can change their models a lot.\n\nI think the most useful way to look at it is probably not \"employee or contractor\" as a single yes or no question. Some middle options, like guaranteed minimum earnings or basic benefits that apply to anyone working through a platform for a certain number of hours, might give workers more security without removing the flexibility they value. Research on these approaches is still developing, so it's hard to say how well they'd work in practice.\n\nOverall, the literature suggests that gig workers do need stronger rights, but the exact form of those rights is still being argued over. More research on long-term outcomes would help, since most studies so far only look at a few years of data.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a short literature review on the gig economy and workers' rights for my university module. Write it like a first-year university student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "lit_review",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 440
+}

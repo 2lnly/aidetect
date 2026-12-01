@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:054",
+ "batch": "g2_haiku",
+ "task": "054",
+ "text": "How music affects memory\n\nMusic and memory are linked in ways that researchers have been studying for a while now, and the findings are more interesting than the popular claim that music makes you smarter. The clearest result is that music helps people remember emotionally charged experiences. A song heard during a significant life event often triggers vivid recall of that event, and this effect appears to be stronger than for other kinds of cues. Studies on autobiographical memory have found that music tends to bring back memories from adolescence in particular, a pattern sometimes called the reminiscence bump.\n\nThe effect on learning is less clear. Early work on the so-called Mozart effect suggested that listening to classical music could improve spatial reasoning, but later studies failed to replicate the result reliably. More recent research points instead to the role of arousal and mood. Music that people enjoy can improve attention and motivation, which may indirectly support memory, while music that is distracting, particularly songs with lyrics in a language the listener understands, can interfere with verbal tasks.\n\nThere is also evidence that music supports memory in people with neurological conditions. Patients with dementia often retain the ability to recognise familiar songs even when they struggle to recall recent events or names, and music therapy is used in some care settings to prompt conversation and reduce agitation. The mechanisms are still debated, but the findings suggest that musical memory may be stored in parts of the brain that are relatively protected from the damage caused by some diseases.\n\nResearch is still limited by small sample sizes and by the difficulty of controlling for individual taste in music. Most studies use short laboratory tasks, which may not reflect how people experience music in everyday life. Future work would benefit from longer studies that follow participants over months, and from more careful measurement of how personal meaning shapes the link between a song and a memory.\n\nIn short, music seems to affect memory mainly through emotion and personal association rather than through any general boost to intelligence. Its strongest effects appear when a piece of music is tied to a particular life experience, and that connection may be one of the reasons it remains so powerful for many people.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a short literature review on how music affects memory for my university module. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "lit_review",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 377
+}

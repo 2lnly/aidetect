@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:033",
+ "batch": "g2_haiku",
+ "task": "033",
+ "text": "When the power went, the lift dropped about a foot and then held. Ren grabbed the handrail without thinking. Across from him, a woman in a green raincoat said a word he wouldn't have expected from someone who looked so composed.\n\n\"Sorry,\" she said. \"Reflex.\"\n\n\"Don't apologise. I did the same thing.\"\n\nThe emergency light didn't come on. Ren's phone showed a signal, but it was the faint, stubborn kind that loads nothing. He held it up anyway, as if height might help. The woman was doing the same with hers.\n\n\"Is it just this building?\" she asked.\n\n\"Looks like it. I can see the streetlights from the window in the lobby, though, and they're off too.\"\n\nShe nodded slowly and pressed the call button. A faint click, then nothing. She pressed it again, longer this time.\n\n\"My cat is going to be furious,\" she said. \"She eats at seven exactly. If I'm late she sits on the counter and stares at me like I've personally betrayed her.\"\n\nRen smiled before he could stop himself. \"Mine's a dog. He just howls. It's less dignified but more honest.\"\n\n\"Better honesty than dignity, in my experience.\"\n\nThey sat down, since there was nothing else to do. The floor was gritty under his palms. Somewhere below them a group of people were laughing, the sound thinned out by the shaft, and then a child started crying and stopped.\n\nThey talked the way strangers do when there is no way out of the conversation. She worked at a dental practice two streets over. He repaired old pianos, which led to a long and slightly rambling exchange about whether anyone still needed a piano tuner, and whether the answer was a kind of hope or a kind of nostalgia. She said nostalgia. He said hope, mostly to annoy her, and she laughed at him in a way that made him want to keep going.\n\nAt some point the intercom crackled, and a man's voice said, \"Hold on, we're working on it.\" Neither of them answered. They both looked up at the grille and then at each other, and Ren realised he had been dreading the moment the doors would open.\n\nThe power came back at 9:14, lights first, then the faint hum of the motor. The lift lurched, rose two floors, and stopped. The doors slid apart on a corridor full of people with torches and folding chairs.\n\n\"Well,\" the woman said, tucking her bag under her arm. \"I still don't know your name.\"\n\n\"Ren.\"\n\n\"I'm Ottilie. Come and find me if you ever need a dental appointment that doesn't hurt. Or a piano that doesn't sound like a dying goose.\"\n\nHe was still thinking of something to say when the doors began to close.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a short story about two strangers stuck in a lift during a blackout.",
+ "inputs": null,
+ "genre": "story",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 460
+}

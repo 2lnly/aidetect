@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:018",
+ "batch": "g2_haiku",
+ "task": "018",
+ "text": "Urbanisation and Mental Health: A Short Literature Review\n\nThe rapid growth of cities over the past century has prompted sustained interest in how urban living affects mental health. Many people who move to cities gain access to jobs, services and social networks, yet urban residence has also been associated with higher rates of certain psychiatric disorders. This review examines the evidence on prevalence, the mechanisms proposed to explain urban effects, and the question of whether these effects are causal.\n\nPrevalence\n\nEpidemiological studies consistently find higher rates of anxiety and psychotic disorders among urban residents than among rural populations. Meta-analyses from Europe and North America report an increased risk of schizophrenia in people raised in cities, with relative risks commonly estimated between 1.5 and 2. Depression shows a less consistent pattern, with some studies finding small or null differences once demographic factors are controlled.\n\nMechanisms\n\nSeveral explanations have been proposed. Social fragmentation and weaker community ties may reduce the support available to residents under stress. Noise, air pollution and crowding are environmental stressors that have been linked to poorer mental health in some studies. Income inequality within cities may also play a role, since disparities in housing and services can be concentrated in particular neighbourhoods. Research by Peen and colleagues suggested that the social environment of neighbourhoods accounted for part of the association, although the findings have not been replicated uniformly.\n\nCausation and selection\n\nA persistent difficulty is distinguishing the effect of urban environments from selection effects. People with pre-existing mental health vulnerabilities may be more likely to move to cities, or to remain there, for reasons such as access to care or anonymity. Longitudinal and natural experiment designs have helped address this, though few studies can follow large populations through migration decisions. Evidence from individuals who move from rural to urban areas suggests that some of the risk does appear to follow the move, but the magnitude varies.\n\nConclusion\n\nThe literature supports a modest but consistent association between urban living and certain mental health conditions, particularly psychosis and anxiety. Mechanisms are not fully understood, and selection remains a major concern. Future research should combine longitudinal designs with detailed measures of neighbourhood environment, and should pay closer attention to how urban planning, green space and social infrastructure might moderate risk.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a short literature review on the effects of urbanization on mental health for my university module.",
+ "inputs": null,
+ "genre": "lit_review",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 379
+}

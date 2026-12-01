@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:009",
+ "batch": "g2_haiku",
+ "task": "009",
+ "text": "The Treaty of Versailles, concluded in 1919, has long been treated as the principal source of Germany's postwar difficulties, and its most controversial feature was the war guilt clause, which assigned responsibility for the conflict to Germany and its allies. This clause provided the legal basis for the reparations demanded from Germany, which were eventually fixed at £6.6 billion. The German public experienced the settlement less as a fair accounting than as a diktat, a peace imposed on a defeated nation without genuine negotiation, and this perception shaped political debate throughout the 1920s. The economic position of the country was already fragile, and the strain of reparations, together with domestic financial mismanagement, produced the hyperinflation of 1923, which destroyed savings and unsettled the middle classes. Such conditions allowed radical movements to present the treaty as the cause of national suffering. Adolf Hitler made frequent use of these arguments in his speeches, portraying the Versailles settlement as an injustice that the Weimar politicians had accepted and that a strong leader would reverse. The combination of economic crisis and a widely shared sense of national humiliation therefore made the treaty a central element in the rise of National Socialism, even though its terms were only one among many factors.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Here are my notes. Write a paragraph for my history essay from them, about 400 words.\n\n- Treaty of Versailles 1919\n- war guilt clause, reparations £6.6bn\n- Germans felt humiliated (\"diktat\")\n- economy weak, hyperinflation 1923\n- Hitler used it in speeches",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 207
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:023",
+ "batch": "g2_haiku",
+ "task": "023",
+ "text": "# A Month Off Sugar (and What I Actually Noticed)\n\nQuick background: I'd been eating dessert most days without really thinking about it, so I decided to cut all added sugar for a month and keep a few notes as I went. Nothing scientific, just a diary of what changed.\n\nDays one to seven were the worst. Headaches showed up on most afternoons, and I kept wanting something sweet, especially after lunch. I ended up drinking way more water than usual and snacking on almonds and apples to get through the cravings.\n\nBy the second week I started to feel more awake. I wasn't hitting that slump around three o'clock anymore, and I had the energy to go for evening walks, which I hadn't done in ages. I also found myself enjoying cooking more, because I wasn't just reaching for something packaged.\n\nI think my skin looked better too, though I'm wary of saying that for sure. There were fewer spots along my chin, and a couple of people mentioned I looked rested. It's hard to tell how much of that was the sugar and how much was just sleeping better.\n\nTowards the end I relaxed the rules. Fruit came back, and I had cake at a birthday without feeling guilty. Honestly I think the biggest takeaway was realising how much of my sugar intake was habit rather than hunger.\n\nWould I do it again? Probably, but in a looser way. Strict challenges haven't worked for me before, so I'd rather do a couple of sugar-free weeks now and then than try to be perfect.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "can you write a blog post from my notes?\n- tried no sugar for 30 days\n- first week headaches, cravings\n- week 2 more energy\n- skin better?\n- would do again but not so strict",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 265
+}

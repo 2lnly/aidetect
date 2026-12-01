@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:019",
+ "batch": "g2_haiku",
+ "task": "019",
+ "text": "Hi Mr Patel,\n\nHope you're doing alright. I wanted to ask if I could take next Friday off? It's for a family thing, my gran's birthday and we're all going up to see her, so I'd be back on the Monday. I know it's short notice so sorry about that. I'm happy to make up the hours or swap a shift with someone if that helps. I can also get the rota sorted before I go so nothing gets missed.\n\nLet me know if that's okay or if you need to talk about it first. Thanks.\n\nBest,\nAmira",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an email to my manager about requesting a day off next Friday. Can you write it the way a normal sixth-form student would? Not perfect.",
+ "inputs": null,
+ "genre": "email",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 98
+}

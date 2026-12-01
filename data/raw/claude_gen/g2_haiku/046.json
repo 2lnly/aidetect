@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:046",
+ "batch": "g2_haiku",
+ "task": "046",
+ "text": "Fitzgerald's presentation of the American Dream in The Great Gatsby is neither a straightforward celebration nor a simple condemnation. Instead, the novel portrays the dream as something that is powerfully attractive and at the same time fundamentally corrupted by the materialism of the society that produces it. Through Gatsby's transformation from James Gatz into a wealthy man in West Egg, Fitzgerald shows how the promise of self-invention can become a way of chasing an image rather than a meaningful life.\n\nGatsby's origins make his story an embodiment of the dream. He is a poor farm boy from North Dakota who reinvents himself through hard work, discipline and a self-made schedule, which Fitzgerald reproduces in the list of resolutions Gatsby wrote as a boy. The list reveals a genuine belief in self-improvement, a value the dream depends on. Yet the schedule's focus on \"General Resolves\" such as \"No more smoking or chewing\" and \"Practice elocution\" also shows how the dream is oriented toward social advancement and the appearance of class rather than toward inner fulfilment. Gatsby's wealth is the outward proof of a success he has constructed around a single goal, the recovery of Daisy.\n\nThat goal exposes the central flaw in the dream as Fitzgerald presents it. Gatsby believes that enough money and effort can restore the past, and that Daisy can be won back if he can only match the life she has chosen. Nick observes that Gatsby \"believed in the green light, the orgastic future that year by year recedes before us.\" The phrase suggests that the dream is always moving away from the person chasing it, so that achieving it is impossible. Gatsby's parties, filled with guests who never know him, reinforce the point. His wealth attracts a crowd but produces no real connection, and the material success he has built becomes a kind of hollow display.\n\nThe novel's ending confirms this reading. Tom and Daisy retreat into their money, leaving others to clean up the consequences. Gatsby is killed for a crime he did not commit, and the people who attended his parties do not attend his funeral. Nick, the one character who sees Gatsby clearly, is left to conclude that the dream has been betrayed by the very society that promised it. Fitzgerald therefore presents the American Dream as a powerful idea whose pursuit can end in disillusionment when it is reduced to wealth and status.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Can you write a body section (about 750 words) for my English extended essay on the question \"How is the American Dream presented in The Great Gatsby?\"?",
+ "inputs": null,
+ "genre": "ib_ee",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 401
+}

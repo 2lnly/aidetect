@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:041",
+ "batch": "g2_haiku",
+ "task": "041",
+ "text": "The footfall survey recorded pedestrian counts at eight sites across the town centre, and the results broadly support the expectation that pedestrian activity falls with distance from the centre. The highest count was at the market square, with 412 pedestrians recorded in ten minutes, and counts at the sites further out were consistently lower. This pattern is in line with the Burgess model, which predicts that land use and activity intensity decline in concentric zones moving outward from the central business district.\n\nThe one site that does not fit neatly is site 6, which sits close to the railway station. Its count is higher than would be expected for its distance from the centre, likely because of commuter flows through the station entrance rather than shopping or leisure activity. This suggests that transport nodes can create secondary centres of activity, which the simple concentric model does not account for. The model therefore holds only partly, and the anomaly is worth treating as evidence that the town's structure is shaped by more than distance alone.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Here are my notes. Write a paragraph for my geography IA from them, about 150 words.\n\n- footfall counts at 8 sites\n- highest at market square (412/10min)\n- drops with distance from centre\n- anomaly site 6 near station\n- supports Burgess model partly",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 174
+}

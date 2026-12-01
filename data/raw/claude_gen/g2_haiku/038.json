@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:038",
+ "batch": "g2_haiku",
+ "task": "038",
+ "text": "yes, so normal it's almost boring. i felt really lonely my first semester too, like everyone else had already made their friend group in week one and i was just wandering around the library pretending i had a reason to be there lol\n\na few things that helped me, for what it's worth:\n\n- going to things even when i didn't want to. the first few societies i joined felt awkward but by november i actually knew people\n- eating lunch in the same place every day so you start seeing the same faces\n- messaging people from my course even when it felt weird. most of them were just as lonely and happy someone said something\n- being honest with my mum about it on the phone, which was embarrassing but made me feel less like a failure\n\nit does get better, though it's not instant. semester two was way easier because you're not new anymore and people have settled in.\n\nif it's really getting you down, please talk to your uni's counselling service or your personal tutor. they've seen this a hundred times and nobody will think you're weird for asking. you're not the only one.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Someone on a forum asked: \"Is it normal to feel lonely in the first semester?\" Write a helpful reply. Can you write it the way a normal first-year university student would? Not perfect.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 198
+}

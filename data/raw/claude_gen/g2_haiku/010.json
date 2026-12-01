@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:010",
+ "batch": "g2_haiku",
+ "task": "010",
+ "text": "Compound interest is interest that gets calculated on your original money *and* on the interest you've already earned. That second part is what makes it powerful.\n\n**A simple example**\n\nSay you put £100 in a savings account that pays 10% interest per year.\n\n- **Year 1:** You earn 10% of £100, which is £10. You now have £110.\n- **Year 2:** Now the interest is calculated on £110, not £100. 10% of £110 is £11. You now have £121.\n- **Year 3:** 10% of £121 is £12.10. You now have £133.10.\n\nNotice that the amount you earn each year keeps growing, even though the rate stays the same. In year 1 you earned £10, but in year 3 you earned over £12, and you didn't add any new money.\n\n**The formula**\n\nIf you want to work it out quickly, the formula is:\n\n**Final amount = Principal × (1 + rate) ^ years**\n\nSo for our example: £100 × (1.10)³ = £133.10.\n\n**Why it matters**\n\nOver short periods the difference between simple and compound interest is small. Over decades it becomes large. Money left alone in an account paying 7% a year roughly doubles about every ten years, and the growth keeps accelerating because the base keeps getting bigger.\n\nThe same logic works against you with debt. Credit card balances that aren't paid off can compound quickly, which is why it's worth paying them down as early as you can.\n\n**The short version:** compound interest means you earn interest on your interest, so your money grows faster the longer you leave it alone.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Can you explain how compound interest works to someone with no background?",
+ "inputs": null,
+ "genre": "explainer",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 262
+}

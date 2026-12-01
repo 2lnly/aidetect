@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:028",
+ "batch": "g2_haiku",
+ "task": "028",
+ "text": "Nobody has fully settled why we dream, which is part of what makes the question interesting. Here is what researchers have a reasonable handle on, and where the arguments still are.\n\nMost dreaming happens during REM sleep, the stage where your eyes move quickly under closed lids and your brain activity looks a lot like it does when you are awake. That doesn't mean dreams are a kind of waking thought running in the background. Your brain during REM is strange: the parts that handle logic and self-monitoring are quieter than usual, while areas tied to emotion and memory are busy. So dreams tend to feel vivid and emotional but oddly unreasonable. You can be sure your sister is driving the bus without wondering why she has a bus.\n\nOne idea is that dreaming helps with memory. When you sleep, your brain replays things you experienced that day and sorts them, deciding what to keep and what to let go. Some studies have found that people who sleep after learning a task remember it better than people who stay awake, and dreams might be a side effect of that sorting, or part of it.\n\nAnother idea goes the other way. Some scientists think dreams are less about storing anything and more about rehearsal. The brain runs simulations of threats, conversations, or physical movements so it is ready for them, a bit like a fire drill. Nightmares fit this story neatly, though they fit it less neatly for everyone.\n\nA third view, which gets less press, says dreams may be mostly noise. On this account the brain is active during sleep for reasons unrelated to content, and the stories we remember are just our attempt to make sense of random firing. This explanation has its supporters, and it is worth taking seriously, because it reminds us that a dream feeling meaningful is not the same as it being meaningful.\n\nMost of the time, when someone asks why we dream, the honest answer is that we probably dream for more than one reason, and we do not yet know how those reasons divide up. Sleep scientists are still working on it, and every few years a new study shifts the balance a little.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Can you explain why we dream to someone with no background? Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "explainer",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 371
+}

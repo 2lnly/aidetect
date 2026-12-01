@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:024",
+ "batch": "g2_haiku",
+ "task": "024",
+ "text": "# Is a Four-Day Work Week Actually a Good Idea?\n\nEvery few months, a company announces it has moved to a four-day week, and the story spreads quickly. Productivity stays the same, staff are happier, and everyone has a long weekend. It sounds almost too good to be true, which is partly why it's worth asking whether it really works.\n\nThe strongest argument in favour is the evidence from trials. In 2022, a large pilot involving around sixty UK companies found that most firms kept revenue stable while staff worked fewer hours. Many participants reported less burnout, lower stress and better sleep, and a significant number of companies chose to continue after the trial ended. Iceland's large public sector trials produced similar results. For workers, the appeal is obvious: an extra day for errands, family or rest can make a real difference to quality of life.\n\nThere are also potential benefits for employers. Shorter weeks can help attract and keep staff in a tight labour market, and some firms report fewer sick days. A more rested workforce may make fewer mistakes and spend more of its energy on focused work rather than on long meetings and inbox management.\n\nThat said, the picture is not uniformly rosy. Not every job can be compressed into four days. Customer-facing roles, healthcare, retail and hospitality often need coverage across the full week, and a four-day schedule can mean either hiring more people or asking the remaining staff to work longer shifts, which may cancel out the benefit. Trial companies were also self-selected, and firms that struggled with productivity may have been less likely to take part.\n\nThere is a fairness question as well. Office workers with flexible roles may find a four-day week easy to adopt, while people in manual or service jobs may not have the same option. If shorter weeks are introduced only in some sectors, they could widen the gap between groups of workers.\n\nSo is it a good idea? For knowledge work where output can be measured and meetings are a big drain, it looks promising. For jobs that depend on constant presence, it needs more careful design, perhaps through staggered rotas or by focusing on results rather than hours. The most sensible approach is probably to pilot it, measure what happens, and be honest about the trade-offs rather than treating it as a universal fix.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a blog post about is a four-day work week a good idea.",
+ "inputs": null,
+ "genre": "blog",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 396
+}

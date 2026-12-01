@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:025",
+ "batch": "g2_haiku",
+ "task": "025",
+ "text": "So for my CAS project this term I decided to train for a half marathon, which I had never done before. I signed up for the local spring race mostly because my friend Jess said she was doing it and I didn't want to be the one who backed out. I wasn't really a runner at the start. I could do maybe 3k without stopping and I hated it.\n\nThe training was harder than I thought. The first month was mostly me running for ten minutes and then walking because my shins hurt. I went to a physio at one point, who told me I was doing too much too soon, which was annoying but true. After that I cut my weekly distance down and built it up slowly, with a rest day between runs. I also started going to bed earlier, because I was hopeless at getting up for the early runs on school days.\n\nWhat I learned most was about pacing. I kept going out way too fast on every run and then dying halfway. My coach at the club, who is a retired teacher called Mr Okafor, kept telling me to run slower than felt right. I didn't believe him until a long run where I actually stuck to his pace and felt fine at the end. That was a big moment for me.\n\nI also got a lot better at managing my head. There were days I didn't want to go out at all, and I'd make a deal with myself to just do the first ten minutes. Usually that was enough to keep going.\n\nOn race day it was raining and I almost didn't go. I finished in just under two hours, which I was happy with. Jess finished about five minutes ahead of me, but she was really nice about it and we got hot chocolate after.\n\nFor my CAS hours, this project showed me that I can stick with something that's hard and doesn't give quick results. I want to keep running after this, maybe try a 10k in the summer. I'd also say to anyone thinking of doing something like this: start slower than you think you need to.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a CAS reflection about training for a half marathon. Can you write it the way a normal high school student would? Not perfect.",
+ "inputs": null,
+ "genre": "cas",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 367
+}

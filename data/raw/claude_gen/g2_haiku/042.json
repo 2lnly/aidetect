@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:042",
+ "batch": "g2_haiku",
+ "task": "042",
+ "text": "Discussion\n\nThe results show a clear increase in heart rate during exercise. Average resting heart rate was 72 bpm, rising to 128 bpm after the step test. This is a rise of 56 bpm, or roughly 78%, which is consistent with the expected cardiovascular response to increased muscle activity. During exercise, working muscles need more oxygen and produce more carbon dioxide, and the heart responds by pumping more blood per minute. The sympathetic nervous system drives this response by increasing both the rate and the force of each contraction.\n\nSeveral factors may have affected the reliability of the measurements. Heart rate was taken by pulse at the wrist for fifteen seconds and multiplied by four, which can under- or over-estimate the true rate if the timing is slightly off, particularly when the pulse is rapid and harder to count. Using a heart rate monitor would have given a more precise reading. Participants also varied in fitness level, and fitter individuals typically have a lower resting rate and recover faster, which may have contributed to some of the spread in the data.\n\nConclusion\n\nThe experiment supports the hypothesis that exercise increases heart rate. The average rise from 72 to 128 bpm shows a strong and measurable effect. To improve the study, future work should use a continuous heart rate monitor, record recovery times as well as peak values, and include participants of a wider range of fitness levels so that the relationship can be examined more fully.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "lab report discussion + conclusion for the effect of exercise on heart rate. results: heart rate rose from 72 to 128 bpm on average",
+ "inputs": null,
+ "genre": "lab_report",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 246
+}

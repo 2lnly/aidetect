@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:030",
+ "batch": "g2_haiku",
+ "task": "030",
+ "text": "I bought this coffee grinder about four months ago, after my old blade grinder finally gave up and started making more dust than coffee. I'd been putting off replacing it for ages, mostly because I didn't want to spend a lot on something I used every morning. In the end I went for a mid-range burr grinder with a stainless steel conical burr, and it was a good decision.\n\nSetup was easy. It came with a brush, a little cleaning tool, and a tiny bag of beans to test with, which I appreciated. The hopper holds around 250 grams, which is enough for two or three days for me and my partner. The hopper lid fits snugly, and the locking collar takes a bit of a twist to get right, but once you've done it a couple of times you stop thinking about it.\n\nThe grind settings are the main reason I'd recommend it. There are 40 steps, and the difference between them is noticeable. I use a fairly fine setting for my moka pot and something coarse for the French press on weekends. Switching takes a few seconds and I haven't had to fiddle with it much. The only thing I'd note is that the first few cups after a change can taste a little off, so you have to run through a small amount before you get a consistent result.\n\nNoise is moderate. It's not silent, but it's not the kind of racket that wakes the dog next door, which is my main test. Grinding a full dose takes around fifteen seconds.\n\nCleaning is where I wish it were a bit better. The burrs are removable for a proper clean, but I'd say you need to do it every month or so if you want the flavour to stay clean, and that takes about ten minutes including reassembly. If you skip it, the coffee starts to taste slightly stale, and I've been guilty of skipping it.\n\nOverall, I'm happy with it. It's made my morning coffee noticeably better, and the consistency is a big step up from the old one. It's not perfect, and the cleaning is a chore, but for the price I think it's a solid choice for anyone who drinks filter or pot coffee every day.\n\nRating: four out of five.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a review of a coffee grinder I bought a few months ago.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 386
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:007",
+ "batch": "g2_haiku",
+ "task": "007",
+ "text": "In November 1923, a loaf of bread in Berlin cost more than a billion marks, and the currency that had sustained the Weimar Republic seemed to be dissolving in front of people's eyes. Historians have often read this moment as the point of collapse, the moment when a fragile democracy finally gave way. Yet the Republic did not fall in 1923. It survived that crisis, and in the years that followed it recovered a measure of stability. This essay asks why. The question matters because the usual story, in which hyperinflation pushed Germans towards extremism almost automatically, leaves out the choices that governments, institutions and ordinary citizens made during the year that could have ended the Republic. By examining the emergency measures of the Stresemann government, the role of the Reichswehr and the courts, and the response of the broader public, this essay argues that the Republic survived less because of its strength than because of a set of contingent decisions that, in the short term, held the system together. Those decisions were costly and incomplete, but they were enough to get the state through a year that many contemporaries expected to be its last.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write the introduction to my Extended Essay in History. RQ: Why did the Weimar Republic survive the crises of 1923? Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "ib_ee",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 195
+}

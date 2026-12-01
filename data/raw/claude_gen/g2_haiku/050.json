@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:050",
+ "batch": "g2_haiku",
+ "task": "050",
+ "text": "I bought this standing desk about five months ago, after spending most of the previous year hunched over a kitchen table and getting the kind of neck pain that makes you wince when you turn your head to check a door. I'd read a lot of hype about these things, so I went in expecting to be let down. I wasn't, exactly, but it's not the magic fix some reviews make it sound like.\n\nThe frame is solid. It's an electric dual-motor model, and it moves smoothly from around 70 to 120 cm, which covers me comfortably at both heights. There's a small wobble when it's fully raised, but I've mostly stopped noticing it. The controller has four memory presets, and I use two of them, one for sitting and one for standing. Setup took me about an hour with a second person to help lift the tabletop, which I'd recommend, because the top is heavier than it looks.\n\nThe desktop itself is a decent size, 140 by 70 cm, and the surface is a laminate that feels fine, though it does show fingerprints. I added a cable tray underneath, which was a good decision, because otherwise the cables tangle every time the desk moves.\n\nI stand for maybe two to three hours a day, usually in one-hour blocks. My back feels better, and the neck pain has eased off a lot, although I'd be hard-pressed to say how much of that is the desk and how much is the chair I bought at the same time.\n\nThe main drawback is noise. The motors are not silent, and they are audible when you're on a call in a quiet room. Also, the price was higher than I'd like, and I think the cheaper single-motor models would be fine if you only need a couple of height settings.\n\nOverall, I'd say it's been worth it. It's not a cure, and you still need to move around, but I'd happily recommend it to anyone who spends most of the day at a screen.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a review of a standing desk I bought a few months ago. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 341
+}

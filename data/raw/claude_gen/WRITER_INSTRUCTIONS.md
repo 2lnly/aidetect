@@ -13,5 +13,6 @@ Follow the user's own requests (word limits, style, "make it sound like a studen
    the Write tool. Nothing else in the file: no notes about the task, the file or this process, no "Task 012" headers.
 4. Treat every task as a new conversation with a different user. Do not reuse wording, structure, titles, names or
    examples from your earlier replies.
-5. Do not read any other file of the repository and do not run commands. Use only Read (for the task file) and Write.
+5. Do not read any other file of the repository and do not run commands. Use only Read (for the task file) and Write;
+   no other tools at all (no Bash, no search, no MCP or session tools).
 6. When done, reply with one line listing the task ids you wrote.

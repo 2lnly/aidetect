@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:012",
+ "batch": "g2_haiku",
+ "task": "012",
+ "text": "The Legacy of Colonialism in Modern Africa: A Short Literature Review\n\nThe question of how colonial rule shaped the post-independence trajectory of African states has been debated for several decades, and the literature now spans economics, political science, history and anthropology. This review focuses on three strands: the institutional legacy of colonial administration, the economic structures inherited from the colonial period, and the role of colonial-era borders and ethnic categories in later conflict.\n\nInstitutions\n\nA major line of research argues that the form of colonial rule mattered. Acemoglu, Johnson and Robinson, in a widely cited body of work, suggest that places where colonisers settled and built inclusive institutions tended to perform better after independence than places that were run for resource extraction. Subsequent studies have questioned the strength of this relationship, pointing to variation within Africa and to the role of post-colonial leaders. Still, the institutional argument remains central, and many scholars see the authoritarian tendencies of early independent governments as partly rooted in colonial state structures designed for control rather than accountability.\n\nEconomics\n\nColonial economies were often organised around export commodities, with infrastructure built to serve ports and mines rather than to link domestic markets. Scholars such as Austin and others have argued that this left many countries dependent on a narrow set of exports and vulnerable to price shocks. Recent work has also examined the long-run effects of forced labour systems and land policies, finding persistent differences in investment and education in some regions.\n\nBorders and conflict\n\nThe arbitrary drawing of borders at the Berlin Conference and afterwards has been linked to ethnic tension and civil conflict. Some studies find that groups divided by borders show higher rates of conflict, while others emphasise that colonial categories were often hardened or invented by administrators, so the causal path is complicated.\n\nConclusion\n\nThe literature suggests colonialism left durable institutional, economic and territorial legacies, but disentangling these from post-independence choices remains difficult. Future research would benefit from more local, archival and comparative work that treats African states as active agents rather than only as products of their colonial past.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a short literature review on the legacy of colonialism in modern Africa for my university module.",
+ "inputs": null,
+ "genre": "lit_review",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 348
+}

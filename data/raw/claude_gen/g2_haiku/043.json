@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_haiku:043",
+ "batch": "g2_haiku",
+ "task": "043",
+ "text": "Can new knowledge change established values or beliefs?\n\nOkay so this question sounds like it has an obvious answer, but I think it's actually trickier than it looks. Like, new knowledge clearly changes beliefs sometimes. Everyone has had that moment where they learn something and suddenly they see a thing differently. But \"values\" are a different thing from \"beliefs\", and I'm not sure knowledge reaches values in the same way. You can know that smoking is bad for you and still smoke, so maybe knowledge changes what you believe without changing what you actually care about.\n\nI want to look at two areas of knowledge to test this. The first is science, because it's the area where new evidence most directly changes what we believe. When the evidence on something like the link between diet and heart disease got stronger, a lot of people updated their beliefs about eating fat. But the values part is interesting: people who had always valued tradition or family meals didn't necessarily stop caring about those things just because they learned new nutrition facts. Their beliefs about food changed, but the value they put on sharing a meal stayed the same.\n\nThe second area is ethics. Here the knowledge is less about facts and more about arguments and perspectives. When someone learns about the lives of people in very different situations, sometimes their values shift. The historical example of abolition is useful here. Abolitionists were not only persuaded by new information about the conditions of enslaved people, they were also changed by the moral argument that such information made visible. So in this case knowledge seems to have changed values, not just beliefs.\n\nSo my tentative answer is yes, but with a qualification. New knowledge can change beliefs quite directly, and it can change values too, but usually only when it connects to something a person already cares about. The knowledge has to be taken up by an existing value system before it can really reshape it. That is why the same information can lead two people to very different conclusions. Knowledge is powerful, but it seems to need a way in.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a TOK essay on the prescribed title: \"Can new knowledge change established values or beliefs?\" Casual tone please.",
+ "inputs": null,
+ "genre": "tok",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 357
+}
