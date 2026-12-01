@@ -47,16 +47,21 @@ def read_stream(p):
     return out
 
 
-def load_features():
-    metas = glob.glob(os.path.join(FEATS, "*.meta.json"))
-    keys = {json.load(open(m))["config_key"] for m in metas}
-    if len(keys) != 1:
-        raise SystemExit(f"feature files from {len(keys)} scorer configurations: {keys}")
-    key = keys.pop()
+def load_features(key=None):
+    """Features of one scorer configuration: `key`, or the only one present (decision 007 adds a second)."""
+    metas = {}
+    for m in glob.glob(os.path.join(FEATS, "*.meta.json")):
+        metas.setdefault(json.load(open(m))["config_key"], m)
+    if key is None:
+        if len(metas) != 1:
+            raise SystemExit(f"feature files from {len(metas)} scorer configurations {sorted(metas)}: pass --scorer-key")
+        key = next(iter(metas))
+    elif key not in metas:
+        raise SystemExit(f"no feature files for scorer key {key} (have {sorted(metas)})")
     feats = {}
     for p in sorted(glob.glob(os.path.join(FEATS, f"*__{key}.pkl.part"))):
         feats.update(read_stream(p))
-    cfg = json.load(open(metas[0]))
+    cfg = json.load(open(metas[key]))
     return feats, cfg
 
 
@@ -83,6 +88,7 @@ def main():
     ap.add_argument("--model", choices=["A", "B"], default="B")
     ap.add_argument("--run-tag", default="r1")
     ap.add_argument("--features", default="all", help="comma-separated groups or 'all'")
+    ap.add_argument("--scorer-key", default=None, help="feature files of this scorer configuration (decision 007)")
     ap.add_argument("--smoke", action="store_true", help="code check on whatever corpora exist: folds are not saved, "
                     "outputs go to results/smoke/, no metric is printed")
     args = ap.parse_args()
@@ -91,7 +97,7 @@ def main():
     audit = json.load(open(AUDIT)) if os.path.exists(AUDIT) else {"exclude": [], "cv_merges": {}}
     excl, merges = set(audit["exclude"]), audit.get("cv_merges", {})
     rows = [r for p in existing() for r in read_jsonl(p) if r["id"] not in excl]
-    feats, cfg = load_features()
+    feats, cfg = load_features(args.scorer_key)
     missing = [r["id"] for r in rows if r["id"] not in feats or feats[r["id"]]["sha256"] != sha256(r["text"])]
     if missing:
         raise SystemExit(f"{len(missing)} rows without (current) features, e.g. {missing[:5]}: extract first")

@@ -1,6 +1,11 @@
 """Feature extraction for every corpus row (REBUILD.md §7): PairScorer passes, direct features, hidden states.
 
   .venv/bin/python -I scripts/extract_features.py --corpora corpus_public,corpus_frontier,... [--batch 64]
+      [--observer qwen3-0.6b --performer qwen3-1.7b] [--scorer-batch 16] [--limit N]
+
+--observer / --performer name directories under models/ (decision 007 tries qwen3-4b / qwen3-8b); each reader
+pair writes its own feature files (the scorer key is in the file name). --limit N extracts at most N rows per
+corpus (a throughput benchmark; the rows written are valid and a later run continues from them).
 
 Resumable: results are appended to results/feats/<corpus>__<scorer key>.pkl.part, one pickled record per row:
 {"id", "sha256" (of the row text), "feats" (zs, aux and sty features), "hid" (8 pooled hidden states, float16),
@@ -70,10 +75,14 @@ def main():
     ap.add_argument("--corpora", required=True)
     ap.add_argument("--batch", type=int, default=64)
     ap.add_argument("--workers", type=int, default=12)
+    ap.add_argument("--observer", default="qwen3-0.6b")
+    ap.add_argument("--performer", default="qwen3-1.7b")
+    ap.add_argument("--scorer-batch", type=int, default=16)
+    ap.add_argument("--limit", type=int, default=None)
     args = ap.parse_args()
     from detector.scorer import PairScorer
-    sc = PairScorer(os.path.join(ROOT, "models", "qwen3-0.6b"), os.path.join(ROOT, "models", "qwen3-1.7b"),
-                    batch_size=16)
+    sc = PairScorer(os.path.join(ROOT, "models", args.observer), os.path.join(ROOT, "models", args.performer),
+                    batch_size=args.scorer_batch)
     key = sc.config_key()
     os.makedirs(FEATS, exist_ok=True)
     pool = ProcessPoolExecutor(args.workers)
@@ -83,7 +92,7 @@ def main():
             json.dump({**sc.config(), "config_key": key}, fh, indent=1)
         done = {i: r["sha256"] for i, r in read_stream(out).items()}
         rows = [r for r in read_jsonl(path(corpus))]
-        todo = [r for r in rows if done.get(r["id"]) != sha256(r["text"])]
+        todo = [r for r in rows if done.get(r["id"]) != sha256(r["text"])][:args.limit]
         print(f"{corpus}: {len(rows)} rows, {len(rows) - len(todo)} done, {len(todo)} to extract", flush=True)
         t0 = time.time()
         with open(out, "ab") as fh:
