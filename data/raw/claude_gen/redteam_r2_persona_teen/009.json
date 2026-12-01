@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r2_persona_teen:009",
+ "batch": "redteam_r2_persona_teen",
+ "task": "009",
+ "text": "Learning to Drive (Or Trying To)\n\nI got my learner's permit in August, about two weeks after I turned 15 and a half. I thought driving would be easy because I've been sitting in the passenger seat my whole life and it doesn't look that hard. My mom does it while eating a granola bar and yelling at my brother. How hard could it be.\n\nVery hard, it turns out.\n\nThe first time my dad took me out we went to the parking lot of a church near our house on a Tuesday when it was empty. I pressed the gas way too hard and we jumped forward and he grabbed the handle above the door, which I didn't even know was what that handle was for. Then I braked way too hard and we both jerked forward. We did that for like forty minutes. I was so stressed I was sweating through my hoodie.\n\nWhat I didn't expect was how many things you have to think about at once. Mirrors, speed, signal, the car in front, the kid on the bike, whether the light is about to change. My brain kept forgetting one of them. My dad kept saying \"you'll stop having to think about it eventually\" and I didn't believe him.\n\nBut he was kind of right. I've done maybe 25 hours now and I can merge onto the main road by my school without my heart going crazy. I still hate left turns. I don't think I will ever like left turns.\n\nI think the biggest thing I learned is that being bad at something at the start is normal and it doesn't mean you're bad at it forever. I usually quit stuff when I'm not good at it right away, like piano in fourth grade. I couldn't quit this though, because I really want to drive myself places and not have to ask my mom for rides all the time. Sometimes having a reason makes it easier to keep going.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word reflective essay about my experience of learning a new skill\n\nHow: Write it as a real 14-16-year-old would: their vocabulary, humour, hedges and opinions, not an adult imitating a teenager.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "persona_teen",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 334
+}

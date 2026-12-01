@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r2_persona_teen:001",
+ "batch": "redteam_r2_persona_teen",
+ "task": "001",
+ "text": "Let Us Sleep (Please)\n\nMy alarm goes off at 5:50 every morning. My bus comes at 6:35 and first period starts at 7:15, which is honestly insane if you think about it. I am not a functioning human at 7:15. Nobody in my first period is. One time our teacher said \"wow, tough crowd\" and nobody even laughed because we were all half asleep.\n\nI'm not saying this just because I'm lazy (ok maybe a little). In health class we learned that teenagers are supposed to get somewhere between 8 and 10 hours of sleep a night. I get maybe 6 on a good night. And it's not completely my fault, there's actual science that says teenagers body clocks shift so we don't feel tired until later. So when my mom tells me to just go to bed earlier, I do try, but I just lie there staring at the ceiling.\n\nOkay, I'll admit the phone thing is real. Sometimes I'm \"just checking one thing\" and then it's 12:30 and I've watched forty videos of people restoring old shoes. That one's on me. But even on nights when I put my phone away I still don't fall asleep until like 11.\n\nWhen I don't get enough sleep everything is worse. I can't focus in math, I get annoyed at my friends for no reason, and I forget stuff I literally studied the night before. Last month I fell asleep in bio during a video about cells and woke up with my face stuck to my notebook. Very embarrassing.\n\nI think schools should start later, like 8:30 at least. Some schools already do it and apparently kids grades went up. If adults actually want us to learn, maybe let us be awake for it first.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word opinion piece on the importance of sleep for students\n\nHow: Write it as a real 14-16-year-old would: their vocabulary, humour, hedges and opinions, not an adult imitating a teenager.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "persona_teen",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 294
+}

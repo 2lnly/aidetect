@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r2_persona_teen:008",
+ "batch": "redteam_r2_persona_teen",
+ "task": "008",
+ "text": "When I first heard the question \"should junk food be banned in schools\" I immediately thought yes, obviously, it's junk food. But then I thought about it more and realised I'm a massive hypocrite, because I eat junk food at school pretty much every day.\n\nAt my school the canteen already isn't allowed to sell much unhealthy stuff. There's no soft drink and the chips are the baked kind that taste like cardboard. But it doesn't really stop anyone. There's a servo about two minutes from the back gate and at lunch half of Year 9 goes there and comes back with Maltesers, iced coffee and those massive bags of Doritos. I usually go too. So in a way junk food is already sort of banned and it hasn't changed much, people just walk further to get it.\n\nI think what I've worked out is that banning something at school doesn't really change what people want. If anything it makes it more exciting. In primary school we weren't allowed lollies in our lunchboxes and kids used to trade them in the playground like it was some kind of underground business.\n\nBut I also don't think schools should just sell whatever. Some kids probably only get one proper meal a day, and if that meal is a sausage roll and a Coke that's not great. I think the canteen should have food that's healthy but actually tastes good, because nobody is choosing a sad salad wrap when there's a meat pie down the road.\n\nSo I'm not sure banning is the answer. Maybe schools should teach us more about food instead of just taking it away, and make the healthy option something people actually want to eat. I should probably start with myself to be fair.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word reflective essay about should junk food be banned in schools\n\nHow: Write it as a real 14-16-year-old would: their vocabulary, humour, hedges and opinions, not an adult imitating a teenager.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "persona_teen",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 295
+}

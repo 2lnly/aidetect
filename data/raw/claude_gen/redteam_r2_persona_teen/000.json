@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r2_persona_teen:000",
+ "batch": "redteam_r2_persona_teen",
+ "task": "000",
+ "text": "Climate change is one of those things that everyone at my school says they care about but honestly I don't know if any of us actually do anything. Including me. I'm writing this with the heating on and a pack of crisps next to me that comes in a bag you can't even recycle, so I'm not exactly the best person to be giving advice.\n\nWhen we did it in geography in year 8 I remember feeling kind of scared. Mr Hollis showed us a graph of temperatures and it went basically straight up at the end like a hockey stick, and someone at the back said \"we're all gonna die\" and everyone laughed but it wasn't really that funny. Since then I've noticed that whenever it comes up people either make a joke or change the subject. I think it's because it's so big you can't really get your head round it.\n\nThe stuff young people always get told to do is recycling, turning lights off and not wasting food. Which is fine I guess. But my dad says one big company makes more pollution in a day than our whole street does in a year, and I don't know if that's true but it feels true. So sometimes it seems a bit pointless me rinsing out a yoghurt pot.\n\nBut I think the thing we can actually do is not shut up about it. Most of us can't vote yet but we can talk to our parents, and parents can vote. My mum started buying the refill washing up liquid because my little sister wouldn't stop going on about turtles. That's small but it's something. In a few years we'll be the adults and we'll be the ones choosing stuff, so maybe the most important thing is to keep caring and not get bored of it like everyone seems to.\n\nI'm still going to finish these crisps though.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word reflective essay about climate change and what young people can do\n\nHow: Write it as a real 14-16-year-old would: their vocabulary, humour, hedges and opinions, not an adult imitating a teenager.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "persona_teen",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 320
+}

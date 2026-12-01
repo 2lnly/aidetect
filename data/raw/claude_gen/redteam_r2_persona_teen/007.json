@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r2_persona_teen:007",
+ "batch": "redteam_r2_persona_teen",
+ "task": "007",
+ "text": "Why my role model isn't famous\n\nWhenever teachers ask us to write about someone who inspires us, half the class picks a celebrity or an athlete. Last year in 8th grade like six people wrote about LeBron. And I get it, LeBron is great, but I don't think you can really be inspired by someone you've never met. You only know the version of them that's on TV or Instagram. So in my opinion the people who should inspire us are people we actually know, and for me that's my old basketball coach, Ray.\n\nRay coached my rec league team from when I was 10 until last year. He didn't get paid for it. He works in the service department at a car dealership, so he starts at 7, and twice a week he'd come straight from work to the gym and run practice until 8:30. He's done this for like eleven years. His own son isn't even on the team anymore, he's in college.\n\nThe thing about Ray is he's not a motivational speech kind of guy. He mostly just yelled \"BOX OUT\" and \"talk to each other\" over and over. But he noticed stuff. When I was 12 my parents were getting divorced and I was being kind of a jerk at practice, not passing, getting mad at people. Instead of benching me he started giving me a ride home after practice because he said it was on his way (it wasn't, I found out later it was like fifteen minutes the other way). He never asked me about what was going on. We just listened to the radio and he'd complain about the Bulls. But it was nice having somewhere to be that wasn't my house.\n\nI think that's what being inspiring actually is. It's not winning championships or having a million followers. It's showing up for people when nobody is going to give you credit for it. Ray isn't going to be in a documentary and nobody outside our town knows who he is. But there's probably a hundred kids who remember him.\n\nSome people might say famous people inspire more people, so they matter more. Maybe that's technically true. But I don't think LeBron changed how anyone in my class actually acts. Ray changed how I act. I try to be the person who notices when someone's having a bad time, even if I don't say anything about it.\n\nSo if you're looking for someone to look up to, my advice is look around you first. They're probably closer than you think.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 400-word opinion piece on a person who inspires me\n\nHow: Write it as a real 14-16-year-old would: their vocabulary, humour, hedges and opinions, not an adult imitating a teenager.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "persona_teen",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 427
+}

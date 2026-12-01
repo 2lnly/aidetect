@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r2_persona_teen:003",
+ "batch": "redteam_r2_persona_teen",
+ "task": "003",
+ "text": "The person who inspires me most is my nan. I know that's probably what loads of people will write but I don't care because it's true, and also my nan is not like a normal nan.\n\nShe is 74 and last year she started doing open water swimming. In a lake. In winter. She goes with a group of other old ladies every Sunday morning and they all wear bobble hats in the water so their heads don't get cold, and afterwards they have a flask of tea and complain about their knees. The first time she told us about it my mum thought she was joking. Then she showed us a video and she was just walking into this freezing grey water like it was a bath. I put one foot in when we went to watch and I literally screamed.\n\nBut the swimming isn't really the main reason. My grandad died when I was 11 and for a while nan wasn't herself. She stopped going out much and she'd ring my mum a lot and just be quiet on the phone. I didn't really understand it at the time, I just knew we went round there more and she always had the telly on even when no one was watching it. Then one day she decided she wasn't going to sit in the house anymore. She joined a choir first (she can't sing, she admits this) and then the swimming, and now she's busier than me.\n\nI think what inspires me is that she didn't wait to feel better before she did stuff. She did the stuff and then felt better. I'm quite an anxious person and I tend to avoid things until I feel \"ready\", like I nearly didn't do drama club because I didn't know anyone. When I told nan that she said \"well you won't know anyone if you don't go, will you\" which was very annoying but she was right. I went and now two of my closest friends are from there.\n\nShe also just doesn't care what people think. She texts in full capitals by accident and refuses to learn how to turn it off. She tells waiters when her food is cold. She wore a leopard print coat to my grandad's funeral because he liked it.\n\nI hope when I'm older I'm a bit more like her. I've told her I'll go in the lake with her properly next summer, so I suppose that's a start.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 400-word reflective essay about a person who inspires me\n\nHow: Write it as a real 14-16-year-old would: their vocabulary, humour, hedges and opinions, not an adult imitating a teenager.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "persona_teen",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 414
+}
