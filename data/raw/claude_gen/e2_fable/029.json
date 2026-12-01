@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_fable:029",
+ "batch": "e2_fable",
+ "task": "029",
+ "text": "Here's a draft at about 300 words. The snow-week example is made up, so replace it with something that actually happened to you if you can. Your own details will do more to make it sound like you than any wording I pick.\n\n**School From the Couch**\n\nIn January, a burst pipe closed our school for a week and we did classes online. By Wednesday I had figured out that I could keep my camera off, stay in bed, and still be marked present. That week taught me most of what I think about distance learning: it works as a backup, but I wouldn't want it as my regular school.\n\nThe main problem is attention. At school, the teacher can tell when I'm lost, usually before I say anything. Online, she was looking at twenty-six black squares with names on them. I'd miss one step in a math problem, tell myself I'd rewatch it later, and never did. My house is also loud. My little brother had his own class going in the next room, and the wifi cut out whenever we were both on video.\n\nI missed people too, more than I expected. I don't mean just lunch with my friends. I mean the small stuff, like asking the kid next to me what number we're on, or a whole class laughing at the same thing. Group work in breakout rooms was mostly four people waiting for someone else to talk.\n\nI'll admit there were good parts. I slept an extra hour and didn't have a forty-minute bus ride. A girl in my class who gets bad migraines said it was the first week all year she didn't fall behind. For students who are sick a lot, or who live really far from school, having the option matters.\n\nSo is it a good idea? As a choice for the students who need it, and for emergencies like our pipe, yes. As the normal way for everybody to go to school, no. I learned less that week than in a regular one, and I was glad when the building opened again.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Essay prompt from my teacher: \"Is it a good idea for students to attend classes from home through distance learning?\" About 300 words. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 351
+}

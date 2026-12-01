@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_fable:024",
+ "batch": "e2_fable",
+ "task": "024",
+ "text": "Sure! Here's an essay in simple, relaxed English. I'd suggest reading it and changing some sentences into your own words, and adding an example from your own life if you have one. That will make it really yours.\n\n**Should Students Have to Do Community Service?**\n\nSome schools make students do community service. That means helping in your town for free, like cleaning a park or helping at a food bank. Should every student have to do it? I think yes, but only a little bit.\n\nFirst, helping people feels good. When you give food to someone who needs it, or you read a book to a little kid, you see them smile. Then you feel happy too. A lot of kids never try this, so they don't know how nice it is. If school asks them to do it, they get the chance to find out.\n\nSecond, you learn stuff you can't learn in a classroom. You learn how to talk to new people, how to be on time, and how to work with a team. If you are learning English like me, it's also great practice, because you have to speak with real people. That's more fun than a worksheet!\n\nThird, it helps your town. If every student does just a few hours, that's a lot of help. The park gets cleaner. Old people have someone to talk to. Everybody wins.\n\nBut I also get why some kids don't like this idea. Students are busy. We have homework, sports, and some kids have to take care of their little brother or sister after school. And if someone forces you to help, maybe you just feel annoyed and not kind.\n\nSo here is what I think. Schools should ask for a small number of hours, maybe ten in a year. And students should pick what they want to do. If you love animals, go help at the animal shelter. If you like sports, help coach little kids. When you choose it yourself, it doesn't feel like a punishment.\n\nSo, my answer is yes. Students should do some community service. Just keep it short and let us choose, and I think most kids will end up liking it.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "I am English learner in grade 8. Please write my essay: Should students be required to do community service? keep it chill and informal",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 367
+}

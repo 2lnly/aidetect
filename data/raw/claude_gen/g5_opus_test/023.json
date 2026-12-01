@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_opus_test:023",
+ "batch": "g5_opus_test",
+ "task": "023",
+ "text": "Here's a draft you can tweak:\n\n---\n\n**Subject:** Tuesday's lesson – ch. 5 homework and essay question\n\nHi Ms Patel,\n\nI wasn't in class on Tuesday because I had a dentist appointment, so I missed what was set for chapter 5. Would you be able to let me know what the homework is, or where I can find it?\n\nI also had a question about the essay word count: [add your question here, e.g. is it a strict maximum, or do references count towards it?]\n\nThanks very much,\n[Your name]\n\n---\n\nLet me know if you'd like it more formal, or if you tell me your exact word count question I can fill that part in.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "can you write an email from my notes?\n- to: Ms Patel\n- missed class Tuesday, dentist\n- need homework for ch. 5\n- also question about essay word count\n- thanks",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 116
+}

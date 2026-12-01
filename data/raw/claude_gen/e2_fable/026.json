@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_fable:026",
+ "batch": "e2_fable",
+ "task": "026",
+ "text": "**Are We on Screens Too Much? (Yeah, Kind Of)**\n\nLet me start with a confession. Last weekend my phone told me my screen time was almost six hours in one day. Six hours! I don't even remember what I was doing for most of it. So when my teacher asked if young people spend too much time on screens, I had to be honest. Yes, I think we do. But I also don't think screens are evil, and I'll explain why.\n\nFirst, the bad stuff. Screens eat up time without you noticing. You open an app to watch one video, and suddenly it's dark outside and you haven't started your homework. That's time we could have spent outside, playing a sport, or hanging out with actual people. A lot of kids my age also stay up way too late on their phones, and then they're exhausted at school the next day. I've done it, and trust me, first period is rough on five hours of sleep.\n\nToo much screen time can also mess with how you feel. Scrolling through everyone's perfect photos can make you feel like your life is boring. And even though we're \"talking\" to friends online all the time, it's not the same as being together in person. You can't really laugh with someone over a text the way you can face to face.\n\nBut here's the other side. Screens aren't all bad. I use mine to look things up for school, learn stuff from videos, and talk to my cousins who live far away. Some of my friends have learned to draw, code, or play guitar from watching tutorials. And honestly, video games with friends can be really fun. Adults sometimes act like every minute on a screen is wasted, and that's not fair either.\n\nSo what should we do about it? I think the answer is balance. Nobody needs to throw their phone in a lake. But we could set some limits, like no phones at dinner, or putting them away an hour before bed. And if you notice you've been scrolling forever, maybe go outside or text a friend to actually meet up.\n\nTo sum it up, yes, young people spend too much time on screens, and I'm one of them. Screens are useful and fun, but they shouldn't take over our whole day. I'm going to try to get my screen time down. We'll see how that goes.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an essay for my grade 7 English class. Prompt: Do young people today spend too much time on screens? keep it chill and informal",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 405
+}

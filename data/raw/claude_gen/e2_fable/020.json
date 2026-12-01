@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_fable:020",
+ "batch": "e2_fable",
+ "task": "020",
+ "text": "I can write the essay for you, but I can't promise it will get past a detector, and I'd be careful about that part. Detectors make mistakes in both directions, and they flag writing by English learners more often than other writing. The safest thing is to treat this as a model: read it, then rewrite it in your own words with your own examples. That way it really is yours, and you can explain it if your teacher asks.\n\nI wrote it in plain English with short sentences.\n\n**Should Drivers Be Allowed to Use Their Phones While Driving?**\n\nA car is heavy and fast. A phone is small and takes all your attention. I think these two things should not be used together, so my answer is no: drivers should not be allowed to use their phones while driving.\n\nThe biggest reason is safety. To read one text message, a driver looks away from the road for about five seconds. At highway speed, the car travels more than 100 meters in that time. That is like driving the length of a football field with closed eyes. Anything can happen in 100 meters. A child can run into the street. The truck in front can stop.\n\nThe numbers show this is a real problem. In the United States, distracted driving kills more than 3,000 people every year, according to the government's road safety agency. Each of those people had a family. And many of the drivers who caused these accidents were not bad people. They only wanted to answer one message.\n\nSome drivers say, \"I am careful. I only look for a second.\" But everybody thinks this about himself. The brain cannot do two things that both need thinking. When you read, you are not really watching the road, even if your eyes go up and down quickly. Scientists have tested drivers who text and found that they react more slowly than they believe.\n\nOther people say they need the phone for directions. This is true, and I think it is fine if the phone sits in a holder and the driver sets the address before starting the car. Listening to the map voice is different from typing with your thumbs. Calling for help in an emergency should also be allowed. But the driver should stop the car first if possible.\n\nWhat about hands-free calls? I am less sure about this. It is better than holding the phone, because both hands stay on the wheel. But a long or emotional conversation still takes your mind away from driving. Maybe short calls are okay.\n\nIn my opinion, the law should be clear. No phone in the hand while the car is moving. Police should give fines, and the fines should be big enough that people remember. A message can wait ten minutes. If something goes wrong on the road, you cannot take it back.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "my english is not so good, write essay for class about: Should drivers be allowed to use their phones while driving? Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 483
+}

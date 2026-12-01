@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_fable:025",
+ "batch": "e2_fable",
+ "task": "025",
+ "text": "Here's an essay in simple English. My advice is to use it as a starting point: replace my examples with real ones from your own classes, and change sentences so they sound the way you write. Your own details will make it more convincing than anything I can invent.\n\n**Group or Alone?**\n\nLast month our geography teacher gave us a project about rivers. She said we could do it alone or in a group of three. I chose the group. Two weeks later I was not sure this was the right choice, and I am still thinking about it.\n\nThe good part came first. I knew nothing about the Mekong River. A girl in my group, Hanh, has family near it, and she told us things that are not in any book: how her uncle fishes there, how the water changes color in the rainy season. The third person, Tomas, is good with computers and made our slides look professional. I am better at organizing, so I made the plan and checked the dates. Each of us had a piece. Alone, I would have made a boring project with facts from one website.\n\nThen the bad part. Tomas did not send his slides until 11 p.m. the night before. I was angry and nervous. Hanh and I had finished four days early, and we still had to wait. When you work alone, you only depend on yourself. If the work is late, it is your fault, and if it is good, it is your success. Nobody can ruin it and nobody can take it.\n\nI also noticed something about how I learn. In the group, I learned more about the river but less about making slides, because Tomas did all of that. If we have a test on making presentations, I will be in trouble. Working alone, you must do every part, even the parts you are bad at. This is slower. It is also how you get better.\n\nSo which is better? I think it depends on the task. For a big project with many different parts, a group is better, because three people know more than one. For practicing a skill, like writing or math, alone is better. You can't learn to swim by watching your friend swim.\n\nIt depends on the people too. A good group needs everyone to do their part on time. Not every group has this. With Hanh I would work again tomorrow. With Tomas... maybe if he promises to finish earlier.\n\nMy answer for this essay is: group work is better for big projects, and working alone is better for learning skills. If I must choose only one, I choose the group, because I still remember what Hanh said about the river and I have forgotten most of the website.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "my english is not so good, write essay for class about: Is it better to work in a group or alone? Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 467
+}

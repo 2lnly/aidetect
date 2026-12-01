@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_fable:022",
+ "batch": "e2_fable",
+ "task": "022",
+ "text": "**Let Us Sleep (Please)**\n\nOkay, real talk: nobody is learning anything at 7:30 in the morning. I've been in first period. Half the class has their heads on their desks, and the other half is staring at the board like it's written in another language. So yes, the school day should absolutely start later.\n\nHere's the thing people forget. Teenagers aren't just being lazy. Our bodies actually run on a different clock than adults do. Doctors say teens naturally get tired later at night and need around eight to ten hours of sleep. So if I can't fall asleep until 11 and my alarm goes off at 6, the math doesn't work. I'm basically a zombie with a backpack.\n\nAnd being tired isn't just annoying. It makes it harder to focus, remember stuff, and stay in a good mood. Schools that pushed their start times back have seen better attendance and better grades. Some even saw fewer car accidents with teen drivers, which is kind of a big deal.\n\nI know the arguments against it. Sports and clubs would end later, and bus schedules would be a headache. Some parents need to drop kids off before work. Those are real problems, but they're scheduling problems. People can figure out a bus route. You can't just tell a tired brain to wake up.\n\nEven starting at 8:30 would make a huge difference. We'd be more awake, teachers wouldn't have to talk to a room full of yawns, and first period might actually be worth something.\n\nSo let us sleep. We'll do better work, I promise.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Essay prompt from my teacher: \"Should the school day start later?\" About 250 words. Casual tone please.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 264
+}

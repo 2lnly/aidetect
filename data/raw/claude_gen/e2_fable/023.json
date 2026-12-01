@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_fable:023",
+ "batch": "e2_fable",
+ "task": "023",
+ "text": "Here's a draft. I had to invent the person (an older brother) and the details, so definitely swap in someone real from your life.\n\n**My Brother Theo**\n\nIf you asked me who's had the biggest influence on my life, I wouldn't say a celebrity or some famous athlete. I'd say my older brother, Theo. He'd probably laugh if he read this, but it's true.\n\nTheo is four years older than me, which meant that growing up he did everything first. He learned to ride a bike first, started high school first, got his license first. I basically got to watch a preview of my own life, mistakes included.\n\nWhat I like most about him is that he never acts like he's too cool for me. When I was struggling with math in sixth grade, he sat with me at the kitchen table almost every night. He wasn't even that patient about it. He'd groan and say \"we literally just did this,\" but he kept showing up. I ended up with a B, which for me was huge.\n\nHe's also the reason I play guitar. He handed me his old beat-up one when he got a new one and showed me three chords. I was terrible. He told me I was terrible. But he also told me everybody is at first, and that kind of stuck with me. Now when I'm bad at something new, I don't freak out as much.\n\nTheo moved away for college last fall, and the house is way quieter. We still text though, mostly memes. I don't think he knows how much he's taught me just by being himself. Maybe I'll tell him someday. Probably not, though. He'd never let me hear the end of it.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Essay prompt from my teacher: \"Describe a person who has had a big influence on your life.\" About 250 words. keep it chill and informal",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 290
+}

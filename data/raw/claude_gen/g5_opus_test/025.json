@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_opus_test:025",
+ "batch": "g5_opus_test",
+ "task": "025",
+ "text": "The bake sale was meant to be the easy one. Four of us, one table near the main entrance, a single Friday lunchtime, and everything we made going to the food bank by the train station. I assumed the baking would be the hard part. It turned out to be the least of our problems.\n\nTwo weeks out, we hit the first one. We'd booked the spot through student council, but nobody had mentioned it to the canteen staff, and they weren't keen on us selling food ten metres from their counter. Somebody had to go and talk to the catering manager, and somehow that somebody was me. I walked in expecting a flat no. What I got instead was a list of questions: where would we keep anything with cream in it, were we labelling allergens, who was handling the cash? We hadn't thought about any of it. By the end we'd agreed to move to the far side of the courtyard and put an ingredients card next to every plate. That ten-minute conversation taught me more than the rest of the project put together. I'd been treating permission as a hurdle, when it was actually the first time anyone had properly tested our plan.\n\nThursday night was chaos. I burnt my first tray of brownies because I was replying to the group chat with one hand and holding the oven door open with the other. My dad thought this was hilarious. Ella's lemon bars refused to set, so we spooned them into paper cups and relabelled them \"lemon pudding pots.\" They sold out before anything else, which none of us saw coming.\n\nWe made £214 against a target of £150. Part of that was teachers handing over a fiver for one cookie and waving away the change, so I'm not going to pretend it was all down to our marketing. When the volunteer from the food bank came to collect the money, she said it would cover fresh milk and eggs for their Saturday distribution for about a month. That hit differently from the number on our tally sheet.\n\nThe part I'm less proud of is how I handled the organising. I kept a spreadsheet of who was bringing what and how much float we had, then never shared it. So every question came to me, usually at eleven at night. Next time the plan goes in a shared document from day one, and jobs get divided up at the start rather than grabbed as they appear.\n\nIn terms of learning outcomes, this sits most clearly under LO3 (initiating and planning) and LO5 (working collaboratively), though if I'm honest, collaboration was the part I needed to work on most. I've also started wondering who actually uses the food bank. I raised money for it without knowing much about the people on the other end, and I'd like to change that before we run another one.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a CAS reflection about organising a charity bake sale. Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "cas",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 487
+}

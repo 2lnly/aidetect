@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_fable:027",
+ "batch": "e2_fable",
+ "task": "027",
+ "text": "**Is Learning From Home a Good Idea?**\n\nSome people think kids should go to school from home on the computer. This is called distance learning. I think it is not a very good idea for most kids, but there are some good things about it too.\n\nThe first reason I don't like it is because it's hard to pay attention at home. At school the teacher can see you so you have to listen. At home there is your bed, your dog, the TV, and snacks. When I had to do school online one time, I kept looking at other stuff on my computer and I missed the directions. Then I didn't know what to do for the assignment and my mom got mad.\n\nAnother reason is you don't get to see your friends. School isn't only about learning, it's also about recess and lunch and talking to people. On the computer everyone is just a little square and most people turn their camera off anyway. It gets kind of lonely. Also you can't do fun things like gym or science experiments or art. You can't play kickball on Zoom.\n\nAlso sometimes the internet doesn't work. The teacher freezes or her voice sounds like a robot, and then you miss the whole thing. And if you have a question, it takes way longer to get help. In real school you just raise your hand.\n\nBut there are some good things. If you are sick or there's a big snowstorm, you can still do school and not get behind. You also get to sleep a little later because you don't have to ride the bus. And some kids like it better because it's quiet and nobody bothers them.\n\nSo I think distance learning is okay for sometimes, like when you really can't get to school. But for every day, I think real school is better because you learn more and you get to be with your friends. That is why I think students should go to school in person.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an essay for my grade 6 English class. Prompt: Is it a good idea for students to attend classes from home through distance learning? Write it like a 6th-grade student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 338
+}
