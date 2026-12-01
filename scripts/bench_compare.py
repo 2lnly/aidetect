@@ -622,10 +622,13 @@ def markdown(res, fp):
     if g:
         L += ["## University and school essays: GEDE (Gehring & Paassen 2025)", "",
               f"The paper's comparison file ({g['n_set']} answers: BAWE university essays, PERSUADE essays and "
-              "argument-annotated essays, whose human texts are not redistributed), without the "
-              f"{g['n_dropped_training_questions']} answers to questions that our training rows come from (other GEDE "
-              "questions are training rows, so this set is close to in-distribution for us; it is for the paper's "
-              "RoBERTa too). AI texts: GPT-4o-mini and Llama-3.3-70B essays written for the task ('task') and their "
+              "argument-annotated essays, whose human texts are not redistributed). " +
+              (f"The {g['n_dropped_training_questions']} answers to questions that our training rows come from are "
+               "left out. " if g["n_dropped_training_questions"] else
+               "None of its answers is to a question a training row comes from: the corpus build puts every row of "
+               "these questions outside the training split (`scripts/build_essays.py`). ") +
+              "Other GEDE questions are training rows, so this set is close to in-distribution for us (it is for "
+              "the paper's RoBERTa too). AI texts: GPT-4o-mini and Llama-3.3-70B essays written for the task ('task') and their "
               "DIPPER paraphrases; 'LLM-improved human' = a student essay whose language an LLM improved. The "
               "paper's detectors are as published in its database (full texts); only GPTZero has a threshold "
               "(P(AI) > 0.5), the others appear in the AUROC table only. Samples are small.", "", status_line(g), ""]

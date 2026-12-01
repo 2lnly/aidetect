@@ -1,0 +1,553 @@
+{
+ "set": "mixed",
+ "fingerprint": "fe7f223ad4b900ac",
+ "n": 24,
+ "complete": true,
+ "all": {
+  "mixed": {
+   "n_scored": 24,
+   "n_abstained": 0,
+   "default_very_likely": {
+    "k": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.13798057582897535
+    ]
+   },
+   "default_likely": {
+    "k": 3,
+    "rate": 0.125,
+    "wilson95": [
+     0.04344255039315584,
+     0.3100428814785757
+    ]
+   },
+   "default_possibly": {
+    "k": 16,
+    "rate": 0.6666666666666666,
+    "wilson95": [
+     0.4670595949408046,
+     0.8202802131162036
+    ]
+   },
+   "school_essay_very_likely": {
+    "k": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.13798057582897535
+    ]
+   },
+   "school_essay_likely": {
+    "k": 6,
+    "rate": 0.25,
+    "wilson95": [
+     0.1199920347934233,
+     0.4489982531210644
+    ]
+   },
+   "school_essay_possibly": {
+    "k": 18,
+    "rate": 0.75,
+    "wilson95": [
+     0.5510017468789357,
+     0.8800079652065766
+    ]
+   }
+  }
+ },
+ "contamination": {
+  "docs_ge3": 3,
+  "docs_ge10": 1,
+  "docs_share_ge30pct": 0
+ },
+ "clean": {
+  "mixed": {
+   "n_scored": 21,
+   "n_abstained": 0,
+   "default_very_likely": {
+    "k": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.15464382326420195
+    ]
+   },
+   "default_likely": {
+    "k": 2,
+    "rate": 0.09523809523809523,
+    "wilson95": [
+     0.026518208796947246,
+     0.2891458386074067
+    ]
+   },
+   "default_possibly": {
+    "k": 13,
+    "rate": 0.6190476190476191,
+    "wilson95": [
+     0.40878295815501514,
+     0.7924923220201749
+    ]
+   },
+   "school_essay_very_likely": {
+    "k": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.15464382326420195
+    ]
+   },
+   "school_essay_likely": {
+    "k": 5,
+    "rate": 0.23809523809523808,
+    "wilson95": [
+     0.10627856389112261,
+     0.45091581972345923
+    ]
+   },
+   "school_essay_possibly": {
+    "k": 15,
+    "rate": 0.7142857142857143,
+    "wilson95": [
+     0.500432261771624,
+     0.8618632425437179
+    ]
+   }
+  }
+ },
+ "by_group": {
+  "batch=polish_fable": {
+   "mixed": {
+    "n_scored": 6,
+    "n_abstained": 0,
+    "default_very_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903430336530645
+     ]
+    },
+    "default_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903430336530645
+     ]
+    },
+    "default_possibly": {
+     "k": 4,
+     "rate": 0.6666666666666666,
+     "wilson95": [
+      0.29998832134152864,
+      0.9032306674407831
+     ]
+    },
+    "school_essay_very_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903430336530645
+     ]
+    },
+    "school_essay_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903430336530645
+     ]
+    },
+    "school_essay_possibly": {
+     "k": 4,
+     "rate": 0.6666666666666666,
+     "wilson95": [
+      0.29998832134152864,
+      0.9032306674407831
+     ]
+    }
+   }
+  },
+  "batch=polish_haiku": {
+   "mixed": {
+    "n_scored": 6,
+    "n_abstained": 0,
+    "default_very_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903430336530645
+     ]
+    },
+    "default_likely": {
+     "k": 2,
+     "rate": 0.3333333333333333,
+     "wilson95": [
+      0.09676933255921683,
+      0.7000116786584712
+     ]
+    },
+    "default_possibly": {
+     "k": 5,
+     "rate": 0.8333333333333334,
+     "wilson95": [
+      0.43649056343635395,
+      0.9699474141282697
+     ]
+    },
+    "school_essay_very_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903430336530645
+     ]
+    },
+    "school_essay_likely": {
+     "k": 3,
+     "rate": 0.5,
+     "wilson95": [
+      0.18761280689940868,
+      0.8123871931005913
+     ]
+    },
+    "school_essay_possibly": {
+     "k": 5,
+     "rate": 0.8333333333333334,
+     "wilson95": [
+      0.43649056343635395,
+      0.9699474141282697
+     ]
+    }
+   }
+  },
+  "batch=polish_opus": {
+   "mixed": {
+    "n_scored": 6,
+    "n_abstained": 0,
+    "default_very_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903430336530645
+     ]
+    },
+    "default_likely": {
+     "k": 1,
+     "rate": 0.16666666666666666,
+     "wilson95": [
+      0.03005258587173032,
+      0.563509436563646
+     ]
+    },
+    "default_possibly": {
+     "k": 3,
+     "rate": 0.5,
+     "wilson95": [
+      0.18761280689940868,
+      0.8123871931005913
+     ]
+    },
+    "school_essay_very_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903430336530645
+     ]
+    },
+    "school_essay_likely": {
+     "k": 2,
+     "rate": 0.3333333333333333,
+     "wilson95": [
+      0.09676933255921683,
+      0.7000116786584712
+     ]
+    },
+    "school_essay_possibly": {
+     "k": 4,
+     "rate": 0.6666666666666666,
+     "wilson95": [
+      0.29998832134152864,
+      0.9032306674407831
+     ]
+    }
+   }
+  },
+  "batch=polish_sonnet": {
+   "mixed": {
+    "n_scored": 6,
+    "n_abstained": 0,
+    "default_very_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903430336530645
+     ]
+    },
+    "default_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903430336530645
+     ]
+    },
+    "default_possibly": {
+     "k": 4,
+     "rate": 0.6666666666666666,
+     "wilson95": [
+      0.29998832134152864,
+      0.9032306674407831
+     ]
+    },
+    "school_essay_very_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903430336530645
+     ]
+    },
+    "school_essay_likely": {
+     "k": 1,
+     "rate": 0.16666666666666666,
+     "wilson95": [
+      0.03005258587173032,
+      0.563509436563646
+     ]
+    },
+    "school_essay_possibly": {
+     "k": 5,
+     "rate": 0.8333333333333334,
+     "wilson95": [
+      0.43649056343635395,
+      0.9699474141282697
+     ]
+    }
+   }
+  },
+  "generator=claude-fable-5-2": {
+   "mixed": {
+    "n_scored": 6,
+    "n_abstained": 0,
+    "default_very_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903430336530645
+     ]
+    },
+    "default_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903430336530645
+     ]
+    },
+    "default_possibly": {
+     "k": 4,
+     "rate": 0.6666666666666666,
+     "wilson95": [
+      0.29998832134152864,
+      0.9032306674407831
+     ]
+    },
+    "school_essay_very_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903430336530645
+     ]
+    },
+    "school_essay_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903430336530645
+     ]
+    },
+    "school_essay_possibly": {
+     "k": 4,
+     "rate": 0.6666666666666666,
+     "wilson95": [
+      0.29998832134152864,
+      0.9032306674407831
+     ]
+    }
+   }
+  },
+  "generator=claude-haiku-5-5": {
+   "mixed": {
+    "n_scored": 6,
+    "n_abstained": 0,
+    "default_very_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903430336530645
+     ]
+    },
+    "default_likely": {
+     "k": 2,
+     "rate": 0.3333333333333333,
+     "wilson95": [
+      0.09676933255921683,
+      0.7000116786584712
+     ]
+    },
+    "default_possibly": {
+     "k": 5,
+     "rate": 0.8333333333333334,
+     "wilson95": [
+      0.43649056343635395,
+      0.9699474141282697
+     ]
+    },
+    "school_essay_very_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903430336530645
+     ]
+    },
+    "school_essay_likely": {
+     "k": 3,
+     "rate": 0.5,
+     "wilson95": [
+      0.18761280689940868,
+      0.8123871931005913
+     ]
+    },
+    "school_essay_possibly": {
+     "k": 5,
+     "rate": 0.8333333333333334,
+     "wilson95": [
+      0.43649056343635395,
+      0.9699474141282697
+     ]
+    }
+   }
+  },
+  "generator=claude-opus-5-5": {
+   "mixed": {
+    "n_scored": 6,
+    "n_abstained": 0,
+    "default_very_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903430336530645
+     ]
+    },
+    "default_likely": {
+     "k": 1,
+     "rate": 0.16666666666666666,
+     "wilson95": [
+      0.03005258587173032,
+      0.563509436563646
+     ]
+    },
+    "default_possibly": {
+     "k": 3,
+     "rate": 0.5,
+     "wilson95": [
+      0.18761280689940868,
+      0.8123871931005913
+     ]
+    },
+    "school_essay_very_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903430336530645
+     ]
+    },
+    "school_essay_likely": {
+     "k": 2,
+     "rate": 0.3333333333333333,
+     "wilson95": [
+      0.09676933255921683,
+      0.7000116786584712
+     ]
+    },
+    "school_essay_possibly": {
+     "k": 4,
+     "rate": 0.6666666666666666,
+     "wilson95": [
+      0.29998832134152864,
+      0.9032306674407831
+     ]
+    }
+   }
+  },
+  "generator=claude-sonnet-5-5": {
+   "mixed": {
+    "n_scored": 6,
+    "n_abstained": 0,
+    "default_very_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903430336530645
+     ]
+    },
+    "default_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903430336530645
+     ]
+    },
+    "default_possibly": {
+     "k": 4,
+     "rate": 0.6666666666666666,
+     "wilson95": [
+      0.29998832134152864,
+      0.9032306674407831
+     ]
+    },
+    "school_essay_very_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903430336530645
+     ]
+    },
+    "school_essay_likely": {
+     "k": 1,
+     "rate": 0.16666666666666666,
+     "wilson95": [
+      0.03005258587173032,
+      0.563509436563646
+     ]
+    },
+    "school_essay_possibly": {
+     "k": 5,
+     "rate": 0.8333333333333334,
+     "wilson95": [
+      0.43649056343635395,
+      0.9699474141282697
+     ]
+    }
+   }
+  }
+ }
+}
