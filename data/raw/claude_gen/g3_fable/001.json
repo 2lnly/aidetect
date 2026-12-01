@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_fable:001",
+ "batch": "g3_fable",
+ "task": "001",
+ "text": "I don't know the model or how you've found it, so I've written this with plausible details. Swap in the brand, price and anything that doesn't match your experience.\n\n**Solid desk, a few small annoyances (4/5)**\n\nI've been using this standing desk for about four months, five days a week, so I've got a fair idea of what it's like to live with.\n\n**Assembly:** It took me around an hour and a quarter on my own. The instructions were clear enough, but the frame is heavy and flipping the desk upright at the end really needs two people. All the bolts and the Allen key were included, and nothing was missing or misaligned.\n\n**Stability:** At sitting height it's rock solid. At standing height (I'm 5'11\" and have it at about 112 cm) there's a slight front-to-back wobble if I type hard, and my monitor shakes a little. It's not enough to bother me now, but I noticed it in the first week.\n\n**Motor and controls:** The motor is smooth and reasonably quiet, and it takes about 15 seconds to go from sitting to standing. The memory presets are the best feature. I set one for sitting and one for standing on day one, and I doubt I'd switch positions nearly as often without them.\n\n**Desktop:** The surface has held up well. No scratches or marks so far, and coffee rings wipe straight off. It's big enough for two monitors and a laptop, with room left over for a notebook.\n\n**What I don't like:**\n- Cable management is basically a single small tray. I had to buy extra clips and a longer power strip to stop cables pulling tight when the desk goes up.\n- The control panel sticks out below the front edge, and I've caught it with my knee a few times.\n- The anti-collision sensor isn't very sensitive. It did stop when it hit my chair arm, but only after pushing down on it fairly firmly.\n\n**Has it been worth it?** Yes. I stand for two or three hours a day, mostly in the afternoon, and my lower back is noticeably less stiff by the evening. I won't pretend I stand all day, and you probably won't either, but having the option has made a real difference.\n\n**Verdict:** A good desk for the price. Budget a bit extra for cable management, and get someone to help you lift it. I'd buy it again.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write a review of a standing desk I bought a few months ago.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 405
+}

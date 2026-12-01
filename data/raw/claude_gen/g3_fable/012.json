@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_fable:012",
+ "batch": "g3_fable",
+ "task": "012",
+ "text": "Here's a speech that runs about four minutes. I wrote it as a student speaker addressing classmates, so tell me if you're a teacher, a parent or a guest speaker and I'll rework it.\n\n---\n\nHi everyone. Wow, okay, there are a lot of you.\n\nGraduates, families, teachers, and whoever is here just because they heard there'd be cake afterwards: welcome.\n\nSo when they asked me to give this speech, I did what any of us would do. I said yes right away, and then I didn't think about it again until about three days ago. Which, if you think about it, is the most accurate way I could represent this class.\n\nI looked up what graduation speeches are supposed to say. Mostly it's \"follow your dreams\" and \"the future is yours.\" And that's nice. But I don't really feel qualified to tell you about the future. I don't know what I'm having for dinner tonight.\n\nWhat I do know about is the last few years. So I'm going to talk about that.\n\nI know that on the first day, almost none of us knew where anything was. I walked into the wrong classroom and sat there for ten whole minutes because I was too embarrassed to leave. I learned a lot about a subject I wasn't taking.\n\nI know that somewhere along the way, the people sitting around you stopped being strangers. Somebody lent you a pen and never asked for it back. Somebody saved you a seat. Somebody explained the homework to you five minutes before it was due, in the hallway, very fast, and you got a B on it. Those people are sitting in these rows right now.\n\nAnd I know that every single one of us had a moment where we thought, \"I can't do this.\" A test that went badly. A week where everything landed at once. A day you just didn't want to show up. And then you showed up anyway. You're sitting here in a slightly itchy gown, so obviously you did.\n\nI think that's the part worth remembering. Nobody's going to ask you about the quadratic formula at a party. But the showing up anyway, that part you get to keep.\n\nQuick thank-yous, because we didn't do this alone.\n\nTo our teachers: thank you for your patience. Thank you for pretending to believe our excuses. Thank you for the times you stayed late, and for caring whether we got it, even when we were acting like we didn't.\n\nTo our families: thank you for the rides, the lunches, the wake-up calls, the second wake-up calls. You can relax now. For about a summer.\n\nAnd to my classmates. I don't have big advice for you. I have small advice. Call the people who got you here. Be nice to whoever's new, because you remember what that felt like. And when you walk into the wrong room, which you will, maybe stay a few minutes. You might learn something.\n\nWe did it. Honestly, some of us are as surprised as our parents are.\n\nCongratulations, everybody. Let's go get that cake.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write a speech for a graduation ceremony. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "speech",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 517
+}

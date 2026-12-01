@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_fable:043",
+ "batch": "g3_fable",
+ "task": "043",
+ "text": "Took four years of it, graduated a while ago, so here's my two cents.\n\nShort answer: yes if you're even a little curious about it, no if you're only doing it because someone told you it boosts your SAT score.\n\nThe stuff people always claim:\n\n\"It helps with English vocab.\" True, somewhat. I can usually guess what an unfamiliar word means because I recognize the root. But you could get most of that from a vocab book in a few weeks, so I wouldn't take a whole language for it.\n\n\"It helps you learn other languages.\" Also somewhat true. I picked up Spanish in college much faster than my roommate did, and a big part of that was already being comfortable with verb conjugations and gendered nouns. But if your actual goal is Spanish, just take Spanish. Four years of Spanish will get you a lot further in Spanish than four years of Latin will.\n\n\"It's good for med school / law school.\" Overrated. You'll learn the terms you need when you need them.\n\nWhat I actually got out of it, which nobody mentioned beforehand:\n\nIt taught me grammar. Like, really taught me. I didn't know what a direct object was until Latin forced me to care, because the word endings change depending on what job the word does in the sentence. My writing in English got noticeably better after that.\n\nThere's no speaking component, mostly. If you're shy or you hate the awkward \"talk to your partner about your weekend\" exercises in modern language classes, Latin is a relief. You sit and translate. It's closer to solving a puzzle than having a conversation. I loved that. Some people in my class found it deadly boring, so know yourself.\n\nBy year three you're reading real stuff. Caesar, Catullus, bits of Virgil. Reading a poem a guy wrote two thousand years ago complaining about his ex is a strange and kind of great experience.\n\nThe downsides, to be fair:\n\nYou can't order a coffee with it. If you want to travel and talk to people, pick a living language.\n\nThe first year is a LOT of memorizing charts. Declensions, conjugations, over and over. It gets better but you have to push through.\n\nAnd it depends hugely on the teacher. Latin teachers tend to be either the best teacher in the building or completely checked out, not much in between. Ask older students what yours is like. That would honestly be my deciding factor.\n\nIf your school lets you, you could also do two years of Latin and then switch, or take it alongside a modern language. I knew a few people who did that and had no regrets.\n\nWhat year are you in, and what are the other options at your school?",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Someone on a forum asked: \"Is it worth learning Latin in high school?\" Write a helpful reply. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 461
+}

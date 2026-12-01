@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_haiku:005",
+ "batch": "e2_haiku",
+ "task": "005",
+ "text": "Okay so is it better to have a few close friends or a bunch of friends? I used to think having lots of friends was the goal. Like the more people who know you the better right? But I dont think thats true anymore, at least not totally.\n\nWhen I was in 7th grade I had like 30 people on my snap map and I thought that made me popular. But when my grandpa passed away that year and I was super sad, I realized that almost none of those people actually knew I was upset. They were just people I said hi to. The only ones who noticed were my two best friends, Mia and Jordan, who came over and just sat with me. That was the moment I got it, I think. You need people who will actually show up.\n\nThats not to say having a lot of friends is bad. I like meeting new people and it is cool to have friends in different groups. Like I have people from band and people from my soccer team and people from my neighborhood. That keeps life interesting and it helps me meet people who have different ideas than me. I dont want to be the kind of person who only talks to the same five people forever.\n\nBut I think the close friends are what matter most. They are the ones who tell you when you are being kind of a jerk, which is annoying but also really helpful. They know your weird habits and dont care. You can be quiet around them and it is not awkward. You cant really get that from a huge group.\n\nSo my answer is I think a few close friends is better, but you still need a few other people too. Like you need your inner circle and then some extra people to keep things fun. If I had to pick one, though, I would pick the couple of people who would show up at my door when I am sad. Thats worth more than a hundred people who just like my posts.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an argumentative essay for my AP Language class: Is it better to have a few close friends or many friends? Write it like a high school student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "school_essay:ib_hs",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 352
+}

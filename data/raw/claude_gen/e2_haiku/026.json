@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_haiku:026",
+ "batch": "e2_haiku",
+ "task": "026",
+ "text": "**Going It Alone or Teaming Up? Rethinking Group Work**\n\nLet's be honest, most of us have had that one group project where somebody disappears the night before it's due. Maybe you've also had the opposite experience, where a group clicked and the final product was way better than anything you would have done alone. So is it better to work in a group or by yourself? My answer is that group work is usually better, as long as the group is set up well and everyone actually pulls their weight.\n\nThe big advantage of working with others is that everyone brings something different. One person is great at digging up sources, someone else is a natural at organizing ideas, and somebody might just be really good at making slides look good. When you put those skills together, you end up with something stronger than what any one person could pull off. Explaining your ideas to other people also forces you to actually understand them, which is a weirdly effective way to learn.\n\nThat said, working alone has real perks. You get to work at your own speed, you don't have to wait on anyone else, and your grade depends only on you. Some people also think more clearly when they're not trying to manage a bunch of opinions at once. Solo work is great for deep focus, and it's a skill worth building too, because nobody is going to be standing over you in the real world.\n\nGroup work also teaches stuff you can't really learn from a textbook, like how to compromise, split up tasks fairly, and deal with someone who keeps missing meetings. Those skills show up in almost every job, so practicing them in school is kind of a gift, even when it's annoying.\n\nSo I'd say group work is worth it most of the time, especially when the teacher sets clear roles so nobody can hide. But I wouldn't throw out working alone completely. The best approach is probably a mix: brainstorm and plan together, then go off and do your own part. That way you get the benefits of both without the drama of the one person who never shows up.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a high school English essay (IB / AP level) responding to: Is it better to work in a group or alone? Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "school_essay:ib_hs",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 366
+}

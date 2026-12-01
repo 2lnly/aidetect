@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:044",
+ "batch": "g4_sonnet",
+ "task": "044",
+ "text": "# Why is everyone suddenly into sourdough again?\n\nOkay, I need to talk about this. A month ago my sister texted me a photo of a jar of bubbly goo with the caption \"meet Gerald.\" Last week a coworker spent ten minutes of a meeting explaining his starter's feeding schedule. Sourdough is back, and it appears to be everywhere.\n\nWait, \"again\"? Yes, again. If you were around in spring 2020, you'll remember the first wave: lockdown, empty flour shelves, everyone's feed full of lopsided loaves. That craze faded. Then something happened this year to bring it back, and I've been trying to work out what.\n\n**It's not just one thing**\n\n*Bread is expensive.* Grocery prices have been brutal, and a decent artisan loaf from a bakery can cost five or six bucks now. Flour, water and salt cost pennies. Even if your first few loaves come out like doorstops, it feels like a fair deal.\n\n*We're all tired of screens.* There's something really appealing about a hobby where you have to put your phone down and get flour on your hands. Kneading dough is weirdly calming. People call it \"slow living\" or whatever, but I think it's just nice to make something real.\n\n*Gut health.* Fermented food has been having a moment, and sourdough gets lumped in with yoghurt and kimchi. Is it actually better for you? Kind of, maybe. The long fermentation can make it easier to digest for some people and may lower the glycaemic impact a bit, but it's not a magic health food. It's still bread.\n\n*Social media, obviously.* A good sourdough loaf is photogenic. The crackly crust, the \"ear\" where the scoring opens up, the open crumb when you cut into it. It's basically made for short videos, and watching someone slice into a perfect loaf is oddly satisfying.\n\n*The community.* This is the part I didn't expect. Sourdough people love to share. Starters get passed from person to person, and there are entire forums where strangers will help you troubleshoot a dense loaf at midnight. Gerald, my sister's starter, is apparently a descendant of her neighbour's starter, which is itself a descendant of a starter that's supposedly over a hundred years old.\n\n**Should you try it?**\n\nIf you've got patience and a free weekend, sure. But here's the honest truth: it takes time. You have to keep a starter alive, which means feeding it regularly, and your first few loaves will probably be flat. My first one could've been used as a paperweight. It gets easier though, and when you do pull a good one out of the oven, it feels amazing.\n\nIf that sounds like too much, no judgement. There are plenty of good bakeries who'll do it for you.\n\nAnyway, I should go. I have to feed my starter. Yes, I have one now. Her name is Doughlores. Don't ask.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a blog post about why everyone is suddenly into sourdough again. keep it chill and informal",
+ "inputs": null,
+ "genre": "blog",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 478
+}

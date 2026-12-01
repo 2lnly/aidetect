@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_haiku:027",
+ "batch": "e2_haiku",
+ "task": "027",
+ "text": "Should students be allowed to choose their own classes?\n\nI think students should be allowed to choose some of their classes, but not all of them. Right now in my school we have a list of required classes and then a few electives that we can pick from. I like that system but I think they should give us more choices. For example, I really wanted to take a class about film and the school said there was not enough room. That was disappointing because I think I would have learned a lot.\n\nOne good reason to let students choose is that we are more motivated when we are interested in the subject. When I took the environmental science elective last year I was actually excited to go to class and I did my homework without being told. In my math class I am just trying to get through it. If we could pick more of our classes then maybe more people would enjoy school.\n\nBut I also understand why some classes should be required. Like we need to learn math, English, science, and history no matter what we want to do later. Some people think they dont need chemistry but then they end up needing it for a job or for something in life. So the school should keep a core set of classes that everyone has to take.\n\nAnother thing is that picking classes can help us start thinking about what we want to do in the future. If you like art or computers you can take those classes and figure out if you want to go into that field. That is really useful for people my age because a lot of us dont know what we want to do yet.\n\nSo overall i think students should get to choose more of their classes, but the school should still make sure we learn the important basics. Give us real choices and I think we would work harder. Thats what I think anyway.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "I am English learner in grade 10. Please write my essay: Should students be allowed to choose their own classes? Can you write it the way a normal 10th-grade English-learner student would? Not perfect.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 334
+}

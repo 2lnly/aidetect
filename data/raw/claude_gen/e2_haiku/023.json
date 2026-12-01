@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_haiku:023",
+ "batch": "e2_haiku",
+ "task": "023",
+ "text": "Should students be allowed to use their phones during school?\n\nOk so this is kind of a complicated question for me because I think both sides have good points. Honestly I think students should be allowed to have their phones but the teachers should be able to take them away if you misuse them. Right now at my school we have to put them in a pouch and it is annoying but also I get why they do it.\n\nFirst of all, phones are useful. Like if I need to check something for a project or look up a word in a different language, my phone is faster than the library computers. And if there is an emergency I want to be able to call my mom. My little brother is at a different school and sometimes I text him in between classes to make sure he is ok. It is not a big deal but it makes me feel better.\n\nOn the other hand, lots of people, including me sometimes, get distracted by their phones. When I am trying to write an essay and my group chat is going off, it is really hard to focus. And some people film teachers or post stuff about other kids which is not okay. So I understand why schools want to limit it.\n\nI think the best solution is to let us keep the phone in our bag and only use it during lunch, between classes, or when a teacher says we can. That way we can still use it for important things but we are not on TikTok during math. If a student keeps messing around then they can lose the phone for the day. It is not perfect but I think it would work better than a total ban or letting us do whatever we want.\n\nSo overall I think phones should be allowed with rules. Students are old enough to be responsible with them if we get clear expectations and some trust.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Should students be allowed to use their phones during school? Write a five-paragraph essay, I'm in 12th grade. Can you write it the way a normal 12th-grade student would? Not perfect.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 333
+}

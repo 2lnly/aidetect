@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_fable:046",
+ "batch": "g3_fable",
+ "task": "046",
+ "text": "**Student Sleep Survey: Short Report**\n\n**Purpose**\n\nThis report summarises the results of a survey on how much sleep students get on school nights, and makes a recommendation based on the findings.\n\n**Method**\n\nA total of 120 students were surveyed about the number of hours they sleep on school nights and the factors that affect their sleep.\n\n**Findings**\n\n- **Most students are not getting enough sleep.** 64% of respondents (about 77 of the 120 students) reported sleeping less than 7 hours on school nights.\n- **Phone use in bed is the main cause.** Among the reasons students gave for getting too little sleep, using a phone in bed was the most common.\n- **Morning grades may be affected.** The results suggest a possible link between short sleep and lower grades in morning classes. This has not been confirmed, and the survey alone cannot show that lack of sleep is the cause.\n\n**Discussion**\n\nAlmost two thirds of the students surveyed sleep less than 7 hours on school nights, and phone use at bedtime appears to be the leading reason. If the possible link with lower grades in morning classes is real, lack of sleep could be affecting students' learning as well as their wellbeing. Further investigation, such as comparing students' reported sleep with their grades in morning and afternoon classes, would be needed to confirm this.\n\n**Recommendation**\n\nStudents should stop using their phones after 10 pm on school nights. Since phone use in bed was identified as the main reason for short sleep, this is the change most likely to increase the amount of sleep students get.\n\n**Conclusion**\n\nThe survey shows that insufficient sleep is common among students, with 64% sleeping under 7 hours on school nights, mainly because of phone use in bed. A \"no phones after 10\" rule is recommended, and the possible effect on grades in morning classes should be looked into further.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Turn these notes into a short report:\n\n- survey of 120 students\n- 64% sleep under 7 hours on school nights\n- phones in bed main reason\n- lower grades in morning classes?\n- recommend: no phones after 10",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 314
+}

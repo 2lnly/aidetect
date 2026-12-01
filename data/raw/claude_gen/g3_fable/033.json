@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_fable:033",
+ "batch": "g3_fable",
+ "task": "033",
+ "text": "Here's a draft. I had to guess at the specifics since I don't know which model you got or how you've found it, so treat the bracketed bits as blanks to fill in and fix anything that isn't true for you.\n\n**Finally reading again. 4.5 stars**\n\nI picked up the [model] back in [month] after years of saying \"I should read more\" and then scrolling my phone until midnight instead. A few months in, I've finished [nine] books, which is more than the previous two years put together. So yeah, I'm a fan.\n\n**The good**\n\nThe screen is the whole point and it's great. It really does look like paper. I can read on the balcony in full sun with zero glare, and at night I turn the warm light up and it doesn't fry my eyes the way my phone does.\n\nBattery is kind of ridiculous. I charge it maybe once every [three] weeks. I keep forgetting it even needs charging.\n\nIt's light enough to hold one-handed lying down, and when I inevitably fall asleep and drop it on my face, it hurts a lot less than a hardback.\n\nAlso, it only does one thing. No notifications, no email. I didn't expect that to matter as much as it does.\n\n**The not so good**\n\nIt's a little slow. Page turns are fine, but the store and the menus lag, and typing on it to search for something is a chore.\n\nThe case is sold separately and it's not cheap. Bit cheeky.\n\nGetting library books onto it took me a couple of tries to figure out. Once it's set up it's easy, but the first time I nearly gave up.\n\nAnd don't bother with comics or anything with lots of pictures. It's black and white and small. Stick to regular books.\n\n**Should you get one?**\n\nIf you read mostly novels and you want to read more, yes, go for it. If you already read fine on a tablet and you're happy, you probably don't need it. For me it's been one of the better things I bought this year.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write a review of an e-reader I bought a few months ago. Casual tone please.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 349
+}

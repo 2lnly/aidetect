@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_fable:029",
+ "batch": "g3_fable",
+ "task": "029",
+ "text": "I don't know the details of yours (brand, size, what you paid), so I've written this with placeholders in brackets. Swap in the real stuff and change anything that doesn't match your experience.\n\n**Solid bottle, does the job, one annoying flaw. 4/5**\n\nBeen using the [brand] [size] bottle for about [3] months now, so figured I'd leave a review since it's had a proper test.\n\nShort version: it's good. Not life-changing, it's a water bottle, but good.\n\nThe cold thing is legit. I fill it with ice water in the morning and there's still ice rattling around at dinner. Left it in a hot car once by accident and it was still cold when I got back, which honestly impressed me more than it should have.\n\nNo leaks so far, and I've been chucking it in my bag next to my laptop every day, so that's a big one for me. The lid screws on tight and the [straw/flip top/spout] hasn't got gross or loose yet.\n\nIt's also taken a beating. Dropped it on concrete twice. There's a small dent near the bottom and some scuffed paint, but it still stands up straight and works fine.\n\nStuff I'm less into:\n\n- It doesn't fit in my car's cup holder. Close, but no. It lives on the passenger seat now.\n- Cleaning the lid is a bit of a pain. There's a little groove under the seal where gunk hides, and you kind of need a small brush to get in there.\n- It's heavy when it's full. Fine for the desk or the gym, less fun on a long walk.\n\nDo I drink more water now? Yeah, a bit, mostly because it's always sitting right there and it's actually cold.\n\nFor [price] I think it's fair. If the cup holder thing matters to you, check the measurements first. Otherwise, would buy again.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write a review of a reusable water bottle I bought a few months ago. keep it chill and informal",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 312
+}

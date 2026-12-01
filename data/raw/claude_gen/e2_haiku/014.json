@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_haiku:014",
+ "batch": "e2_haiku",
+ "task": "014",
+ "text": "**Working Together or Working Alone?**\n\nAsk anyone who has survived a group project how they feel about teamwork, and you will probably hear a story. Maybe one person did all the work while the others coasted. Maybe the group chat became a battlefield over who would make the poster. Maybe, on the other hand, a group came together in a way that made a hard assignment fun. Group work is one of the most common things teachers ask students to do, and also one of the most frustrating. Still, I think working in a group is usually the better choice, as long as the group is set up well.\n\nThe biggest advantage of working with others is that people bring different strengths to the table. One person might be great at research, another good at writing, and a third excellent at explaining things in a way that makes sense. When everyone contributes, the final product is often better than anything one person could have made alone. Working in a group also forces you to explain your ideas out loud, and that can help you understand the material more deeply. Teaching something to someone else is one of the best ways to learn it.\n\nOf course, working alone has its benefits too. Some people think more clearly when they can work at their own pace, without worrying about what others expect. Solo work also means you get full credit for your effort and you do not have to depend on anyone else to meet a deadline. For students who find group conversations draining or who have trouble speaking up, working alone can feel much more comfortable. Nobody should have to pretend that group work is easy for everyone.\n\nThat said, the skills you build in a group will matter after school. Almost every job involves collaboration, whether that means working with coworkers, clients, or a boss. Learning how to compromise, divide tasks fairly, and handle disagreements is valuable, and it is hard to practice that without other people around. Groups can also be a place to build friendships and find people who share your interests.\n\nSo my answer is that group work is generally worth it, especially if teachers help make sure the work is shared fairly and each person has a clear role. Working alone is still important for focus and independence, so the best approach is probably a mix of both. But if I had to pick one, I would choose the group, because learning to work well with others is a skill that will follow you for the rest of your life.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Essay prompt from my teacher: \"Is it better to work in a group or alone?\" About 500 words. keep it chill and informal",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 434
+}

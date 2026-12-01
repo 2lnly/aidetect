@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:035",
+ "batch": "g4_sonnet",
+ "task": "035",
+ "text": "**Yep, there's plastic in your tap water. Here's what that actually means**\n\nSo, a new study has found tiny bits of plastic in tap water, and the internet has done what the internet does. Let's break down what the researchers actually found, and what they didn't.\n\nResearchers tested water samples from taps in dozens of cities and found microplastics in the large majority of them. These are plastic fragments smaller than 5 millimetres, and a lot of them are far smaller than that, too small to see. On average, the samples held a few particles per litre, though the numbers varied a lot from place to place. Most of the bits were fibres, probably from synthetic clothing and fabrics, with smaller amounts of fragments from things like packaging.\n\nHow does it get there? Pretty much everywhere, apparently. Plastic breaks down in rivers and lakes, washes off clothes in the laundry, rubs off tyres, and drifts in on the air. Treatment plants catch a lot of it, but not all of it, and some may even get into the water from pipes and bottles on the way to your glass.\n\nOkay, but is it dangerous? Honestly, nobody knows yet. The World Health Organization has looked at the evidence and says there's no sign of a health risk at current levels, but it also says the research is limited and more is needed. Scientists are still trying to figure out whether particles this small can cross into the body's tissues, and whether the chemicals in or on the plastics matter more than the plastic itself.\n\nThe study's authors were careful not to scare people. \"We don't want anyone to panic and stop drinking water,\" one of the lead researchers said. \"The point is that this is a widespread pollutant and we need to understand it better.\"\n\nShould you do something about it? You can, if you want to. Some filters can reduce the amount of microplastics, especially ones with very fine membranes, and boiling and filtering hard water may help too. But bottled water isn't the answer. Earlier research found that bottled water often contains even more particles than tap, and it adds a lot more plastic waste.\n\nThe bigger fix is upstream: less plastic going into the environment to begin with. Researchers pointed to better laundry filters, fewer single-use plastics and improved wastewater treatment as the real long-term solutions.\n\nSo the short version: it's everywhere, it's probably not an emergency, and it's a good reason for us to use less plastic. Keep drinking your water.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a news article about a study finding microplastics in tap water. keep it chill and informal",
+ "inputs": null,
+ "genre": "news",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 424
+}

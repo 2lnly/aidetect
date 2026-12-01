@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_fable:009",
+ "batch": "g3_fable",
+ "task": "009",
+ "text": "Sure. I invented the examples (the debate topic, the uncle, the courthouse visit), so swap in things that really happened to you.\n\n---\n\nI want to study law because I have always cared a lot about things being fair. My mom says that when I was little I used to argue about everything, like bedtime and who got the bigger piece of cake, and she would say I should be a lawyer. At first it was just a joke but now I think she was right.\n\nIn 8th grade my class did a mock trial about a man who was accused of stealing from a store. I was the defense lawyer. I was really nervous and I talked too fast, but I found a mistake in what the witness said about the time, and I pointed it out. We didn't win the case but my teacher said I asked good questions. That was the first time I thought law could be something I would be good at and not just something I say I want to do.\n\nThis year I joined the debate club. Our first topic was if schools should be allowed to look through students phones. I had to argue for the side I didn't agree with, which I thought was unfair at first. But it made me see that the other side had some real reasons too, and I think a lawyer has to understand both sides even if they only stand for one. I still get nervous when I have to speak but I am getting better at it.\n\nI also like reading and writing, which I know lawyers do a lot of. My favorite book we read in school was To Kill a Mockingbird. Atticus Finch defended Tom Robinson even when the whole town was against him and he knew he would probably lose. I think that takes a lot of courage, to do the right thing when it's not popular.\n\nMy uncle had a problem with his landlord last year who would not give his deposit back. He did not know what his rights were and he couldn't pay for a lawyer, so he just gave up. It made me angry because I don't think it was fair. A lot of people don't know the law and that means they get taken advantage of. I would like to help people like him one day.\n\nI know I have a lot to learn still. I don't really know all the different kinds of law yet or which one I would want to do. Last summer I went to the courthouse with my class and watched part of a real case, and to be honest a lot of it was slower and more boring then on TV. But I still liked it, because every person there was listening carefully and taking it serious.\n\nI work hard in school and I get good grades in English and social studies. Math is harder for me but I am trying. I think I would be a good law student because I don't give up in an argument easily, I like finding out the facts, and I care about people being treated the right way. Thank you for reading this.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write a personal statement for a law degree. Can you write it the way a normal 9th-grade student would? Not perfect.",
+ "inputs": null,
+ "genre": "personal_statement",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 540
+}

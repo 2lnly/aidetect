@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_fable:002",
+ "batch": "g3_fable",
+ "task": "002",
+ "text": "Here's a paragraph built from your notes:\n\nThe Treaty of Versailles, signed in 1919, created lasting resentment in Germany that Hitler was later able to exploit. Article 231, the \"war guilt clause\", forced Germany to accept responsibility for starting the war, and this was used to justify reparations that were set at £6.6 billion. Many Germans felt humiliated by these terms, especially as their government had been given no say in the negotiations, and they condemned the treaty as a \"diktat\", a dictated peace. The reparations also placed a heavy burden on an economy that was already weak after four years of war, and this contributed to the hyperinflation crisis of 1923, when the mark became virtually worthless and many people lost their savings. As a result, anger at the treaty remained strong throughout the 1920s. Hitler made use of this in his speeches, where he repeatedly attacked Versailles and promised to overturn it, which helped the Nazis win support from Germans who blamed the treaty for their country's problems.\n\nA couple of things you could add if you have room: a link back to your essay question in the last sentence, and a mention of the French occupation of the Ruhr in 1923, since that was the direct trigger for hyperinflation.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "can you write a paragraph for my history essay from my notes?\n- Treaty of Versailles 1919\n- war guilt clause, reparations £6.6bn\n- Germans felt humiliated (\"diktat\")\n- economy weak, hyperinflation 1923\n- Hitler used it in speeches",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 212
+}

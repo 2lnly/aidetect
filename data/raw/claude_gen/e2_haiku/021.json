@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_haiku:021",
+ "batch": "e2_haiku",
+ "task": "021",
+ "text": "Should summer projects be made by teachers or by students?\n\nI think students should get to design their own summer projects, but with some help from the teacher. Teachers have good ideas but sometimes the projects they make are boring and kids just do them because they have to. If we get to pick a topic we like it is more fun and we will try harder. For example my friend wanted to make a video about how bees work and her teacher said it was too much. But she still did it and it was really good. I think that shows students can do good work if they choose.\n\nBut the teacher should still check the projects and make sure they are good enough and not too easy. Some kids would pick something really simple if they could so the teacher needs to help them make it harder. Also the teacher can help if you dont know what to pick. Some of us dont know what we are interested in yet, so we need some ideas.\n\nAnother reason is that when students design the project they learn how to plan stuff. They have to figure out the steps and the time and what they need. That is good for when we get older and have to do real work. If the teacher does everything then we dont learn how to do that part.\n\nStill, I think a mix is best. The teacher gives a list of choices or a guideline and then the student picks one and makes it their own. That way kids have freedom but also have some structure. I think this is the best way to do summer projects.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "I am English learner in grade 8. Please write my essay: Should summer projects be teacher-designed or student-designed? make it sound like a 8th-grade English-learner student wrote it",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 283
+}

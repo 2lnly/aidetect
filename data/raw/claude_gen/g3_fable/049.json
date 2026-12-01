@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_fable:049",
+ "batch": "g3_fable",
+ "task": "049",
+ "text": "Here you go. Fill in the brackets, and change the dates and details so they match what actually happened.\n\n---\n\n**Subject:** Heater still broken at [address/flat number] - 2 weeks now\n\nHi [landlord's name],\n\nI'm emailing about the heater in my flat at [address], which still isn't working. I first told you about it on [date], so it's been two weeks now and nobody has come to look at it.\n\nI [texted/called/emailed] you on [date] and again on [date], and you said someone would be coming round, but I haven't heard anything since.\n\nIt's getting really cold in here, especially at night. I've been wearing a coat indoors and I had to buy a small electric heater myself just to be able to sleep, which is also going to put my electricity bill up. I've got [exams/deadlines] coming up and it's pretty hard to study when the flat is freezing.\n\nI don't want to make this into a big thing, but as far as I understand it heating is something landlords have to keep working, and two weeks seems like a long time to wait.\n\nCould you please let me know by [day, e.g. Friday] when someone is coming to fix it? I'm in most days after [time] and can make sure someone is home to let them in. If it's easier, I'm fine with you giving the repair person my number so they can sort out a time with me directly.\n\nIf it's going to take longer because of a part or something, can you let me know that too, and maybe provide a heater in the meantime?\n\nThanks,\n\n[Your name]\n[Flat number]\n[Phone number]\n\n---\n\nTwo things that might help: keep a copy of this and any earlier messages so there's a record of when you reported it, and if you still hear nothing after your deadline, your university's student advice or housing service can usually tell you what to do next.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an email to my landlord about a broken heater that hasn't been fixed for two weeks. Write it like a first-year university student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "email",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 324
+}

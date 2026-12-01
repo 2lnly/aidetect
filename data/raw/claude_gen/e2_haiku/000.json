@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_haiku:000",
+ "batch": "e2_haiku",
+ "task": "000",
+ "text": "**Should Students Be Allowed to Use Their Phones During School?**\n\nOkay, let's be honest: almost everyone has an opinion on this one, and most of those opinions are formed by whatever happened to them last week. Phones during school are kind of a big deal, though, because the phone is basically the most powerful thing most of us carry around, and it's also the thing that's most likely to pull us away from whatever a teacher is saying. So should students be allowed to use them during the school day? My answer is yes, but with some pretty important limits.\n\nStart with the case for letting students keep their phones. A lot of us use them for stuff that actually helps. You can check a bus schedule when the school bus is late, pull up a translation app when a conversation with a classmate isn't working, or look something up in the middle of class when a teacher asks a question nobody knows the answer to. Phones are also a safety thing. If something goes wrong, whether it's a family emergency or a scary situation at school, being able to reach someone right away matters. Banning phones completely treats every student like a suspect, and it ignores the fact that a lot of us are pretty responsible with them.\n\nThat said, I don't think \"anything goes\" works either. Anyone who has sat through a class where half the room is scrolling TikTok knows how distracting it is. Your brain can't really focus on a lesson while a group chat is blowing up in your pocket. The phone isn't just a tool at that point, it's a trap. So I think the best setup is somewhere in the middle: phones stay in backpacks or lockers during class unless a teacher specifically says to use them, and they're allowed during lunch, passing periods, and free time. That way we still have access when we need it, but we aren't constantly getting pulled out of the lesson.\n\nThe biggest problem with a total ban, honestly, is that it doesn't teach anybody anything. We're going to live our whole lives with phones in our hands. If school just says \"no phones, period,\" we never learn how to manage our attention ourselves. A middle-ground policy at least gives students a chance to practice that skill, with teachers there to help if it goes badly.\n\nSo yeah, I'd say phones should be allowed during school, but only if we agree to use them like adults. Put the thing away when class starts, save the scrolling for your break, and trust that the people who do use them responsibly will outnumber the ones who don't. It's not a perfect answer, but it's a lot more realistic than pretending the phone isn't there.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an essay for my grade 12 English class. Prompt: Should students be allowed to use their phones during school? keep it chill and informal",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 465
+}

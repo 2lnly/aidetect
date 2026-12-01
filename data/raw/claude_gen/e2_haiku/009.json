@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_haiku:009",
+ "batch": "e2_haiku",
+ "task": "009",
+ "text": "**Is It Better to Have a Few Close Friends or Many Friends?**\n\nFriends are important for everyone, but people have different opinions about how many friends is the best number. Some people think it is better to have many friends because you can meet lots of different people and do lots of different things. Other people think it is better to have only a few close friends because those friends know you very well and you can trust them. In my opinion, it is better to have a few close friends, although having some other friends too is also good.\n\nFirst, having a few close friends is important because you can share your feelings with them. When I moved to a new country last year, I was very lonely and I did not understand a lot of the things people were saying at school. My best friend in my class, Sara, helped me every day. She explained the homework to me and she sat with me at lunch even when her other friends wanted her to sit somewhere else. I think if I had many friends who only said hello to me, I would not have felt as comfortable. A close friend is someone who will help you even when it is difficult.\n\nSecond, close friends can help you become a better person. A close friend will tell you when you make a mistake, and this can be hard to hear, but it helps you change. A friend who knows you well understands why you act the way you do. Many acquaintances will not take the time to know you that deeply. So I think close friendship is important for learning how to be kind and honest.\n\nHowever, having many friends also has some good points. If you have many friends, you can learn about different cultures and different ways of thinking. You can also make more connections, which might be useful later in life. For example, my cousin has many friends from different schools, and when she needed help finding a summer job, one of her friends told her about an opening. So many friends can be useful too.\n\nTo conclude, I believe that a few close friends are more valuable than many friends. The close friends are the people who support you in hard times and help you grow. But it is also good to have other friends, because they can bring new experiences into your life. I think the best situation is to have a small group of close friends and a larger group of people you enjoy spending time with.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "I am English learner in grade 8. Please write my essay: Is it better to have a few close friends or many friends? Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 434
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_fable:040",
+ "batch": "g3_fable",
+ "task": "040",
+ "text": "# I Quit Sugar for 30 Days. Here's What Happened.\n\nI've always had a sweet tooth. A biscuit with my afternoon tea, something chocolatey after dinner, the occasional pastry \"because it's Friday.\" None of it seemed like much on any given day, but it added up, and I was curious what would happen if I cut it out. So last month I went 30 days with no added sugar.\n\n## Week one: rough\n\nI'll be upfront, the first week was not fun. By day two I had a dull headache that hung around for most of the week. The cravings were worse than I expected, too. Around 3pm each day I'd find myself standing in front of the cupboard, looking for something that wasn't there.\n\nIt also made me realise how much sugar is hiding in things I'd never thought of as sweet. Pasta sauce, bread, the \"healthy\" granola I'd been eating every morning. I spent a lot of that first week reading labels.\n\n## Week two: things turn around\n\nSomewhere in the second week, the headaches stopped and the cravings quietened down. What I noticed most was my energy. I'm used to a slump in the mid-afternoon, and it mostly disappeared. I felt more even through the day and didn't hit that wall after lunch.\n\nFruit also started tasting much sweeter. An apple felt like a proper treat.\n\n## My skin... maybe?\n\nA couple of people told me my skin would improve, and I think it did. It looked a bit clearer and less blotchy by the end of the month. I can't say for sure it was the sugar, though. I was also drinking more water and going to bed earlier, so take this one with a pinch of salt.\n\n## Would I do it again?\n\nYes, but not as strictly. Going completely without was useful as a reset, and it showed me how much of my sugar habit was just routine. But it also made things awkward. I turned down a slice of cake at a friend's birthday and felt a bit ridiculous doing it.\n\nNext time I'd aim for something more relaxed: no sugar day to day, but a dessert when the occasion calls for it. For me that's a version I could actually keep up.\n\nIf you're thinking of trying it, my advice is to expect the first week to be hard and to stick it out until week two. Things got a lot easier for me after that.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Turn these notes into a blog post:\n\n- tried no sugar for 30 days\n- first week headaches, cravings\n- week 2 more energy\n- skin better?\n- would do again but not so strict",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 414
+}

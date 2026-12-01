@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_fable:019",
+ "batch": "g3_fable",
+ "task": "019",
+ "text": "Here's a paragraph from your notes:\n\nPedestrian counts were taken at eight sites, and the results show a clear relationship between footfall and distance from the town centre. The highest count was recorded at the market square, with 412 pedestrians in ten minutes, which is expected as this site lies in the central business district where shops and services are most concentrated. Footfall then generally decreased as distance from the centre increased, showing a pattern of distance decay. However, site 6 was an anomaly, as its count was higher than its distance from the centre would predict. This can be explained by its location near the railway station, which acts as a secondary focus of pedestrian movement as commuters and visitors arrive and leave. Overall, the results partly support the Burgess model. The decline in footfall away from the centre fits the idea of a single CBD with the greatest accessibility and activity, but the anomaly at site 6 shows that transport nodes can generate activity outside the centre, which the model's simple concentric zones do not account for.\n\nIf you add the actual figures for site 6 and for your furthest site, it will be stronger, since examiners like to see data quoted. You could also mention the time and day of your counts when you explain the anomaly, as commuter flows near a station vary a lot through the day.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "can you write a paragraph for my geography IA from my notes?\n- footfall counts at 8 sites\n- highest at market square (412/10min)\n- drops with distance from centre\n- anomaly site 6 near station\n- supports Burgess model partly",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 232
+}

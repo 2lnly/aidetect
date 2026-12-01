@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:033",
+ "batch": "g4_sonnet",
+ "task": "033",
+ "text": "Good morning, everyone.\n\nWelcome to our annual Sports Day. Students, teachers, parents, grandparents, and anyone who has come along to cheer: thank you for being here. I can see some of you have brought flags, banners and what looks like a very serious collection of picnic blankets, so I think we are all ready.\n\nToday is a day for running, jumping, throwing and, if the three-legged race goes the way it did last year, falling over and laughing about it afterwards.\n\nI want to say a few words about what today is really about. Of course, there will be winners. There will be ribbons and medals and a trophy that somebody's house is going to look after for the next twelve months. Competing is part of the fun, and wanting to win is perfectly fine.\n\nBut the best moments on a sports day are rarely the ones at the finish line. They're the student who finishes last and gets the biggest cheer of the day. They're the team that drops the baton and picks it up and keeps going. They're the friend who stops to help someone who has tripped. Those are the things we remember, and they say much more about us than the times on the stopwatch.\n\nSo my request to all of you is simple. Try your hardest, whatever your event is. Cheer for your own team, and then cheer for the others too. Be a good winner, and be a good loser. And if running isn't your thing, remember that there's more than one way to be part of a team, whether that's encouraging, helping to organise, or simply making a lot of noise from the sidelines.\n\nA big thank you to our teachers and the volunteers who have been up early marking out the track and setting up the equipment. Thank you also to the parents who are helping with refreshments, and I'm told there are cakes. Please remember to drink water, wear your sun cream, and listen to the staff on the field.\n\nNow, it's time to begin. Lace up your shoes, find your teams, and take your places.\n\nOn your marks... let the games begin!",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a speech for the opening of a sports day.",
+ "inputs": null,
+ "genre": "speech",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 362
+}

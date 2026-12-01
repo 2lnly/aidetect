@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_haiku:008",
+ "batch": "e2_haiku",
+ "task": "008",
+ "text": "**A Few Close Friends or Many Friends?**\n\nAsk a room full of ninth graders whether they would rather have a huge group of friends or a small circle of people they trust completely, and you will probably get a mix of answers. Some students will say that having lots of friends makes them feel safe and included. Others will point out that a crowd can be lonely if none of the people in it really know you. The question seems simple, but it touches on something important about how people form relationships and what those relationships give back to us.\n\nHaving many friends offers clear advantages. A large social circle gives a person access to different interests and perspectives. A student who belongs to several groups, such as a sports team, a music club, and a neighborhood friend group, has more chances to discover new talents and meet people from different backgrounds. Many friends can also make it easier to adjust to new situations. If someone moves to a different school, a wide network of acquaintances may help them feel welcome more quickly than a single close friend could.\n\nStill, having a few close friends has its own strengths. Close friendships are built on trust, honesty, and time spent together. When a friend knows your habits, your worries, and your history, they can offer support that a casual acquaintance cannot. In moments of stress, such as a family problem or a difficult test, it is usually the closest friends who notice that something is wrong and check in. Research on adolescent development suggests that having even one or two deeply supportive friendships is linked to better emotional health and greater self-esteem.\n\nIt is also worth thinking about what a friendship requires. Keeping up with many people takes a great deal of energy, and it is easy to end up with dozens of relationships that never move beyond surface-level conversation. A smaller group allows for deeper conversations and more consistent effort. Over time, those close bonds can become a kind of foundation that helps a person handle both good times and bad.\n\nIn conclusion, both approaches have value, but I believe that a few close friends usually provide more lasting benefits. A broad social network can be exciting and useful, yet the friendships that shape who we become are typically the ones built on closeness and mutual care. Students who find a few people they can truly rely on will likely find that those relationships carry them through the years ahead.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an essay for my grade 9 English class. Prompt: Is it better to have a few close friends or many friends?",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 420
+}

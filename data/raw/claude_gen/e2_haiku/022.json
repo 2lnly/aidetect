@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_haiku:022",
+ "batch": "e2_haiku",
+ "task": "022",
+ "text": "**Should Students Be Required to Do Community Service?**\n\nIn my country, we have a saying that when you help others you also help yourself. My grandmother says this all the time. When I came to America two years ago, I did not know anyone, and the first time I did volunteer work it was at a food bank near my apartment. I was nervous because my English was not very good. But the people there were very kind and they showed me how to sort the food. I think this experience is why I believe community service should be required for students.\n\nFirst, community service helps students learn about the world outside of school. Many students in my class only know their own neighborhood. When they go to help at a senior center or a park, they meet people who are different from them. For me, I met an old man who came from Vietnam too, and we talked about our families. This made me feel less alone. Students who do service can learn that people are all different but also have same feelings.\n\nSecond, I think service help students to be more responsible. You have to show up on time, follow the instructions, and work with other people. These things are important for jobs in the future. Some students think they only need to study, but life is not only about tests.\n\nHowever, I understand some students have difficulty because they work after school or they take care of little brothers and sisters. The school should give them choices, maybe on weekends or in summer, so they can finish the hours. Also the service should not be too hard for students who are still learning English. There are many ways to help that do not need a lot of talking.\n\nIn conclusion, I think students should be required to do community service because it helps them grow and understand other people. My grandmother was right, when you help others, you also help yourself.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an essay like an ESL student in grade 11 would write it. Topic: Should students be required to do community service? Write it like a 11th-grade English-learner student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 334
+}

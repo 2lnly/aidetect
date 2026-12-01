@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_fable:005",
+ "batch": "g3_fable",
+ "task": "005",
+ "text": "**Subject:** Broken heater at [your address] – unresolved for two weeks\n\nDear [Landlord's name],\n\nI'm writing to follow up on the broken heater in my flat at [address]. I first reported the problem on [date], and two weeks later it still hasn't been repaired.\n\nThe heater is not producing any heat at all, which has left the flat without working heating during a cold part of the year. Temperatures inside have been uncomfortably low, particularly overnight, and I've had to rely on a portable electric heater, which is adding to my electricity costs.\n\nCould you please arrange for the heater to be repaired or replaced as soon as possible, and let me know by [date, e.g. Friday] when I can expect someone to come? I'm happy to be flexible about access. I'm usually home [days/times], and I can arrange to let a contractor in at other times with a day's notice.\n\nI understand that repairs can take time to organise, but heating is an essential service and two weeks is a long time to go without it. If I don't hear back with a repair date by the end of this week, I'll need to look at other options, such as contacting the local housing authority.\n\nThank you for your attention to this. You can reach me on [phone number] or by replying to this email.\n\nKind regards,\n[Your name]\n[Address / flat number]\n\n---\n\nA few tips: fill in the date you first reported it and how you reported it (call, text, email), since that creates a paper trail. If you've contacted them more than once, list each date. It's also worth checking your tenancy agreement and local tenant rules, as many places set a deadline for landlords to restore heating.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an email to my landlord about a broken heater that hasn't been fixed for two weeks.",
+ "inputs": null,
+ "genre": "email",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 292
+}

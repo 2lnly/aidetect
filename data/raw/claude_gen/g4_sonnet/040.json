@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:040",
+ "batch": "g4_sonnet",
+ "task": "040",
+ "text": "# I Gave Up Sugar for 30 Days. Here's What Actually Happened.\n\nA month ago I decided to try something I'd been talking about for years: cutting out sugar completely for 30 days. No sweets, no soda, no sneaky added sugar in sauces and bread. Here's how it went, the good and the not-so-good.\n\n## Week 1: Not Fun\n\nI'll be honest, the first week was rough. By day two I had a headache that wouldn't quit, and by day three I was staring at a colleague's biscuit like it was the last one on Earth. The cravings were intense, especially mid-afternoon and after dinner, when I'd normally reach for something sweet without thinking.\n\nIt turns out sugar is in everything. I spent a lot of time reading labels and discovering it hiding in pasta sauce, yoghurt and even \"healthy\" granola. If you try this, give yourself extra time at the shops.\n\n## Week 2: Things Got Better\n\nSomewhere around day eight or nine, the fog lifted. The headaches disappeared and the cravings, while still there, were much easier to ignore. What surprised me most was my energy. I'd always had an afternoon slump around 3pm, but I noticed it was gone. I felt steadier through the day, rather than riding the spikes and crashes I hadn't known I was on.\n\n## Weeks 3 and 4: A New Normal\n\nBy the third week, I stopped thinking about it as much. Fruit started tasting sweeter, which sounds like a cliché but is true. An apple felt like a treat.\n\nI also think my skin looked a bit better, though I'm not going to overclaim here. I wasn't doing a controlled experiment, and I'd also been drinking more water and sleeping a little more, so it's hard to say what caused it. But a few people did comment that I looked well, so maybe.\n\n## Would I Do It Again?\n\nYes, but not so strictly. Honestly, the all-or-nothing approach was difficult, and I'm not convinced it's realistic for the long term. I missed being able to enjoy a slice of birthday cake without feeling like I was breaking a rule.\n\nWhat I'm going to do now is keep the habits that worked: less sugar in my tea, no soda, and fewer sweets bought out of boredom. And I'll allow myself the occasional dessert on purpose, rather than by accident.\n\nIf you're curious about trying it, my advice would be to start with a few days, expect the first week to be tough, and don't beat yourself up if you slip. The point isn't perfection. It's finding out how much of your daily routine is running on sugar, and then deciding what you actually want to keep.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "can you write a blog post from my notes?\n- tried no sugar for 30 days\n- first week headaches, cravings\n- week 2 more energy\n- skin better?\n- would do again but not so strict",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 454
+}

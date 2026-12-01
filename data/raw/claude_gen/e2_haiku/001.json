@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_haiku:001",
+ "batch": "e2_haiku",
+ "task": "001",
+ "text": "Should students be required to do community service?\n\nI think they should, kind of. Not like forever or anything but like maybe 20 hours a year or something. My reason is that when you do community service you see stuff you wouldnt normally see. Like my cousin volunteers at the food bank and she said some of the people coming in are older than her grandma and they are really nice and say thank you a lot. She said it made her realize how lucky she is. I think everybody should have that kind of experience at least once.\n\nAlso a lot of kids dont really know what its like to help people. Like we spend all day at school thinking about our grades and our phones and stuff. Community service makes you think about other people. I think thats important because we are going to be adults soon and somebody has to fix the park and clean up the river and stuff.\n\nSome people say it should be optional because it is not fair to make people do it if they dont want to. I get that. But I think if its required then some kids will end up finding something they actually like, like animals or helping little kids or whatever. And if they hate it then at least they tried it and know for sure.\n\nThe other problem is that some kids have jobs or they have to take care of siblings after school so they dont have time. The school should make sure the hours can be done on weekends too or during summer so its not too hard for them.\n\nSo overall i think yes students should have to do community service. It helps people, it helps the community, and it helps the students learn to care about stuff outside of themselves. I know its not the most popular opinion but i think it would be good for everybody in the long run.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an essay for my grade 8 English class. Prompt: Should students be required to do community service? Can you write it the way a normal 8th-grade student would? Not perfect.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 328
+}

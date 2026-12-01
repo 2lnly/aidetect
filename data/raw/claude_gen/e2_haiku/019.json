@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_haiku:019",
+ "batch": "e2_haiku",
+ "task": "019",
+ "text": "Should students have to keep a B average to play sports or join clubs?\n\nI think no, because it is not fair to the kids who are struggling the most. In my school there is a rule that if you get below a B average you cant play sports. My friend Marcus got a C in math and then he couldnt play basketball and he was really sad. He was trying really hard in math but he didnt understand the stuff and the teacher was not helping him much. When he got kicked off the team he stopped going to school as much and his grades got even worse. So the rule did not help him, it made it worse.\n\nI know some people think the rule is good because it makes students focus on school. Like if you want to play you have to study. And thats true for some kids. Some people are just lazy and only care about sports. But for other kids the sport or club is the only reason they come to school at all. If you take that away, they might not have any reason to be there.\n\nAlso i think the school should help kids who are failing instead of just punishing them. Like they could have tutoring or extra help time and still let them play. My school has tutoring but it is only during lunch and most kids dont go. If they let you stay on the team while you get extra help it would make more sense.\n\nI also know that a lot of kids in my ESL class are working really hard but english is hard and their grades are lower than other kids. They are not lazy. If the rule takes away their clubs too then it is not fair to them.\n\nSo my opinion is the B average rule should be changed. Students should still have to work on school but they should be allowed to keep doing the things that keep them motivated. Thats how I think it should work.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "I am English learner in grade 9. Please write my essay: Should students have to keep at least a B average to play sports or join clubs? Write it like a 9th-grade English-learner student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 344
+}

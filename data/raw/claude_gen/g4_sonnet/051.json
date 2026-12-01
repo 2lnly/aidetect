@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:051",
+ "batch": "g4_sonnet",
+ "task": "051",
+ "text": "Personal Statement\n\nMy name is not important but what I want to say is that I want to study public policy for my masters. I know I'm only in 9th grade and that sounds crazy, but I've been thinking about it for a while so here is why.\n\nIt started when our town decided to close the library on Saturdays. My mom and I used to go every week, and for a lot of kids in my neighbourhood it was the only quiet place with free internet. When it closed, I was really mad. I asked my mom who decided that, and she said \"the council.\" I asked who is the council and why do they get to pick, and she didn't really know. So I looked it up myself. It turned out there was a budget meeting, and the library lost money because other things got picked first. I didn't think that was fair, so I wrote a letter to the council. They didn't answer, but a few weeks later they opened it again for half a day. I don't know if my letter did anything, but it made me feel like people can actually change stuff if they speak up.\n\nAfter that I started paying more attention to the news and what the government does. In social studies we talked about how laws get made and I was surprised that so many things in everyday life are decided by policy, like how much your bus costs, or whether your school has enough money for books. I think that's really interesting and also kind of scary because if the people making the decisions don't think about regular people, then regular people get left out.\n\nI'm good at some things that would help me with public policy. I like to debate, and I joined the debate club this year even though I was nervous. I'm also pretty good at research and I like finding out facts so that I can prove my point. I'm not that good at maths, but I'm working on it, because my teacher said policy people use a lot of statistics. Also sometimes I talk too much, I admit it.\n\nSomething I struggled with was when I tried to organise a petition at school to get more recycling bins. A lot of people didn't care and some even laughed at me. I almost gave up. But my friend Amara helped me and we got 140 signatures in the end, and the school put in four new bins. That taught me you have to keep going even if people don't care at first.\n\nWhen I get to my masters I want to learn how to make good policies that help people, especially kids and families who don't have a lot of money. I want to understand how to figure out what works and what doesn't, so that governments don't waste money on stuff that doesn't help. Maybe I'll work for the city one day, or maybe I'll be a researcher. I haven't decided yet.\n\nI know I have a lot to learn, but I'm a hard worker and I really care about this. Thank you for reading my statement.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a personal statement for a master's in public policy. Can you write it the way a normal 9th-grade student would? Not perfect.",
+ "inputs": null,
+ "genre": "personal_statement",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 532
+}

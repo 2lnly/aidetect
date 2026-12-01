@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_haiku:029",
+ "batch": "e2_haiku",
+ "task": "029",
+ "text": "**Should Junk Food Be Sold in School Cafeterias?**\n\nOkay, real talk: the vending machine by the gym is basically the first thing a lot of kids see after the bell rings. Whether that should be the case is a question worth thinking about. I'm going to say no, junk food shouldn't be sold in school cafeterias, though I get why the people who run schools feel stuck.\n\nHere's the thing. Schools are supposed to be teaching us about nutrition, and then we walk into the cafeteria and the snack line is full of chips, candy, and soda. It's kind of like a health class teacher telling you to eat your vegetables while handing you a donut. The message gets muddled. And it's not like anyone is forcing kids to buy the sugary stuff, but when it's right there and it's cheap, a lot of people grab it without thinking.\n\nI know the argument on the other side. Schools don't have a ton of money, and snack sales help pay for things like sports uniforms and field trips. Also, kids can always go to the gas station across the street and buy whatever they want. So why bother banning it? That's a fair point. But I don't think the answer is to just give up. Schools can sell things like fruit cups, yogurt, or granola bars that still make money without wrecking anyone's focus in fifth period.\n\nHonestly, a lot of kids would probably eat better if the healthy stuff actually tasted good and was easy to grab. Lots of cafeteria food is kind of sad, so people go for the candy. If schools put some effort into making the healthy options appealing, they might not need the junk food money as much as they think.\n\nSo my take is that junk food should go, or at least be way less prominent. Cafeterias should be where students can get something that actually fuels them for the rest of the day, not something that gives them a sugar crash by 1 p.m.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an essay for my grade 11 English class. Prompt: Should junk food be sold in school cafeterias? Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 340
+}

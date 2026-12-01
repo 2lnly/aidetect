@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_fable:007",
+ "batch": "g3_fable",
+ "task": "007",
+ "text": "# I Quit Sugar for 30 Days. Here's What Actually Happened.\n\nLast month I decided to cut out added sugar for 30 days. No sweets, no fizzy drinks, no sugar in my coffee, no biscuit with my afternoon tea. I'd been reaching for something sweet after nearly every meal, and I wanted to find out what would happen if I stopped.\n\n## Week one was rough\n\nI expected to miss dessert. I didn't expect the headaches. For the first four or five days I had a dull ache behind my eyes most afternoons, and I was more irritable than I'd like to admit.\n\nThe cravings were worse. Around 3pm every day my brain would start suggesting, very reasonably, that one chocolate bar couldn't hurt. I also learned how much sugar hides in things I'd never thought of as sweet: bread, pasta sauce, the \"healthy\" granola I'd been eating for breakfast. I spent a lot of that week reading labels in the supermarket.\n\n## Week two, something shifted\n\nSomewhere around day nine or ten the headaches stopped, and I noticed I had more energy. The biggest change was in the afternoon. I usually hit a wall after lunch and drag myself through to five o'clock, and that slump more or less disappeared. I was also waking up feeling less groggy.\n\nThe cravings didn't vanish, but they got quieter. Fruit started tasting much sweeter than I remembered, which helped.\n\n## The skin question\n\nBy the end of the month I thought my skin looked better: a bit clearer, fewer breakouts along my jaw. I'm putting a question mark on this one, though. I was also drinking more water and sleeping better over the same period, so I can't say for sure that sugar was the cause. It might have been, and I'll take it either way.\n\n## Would I do it again?\n\nYes, but not as strictly. Thirty days with zero added sugar meant turning down cake at a friend's birthday and interrogating waiters about salad dressing, and that part wasn't much fun. Being that rigid made food feel like a test I could fail.\n\nWhat I've settled on since is a looser version. I've kept sugar out of my coffee and stopped the automatic after-dinner sweet, but if there's a really good dessert on offer, I have it and enjoy it.\n\nIf you're thinking of trying this, my advice is to expect the first week to be unpleasant and to push through to the second, because that's when it starts to feel worth it. And decide beforehand how strict you actually need to be.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Turn these notes into a blog post:\n\n- tried no sugar for 30 days\n- first week headaches, cravings\n- week 2 more energy\n- skin better?\n- would do again but not so strict",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 433
+}

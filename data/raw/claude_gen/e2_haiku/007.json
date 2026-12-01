@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_haiku:007",
+ "batch": "e2_haiku",
+ "task": "007",
+ "text": "Should junk food be sold in school cafeterias?\n\nHonestly I think no, or at least not the stuff that is basically candy. My school sells chips and those gummy worms in a little case by the register and every day half the kids buy something from there instead of the actual lunch. The lunch is not great, I'll admit that, but when you're hungry and you can get a bag of Doritos for a dollar it's not hard to see why people pick that.\n\nThe main problem is that school is supposed to be where we learn stuff about health, and then the cafeteria is basically telling us the opposite. Like we have a whole unit in health class about nutrition and then you walk out and the snack bar is selling soda. It sends a mixed message. My health teacher said kids in our school have a lot of sugar in their diet and I believe her because I see what people eat.\n\nSome people say that if the school doesnt sell junk food then kids will just buy it at the gas station across the street anyway, so why bother. I kind of get that point. But I think the school has a responsibility for what happens while we're on campus. Even if kids can go get candy somewhere else, it shouldn't be right there at the register.\n\nI also think the money argument is important. A lot of schools make money from the snack machines and the vending stuff, and I know budgets are tight. So maybe the answer is to sell healthier options that still taste good, like fruit cups or granola bars or something. Some schools have done that and the sales were not bad, I think.\n\nSo yeah, I think the junk food should go, or at least get a lot smaller. The cafeteria should be a place where we can eat something that helps us, not something that just makes us crash by third period.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an argumentative essay for my AP Language class: Should junk food be sold in school cafeterias? Can you write it the way a normal high school student would? Not perfect.",
+ "inputs": null,
+ "genre": "school_essay:ib_hs",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 332
+}

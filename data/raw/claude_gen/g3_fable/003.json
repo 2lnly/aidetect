@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_fable:003",
+ "batch": "g3_fable",
+ "task": "003",
+ "text": "Here's a review you can adapt. I've had to guess at the specifics, so change the model name, price and any details that don't fit your phone.\n\n**Good enough for almost everything, and it cost under £180**\n\n★★★★☆\n\nI bought this phone three months ago after my old one finally stopped holding a charge. I didn't want to spend flagship money, and I was a bit nervous about going cheap. For the most part I needn't have been.\n\nThe battery is the standout. I'm a moderate user (messaging, YouTube on the bus, maps, a lot of podcasts) and I regularly get to bedtime with 35 to 40 percent left. On a light day it lasts well into a second day. Charging isn't especially fast, at roughly 80 minutes from empty to full, but since I only charge overnight that hasn't mattered.\n\nThe screen is better than I expected at this price. It's large, bright enough indoors and scrolls smoothly. In direct sunlight it struggles, and I've had to shade it with my hand to read a message more than once.\n\nPerformance is fine for everyday use. Apps open quickly and I haven't had crashes. You do notice the limits if you switch between several apps, because they often reload instead of picking up where you left off, and heavier games run with the graphics turned down.\n\nThe camera is where the money was saved. Daylight photos from the main lens are perfectly good for social media. Indoors or at night they turn grainy and soft, and the extra lenses on the back seem to be there mostly for decoration. If photos matter a lot to you, spend more.\n\nOther things worth knowing:\n- It has a headphone jack and a microSD slot, both of which I use.\n- The fingerprint reader on the side is quick and reliable.\n- The single speaker is tinny.\n- There were a dozen or so preinstalled apps I didn't want. Most could be removed.\n- The back is plastic and picks up scratches, so get a case.\n\nThree months in, it hasn't slowed down, and I've had two software updates. I do wonder how it'll feel in two years, but at this price I can live with that.\n\nWould I recommend it? Yes, to anyone who wants a dependable phone for calls, messages, browsing and streaming and doesn't care much about the camera.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write a review of a budget smartphone I bought a few months ago.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 399
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_fable:011",
+ "batch": "g3_fable",
+ "task": "011",
+ "text": "Think about leaning back on a chair. You tilt a bit, you're fine. Tilt a bit more, still fine. Then there's one point where a tiny bit more lean sends you all the way to the floor, and you can't undo it by leaning forward slightly. That point is a tipping point.\n\nClimate tipping points are the same idea applied to big parts of the Earth's system. For a long time, a bit more warming just means a bit more change. But past a certain threshold, some systems start changing on their own momentum and keep going even if the warming stops.\n\nThe reason is feedback loops, where a change causes more of itself. The classic example is ice. Ice is white and bounces sunlight back to space. When it melts, it exposes dark ocean or land, which soaks up heat, which melts more ice, and round it goes.\n\nSome of the main ones scientists watch:\n\n- **Greenland and West Antarctic ice sheets.** Past a certain point, they could be committed to melting over centuries, which would mean metres of sea level rise.\n- **The Amazon rainforest.** The forest makes a lot of its own rain. Lose enough trees to drought, fire and logging, and big parts of it could dry out into savanna.\n- **Permafrost.** Frozen ground in the Arctic holds huge amounts of carbon. As it thaws, it releases CO2 and methane, which causes more warming, which thaws more permafrost.\n- **Atlantic ocean circulation (the AMOC).** This is the current system that carries warm water north and keeps Europe relatively mild. Fresh meltwater can weaken it, and a collapse would scramble weather patterns across a lot of the world.\n- **Coral reefs.** These are probably the closest to the edge. Repeated heat stress bleaches corals faster than they can recover.\n\nA few things make this tricky. Nobody knows exactly where the thresholds are. Estimates come as ranges, and some of them could be crossed somewhere between 1.5 and 2°C of warming, which is not far from where we are now. \"Tipping\" also doesn't mean overnight. An ice sheet can pass its point of no return and still take hundreds or thousands of years to melt. And the systems are linked, so one tipping can push another closer to its own edge.\n\nIt's worth saying that this isn't one big cliff where everything is fine at 1.4°C and doomed at 1.6°C. Every bit of warming we avoid lowers the odds of crossing these thresholds, so it always matters what happens next.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Explain what climate tipping points are. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "explainer",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 422
+}

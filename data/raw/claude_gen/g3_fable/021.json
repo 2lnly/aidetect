@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_fable:021",
+ "batch": "g3_fable",
+ "task": "021",
+ "text": "This one's written for a student speaker and takes about three minutes to say out loud. Add a couple of inside jokes from your own school where I've marked a spot, because those will get the biggest reaction.\n\n---\n\nAlright, alright. Settle down. Yes, Mom, I see you. Please stop waving.\n\nHey everybody. Class of [year]. Look at us. We're wearing matching outfits and flat hats, and it's about ninety degrees in here, so I'm going to keep this short.\n\nI want to start with a confession. I Googled \"how to write a graduation speech\" last night at around 1 a.m. So if this goes badly, that's on the internet.\n\nHere's what I've figured out, though. Everybody says graduation is about the future. Big plans. Big dreams. And I looked around at us and thought, half of us can't decide where to eat after this.\n\nAnd I think that's fine. I really do. I don't think you're supposed to have it figured out at this point. I think the adults up here would tell you, if they were being real, that they don't totally have it figured out either. No offense, Principal [name].\n\nSo I'm not going to talk about the future. I just want to say a few things about us.\n\nWe're the class that [inside joke: the fire drill in the rain, the senior prank, the time the vending machine gave out free stuff for a whole day]. We survived group projects where one person did everything. If that person was you, I'm sorry, and thank you. We learned how to write a five-page essay the night before it was due, which is not a skill they meant to teach us, but we've got it now.\n\nAnd somewhere in all that, we kind of grew up. I've known some of you since we were six. I've seen your awkward phases. You've seen mine. Mine's ongoing. But I've also watched people in this room get braver, and kinder, and funnier, and that's been pretty cool to see.\n\nTo the teachers: thanks for putting up with us. We know we were a lot. You showed up every day anyway, and we noticed, even if we never said so.\n\nTo the parents and families: thanks for everything, basically. The food, the rides, the \"did you do your homework\" every single night. It was annoying. It also worked.\n\nAnd to you guys. I don't know where everybody's headed. Some of you are going far away, some of you are staying right here, and both of those are good. Just, wherever you end up, text back. Come home sometimes. And don't peak in high school, because that'd be sad.\n\nThat's all I've got. We made it. Go hug somebody, take too many pictures, and let's get out of these robes.\n\nCongrats, Class of [year]!",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write a speech for a graduation ceremony. keep it chill and informal",
+ "inputs": null,
+ "genre": "speech",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 471
+}

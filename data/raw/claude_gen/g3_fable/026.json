@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_fable:026",
+ "batch": "g3_fable",
+ "task": "026",
+ "text": "Since I don't know which e-reader you have or what you think of it, this is a template with realistic details. Edit the model, the numbers and the opinions so they're yours.\n\n**I'm reading more than I have in years**\n\nRating: 4.5 out of 5\n\nI held out against e-readers for a long time because I like paper books. A house move and four heavy boxes of paperbacks changed my mind, and I bought this one about five months ago. I've read 19 books on it since, which is more than I managed in the whole of last year.\n\n**Screen**\nThe display is the reason to buy one of these over reading on a tablet. Text is sharp, and it looks like a printed page. I've read on the beach in full sun with no glare at all. The front light is even, and the warm setting, which I have on a schedule from 8pm, makes reading in bed much easier on my eyes than a phone.\n\n**Battery**\nI read for about an hour a day and charge it roughly once every five weeks. I took it on a ten-day holiday without the cable and came home with 60% left.\n\n**Size and build**\nIt's lighter than a paperback and I can hold it in one hand lying down, which matters more than I expected. It's rated waterproof, and it survived a drop into the bath in month two with no ill effects. The back is a soft-touch plastic that shows fingerprints, so I'd recommend a case.\n\n**Using it**\nBuying a book takes about ten seconds, which is convenient and a little dangerous. I use the built-in dictionary constantly: you press on a word and the definition pops up. Borrowing library ebooks works, though the setup took me a few tries.\n\n**What could be better**\n- Page turns are quick, but everything else is slow. Typing a search or browsing the store has a noticeable lag.\n- There are no physical page-turn buttons. I sometimes turn two pages by accident with the touchscreen.\n- PDFs and anything with a lot of images or tables are a poor experience on a screen this size.\n- The cheaper version shows adverts on the lock screen, and it costs extra to remove them. I paid up after a month.\n\n**Bottom line**\nIf you mostly read novels and non-fiction that's plain text, I'd recommend it without hesitation. It hasn't replaced paper for me completely, since I still buy physical copies of books I love, but it's what I pick up every night.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write a review of an e-reader I bought a few months ago.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 427
+}

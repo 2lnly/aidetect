@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g3_fable:045",
+ "batch": "g3_fable",
+ "task": "045",
+ "text": "Here's a draft. I've kept it short (about two minutes) because nobody wants a long speech when they're standing in a field waiting to race. Change the house/team names and events to match yours.\n\n---\n\nMorning everyone!\n\nCan you all hear me at the back? Yeah? Okay good. If you can't, just clap when everyone else claps.\n\nSo, welcome to Sports Day [year]. I'm [name], and for some reason they've asked me to open it, even though the last time I ran 100 metres I pulled something and had to sit down. So I'm not really up here as an athlete, I'm more here for moral support.\n\nFirst of all, can we just appreciate that it's not raining? I checked the forecast like six times last night. We got lucky.\n\nI want to say a quick thank you before we start, to the staff and the volunteers who've been out here since early this morning setting up the track, the tents, the scoreboards, all of it. And to whoever organised the food stalls, you're the real heroes of today. Give them a round of applause.\n\nOkay. So here's the thing about sports day. Some of you are here to win. I can see it in your faces, you've been training, you've got the proper spikes on, you're a bit scary honestly. And that's great, go for it.\n\nBut most of us are here because someone put our name down for the relay and we didn't say no fast enough. And that's great too. Because some of the best moments from last year, the ones people still talk about, weren't the records. It was the tug of war that went on for like five minutes. It was the guy who lost his shoe halfway through the 400 and kept going anyway. It was everyone screaming for the person who came last in the 1500, louder than they did for the person who came first.\n\nThat's kind of what today is about, I think. You try your best, you cheer for your team, and you cheer for the other teams as well, because it's just more fun that way.\n\nSo a few quick things. Drink water, it's going to get warm. Put sunscreen on, I'm serious. Listen for your events so the officials don't have to call your name four times. And if you're not competing in something, get to the side of the track and make some noise for the people who are.\n\n[Red, Blue, Green, Yellow], I hope you're ready. May the best team win. And may the rest of us at least not come last.\n\nRight, that's enough from me. I officially declare Sports Day open. Let's go!",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write a speech for the opening of a sports day. Write it like a college student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "speech",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 449
+}

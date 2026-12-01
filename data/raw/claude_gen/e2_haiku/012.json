@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e2_haiku:012",
+ "batch": "e2_haiku",
+ "task": "012",
+ "text": "Should schools make students do an extracurricular?\n\nOk so my honest take is yeah, kind of. Not like a huge thing, but I think every student should be in at least one club or sport or something outside of class. Im not saying it has to be a big commitment. Even like an hour a week of something you actually care about would be good.\n\nThe reason is that school can get really boring and stressful when all you do is go to class, do homework, and go home. I know a lot of kids who basically have no reason to show up except because they have to. When they join something, even something random like chess club or the yearbook, they suddenly have a reason to come to school and a group of people who notice when they're not there. That matters a lot. My friend Dev was kind of checked out until he joined the robotics team, and now hes way more into school.\n\nSome people argue that you shouldnt force it because kids should get to choose. And I get that, forcing people to do stuff they dont want to do usually backfires. But the point is that the school should offer enough options that everyone can find something. If the only things were sports, then kids who arent athletic would be left out. So the school needs to have a bunch of different clubs, like art, music, coding, debate, gardening, whatever.\n\nAlso extracurriculars look good on college applications, which isnt the only reason but its true. Colleges like to see that you did stuff outside of class.\n\nSo yeah, I think requiring one activity is a good idea as long as the school makes it easy and fun to pick something. It helps kids connect with each other and with the school, and it gives them something to be into besides just getting through the day. Thats my take anyway. Lol.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write an essay for my grade 11 English class. Prompt: Should schools require students to take part in at least one extracurricular activity? Casual tone please.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 325
+}

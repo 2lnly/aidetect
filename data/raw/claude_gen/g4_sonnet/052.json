@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:052",
+ "batch": "g4_sonnet",
+ "task": "052",
+ "text": "Hey everyone, good morning!\n\nWow, look at all of you. Great turnout. Parents, grandparents, little siblings who are definitely going to want ice cream by ten o'clock, welcome. And to all the athletes out there in the colourful T-shirts, I see you, and you look ready.\n\nSo, Sports Day. Let's be real for a second: not everybody here is a natural-born athlete. Some of us are fast, some of us are strong, and some of us are mostly here for the end-of-day snacks. That's totally fine! Every single person on this field belongs here, and today is about having a good time.\n\nHere's the deal. Try your best, but don't stress. If you win, awesome. Enjoy it, be nice about it, and maybe don't do a victory lap in front of the other team. If you come last, that's okay too. Nobody remembers who finished where in the egg-and-spoon race. They remember who dropped the egg and laughed the loudest.\n\nAlso, I'd like to give a few shout-outs. First, a huge thanks to the teachers who have been marking out lanes and hauling equipment since about six this morning. Second, thanks to the parent volunteers running the refreshments stand. I've been told there are cookies. I've also been told not to eat them all before lunch. No promises. And third, thank you to everyone who signed up for an event, even the ones who signed up because their friends dared them to.\n\nA few quick reminders before we start. Drink water, because it's hot and we don't want anyone fainting. Put on sunscreen. Listen to the staff, they know what they're doing, mostly. And please keep clear of the javelin area, for obvious reasons.\n\nMost of all, cheer for each other. A good cheer can make a bigger difference than you'd think, and a lot of the time, it's what people remember.\n\nAlright, enough talking from me. You didn't come here to listen to a speech, you came here to run around and have fun. So go find your teams, stretch it out, and get ready.\n\nLet's do this! Sports Day is officially open!",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a speech for the opening of a sports day. keep it chill and informal",
+ "inputs": null,
+ "genre": "speech",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 354
+}
