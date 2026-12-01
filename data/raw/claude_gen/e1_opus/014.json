@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_opus:014",
+ "batch": "e1_opus",
+ "task": "014",
+ "text": "**Fix Homework, Don't Ban It**\n\nFew school traditions cause as many arguments at the dinner table as homework. Some parents and students say middle schoolers are overloaded and that homework eats into sleep, family time, and the chance to just be a kid. These concerns are real, but banning homework entirely would go too far. Instead, middle schools should limit homework and make sure every assignment has a clear purpose.\n\nDone well, homework has real benefits for students this age. Harris Cooper, a Duke University psychologist who has reviewed dozens of studies on the topic, found that homework has a modest positive link to achievement in middle school and a stronger one in high school. Practice at home helps lock in skills like math facts, vocabulary, and reading that are hard to master in a single class period. Just as important, middle school is when students start learning to manage their own time. Keeping track of assignments, planning ahead, and working without a teacher nearby are habits students will need in high school, and homework gives them a low-stakes way to build them.\n\nAt the same time, critics are right that too much homework does more harm than good. Cooper's research also suggests that the benefits level off after a certain point, so piling on more work does not produce more learning. A twelve-year-old who spends three hours a night on worksheets is likely to lose sleep, feel stressed, and start seeing school as a chore. Homework can also be unfair. Some students have parents who can help them and a quiet place to work, while others care for younger siblings, share a crowded space, or lack reliable internet. When grades depend heavily on homework, those differences show up on report cards.\n\nThe better answer is to fix homework rather than erase it. Many educators follow the \"10-minute rule,\" which suggests about ten minutes of homework per grade level each night, or roughly an hour for an eighth grader. Teachers in different subjects can coordinate so big assignments don't all land on the same night. Homework should be meaningful, such as reading a book the student chose or practicing a skill introduced that day, instead of busywork. Schools can also open the library or a classroom before or after school for students who don't have a good place to work at home.\n\nBanning homework would throw away a useful tool along with its problems. With sensible limits and better assignments, homework can help middle schoolers learn and grow without taking over their evenings.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Essay prompt from my teacher: \"Should homework be banned in middle school?\" About 400 words.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 423
+}

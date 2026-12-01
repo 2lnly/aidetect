@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_opus:000",
+ "batch": "e1_opus",
+ "task": "000",
+ "text": "**Community Service: Should It Be Mandatory?**\n\nOkay, so here's the thing about required community service: I get why schools want it, but I also get why a lot of students roll their eyes at it. My take is that it should be required, but only if schools do it the right way.\n\nLet's start with the good stuff. Community service gets people out of their bubble. Most of us bounce between school, home, and our phones all day, and we don't really see what's going on a few blocks away. Spending a Saturday at a food bank or picking up trash at a park shows you real problems and real people. It's hard to care about something you've never seen up close.\n\nIt also looks good on college applications, which, let's be honest, is half the reason anyone signs up. But even if that's why you start, you might end up actually liking it. Plenty of people stumble into something they care about just by showing up.\n\nNow the not-so-great stuff. When something is forced, it can feel like a chore. If students are just counting hours and chasing a signature, nobody's really learning anything. Plus, some kids have jobs, younger siblings to watch, or no ride to get anywhere, so a strict hour requirement isn't fair to everyone.\n\nSo here's where I land: yes, require it, but keep it flexible. Let students pick causes they actually care about, count things like tutoring classmates or helping out a neighbor, and don't make the number of hours huge. That way it feels less like extra homework and more like something that actually matters.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Essay prompt from my teacher: \"Should students be required to do community service?\" About 250 words. keep it chill and informal",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 272
+}

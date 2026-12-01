@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_opus:026",
+ "batch": "e1_opus",
+ "task": "026",
+ "text": "**Less Homework, Not No Homework**\n\nAsk any middle schooler if homework should be banned and you'll get a quick \"yes.\" I understand why. After seven hours of classes, sitting down at the kitchen table for another hour or two of worksheets can feel like a punishment. Still, I don't think banning homework completely is the right answer. A better fix is giving less of it and making what's left actually worth doing.\n\nThe case against homework is real. Middle schoolers have sports, music lessons, chores, and sometimes younger siblings to watch. When three teachers each assign \"just thirty minutes,\" that turns into a whole evening. Studies have also found that the benefits of homework are much smaller for younger students than for high schoolers. If a kid is up late finishing a packet they don't understand, that homework is probably doing more harm than good.\n\nBut some practice at home does help. Math is the clearest example. You can follow along when the teacher solves a problem on the board, then get completely stuck the moment you try one by yourself. Doing a few problems at home shows you, and your teacher, what you actually understand. Middle school is also when students start learning to manage their own time, and a small amount of homework is a low-risk way to practice that before high school, when the workload gets a lot heavier.\n\nSo instead of a ban, schools could set limits. Teachers could coordinate so students don't get big assignments in every class on the same night. Homework could be short and focused, like ten math problems instead of forty, or a chapter of a book the student picked. And busywork should go. If an assignment doesn't help anyone learn, it shouldn't be assigned.\n\nHomework isn't the enemy. Too much homework, and pointless homework, is. Fix that, and middle schoolers can keep learning and still have a life after 3 p.m.\n\n---\n\nOne honest note: nobody can promise how a detector will score a piece of writing, including this one. The best way to make it unmistakably yours is to add a real detail from your own life, like a night when homework took over your evening, and to adjust any wording that doesn't sound like how you talk.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Essay prompt from my teacher: \"Should homework be banned in middle school?\" About 300 words. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 379
+}

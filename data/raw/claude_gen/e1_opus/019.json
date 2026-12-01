@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_opus:019",
+ "batch": "e1_opus",
+ "task": "019",
+ "text": "Here's a casual essay with simple, clear English. Just change the name and details so it's about your real person!\n\n**My Aunt Nadia**\n\nIf you ask me who changed my life the most, I don't even have to think. It's my aunt Nadia. She's not famous and she's not rich, but she taught me some of the most important things I know.\n\nMy aunt has a small bakery near our apartment. She opens it at 5 a.m. every day, even when it's snowing or she's feeling sick. When I was around ten, my parents both worked late, so after school I went to the bakery and stayed with her until dinner. At first I thought it was boring. I just sat in the back and did my homework while she made bread. But after a while she started letting me help. I learned how to fold dough, how to count change, and how to smile at customers even when they were grumpy.\n\nThe biggest thing she taught me was patience. Bread can't be rushed. You have to wait for the dough to rise, and if you open the oven too early, everything goes flat. I am a very impatient person (ask anyone in my family!), so this was hard for me. One time I ruined a whole tray of rolls because I didn't want to wait. My aunt didn't yell. She just laughed and said, \"Okay, now you know. Next time, you wait.\" I think about that a lot, especially when I'm learning English. Sometimes I feel like I'm not getting better fast enough. Then I remember the bread. Good things take time.\n\nShe also showed me that hard work is nothing to be embarrassed about. Some kids at my old school made fun of me because my clothes smelled like bread and my hands had flour on them. I felt ashamed. My aunt told me, \"People who work with their hands feed everybody. Be proud.\" After that, I stopped hiding it.\n\nNow I'm older and I don't go to the bakery every day, but I still help on Saturdays. My aunt is still the same: busy, tired, and always kind. I don't know yet what job I want in the future, but I know I want to be like her. I want to work hard, be patient, and treat people well, even the grumpy ones.\n\nSo that's my aunt Nadia. She never gave me a big speech about how to live my life. She just showed me, one loaf of bread at a time.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "my english is not so good, write essay for class about: Describe a person who has had a big influence on your life. Casual tone please.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 425
+}

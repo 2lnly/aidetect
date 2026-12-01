@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_opus:010",
+ "batch": "e1_opus",
+ "task": "010",
+ "text": "**More Than Just a Number: Young People and Screen Time**\n\nIt's hard to picture a day in a teenager's life that doesn't involve a screen. Homework is done on laptops, friends talk through group chats, and downtime often means scrolling or gaming. According to Common Sense Media, American teens average more than eight hours of entertainment screen time a day, not counting schoolwork. Numbers like that make it easy to say young people spend too much time on screens. I believe they do, but the bigger problem isn't only the number of hours. It's what those hours replace.\n\nThe clearest cost is sleep. Many teenagers bring their phones to bed, and notifications, videos and games keep them up far later than they intended. The American Academy of Sleep Medicine recommends eight to ten hours of sleep a night for teens, yet many get much less. Tired students struggle to focus, remember less of what they learn, and are more likely to feel anxious or irritable. When screens push bedtimes later and later, the damage shows up the next day in class.\n\nScreens also crowd out activities that help young people grow. Hours spent watching short videos are hours not spent reading, playing a sport, practicing an instrument, or simply being bored enough to invent something to do. Time with friends in person matters too. Talking face to face teaches people how to read expressions, work through disagreements and build trust in ways that texting can't fully replace.\n\nOf course, not all screen time is the same. A student video-calling a grandparent, learning to code, or researching a project is using technology in a valuable way. Online communities can also be a lifeline for teens who feel isolated where they live. Treating every minute on a device as harmful ignores these benefits and makes adults' warnings easier for young people to dismiss.\n\nThat's why the answer isn't to ban screens but to use them more deliberately. Families can keep phones out of bedrooms overnight, and students can check their screen-time reports to see where their hours are really going. Schools can teach how apps are designed to hold attention, so young people can recognize those tricks when they see them. Screens are a permanent part of modern life, and the goal should be to make sure they work for young people rather than the other way around.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Essay prompt from my teacher: \"Do young people today spend too much time on screens?\" About 400 words.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 396
+}

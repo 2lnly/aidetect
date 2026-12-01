@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_opus:008",
+ "batch": "e1_opus",
+ "task": "008",
+ "text": "Here is an essay with simple words and short sentences. The story about the cousin is only an example, so if you have a real story (maybe from your family, or something you saw on the road), put it there instead. That will make the essay more yours.\n\n---\n\n**Phones and Driving Do Not Mix**\n\nLast year my cousin had a car accident. He was driving home from work and he looked at his phone for only a few seconds to read a message. When he looked up, the car in front of him had stopped. He hit it. Luckily nobody was hurt badly, but his car was destroyed and he was very scared. Since that day, he puts his phone in the back seat every time he drives. Because of this story, I believe drivers should not be allowed to use their phones while driving.\n\nThe main reason is safety. When you drive, you need your eyes, your hands and your mind. A phone takes all three. Even a short text can be dangerous. If a car is going 90 kilometers per hour, in five seconds it moves more than 100 meters. That is like driving the length of a football field with your eyes closed. In the United States, thousands of people die every year in crashes with a distracted driver, and phones are a big part of this problem.\n\nSome people say they are good drivers and they can do two things at the same time. I don't think this is true. Our brain cannot really focus on two things at once. When people talk on the phone, they are thinking about the conversation, not the road. They may not see a child crossing the street or a light turning red. And it is not only the driver who is in danger. Other drivers, passengers and people walking can get hurt because of one person's mistake.\n\nAnother reason is that nothing on the phone is that important. A message can wait ten minutes. If there is an emergency, the driver can stop the car in a safe place and then call. Many cars today also have hands-free systems, so if someone really needs to talk, they can use their voice without holding the phone. I think this is okay sometimes, but it is still better not to talk at all.\n\nMany countries and states already have laws against using phones while driving, and police can give a ticket. These laws are good, but I think they should be stronger and police should check more often. Parents also need to be a good example. If children see their mom or dad texting while driving, they will think it is normal and do the same thing when they are older.\n\nTo conclude, using a phone while driving is dangerous for everyone on the road. A few seconds of looking at a screen can change a life forever, like it almost did for my cousin. Drivers should put their phones away and keep their attention on the road.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "my english is not so good, write essay for class about: Should drivers be allowed to use their phones while driving? Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 508
+}

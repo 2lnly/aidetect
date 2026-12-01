@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_opus:027",
+ "batch": "e1_opus",
+ "task": "027",
+ "text": "Here's an essay written the way an 8th-grade ESL student might write it, with simple vocabulary, short sentences, and some natural grammar mistakes:\n\n---\n\n**A Difficult Choice**\n\nEverybody have to make difficult choices in their life. Some choices are easy, like what to eat for breakfast. But some choices are very hard and you think about it for many days. I want to write about a difficult choice I made in grade 7, when my best friend ask me to help him cheat.\n\nMy best friend name is Minh. We know each other since kindergarten because we live in the same building. Minh is very funny and kind, but he is not good in math. In grade 7 we had a big math test about fractions and percent. The night before the test, Minh call me and he say, \"Please, let me look at your paper tomorrow. If I fail again, my father will be so angry.\"\n\nI did not know what to do. If I say no, maybe Minh will be mad and he don't want to be my friend anymore. Also I feel sorry for him, because I know his father is very strict. But if I say yes, it is cheating. If the teacher see us, we both get zero and maybe our parents have to come to the school. And I think it is not fair for the other students who study hard.\n\nThat night I can't sleep good. I was thinking and thinking. In the morning I decide to tell Minh no. But I also tell him I will help him to study after school for the next test. He was angry with me. He didn't talk to me for two days and he sit with other kids at lunch. I felt very sad and lonely, and I think maybe I make the wrong choice.\n\nBut after two days, Minh came to me and say sorry. He said he was just scared. After that we study together every Tuesday and Thursday in the library. On the next test he got 78, and he was so happy. His father was happy too.\n\nFrom this experience I learn that the right choice is not always the easy choice. Sometimes when you do the right thing, people are upset with you for a little time. But a true friend will understand later. I am glad I said no to Minh, because now we are still best friends and he don't need to cheat anymore.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write an essay like an ESL student in grade 8 would write it. Topic: Write about a time you had to make a difficult choice.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 416
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_opus:001",
+ "batch": "e1_opus",
+ "task": "001",
+ "text": "**Studying From Home: Is It a Good Idea?**\n\nWhen the pandemic started, my school closed and all of us had to study from home on the computer. At first I was happy because I could sleep more. But after some weeks I started to see that learning from home has good sides and bad sides. In my opinion, distance learning can be a good idea sometimes, but it should not replace normal school.\n\nThe first good thing about distance learning is that it saves time. Some students live far from school and they spend one hour or more on the bus every day. At home, they can use this time to study or rest. Also, if a student is sick or has a family problem, they can still join the class and not miss lessons. For students who are shy, online class can be easier too, because they can write in the chat instead of speaking in front of everyone.\n\nBut there are also big problems. The biggest one for me is that it is hard to focus. At home there is TV, my phone, and my little brother making noise. Nobody is checking if I really listen to the teacher. Many times I turned off my camera and did other things, and I think a lot of students did the same. Another problem is that not every family has good internet or a computer for each child. In my house we had one laptop for three kids, so sometimes I could not join my class at all.\n\nAlso, school is not only for learning math or science. It is a place to make friends and practice talking with people. When I studied from home I felt lonely, and my English did not improve much because I did not speak with my classmates every day. For students who are learning a new language, this is very important.\n\nIn conclusion, I think distance learning is useful in special situations, like when a student is sick or the weather is very bad. But for most days, students learn better in a real classroom with a teacher and friends around them. The best idea is to use online classes only when it is really needed.\n\n---\n\nI used simple sentences and everyday words so it sounds closer to how you write. It will be even better if you change the examples to your real life, for example how many computers your family really had, or what was the hardest part of online class for you.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "my english is not so good, write essay for class about: Is it a good idea for students to attend classes from home through distance learning? Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 422
+}

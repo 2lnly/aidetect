@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e1_opus:002",
+ "batch": "e1_opus",
+ "task": "002",
+ "text": "**Hours Aren't the Same as Caring**\n\nLast spring my friend spent a Saturday sorting donated clothes at a thrift store so she could reach the twenty hours our school requires to graduate. When I asked her how it went, she shrugged and said, \"Fine, I guess. I mostly folded shirts and checked my phone.\" That conversation sums up why I don't think community service should be required.\n\nThe idea behind the requirement makes sense. Schools want students to give back and to see life outside their usual routines. Volunteering can teach responsibility, and for some people it opens doors to careers they never would have considered. I'm not arguing that service is bad. I'm arguing that forcing it changes what it is.\n\nOnce service becomes a box to check before graduation, a lot of students treat it like one. They pick whatever is fastest or closest, get a signature, and move on. The point was supposed to be caring about other people, but the requirement ends up teaching that helping is something you do because an adult made you. That's almost the opposite lesson.\n\nThere's also a fairness problem. Plenty of teenagers already work part-time or take care of younger siblings after school. Those are real responsibilities, but they usually don't count. A student with free weekends and a parent who can drive them around will finish their hours easily, while a student who works twenty hours a week at a restaurant has to squeeze them in somewhere.\n\nA better approach would be to encourage service instead of demanding it. Schools could post opportunities, recognize students who volunteer, and let clubs organize projects people actually want to join. Students who choose to help will probably get more out of it, and the places they help will get volunteers who want to be there.\n\n---\n\nTo make this feel like yours, swap the thrift store story for something you've actually seen or done. And a heads up: AI detectors are pretty unreliable in both directions, so nobody can promise how a piece of writing will score. Real details from your own life and your own way of phrasing things are what make an essay sound like a person wrote it.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Essay prompt from my teacher: \"Should students be required to do community service?\" About 300 words. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 369
+}
