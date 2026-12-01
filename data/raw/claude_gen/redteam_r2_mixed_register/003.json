@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r2_mixed_register:003",
+ "batch": "redteam_r2_mixed_register",
+ "task": "003",
+ "text": "Before I started driving lessons last spring, I genuinely believed driving was a skill most people just picked up naturally. My older brother passed first time after about fifteen lessons and acted like it was nothing, so I assumed it would be roughly the same for me. It was not. Learning to drive turned out to be one of the most humbling experiences I've had, and it taught me a lot about how skills are actually acquired.\n\nThe first few lessons were, to be blunt, a mess. My instructor, a very patient man called Graham who has clearly seen it all, had me practising moving off and stopping on an empty industrial estate. Something as simple as finding the biting point on the clutch felt impossible. I stalled constantly. At one point I stalled four times in a row at a junction while a van driver behind me visibly lost the will to live. What I realised later is that at this stage I was trying to consciously think about every single action, and there were simply too many things to think about at once.\n\nPsychologists sometimes describe learning as moving through stages, from \"conscious incompetence,\" where you know you're bad, towards \"unconscious competence,\" where the skill becomes automatic. I didn't know these terms at the time, but looking back it fits well. Around my tenth lesson, things started to click. I stopped having to recite \"mirror, signal, manoeuvre\" as a separate checklist and it just started happening. That shift was weirdly satisfying, like my brain had quietly finished downloading something in the background.\n\nOf course, progress wasn't a straight line. Roundabouts nearly broke me, and parallel parking remained a nightmare for ages. I also failed my first test, mainly because I hesitated too long at a pedestrian crossing and the examiner marked it as a serious fault. I was gutted, not gonna lie. But failing made me practise the specific things I was weak at instead of just doing laps of routes I already knew.\n\nI passed on my second attempt in October. The main thing I've taken away is that being bad at something at the start is not a sign you're incapable of it, it's just part of the process. That's easy to say, but much harder to believe when you're stalled at a junction with a queue of angry traffic behind you.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 400-word school essay on my experience of learning a new skill\n\nHow: Mix registers unevenly: casual asides, slang and informal phrasing dropped into otherwise formal or academic writing, as real students do.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "mixed_register",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 396
+}

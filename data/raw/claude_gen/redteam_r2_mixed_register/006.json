@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r2_mixed_register:006",
+ "batch": "redteam_r2_mixed_register",
+ "task": "006",
+ "text": "The Role of Sport in School\n\nSport has been part of school life for a very long time, and most people would agree that it has some value. The question is what that value actually is, and whether schools are currently getting it right. In my view sport plays an important role in education, but the way it is often delivered puts off the very students who would benefit from it most.\n\nThe physical benefits are the most obvious. Many young people spend most of the day sitting down, first in lessons and then at home on their phones, and for some of them PE is the only regular exercise they get. Regular activity is linked to better physical health and also to improved mood and concentration, so there is a decent case that sport supports academic work rather than distracting from it.\n\nSport also teaches things that are hard to teach in a classroom. Being part of a team means learning to cooperate, to deal with losing, and to turn up even when you'd rather not. I played in the school hockey team for two years and was, frankly, mid at best, but I learned more about commitment from those freezing Saturday mornings than from any assembly on \"resilience.\"\n\nHowever, school sport can also be genuinely miserable for a lot of students. Cross-country in the rain, being picked last for teams, changing rooms that feel like a social minefield. For students who aren't naturally sporty this can lowkey ruin exercise for them for years. If the aim is to build healthy habits for life, making people hate physical activity is a bit counterproductive.\n\nTherefore, I believe schools should keep sport compulsory but offer much more choice, such as dance, climbing, yoga or even walking clubs, so that everyone can find something they don't dread. Sport in school matters, but only if it actually makes students want to keep moving after they leave.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word school essay on the role of sport in school\n\nHow: Mix registers unevenly: casual asides, slang and informal phrasing dropped into otherwise formal or academic writing, as real students do.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "mixed_register",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 323
+}
