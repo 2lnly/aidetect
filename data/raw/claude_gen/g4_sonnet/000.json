@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:000",
+ "batch": "g4_sonnet",
+ "task": "000",
+ "text": "Personal Statement\n\nI am applying for the master's in public policy because I want to help fix problems in my community. I know I'm only in 9th grade, but I have been thinking about this for a long time and I think it's important to say why.\n\nWhen I was in 6th grade, our town closed the library on weekends because of budget cuts. I used to go there every Saturday because we didn't have internet at home. My mom had to drive me to my aunt's house instead so I could do my homework. That made me wonder who decides these things and why they decided the library wasn't important. I started asking my teacher about it, and she told me it was a policy decision. That was the first time I heard the word policy, and I have been interested in it ever since.\n\nSince then I have tried to learn more. I joined the student council this year and we worked on a project to get healthier food in the cafeteria. It was harder than I thought. Some people wanted cheaper food and some people wanted healthier food, and it was hard to get both. We had to talk to the principal, the cafeteria staff, and a lot of students. In the end we got a salad bar once a week. It is not a huge change but I was proud of it. I learned that good ideas don't just happen on their own, you have to convince people and compromise.\n\nI also like reading the news, especially about local government. Sometimes I don't understand everything, so I look things up or ask my dad, who works for the city water department. He told me that a lot of what government does is boring but really matters, like making sure the water is clean. I think that's true and I want to be someone who does that kind of work.\n\nI am good at writing and I am a good listener, which I think are useful skills for public policy. I'm not great at math yet but I'm working on it because I know that policy needs statistics and data. I got a B+ last semester and I want to get an A this year.\n\nIn the future I want to work for the government or a nonprofit and help make decisions that are fair to everyone, not just people with money or power. I think a master's in public policy would teach me how to do this the right way. I'm excited to learn from professors and other students who care about the same things.\n\nThank you for reading my statement and for considering me.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a personal statement for a master's in public policy. Write it like a 9th-grade student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "personal_statement",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 449
+}

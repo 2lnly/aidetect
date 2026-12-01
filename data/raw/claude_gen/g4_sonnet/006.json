@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:006",
+ "batch": "g4_sonnet",
+ "task": "006",
+ "text": "I'd be happy to help with this! Since I don't know the names or details, I've written a speech with placeholders you can swap out. Feel free to tell me more about the couple and I can personalize it.\n\n---\n\n**Wedding Speech**\n\nGood evening, everyone.\n\nFor those who don't know me, I'm [Your Name], and I have had the honour of being [Friend's Name]'s friend for [number] years. When they asked me to say a few words tonight, I was thrilled. Then I was terrified. Then I remembered that everyone here has already had a drink, so I think I'm safe.\n\nI want to start by telling you what [Friend's Name] is like. They are one of the most loyal, funny, and generous people I know. They're the friend who shows up with soup when you're sick, who remembers your birthday without a reminder, and who will tell you the truth even when you'd rather they didn't.\n\nBut I have to be honest: for a long time, I wasn't sure [Friend's Name] would find someone who could keep up with them. And then [Partner's Name] came along.\n\nI remember the first time [Friend's Name] talked about [Partner's Name]. They tried to play it cool, but I could hear it in their voice immediately. Something had changed. They were happier, calmer, and smiling at their phone like a teenager.\n\n[Partner's Name], you are kind, thoughtful, and patient. You make my friend laugh, and you make them better. Watching the two of you together, it's clear that you're not just in love, you're a team.\n\nMarriage isn't about finding someone perfect. It's about finding someone you'd choose again, on good days and bad ones, when life is easy and when it isn't. You two have already shown that you can do that.\n\nSo please, everyone, raise your glasses.\n\nTo [Friend's Name] and [Partner's Name]: may your home be full of laughter, your table be full of friends, and your love grow stronger every year.\n\nCheers!\n\n---\n\nIf you share a few real stories, how they met, or inside jokes, I can make it more personal and adjust the length and tone.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a speech for a friend's wedding.",
+ "inputs": null,
+ "genre": "speech",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 359
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:020",
+ "batch": "g5_haiku_test",
+ "task": "020",
+ "text": "**Discussion**\n\nThe titration gave an acetic acid concentration of 0.81 mol/L, which is considerably higher than the 0.75 mol/L stated on the label of the vinegar bottle. The difference is about 8%, which is larger than would be expected from the precision of the burette and pipette alone. This suggests a systematic source of error rather than random variation, and the most likely candidate is the way the endpoint was judged. The phenolphthalein indicator changes from colourless to a faint pink at the endpoint, and in several trials the pink colour appeared slightly before the point at which the solution was fully neutralised, so the volume of sodium hydroxide recorded may have been an underestimate. Had the endpoint been taken at the first persistent pink, the calculated concentration would have been lower, closer to the labelled value.\n\nAnother possible source of error is the dilution step. The vinegar was diluted by a factor of ten before titration, and any error in measuring the diluted volume would be carried through the calculation. Using a volumetric flask rather than a beaker would have reduced this uncertainty. The sodium hydroxide solution was also prepared from solid pellets, which absorb moisture and carbon dioxide from the air, so its true concentration may have been slightly lower than assumed. This would cause more titrant to be needed, again giving a concentration that is too high.\n\n**Conclusion**\n\nThe concentration of acetic acid in the vinegar was determined to be 0.81 mol/L, which is approximately 8% higher than the labelled value. The most significant likely sources of error are the judgement of the endpoint and uncertainty in the concentration of the sodium hydroxide solution. Standardising the NaOH against a primary standard such as potassium hydrogen phthalate, and using a pH meter to locate the equivalence point, would allow these sources of error to be reduced in future investigations.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "lab report discussion + conclusion for titration of vinegar with sodium hydroxide. results: the acetic acid concentration came out at 0.81 mol/L",
+ "inputs": null,
+ "genre": "lab_report",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 311
+}

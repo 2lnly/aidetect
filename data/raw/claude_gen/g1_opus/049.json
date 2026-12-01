@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_opus:049",
+ "batch": "g1_opus",
+ "task": "049",
+ "text": "Dear [Hiring Manager's name],\n\nFor the past three years I've worked as a logistics coordinator at [Current Company], a food wholesaler that supplies around 400 restaurants and shops across [region]. It isn't a data job on paper. In practice, I've become the person people come to when a number in a report doesn't look right, and I'd like that to be the main part of my work rather than something I do on the side. That's why I'm applying for the Junior Data Analyst position at [Company].\n\nThe project I'm proudest of started with a complaint. Our late-delivery rate had crept up to about 12%, and the general feeling in the office was that drivers were taking too long on their routes. All I had to begin with were exports from our order system, so I learned enough SQL to query the database directly, with some patient help from our IT contractor. Once I matched order times against the depot's loading logs, the picture changed. Most of the late deliveries traced back to one depot on Tuesdays and Thursdays, when two large customers' orders overlapped and the vans left late. The drivers weren't slow. They were starting behind. We moved one customer's loading window, and within two months the late rate was down to around 5%.\n\nThat project is what pushed me to study properly. I've since completed [course or certificate], and I use SQL, Excel (Power Query in particular) and Power BI every week, including for a delivery performance report our managers now rely on. I'm learning Python with pandas and have already used it to automate two reports that used to eat most of my Monday mornings.\n\nI don't have a statistics degree, and there's plenty I still need to learn. What I can offer is experience with messy, real-world data and with explaining what it means to people who don't care about the query, only about what they should do next. Most of the managers I work with want the answer in one sentence. I've learned how to give them that without hiding the caveats.\n\n[A sentence or two on why this company: something specific from the job ad or their work that connects to your experience.]\n\nI'd welcome the chance to talk about the role, and I'm happy to bring examples of my reports or walk through the delivery analysis in more detail.\n\nKind regards,\n[Your name]\n[Email] | [Phone] | [LinkedIn]\n\n---\n\nI've written this for someone moving into data from another field. If your background is different, for example you're a recent graduate, let me know and I'll rework it around your own experience.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a cover letter for a junior data analyst position. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 440
+}

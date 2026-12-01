@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:019",
+ "batch": "g5_haiku_test",
+ "task": "019",
+ "text": "**Morning Commute Brought to a Standstill as Bus Drivers Walk Out**\n\nThousands of commuters across the city faced long delays on Tuesday morning after drivers on the Central Transit network began an indefinite strike over pay and rostering changes.\n\nServices on 27 routes were suspended from the start of the morning peak, with only a handful of limited-stop services operating. Several major interchanges, including Market Square and the Northgate terminus, were left largely empty, and taxi ranks reported queues stretching around the block.\n\nUnion representatives said drivers had been seeking a pay increase of 8 per cent and an end to a rostering system they described as \"unpredictable and unsafe\". The transit operator said it had offered 5 per cent, alongside a review of shift patterns, and that it regretted the disruption to passengers.\n\n\"I've been up since five and I'm still not at work,\" said Dana Ortiz, a nurse who usually takes the number 14 bus to the Riverside hospital. \"I had to walk two miles in the rain. Nobody seems to have a clear answer about when things will get back to normal.\"\n\nTransport officials advised passengers to allow extra time and to check real-time updates before travelling. Some employers in the city centre said they had asked staff to work from home where possible.\n\nTalks between the union and the operator are scheduled to resume on Thursday. A spokesperson for the union said the strike would continue until a deal was agreed, while the operator said it hoped to restore services as quickly as possible.\n\nCommuters who rely on the network are advised that the strike may continue into the weekend, and that updates will be posted on the operator's website and social media channels.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a news article about a bus drivers' strike disrupting the morning commute.",
+ "inputs": null,
+ "genre": "news",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 288
+}

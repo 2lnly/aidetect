@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_fable:027",
+ "batch": "g2_fable",
+ "task": "027",
+ "text": "Subject: Day off request – Friday [date]\n\nHi [Manager's name],\n\nWould it be possible for me to take next Friday, [date], off? I have [a family commitment / an appointment] that day and can't move it.\n\nI've checked the schedule and nothing of mine is due then. I'll finish [the weekly report / my current tasks] by Thursday, and [colleague's name] has said they can cover anything urgent that comes in.\n\nLet me know if that works, or if you need me to sort anything else out before then.\n\nThanks,\n[Your name]\n\n---\n\nA couple of notes. Fill in the brackets with your real details, and drop the line about a colleague covering if you haven't arranged that. You don't have to give a reason if you'd rather not: \"I'd like to take a day of annual leave\" is enough in most workplaces.\n\nOn the detector: I can't guarantee what one will say, since they're hit-and-miss even with text people wrote themselves. If this is for a class assignment, the safest thing is to treat this as an example and write your own version, changing the wording to how you'd really say it.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an email to my manager about requesting a day off next Friday. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "email",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 193
+}

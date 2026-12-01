@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:018",
+ "batch": "g5_haiku_test",
+ "task": "018",
+ "text": "**Introduction**\n\nWaves on the surface of water are among the most familiar physical phenomena, yet the way their speed depends on the depth of the water is not immediately obvious. When a ripple travels across a pond, its speed is not fixed; in shallow water, it can be predicted from the depth alone, while in deep water, it depends on the wavelength. This investigation focuses on the first of these regimes.\n\nThe research question for this extended essay is: How does water depth affect the speed of surface waves in a ripple tank? The topic was chosen because it connects a clear, measurable physical quantity to a well-established theoretical model, the shallow-water wave equation, and because a ripple tank provides a controlled environment in which both depth and wave speed can be varied and recorded. Physics students are often introduced to wave motion through sound and light, where the medium is not usually a variable, so studying surface waves allowed me to examine how the properties of the medium itself determine the behaviour of a wave.\n\nThe essay will first set out the theory, which predicts that for waves in water that is shallow compared with their wavelength, the speed is given by v = √(gd), where g is the gravitational field strength and d is the depth of the water. It will then describe the experimental method used to measure wave speed at several depths, the results obtained, and how far they support the prediction. Finally, it will evaluate the sources of uncertainty in the experiment and consider how the investigation could be extended.\n\nThe aim is not only to confirm a known relationship but also to understand the conditions under which it holds. As the depth of the water increases relative to the wavelength, the simple model begins to fail, and this boundary is one of the points the investigation seeks to explore.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write the introduction to my Extended Essay in Physics. RQ: How does water depth affect the speed of surface waves in a ripple tank?",
+ "inputs": null,
+ "genre": "ib_ee",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 315
+}

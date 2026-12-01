@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:001",
+ "batch": "g4_sonnet",
+ "task": "001",
+ "text": "# Student Sleep and Phone Use: Survey Report\n\n## Overview\n\nThis report summarises the results of a survey of 120 students about their sleep habits on school nights and the role phones play in them.\n\n## Key Findings\n\n**Most students are not getting enough sleep.** Of the 120 students surveyed, 64% (about 77 students) reported sleeping fewer than 7 hours on school nights. This is below the 8 to 10 hours generally recommended for teenagers.\n\n**Phones in bed are the main reason.** When asked why they went to sleep late, students most often pointed to using their phones in bed, whether scrolling social media, watching videos, or messaging friends.\n\n**Possible link to morning performance.** There are signs that tired students may be doing worse in morning classes, with lower grades reported in those periods. This survey was not designed to prove a link, so the connection should be treated as a possibility that needs further checking, for example by comparing actual grade data with sleep reports.\n\n## Limitations\n\n- The survey relied on self-reported sleep times, which may not be accurate.\n- The grade pattern is a suggestion only, not a confirmed result.\n- With 120 respondents, the findings may not represent all students.\n\n## Recommendation\n\nBased on these results, we recommend a **no-phones-after-10pm** guideline for school nights. Implementation could include parent involvement, a charging spot outside the bedroom, and a short awareness campaign explaining how sleep affects concentration and grades. A follow-up survey after a few months would show whether sleep times improve.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "can you write a short report from my notes?\n- survey of 120 students\n- 64% sleep under 7 hours on school nights\n- phones in bed main reason\n- lower grades in morning classes?\n- recommend: no phones after 10",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 254
+}

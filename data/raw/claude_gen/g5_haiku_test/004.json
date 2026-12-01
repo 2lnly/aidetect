@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:004",
+ "batch": "g5_haiku_test",
+ "task": "004",
+ "text": "## Introduction\n\nEnzymes are biological catalysts, meaning they speed up chemical reactions in living organisms without being used up in the process. One enzyme that is commonly studied in school laboratories is catalase, which breaks down hydrogen peroxide (H₂O₂) into water and oxygen. Because the reaction produces oxygen gas, its rate can be measured fairly easily, which makes catalase a useful model for investigating how environmental factors affect enzyme activity.\n\nTemperature is one of the most important of these factors. As temperature increases, the molecules involved in a reaction move faster, so they collide more often and with greater energy. This increases the rate of reaction. However, enzymes are proteins, and at high temperatures their structure begins to break down through denaturation. The active site changes shape, so the substrate no longer fits, and the rate of reaction falls. Most human enzymes work best at around body temperature, and the optimum temperature for catalase is generally found to be close to 37 °C.\n\nBased on this, the hypothesis for this investigation is that the rate of catalase activity will increase as temperature rises up to 40 °C, after which it will fall as the enzyme begins to denature. This prediction is based on the balance between increased kinetic energy and the loss of the enzyme's tertiary structure at higher temperatures. The experiment will measure the volume of oxygen produced over a fixed time at a range of temperatures in order to test this prediction.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "can you write an intro for my bio lab report from my notes?\n- enzymes = biological catalysts\n- catalase breaks down H2O2\n- temp affects rate - collisions, denaturation\n- optimum around 37C\n- hypothesis: rate up to 40C then falls",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 244
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:029",
+ "batch": "g5_haiku_test",
+ "task": "029",
+ "text": "**Museum Returns Ceremonial Artefacts to Their Country of Origin**\n\nA national museum has agreed to return a collection of 14 ceremonial objects to the country they were taken from more than a century ago, in a transfer officials described as the largest of its kind this year.\n\nThe objects, which include carved wooden masks, a ceremonial drum and several beaded textiles, were acquired between 1890 and 1920 through colonial-era trade and military expeditions. Museum records show that the acquisitions were poorly documented, and a review carried out over the past three years concluded that most had been removed without the consent of the communities who made and used them.\n\nThe transfer was formally agreed at a ceremony on Monday, attended by representatives of the receiving country's culture ministry and by elders from the community whose ancestors made the masks. Several of the speakers said the return was long overdue.\n\n\"These objects were never meant to sit behind glass,\" said Adaeze Nwosu, a community spokesperson who attended the ceremony. \"They belong to people who still sing the songs and tell the stories that go with them. Bringing them home is an act of repair, and we are grateful to everyone who made it possible.\"\n\nThe museum's director said the institution had accepted that the collection was obtained unfairly and that it wanted to build more equitable partnerships with source communities. Curators will remain involved in the handover and will provide documentation of each object's history.\n\nThe objects are expected to be shipped in the coming months, with the first consignment due to arrive in the capital by the spring. The receiving country plans to display some of them in a new cultural centre and to make others available for community use.\n\nCampaigners welcomed the decision but said more needed to be done. Dozens of similar requests from other countries remain under review, and critics argue that museums should move faster to publish their collection records and respond to claims.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a news article about a museum returning artefacts to their country of origin.",
+ "inputs": null,
+ "genre": "news",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 328
+}

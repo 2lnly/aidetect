@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:005",
+ "batch": "g4_sonnet",
+ "task": "005",
+ "text": "# I Quit Sugar for 30 Days. Here's What Happened.\n\nA month ago I decided to cut sugar completely, mostly out of curiosity. I wanted to know whether the \"you'll feel amazing\" claims were real or just wellness-influencer talk. Thirty days later, I have thoughts.\n\n## Week 1: The Rough Part\n\nNobody warns you how bad the first week is. I had headaches from day two, a dull, annoying kind that painkillers only half fixed. And the cravings were intense. Around 3pm every day my brain would start negotiating: *just one biscuit, nobody will know.* I'd never realised how much of my day was built around small sugary rewards.\n\nI got through it by keeping fruit and nuts nearby and drinking a lot of water. It wasn't fun, but it passed.\n\n## Week 2: Things Start to Turn\n\nSomewhere around day 8 or 9 the headaches faded, and by week two I noticed I had more energy. The 3pm slump, which I'd always blamed on work, mostly disappeared. I wasn't bouncing off the walls, but I felt steadier, without the highs and crashes.\n\n## The Rest of the Month\n\nMy skin seemed better, though I want to be careful here. It might have been the sugar, or it might have been drinking more water, or it might be wishful thinking. I'd call it a maybe, but my face did look calmer by the end.\n\nI also started noticing how much sugar is hidden in things I'd never have guessed: pasta sauce, bread, salad dressing, yoghurt. Reading labels became a habit.\n\n## Would I Do It Again?\n\nYes, but not in such a strict way. Cutting out everything made social situations awkward, and I missed enjoying a slice of cake at a birthday without feeling like I was failing a test. Next time I'd aim for cutting back on added sugar most of the time and leaving room for treats now and then.\n\nIf you're thinking about trying it, expect a tough first week, and then it gets a lot easier.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "can you write a blog post from my notes?\n- tried no sugar for 30 days\n- first week headaches, cravings\n- week 2 more energy\n- skin better?\n- would do again but not so strict",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 340
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:005",
+ "batch": "g5_haiku_test",
+ "task": "005",
+ "text": "## CAS Reflection: Volunteering at the Animal Shelter\n\nI signed up to volunteer at the animal shelter on the Tuesday after half-term, mainly because my sister had been going for a year and kept sending me photos of dogs. I thought it would be a nice thing to do on weekends, something to break up revision. I did not expect it to be one of the most emotionally tiring things I have ever done, or one of the most rewarding.\n\nMy main role was walking dogs and cleaning kennels, which sounds simple. In practice, a lot of the dogs arrive frightened, some have been mistreated, and getting them to trust you takes patience. The first time I took out a terrier named Biscuit, he pulled so hard on the lead that I nearly went face first into the car park. Over the next few weeks he got calmer, and I started to understand that the walks were less about exercise and more about giving the dogs somewhere to feel safe. That was a big realisation for me.\n\nAnother thing I learned was about responsibility. The staff are incredibly organised. Every animal has a card with its feeding times, medication, behaviour notes and vaccination history, and they expect volunteers to follow it exactly. At first I found this a bit much, but I came to see why it matters: one volunteer who gives the wrong food or skips a tablet can cause real harm. It taught me to take small details seriously.\n\nI also had to deal with things I found hard. In my fourth week, a dog I had been walking regularly was moved to a foster home, and I found out afterwards that he had been rehomed and was doing well. I was relieved, but I also felt strangely sad, as if I had lost something. My supervisor, Mrs Adeyemi, talked me through it and said that feeling this way is part of working with animals, and that it doesn't mean you're doing it wrong.\n\nLooking back, the shelter has helped me develop empathy, patience and a sense of commitment that I would not have built in the classroom. It has also made me more aware of how many animals need help in my area. I plan to keep volunteering through the summer and I'm thinking about whether I could help with the weekend education sessions for younger children, which is something I'd like to try next.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a CAS reflection about volunteering at an animal shelter.",
+ "inputs": null,
+ "genre": "cas",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 408
+}

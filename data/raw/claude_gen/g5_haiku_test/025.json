@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:025",
+ "batch": "g5_haiku_test",
+ "task": "025",
+ "text": "Ladies and gentlemen, friends and colleagues,\n\nWelcome to this year's Volunteer Awards. I want to start by saying thank you, because that is what this evening is really about.\n\nEvery year we hold this ceremony and every year I am struck by the same thing. The people we honour tonight did not do what they did for applause or for a certificate. They did it because they saw something that needed doing and they decided to be the ones to do it. That is a choice, made again and again, often on days when nobody would have blamed them for staying at home.\n\nSome of our honourees have been with us for decades. They have driven minibuses to the seaside, run the Tuesday lunch club, and kept the food bank shelves stocked through more winters than I care to count. Others are newer to us, young people who came in a few years ago looking for something to do and stayed because they found out how much they were needed. Whether you have been volunteering for forty years or four months, you have made a difference to someone in this town.\n\nI also want to acknowledge the volunteers who are not here tonight. Many of them would be embarrassed to be singled out, and some are working right now, on a Saturday, while we are gathered here. They are part of this too.\n\nSo as we move through the awards, I invite you to take a moment to look around the room. These are your neighbours, your friends, your colleagues. And they show us every day what it looks like to care about the place we share.\n\nThank you, all of you, for your generosity, your patience and your persistence. Please join me in congratulating this year's honourees.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a speech for an award ceremony for volunteers.",
+ "inputs": null,
+ "genre": "speech",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 298
+}

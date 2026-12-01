@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_opus:028",
+ "batch": "g2_opus",
+ "task": "028",
+ "text": "# Student Sleep Habits: Survey Report\n\n## Purpose\n\nThis report summarises the results of a survey on the sleep habits of students during the school week, looks at the main cause of short sleep, and makes one recommendation.\n\n## Method\n\nA survey was given to 120 students. It asked how many hours they usually sleep on school nights and what most often keeps them awake.\n\n## Findings\n\n**Most students are not getting enough sleep.** 64% of respondents (about 77 students) reported sleeping less than 7 hours on school nights. Health guidelines suggest that teenagers need roughly 8–10 hours, so a majority of the group is falling well short.\n\n**Phones are the main cause.** The most common reason students gave for going to sleep late was using their phone in bed: scrolling social media, messaging friends or watching videos. Screen use late at night delays sleep in two ways. It keeps the brain alert, and the light from the screen can interfere with the body's natural sleep signals.\n\n**There may be an effect on morning classes.** There is some indication that students who sleep less are getting lower grades in morning lessons. This hasn't been confirmed, though. The survey did not collect grade data directly, so this should be treated as a possible link worth investigating rather than a firm finding.\n\n## Recommendation\n\nStudents should stop using phones after 10 p.m. on school nights. Practical ways to support this could include:\n\n- charging phones outside the bedroom overnight\n- using the phone's built-in \"downtime\" or \"bedtime\" settings\n- the school sharing information with parents about the survey results\n\n## Conclusion\n\nMost of the students surveyed are sleeping less than 7 hours on school nights, and phone use in bed is the main reason. A \"no phones after 10\" rule is a simple, low-cost step that could help students get more sleep. A follow-up study comparing sleep hours with actual grades in morning classes would show whether better sleep leads to better results.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "can you write a short report from my notes?\n- survey of 120 students\n- 64% sleep under 7 hours on school nights\n- phones in bed main reason\n- lower grades in morning classes?\n- recommend: no phones after 10",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 331
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:002",
+ "batch": "g4_sonnet",
+ "task": "002",
+ "text": "## Discussion\n\nSo, the results were pretty much what we expected: our heart rates went up a lot when we exercised. On average, resting heart rate was 72 bpm and after exercise it jumped to 128 bpm, which is an increase of 56 bpm, or about 78%. That's a big jump for just a few minutes of activity.\n\nThe reason this happens is that your muscles need more oxygen and energy when you're working harder. To get that oxygen to them, your heart has to pump faster and push more blood around the body. Your brain picks up on things like rising carbon dioxide levels and signals the heart to speed up. So a faster heart rate is basically your body's way of keeping up with demand.\n\nOur numbers line up with what you'd expect for healthy young people. A resting rate of 72 bpm is normal, and 128 bpm after moderate exercise is reasonable, since it's well under the maximum heart rate for our age group (roughly 200 bpm).\n\nThat said, there are a few things that could have thrown off our results. First, we measured pulse by hand, which isn't super precise. It's easy to miscount beats or lose track, especially when someone's still out of breath. Second, the exercise wasn't exactly the same for everyone, since people have different fitness levels and some probably pushed harder than others. Third, the time between stopping exercise and taking the measurement may have varied, and heart rate starts dropping pretty quickly once you stop. Finally, our sample size was small, so one or two unusual results could have affected the average.\n\nIf we did this again, we'd use a heart rate monitor, fix the exercise time and intensity, and test more people. It would also be interesting to compare students who exercise regularly with those who don't, since fitter people tend to have lower resting heart rates and recover faster.\n\nOverall, the experiment supports the idea that exercise increases heart rate, and it fits with what we know about how the body delivers oxygen to working muscles.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write the discussion section of a lab report on the effect of exercise on heart rate. Our results: heart rate rose from 72 to 128 bpm on average. Casual tone please.",
+ "inputs": null,
+ "genre": "lab_report",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 347
+}

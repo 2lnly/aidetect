@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_opus:053",
+ "batch": "g1_opus",
+ "task": "053",
+ "text": "**I Gave Up Sugar for a Month. Here's the Short Version.**\n\nThirty days, no added sugar. I expected to feel virtuous. For the first week, mostly, I felt awful.\n\nDays one to seven brought headaches that wouldn't quit and cravings that hit hardest in the evening, when I'd normally have something sweet with a cup of tea. I nearly caved twice.\n\nThen week two arrived and something shifted. I had more energy, and it lasted all day instead of spiking and crashing. That alone made the rough start worth it.\n\nBy the end of the month my skin seemed clearer, although I honestly can't say whether that was the sugar or just coincidence. I'm leaving that one as a question mark.\n\nWould I do it again? Yes, but not the same way. Being that strict turned every birthday and dinner out into a test of willpower. Next time I'll cut back hard on the obvious things, like sweets, fizzy drinks and desserts, without panicking over a spoonful of honey in my porridge.\n\nIf you're thinking about trying it, push through the first week. It really does get easier.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Here are my notes. Write a blog post from them, about 200 words.\n\n- tried no sugar for 30 days\n- first week headaches, cravings\n- week 2 more energy\n- skin better?\n- would do again but not so strict",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 188
+}

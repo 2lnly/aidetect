@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_opus:046",
+ "batch": "g1_opus",
+ "task": "046",
+ "text": "**Finally ditched my blade grinder. Here's my take after four months with a burr grinder.**\n\nOkay, quick context first. I make pour-over most mornings and a French press on weekends. For years I used a cheap blade grinder, and every cup was basically a gamble. Some of the grounds came out as dust, some were still half a bean, and my coffee always managed to taste muddy and bitter at the same time. I genuinely thought I was just bad at making coffee. Turns out the grinder was doing a lot of the damage.\n\nThe difference was obvious from the very first cup. Not in a \"my life has changed\" way, but you can actually taste stuff now. The Ethiopian beans I'd been buying because the bag said \"blueberry and jasmine\" finally tasted kind of fruity instead of just... brown. And because the grind is consistent, when I change something, like going a notch finer, I can actually tell what that did. That's honestly the biggest win for me. Coffee went from guesswork to something I can actually dial in.\n\nNow for the annoying parts, because there are a few.\n\nThe static. Oh man, the static. Grounds cling to the catch cup and then leap out all over the counter when you pull it out. Someone online suggested spritzing the beans with a tiny bit of water before grinding, and it helps a ton, but I felt ridiculous the first few times I did it. Now it's just part of the routine.\n\nIt's also louder than I expected. Not blender loud, but if someone's still asleep in the next room, they're going to know you're up.\n\nThere's a bit of retention too, meaning some of the last coffee stays inside the grinder. When I switch beans, I just grind a few grams and toss them to clear it out. Slightly wasteful, but whatever.\n\nCleaning is fine. It came with a little brush, and about once a month I pull the top burr out and give everything a proper going-over. Takes maybe ten minutes.\n\nSo would I recommend it? Yeah, if you drink coffee every day and you're using a blade grinder or pre-ground, this is the upgrade that'll make the biggest difference, way more than a fancy kettle or a new brewer. The one caveat is espresso. If that's mostly what you make, get something built specifically for it, because the steps on mine aren't fine enough to really dial in shots.\n\n**My rating: 4 out of 5.** It loses a point for the static, which is my daily nemesis.\n\n(If you tell me the actual model and how you brew, I can tweak the details so it matches your experience.)",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a review of a coffee grinder I bought a few months ago. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 451
+}

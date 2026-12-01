@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:017",
+ "batch": "g5_haiku_test",
+ "task": "017",
+ "text": "Dear Hiring Manager,\n\nI'd like to be considered for the Library Assistant role. I've spent most of my adult life around books, and I'm at the point now where I want my working days to be spent somewhere like this rather than behind a till.\n\nFor the last couple of years I've volunteered at our branch on Saturday mornings. The work is less glamorous than people imagine: returning trolleys of books to the right shelves, fixing damaged spines with tape that never quite lines up, and answering the same question about where the travel guides are about four times a morning. I've also run a children's story session once a month, which is the part I look forward to most. Watching a seven-year-old decide a book is either brilliant or boring, in about ten seconds, is a useful skill to have.\n\nI'm good with systems and I'm careful with detail. I've helped the branch tidy up its reservations list, which had some embarrassing duplicates in it, and I'm comfortable on the library catalogue and on the basic computer work that comes with the job. I'm not a techy person, but I'm not scared of new software either.\n\nI'm free most weekends and can usually manage the odd weekday evening. I'd be glad to talk about how I could help, and I'm happy to come in for a chat or a trial shift if that's useful.\n\nThanks for reading this.\n\nKind regards,\n\n[Your name]",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a cover letter for a library assistant position. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 243
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:003",
+ "batch": "g4_sonnet",
+ "task": "003",
+ "text": "# How to Start Running When You Hate Running\n\nI should say up front that I was the kid who faked cramps to get out of the school mile. For years I considered running a punishment people chose voluntarily, like eating plain tofu. So when I say you can learn to tolerate running, and maybe even like it, I'm saying it as someone who didn't believe it either.\n\nHere's what actually worked for me.\n\n## Go slower than you think you should\n\nThis is the big one. Most people who hate running are running too fast. They sprint out of the door, get winded in two minutes, and decide they're \"just not a runner.\" The pace you want is one where you could still talk in full sentences. If that feels embarrassingly slow, good. Walking pace with a bit of bounce is fine at the start.\n\n## Use walk breaks, and don't feel bad about them\n\nMy first \"runs\" were a minute of jogging and two minutes of walking, repeated for twenty minutes. That counts. Over a few weeks I flipped the ratio. There's nothing cheating about intervals, and plenty of experienced runners use them.\n\n## Make it small enough that you can't say no\n\nCommit to ten minutes. Not a 5K, not a training plan. If you hate it after ten minutes, you're allowed to stop. Usually you won't stop, because the worst part of running is the first five minutes and the door you have to walk out of.\n\n## Pick the time that works for your life\n\nI tried mornings because I read that serious people run at dawn. I lasted four days. Evening after work suited me much better. Run when you'll actually run.\n\n## Get shoes that fit, and nothing else\n\nYou don't need a watch or fancy leggings. But shoes that hurt will end your running career fast. If there's a running shop near you, go in and get fitted. It makes a real difference.\n\n## Give it distraction\n\nMusic helps, but I found podcasts even better. I started saving my favourite ones for run days, so now there's a small reward attached. Running with a friend works too, because it's hard to cancel on somebody who's waiting outside.\n\n## Expect the first few weeks to be bad\n\nYour lungs and legs adapt faster than your tendons and joints, so take rest days and don't add distance every week. Around week four or five, something shifted for me. A run felt just okay, and then, once, almost nice. That's when I realised I'd been doing it without dreading it.\n\nYou don't have to love it. You might just end up not hating it, and honestly that's enough to get the benefits. Start with ten minutes this week and see what happens.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a blog post about how to start running when you hate running. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "blog",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 467
+}

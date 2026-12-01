@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_opus:052",
+ "batch": "g1_opus",
+ "task": "052",
+ "text": "Alright, here's the answer, written chill like you asked but still hitting all the stuff that gets you the marks.\n\n---\n\nSo basically your immune system works in layers, and they kick in one after another when a pathogen (like a bacterium or virus) tries to get in.\n\n**Layer 1: keep it out in the first place.** Your skin is a tough physical barrier that most microbes just can't get through unless there's a cut. In your airways, mucus traps microbes and tiny hairs called cilia sweep it up and away. Stomach acid kills loads of the stuff you swallow, and tears and saliva contain an enzyme called lysozyme that breaks down bacterial cell walls.\n\n**Layer 2: the non-specific response.** If something does get in, your body reacts the same way whatever the pathogen is. Damaged cells release chemicals like histamine, which cause inflammation: blood vessels widen, more blood flows to the area, and more white blood cells turn up. Phagocytes (like neutrophils and macrophages) then engulf the pathogens by phagocytosis. They wrap around the pathogen and trap it in a vesicle, and then lysosomes fuse with it and release enzymes that digest it. Macrophages then show bits of the pathogen (its antigens) on their surface, which makes them antigen-presenting cells. This is the handover to the next layer.\n\n**Layer 3: the specific response.** This is the targeted bit. Helper T cells with receptors that match the presented antigen bind to it and get activated. They release chemicals called cytokines that activate B cells and cytotoxic T cells.\n\n- The B cell that matches the antigen divides loads (clonal selection and expansion) and turns into plasma cells, which pump out antibodies specific to that antigen. Antibodies clump pathogens together (agglutination), neutralise toxins, and tag pathogens so phagocytes can find and destroy them more easily.\n- Cytotoxic (killer) T cells go after your own body cells that have been infected by viruses and destroy them, for example by releasing perforin, which punches holes in the cell membrane.\n\n**Layer 4: memory.** After the infection is cleared, some B and T cells stick around as memory cells. If the same pathogen shows up again, they recognise it straight away, so the secondary response is way faster and produces way more antibodies. Usually you fight it off before you even feel ill. That's what immunity is, and it's also exactly how vaccines work.\n\n---\n\nQuick tip: in the actual exam, drop the casual bits (\"basically\", \"loads\") but keep the structure. Barriers → non-specific → specific → memory is a neat way to make sure you hit all 8 marks, and the key terms to get in are **phagocytosis, antigen, antigen-presenting cell, helper T cells, plasma cells, antibodies, cytotoxic T cells and memory cells**.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Answer this exam question: Explain the role of the immune system in fighting infection. (8 marks) keep it chill and informal",
+ "inputs": null,
+ "genre": "exam",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 459
+}

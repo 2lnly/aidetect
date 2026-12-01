@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_fable:049",
+ "batch": "g2_fable",
+ "task": "049",
+ "text": "Sure, here you go:\n\nIn 1919 Germany signed the Treaty of Versailles, and its terms caused anger that lasted for years. The war guilt clause made Germany accept the blame for the war, and reparations of £6.6 billion were demanded as compensation. Many Germans felt humiliated by this and called the treaty a \"diktat\", since it had been forced on their government with no real negotiation. Germany's economy was already weak, and the strain of reparations contributed to the hyperinflation of 1923, when money lost its value so quickly that savings became worthless. Although the economy later recovered, the bitterness remained, and Hitler took advantage of it. In his speeches he blamed the treaty for Germany's problems and promised to tear it up, a message that appealed to many people and helped him gain support.\n\nI kept it to your five points. If you have the essay question, tell me and I can add a sentence at the end that ties the paragraph to your argument.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "can you write a paragraph for my history essay from my notes?\n- Treaty of Versailles 1919\n- war guilt clause, reparations £6.6bn\n- Germans felt humiliated (\"diktat\")\n- economy weak, hyperinflation 1923\n- Hitler used it in speeches",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 166
+}

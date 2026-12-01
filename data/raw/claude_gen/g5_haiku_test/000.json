@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:000",
+ "batch": "g5_haiku_test",
+ "task": "000",
+ "text": "## CAS Reflection: Running the Bake Sale\n\nHonestly, when our form tutor first asked who wanted to help organise the charity bake sale, I put my hand up mostly because Priya had already put hers up and I didn't want to be the only one sitting there. I did not expect to end up being the person who had to ring the council about the table permits, which is a sentence I never thought I'd write.\n\nThe sale raised £412 for the local food bank, which I'm still a bit amazed by. We made a shared spreadsheet for who was baking what, and that went fine for about two days until people started putting \"biscuits (various)\" down as an entry. Lesson one: be specific. Lesson two: nobody wants to be the one who brings a tray of slightly burnt flapjacks, but somebody always does, and it's usually the person who is most embarrassed about it, which made it kind of sweet.\n\nThe part I'm most proud of was the morning setup. It rained, the gazebo we'd booked turned out to be a different size from what the website said, and we had about forty minutes before the doors opened. Instead of panicking, Marcus just started moving tables and everyone else sort of followed him. I think that was the first time I actually felt like part of a team rather than someone doing a task on a list.\n\nWhat I'd do differently: I'd ask for help earlier. I tried to sort out the float, the pricing and the change tin on my own, and by the afternoon I was stressed and snapping at people for no real reason. Next time I'll split the jobs up at the start and let other people own things.\n\nOverall it was one of the more satisfying things I've done this year. I got to practise planning, communicating with adults I didn't know, and dealing with things going wrong, which is basically what CAS is supposed to be about. I'd say the bake sale taught me more about myself than I expected, and not all of it was flattering, but I think that's the point.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a CAS reflection about organising a charity bake sale. Casual tone please.",
+ "inputs": null,
+ "genre": "cas",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 360
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:012",
+ "batch": "g5_haiku_test",
+ "task": "012",
+ "text": "Dear Hiring Manager,\n\nI am writing to apply for the position of Library Assistant. I have spent the last two years volunteering at my school library, where I have helped to shelve and organise books, support younger students with their reading choices and keep the lending system running smoothly during busy periods. This experience has given me a strong understanding of what a library needs to function well, and I would be glad to bring that commitment to your team.\n\nI am someone who takes organisation seriously. At school I have helped to reorganise the fiction section by genre and author, which made it much easier for students to find what they were looking for. I am also comfortable working with children. Helping younger pupils find books they enjoy has taught me patience, and I have found that the best way to encourage a reluctant reader is to listen first and recommend second.\n\nI am currently studying English Literature, and I think this gives me a good grounding in the kinds of texts and authors that many library users ask about. I enjoy reading widely and I am happy to talk about books with people of all ages.\n\nI am available to work weekends and would be able to commit to a regular schedule. I would welcome the chance to discuss how my experience and enthusiasm could support the library's work. Thank you for considering my application.\n\nYours sincerely,\n\n[Your name]",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "can you write a cover letter from my notes?\n- applying: library assistant\n- 2 yrs volunteering at school library\n- organised, good with kids\n- available weekends\n- studying English lit",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 241
+}

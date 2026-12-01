@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:002",
+ "batch": "g5_haiku_test",
+ "task": "002",
+ "text": "**Methodology**\n\nFor this investigation I wanted to find out what is actually behind the big swings in avocado prices, because I kept seeing news stories blaming one thing (usually the weather in Mexico) and I wasn't sure that was the whole story. My research question is: \"What explains the price volatility of avocados in recent years?\"\n\nI used secondary data. I got weekly wholesale price data for avocados from the USDA market reports, which are public, and I also looked at Mexican export figures and some Peru import numbers from trade databases. I chose secondary data because I don't have the time or the access to collect prices myself, and the USDA series goes back far enough to see the big spikes properly.\n\nThe main thing I did was take the weekly prices and look at how much they moved from one month to the next, so I could compare periods. I then lined that up against events I could find dates for, like the drought in Michoacán, the border closures in 2022 and the big shift in demand around the Super Bowl and Cinco de Mayo. I'm not doing anything super fancy statistically, mostly graphs and a bit of averaging, because my teacher said that's enough for a student IA and honestly it's what I can manage well.\n\nThere are limitations I know about. The USDA data is mostly US wholesale prices, so it doesn't show the full picture of what happens in Europe or the UK, and some weeks have gaps. Also I'm linking events and prices by timing, which doesn't prove cause. I tried to be careful about that in the evaluation, but I wanted to say it here too so it's clear what this method can and can't show.\n\nI think the method works for what the question asks, which is to explain the volatility and not to forecast it. If I had more time I'd want to look at futures contracts, because I think a lot of the short-term movement is speculation and not just supply.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write the methodology section of my IB Economics IA. Research question: \"What explains the price volatility of avocados in recent years?\" Write it like a sixth-form student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "ib_ia",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 341
+}

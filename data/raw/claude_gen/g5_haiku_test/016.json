@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:016",
+ "batch": "g5_haiku_test",
+ "task": "016",
+ "text": "Dear Hiring Manager,\n\nI'm applying for the marketing internship at your company because I'm really interested in how brands talk to people, and I think this role would let me learn a lot about it in a practical way. I'm a second-year marketing student at the university and I've been looking for something where I can actually use what I'm learning in lectures.\n\nSo far most of my experience has come from university projects and a few things outside class. Last semester my group ran a mock campaign for a local coffee roaster. We did the research, wrote the posts and made a short video, and we ended up presenting it to the actual owner, who said it was the most useful thing he'd seen all year (which was probably a bit generous but still nice to hear). I also run the social media for our student society, which has about 1,200 followers now. I learned a lot about what gets people to engage and what just gets scrolled past.\n\nI'm comfortable with the basics of most tools people use, like Canva, Google Analytics and the scheduling software on Hootsuite, and I'm keen to get better at them. I'm a fast learner and I don't mind being given feedback, which I think matters a lot in an internship.\n\nWhat I'd bring to your team is a willingness to get stuck in and a genuine curiosity about why some adverts work and others don't. I'd love the chance to show you what I can do and to learn from people who have done this for a long time.\n\nThank you for reading. I'd be really happy to talk more about my application whenever suits you.\n\nBest wishes,\n\n[Your name]",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a cover letter for a marketing intern position. make it sound like a college student wrote it",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 288
+}

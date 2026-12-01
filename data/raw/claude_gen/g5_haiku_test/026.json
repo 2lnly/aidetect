@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:026",
+ "batch": "g5_haiku_test",
+ "task": "026",
+ "text": "# Chess Tips for Beginners (From Someone Who Still Loses to His Dad)\n\nSo I started chess about a year ago, mainly because my IB group needed a break from the Theory of Knowledge essays and someone suggested a game. I'm not good. I'm still not good. But I've picked up a few things that actually helped, and I wish someone had told me earlier, so here they are.\n\n**Stop hanging your pieces.** This is the big one. When I started, most of my games were decided by somebody moving a piece to a square where it could be captured for free. Before every move, I now ask myself: \"if I move here, what can take it, and is it defended?\" It sounds basic, but it cut my losses by a lot.\n\n**Control the centre, but don't obsess about it.** Everyone online says to take the centre with pawns, and that's fine, but I found that the real value is in developing your pieces quickly. A knight on f3 and a bishop on c4 do more than a pawn that's pushed too far too early.\n\n**Castle early.** I used to leave my king in the middle for ages because I thought I'd attack with it. My king got checkmated in the middle of the board more times than I want to admit. Getting your king somewhere safe, usually by castling around move 5 to 10, gives you one less thing to worry about.\n\n**Learn three or four openings and actually understand them.** I don't mean memorising 20 moves. I mean knowing what each move is trying to do. I picked the Italian Game and the Queen's Gambit because they're common and the ideas are clear.\n\n**Play slower.** This is the hardest one for me. I used to rush, and I'd lose games I was winning. Now I try to spend at least thirty seconds before every move and check for threats.\n\nAnyway, that's where I'm at. My dad still beats me most of the time, but I'm getting closer, and I'd genuinely recommend chess to anyone who likes puzzles. If you've got a tip that's worked for you, let me know in the comments, I'm always open to learning more.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a blog post about beginner tips for chess. Write it like a IB Diploma student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "blog",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 370
+}

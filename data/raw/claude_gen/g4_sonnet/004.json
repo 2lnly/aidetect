@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:004",
+ "batch": "g4_sonnet",
+ "task": "004",
+ "text": "**Budget phone review after a few months: honestly pretty solid**\n\nSo I picked up a budget phone a few months back (around $180) and figured it was time for an honest review now that the honeymoon phase is over.\n\n**The good stuff**\n\nBattery life is the real winner here. I can easily get through a full day and a half with normal use, and sometimes two days if I'm not watching a ton of videos. After my last phone, which died by 4pm, this feels like magic.\n\nThe screen is also better than it has any right to be at this price. It's bright enough outdoors, colours look decent, and it's smooth enough for scrolling. Not amazing, but I never think \"ugh, this screen is bad.\"\n\nDay to day it's fast enough. Messaging, maps, music, social media, all fine. No complaints there.\n\n**The meh stuff**\n\nThe camera is okay in good light and kind of rough in the dark. Night photos come out blurry and a bit grainy, so don't expect to take great pics at a concert. Daytime shots are totally fine for posting.\n\nGaming is hit or miss. Casual games run no problem, but anything heavier stutters. If you play a lot of demanding stuff, this isn't the phone for you.\n\nIt came with some bloatware that I had to delete or disable, which was annoying. And the speaker is pretty tinny, so I just use headphones.\n\n**Software**\n\nUpdates have been slow. It's had one security patch since I got it, which isn't great, but I'm not really worried about it for what I use it for.\n\n**Verdict**\n\nIf you want a phone that does the basics well, lasts all day, and doesn't cost a fortune, it's a great buy. If you care a lot about camera quality or gaming, spend a bit more. For me, 4 out of 5 stars. I'd buy it again.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a review of a budget smartphone I bought a few months ago. keep it chill and informal",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 317
+}

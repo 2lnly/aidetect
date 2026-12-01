@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:021",
+ "batch": "g5_haiku_test",
+ "task": "021",
+ "text": "Reflection: Working on the Climate Group Project\n\nWhen our teacher put us into groups for the climate project, I was pleased to be with people I'd worked with before. Two of them were reliable and enthusiastic, and the third, Tom, I didn't know very well. That turned out to be the problem. Tom never replied to any of the messages in our group chat, and after the first week he had not contributed a single thing to the shared work.\n\nAt first I tried to be understanding. I assumed he was busy, or that he'd had a bad week. But as the deadline got closer it became obvious that the rest of us would have to cover his section, and I ended up doing most of the slides myself. I was frustrated, and I'll be honest, I was also a bit annoyed that I'd ended up doing more than my share without anyone else really noticing.\n\nWhat I learned from this is that waiting too long to raise a problem makes it harder to fix. I should have talked to Tom or to our teacher a lot earlier, instead of hoping he would come round by himself. I also learned that setting deadlines for individual tasks, rather than just one big deadline at the end, would have made it clearer very early on that something was wrong.\n\nLooking back, I think the best change for next time would be to use a shared document from the start, so everyone can see what has been done and what still needs doing. A weekly check-in, even a short one, would also help people stay accountable without anyone having to chase them. I'd suggest this to the group if we work together again.\n\nThe project itself went well, and our final presentation on local flood risk got good feedback. But I would have preferred to share the load more fairly, and I think that is something I can do better at in future teamwork.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Turn these notes into a reflection:\n\n- group project on climate\n- one member never replied\n- I ended up doing slides\n- learned to set deadlines early\n- next time: shared doc + weekly check-in",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 331
+}

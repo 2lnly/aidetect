@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:011",
+ "batch": "g5_haiku_test",
+ "task": "011",
+ "text": "Reflection: Tutoring Younger Students in Maths\n\nBefore this term I would have said that I wasn't a \"maths person\". I got through GCSEs without much trouble, but I always felt that I was following rules rather than understanding why they worked. When the sixth form put out a call for volunteers to tutor Year 5 pupils at the primary school across the road, I signed up mostly because I wanted to be useful and I thought it would look good on an application. I did not expect it to change how I think about maths, or about teaching.\n\nThe sessions ran every Thursday after school for eight weeks, in small groups of three or four. My first session was a disaster. I had prepared a worksheet on fractions and I went straight into explaining the procedure for finding common denominators. Within ten minutes two of the children had stopped listening and the third was drawing on her hand. I realised I had been explaining the method the way I had been taught it, not the way they needed to hear it.\n\nAfter that I changed my approach. I started using objects, like coloured counters and paper strips, and I asked the children to explain their thinking before I showed them anything. The difference was striking. One boy, Kofi, had been convinced that one half was smaller than one third because \"two is more than three\" was how he understood fractions. When he cut a paper strip into halves and thirds and laid them side by side, he saw it for himself, and his face lit up. I learned more about my own understanding in that moment than I had in months of revision.\n\nThe reflection that has stayed with me most is about patience. I am used to being the person who gets things quickly, and I often jumped in to correct mistakes before the child had finished thinking. Slowing down made me notice how much reasoning children do on their own, even when it leads them to the wrong answer. Mistakes, I now think, are often the most useful information a teacher can get.\n\nFor my environmental science portfolio, this experience connects to the idea of community engagement and sustainable action in education, since it is about building capacity in the local area. For me, it has been a reminder that understanding a subject is different from being able to do it, and that the best way to find out which one you have is to try to explain it to someone else.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a reflection for my environmental science portfolio about tutoring younger students in maths.",
+ "inputs": null,
+ "genre": "reflection",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 424
+}

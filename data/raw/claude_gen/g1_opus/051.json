@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_opus:051",
+ "batch": "g1_opus",
+ "task": "051",
+ "text": "As Figure [X] shows, footfall was greatest at the market square, where 412 people were counted during the ten-minute sampling period, and it generally declined at sites progressively further from the town centre. This pattern of distance decay reflects the market square's role as the most accessible and commercially active part of the town, where shops and services cluster and attract the largest number of pedestrians. The one site that clearly did not follow this trend was Site 6, which recorded a higher count than its distance from the centre would suggest. Its location next to the railway station is the most likely explanation, as commuters and visitors passing between trains and the town would add a flow of pedestrians unrelated to the shops nearby. It is also possible that the count happened to coincide with a train arrival, briefly inflating the figure, so repeating the count at different times of day would show whether this anomaly is consistent or a one-off. Taken together, the results offer partial support for the Burgess concentric zone model. The overall decline in footfall with distance fits the model's idea of a dominant central business district surrounded by less intensively used zones, but the Site 6 anomaly shows that the town's structure is also shaped by transport links, which the Burgess model, with its assumption of a single centre, does not take into account.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Turn these notes into a paragraph for my geography IA:\n\n- footfall counts at 8 sites\n- highest at market square (412/10min)\n- drops with distance from centre\n- anomaly site 6 near station\n- supports Burgess model partly",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 230
+}

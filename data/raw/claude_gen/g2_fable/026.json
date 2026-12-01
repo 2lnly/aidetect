@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g2_fable:026",
+ "batch": "g2_fable",
+ "task": "026",
+ "text": "Here's a short opening speech you can use. I should say up front that I can't promise how any detector will score it, because those tools are inconsistent and sometimes flag writing by real people. Your best protection is to make it yours: change the brackets to real details from your school, read it aloud, and reword any line that doesn't sound like something you'd say.\n\n---\n\nGood morning, everyone!\n\nCan the people at the back hear me? Good. If you can't, wave, and I'll shout.\n\nWelcome to Sports Day [year]. Look at that sky. Last year we did the relay in the rain and [Mr. Hughes] lost a shoe in the mud on the far bend, so I'd say we've earned this.\n\nToday there are [twenty-two] events, four houses, and one trophy. [Red] house, you've won it three years running, and I can tell you that the other three houses have noticed. I've seen people practising the sack race at lunch. That's how serious this has become.\n\nA quick word for anyone who's nervous. Maybe you got signed up for the 800 metres because nobody else in your form put their hand up. Maybe you haven't run since last Sports Day. It doesn't matter. Your house gets a point every time someone crosses the line, whether they're first or last. So finish your race. Walk it if you have to.\n\nAnd if you're not competing in an event, you still have a job. Make noise. The loudest cheer of the day should go to whoever comes in last, because they kept going while everyone was watching, and that's harder than winning.\n\nSome thank-yous before we start. To the PE department, who were out here at seven this morning painting lines. To the grounds staff. To the parents who've come along, and especially the ones who've agreed to the parents' race without knowing what they've let themselves in for. And to the sixth formers running the drinks stall, please be kind with the prices.\n\nThree reminders: drink water, wear your sun cream, and listen for your event being called, because we won't wait.\n\nRight, that's enough from me. Competitors for the first event, the [Year 7 100 metres], make your way to the start.\n\nI declare Sports Day [year] open. Good luck, everybody!\n\n---\n\nIt runs to about a minute and a half spoken, which is the right length for an opening, since everyone will be keen to get going.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write a speech for the opening of a sports day. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "speech",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 410
+}

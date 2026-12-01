@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:027",
+ "batch": "g5_haiku_test",
+ "task": "027",
+ "text": "Hi everyone! Thanks so much for coming tonight, I know it's a bit of a weird time on a Thursday but honestly I'm so glad you're all here.\n\nSo, this is the volunteer awards, which is basically a chance for us to say thank you to the people who make this place work. And I'm not going to pretend I'm a speech person. I wrote this on the back of a shopping list so bear with me.\n\nWhat I really want to say is that you all are amazing. Like genuinely. I've been volunteering here for a few years now and I still get surprised by how much people will give up for no reason other than they want to help. Someone's always turning up early to put the chairs out, or staying late to do the washing up, and nobody ever asks them to. That's just who you are, and it's pretty special.\n\nI also want to shout out the families, because I know it's not just the volunteer who makes the time. Your partners and your kids and your parents are part of this too, and they deserve a round of applause as well.\n\nOkay, I'm going to stop rambling, because I know there's a lot of you who came for the awards and not for me. So to the honourees, please come up when your names get called. And to everyone else, grab a biscuit from the table at the back and give yourselves a pat on the back. You've earned it.\n\nThanks again, everyone. Seriously. Love what you do.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a speech for an award ceremony for volunteers. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "speech",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 263
+}

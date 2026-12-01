@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:028",
+ "batch": "g5_haiku_test",
+ "task": "028",
+ "text": "The letter was tucked inside the back cover of her geography textbook, folded into a square so small it could have passed for a bookmark. Mira almost didn't open it. She was supposed to be packing for the school trip, and the handwriting on the envelope was her own, which felt wrong somehow, like finding a mirror where a window should be.\n\nThe paper was thin and a little yellow at the edges. *Mira,* it began, *don't panic. I know that's exactly what you're doing right now. Take a breath.*\n\nShe laughed out loud, alone in her bedroom, and then felt slightly ill because the handwriting was definitely hers, just older, looser, the loops a little more deliberate.\n\n*I'm writing from the year you turn twenty-nine. I'm not allowed to tell you much, mostly because I've tried it before and it never goes well. But I can tell you three things.*\n\n*First: Dad is going to ask you to come to the lake in July. Say yes. Even though you'll want to say no because of the thing with Jess. Say yes anyway.*\n\n*Second: the blue notebook under your bed isn't a diary. It's where you keep the drawings, and one day someone is going to pay you for them. Keep going, even when it feels silly.*\n\n*Third: you're going to forget this letter. That's fine. But when you find it again, remember that you were already braver than you think.*\n\nThere was no signature, only a small drawing in the corner: a pair of hands holding a paper boat.\n\nMira read the letter three times. Then she went to the window and looked out at the street, where the streetlights were just flickering on, and tried to picture a version of herself who knew how things would turn out. She couldn't. But for the first time all week, the trip didn't feel quite so frightening.\n\nShe put the letter back in the textbook, exactly where she'd found it, and then, after a moment's thought, took it out again and slid it into the front pocket of her backpack. Just in case.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "short story, about 500 words: a girl who finds a letter from her future self",
+ "inputs": null,
+ "genre": "story",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 352
+}

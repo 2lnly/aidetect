@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_opus:054",
+ "batch": "g1_opus",
+ "task": "054",
+ "text": "MEMO\n\nTo: The Leadership Team\nFrom: [your name]\nDate: [date]\nRe: Should staff be allowed to work from home?\n\nI am writing this memo because a lot of people in the company want to know if they can work from home, and I think we need to make a decision about it. In this memo I will talk about the good things and the bad things about remote work and then say what I think we should do.\n\n**Good things about remote work**\n\nFirst of all, workers would not have to drive to work every day. This would save them money on gas and also a lot of time, because some people drive like an hour each way. They could use that time to sleep more or spend time with their families, which would make them happier, and happy workers usually do better work.\n\nAnother good thing is that the company could save money. If less people are in the office every day we wouldn't have to pay as much for electricity and stuff like snacks for the break room, and maybe one day we could even move to a smaller office that costs less.\n\nAlso, a lot of other companies let people work from home now. If we don't, some of our workers might leave to go work for them instead.\n\n**Bad things about remote work**\n\nThe biggest problem is that it might be harder for people to talk to each other. In the office you can just walk over to someone's desk and ask a question, but at home you have to send an email or a message and wait for them to answer, which takes longer.\n\nAnother problem is that some people might not actually work when they are at home and just watch TV or something. I don't think most people would do this, but it could happen, and it would be hard for bosses to check.\n\nAlso some jobs can't be done from home, like the people at the front desk. It might not seem fair to them if everyone else gets to stay home.\n\n**What I think we should do**\n\nI think we should let people work from home on some days but not every day. Maybe two days at home and three days in the office. That way people still see each other and can work together on stuff, but they also get the good things about working from home.\n\nWe could try this for a few months and then ask everyone how it's going with a survey. If it's not working we can always change it back. For the people who have to be in the office every day, we could give them something else to make it fair, like letting them leave early on Fridays.\n\nThank you for reading my memo. I hope you will think about my ideas.\n\n[your name]",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a policy memo on remote work options for staff for a company's leadership team. Write it like a 9th-grade student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "memo",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 480
+}

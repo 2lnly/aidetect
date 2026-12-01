@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:022",
+ "batch": "g5_haiku_test",
+ "task": "022",
+ "text": "Dear Sir or Madam,\n\nI am writing because I want to apply for the library assistant job. I like books alot and I think I would be good at helping people find them and that stuff.\n\nI have been going to the school library since year 7 and sometimes I help Mrs Hughes put the books back on the shelves after lunch. She said I am quite fast at it and I know where most things go now, even the non fiction ones which are hard. I also helped some of the year 7s find books for their reading project last term, they were a bit lost and I showed them how the catalogue works on the computer.\n\nI am quite organised I think. I like things to be in order, and I make lists for everything, even my homework. I am good with people too, I get on with most of the kids in my form and I am not scared of talking to adults.\n\nI am free on weekends most of the time, I dont have a job yet but I want one because I need to save up for stuff. I would really like to work somewhere quiet and with books.\n\nThank you for reading my letter. I hope you will think about me for the job. If you need anything else from me please let me know.\n\nYours faithfully,\n\n[Your name]",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a cover letter for a library assistant position. Can you write it the way a normal 9th-grade student would? Not perfect.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 235
+}

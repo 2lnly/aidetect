@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_sonnet:008",
+ "batch": "g4_sonnet",
+ "task": "008",
+ "text": "Personal Statement: Computer Science\n\nMy name is not important here but I want to study computer science because I love computers and I want to make things with them. I'm in 9th grade so I know I have a lot to learn but I think I know what I like.\n\nIt started when I was about 10 and my cousin showed me Scratch. You can make a game by dragging blocks around and I made a game where a cat chases a mouse. It was really simple but I was so happy when it worked. After that I kept making more games and I stayed up too late a lot of times. My mom got mad about that but then she saw I was actually making stuff so she calmed down.\n\nLast year I started learning Python from YouTube videos. It was a lot harder than Scratch. I got stuck on loops for like two weeks and almost quit. But then I figured it out, and it felt really good. Now I can make a few programs, like a calculator and a quiz game about movies. My friend says my quiz is too hard but I think that makes it fun.\n\nI also joined the coding club at school. We meet on Thursdays and the teacher helps us with projects. Last month we made a simple website and I did the part with the buttons. It was cool to see my code on a real page. Sometimes people in the club know more than me, which is a little embarrassing, but I learn a lot from them.\n\nSomething I like about programming is that you can solve problems. When my code has a bug it is annoying, but fixing it is like solving a puzzle. I also like that you can make something from nothing, just by typing.\n\nIn the future I want to make apps or maybe video games. Or maybe I'll work on artificial intelligence, which seems really interesting but also kind of scary. I'm not sure yet. I think a computer science degree would help me figure it out and teach me the stuff I can't learn on my own, like how computers really work and how to write better code.\n\nI'm a hard worker and I don't give up easily, even when things get frustrating. I hope you will consider me for your program. Thank you for reading.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a personal statement for a computer science degree. Write it like a 9th-grade student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "personal_statement",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 402
+}

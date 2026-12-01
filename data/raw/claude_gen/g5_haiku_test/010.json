@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:010",
+ "batch": "g5_haiku_test",
+ "task": "010",
+ "text": "Subject: Missed Tuesday's class and a question about homework\n\nDear Ms Patel,\n\nI'm writing to let you know that I was absent from class on Tuesday because I had a dentist appointment that I could not move. I'm sorry I did not let you know in advance.\n\nCould you please let me know what homework I missed, particularly the exercises from chapter 5? I'd like to catch up on it before the next lesson.\n\nI also had a quick question about the essay. Is there a word limit I should be aiming for, or is it flexible? I want to make sure I'm working to the right length.\n\nThank you for your help.\n\nKind regards,\n\n[Your name]\n[Class and form group]",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Turn these notes into an email:\n\n- to: Ms Patel\n- missed class Tuesday, dentist\n- need homework for ch. 5\n- also question about essay word count\n- thanks",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 121
+}

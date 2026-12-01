@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:006",
+ "batch": "g5_haiku_test",
+ "task": "006",
+ "text": "Good evening, everyone, and thank you for being here.\n\nTonight we gather to recognise something that is easy to take for granted: the people in this room, and the many more who could not be here, who give their time freely to make our community a better place. Nobody is paid to do what you do. Nobody is required to show up on a wet Saturday morning to sort donated clothing, or to sit with an elderly neighbour who has no one else to talk to, or to coach a team of children who are not yet sure they can kick a ball straight. You choose to do these things, and every time you do, you tell the people around you that they matter.\n\nVolunteering is often described as a gift, and it is. But I think it is also a kind of quiet leadership. When a volunteer arrives early to set out chairs, or stays late to wash up, they set a standard that others feel encouraged to match. Many of tonight's honourees have done exactly that, in ways that were never announced and never asked for. We have seen food parcels packed and delivered through the winter, a reading group that has run for eleven years without missing a single week, and a team of drivers who have made sure that no one has missed a hospital appointment because they had no way to get there.\n\nI want to thank the families who have supported their volunteers, too. The hours you give up are hours you might have spent together, and your patience has made this work possible. Behind every volunteer is a household that has quietly adjusted its plans so that someone could help.\n\nSo let us take a moment, before we hand out the awards, to recognise not only the people on this evening's list but the whole community of people who give their time and their care without expecting anything back. You have made this town stronger. Thank you.\n\nAnd now, to the honourees: please come up when your name is called. We are proud of you, and we are grateful.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a speech for an award ceremony for volunteers.",
+ "inputs": null,
+ "genre": "speech",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 356
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:007",
+ "batch": "g5_haiku_test",
+ "task": "007",
+ "text": "I have always been interested in the places where people live, and the way a building can change how someone feels about their day. When I was eleven, my grandmother's house was sold and demolished to make way for a block of flats. I remember standing on the pavement watching the roof come down and thinking that a whole set of small, private habits had been erased in an afternoon: the creaking third stair, the window that only opened if you lifted it at an angle, the kitchen where she made bread on Sundays. That experience is the reason I want to study architecture. I want to understand how design can hold memory, and how it can make people feel that a place belongs to them.\n\nMy interest has grown through a series of projects I have taken on outside the classroom. Last year I volunteered with a community group in my town that was trying to save a derelict Victorian bathhouse. I spent weekends measuring the building, photographing its tiles and talking to older residents who had swum there as children. I produced a set of drawings and a short report for the council, which, although it did not stop the demolition, made the case for keeping the tiled pool as a public space. That work taught me that architecture is as much about listening as it is about drawing, and that the most successful designs usually begin with questions rather than answers.\n\nAt school I have pursued this interest through maths and art, which I see as two sides of the same discipline. Geometry and structural reasoning help me understand why a arch carries weight, and figure drawing and sketching help me think about proportion and light. I have also started learning CAD software on my own, and I have built a small model of a footbridge that I designed to span a fictional river, which taught me how much a change in one joint can affect the whole structure.\n\nI am applying to your programme because I want to learn in an environment that treats architecture as a social art as well as a technical one. I am particularly drawn to the studio modules on community-led design, and to the opportunities to work with people outside the profession. I believe that good buildings are made by teams, and I want to develop the skills and the habits of mind that will let me work well with engineers, planners and the people who will live with what we design.\n\nOutside my studies I work part-time at a café, where I have learned to manage pressure, deal with difficult situations calmly and think quickly about how people move through a space. I see the same skills in the layout of a busy room as I do in the planning of a building. My aim is to design places that people remember, and to do it with care for the history and the people already there.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a personal statement for an architecture programme. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "personal_statement",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 496
+}

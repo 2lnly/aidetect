@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:009",
+ "batch": "g5_haiku_test",
+ "task": "009",
+ "text": "# What a Month Without Social Media Taught Me\n\nI didn't plan for this to be a challenge. Back in March my flatmate Jess said she was taking a month off Instagram and TikTok and asked if I wanted to join, and I said \"sure, how hard can it be\" without thinking about it. Turns out it's pretty hard. By day three I had opened the Instagram app about fifteen times without even noticing, which was a bit alarming.\n\nThe first week was mostly withdrawal. I kept reaching for my phone when I was waiting for the kettle or sitting on the bus, and I'd get this little jolt when there was nothing there. I had to actually delete the apps from my home screen just so I'd stop going to them out of habit. I moved them into a folder called \"later\" and I think I only opened that folder once in the whole month.\n\nOnce the twitchiness wore off, though, I started noticing how much time I'd been losing. I did some rough maths on my screen time report from before the challenge and I was spending about two hours a day on social apps, which is way more than I'd have guessed. Those two hours didn't feel like much at the time because they were scattered in five-minute chunks. Put together, though, that's about fifty hours a month, which is more than I spent on my coursework.\n\nThe good stuff came after that. I finally read two books I'd been meaning to get to for ages. I went for walks without my phone, which sounds boring but I came back feeling clearer about things. I called my cousin in Leeds, which we haven't done in years. I also cooked more, mostly badly, but it was fun.\n\nI did find some things harder than I expected. I felt a bit out of the loop with my friends. People would mention something from a post and I'd just have to nod along. It's funny how quickly you start to depend on that shared stuff.\n\nI don't think I'll quit completely. I like seeing what my friends are up to and I've found some good accounts for recipes and art. But I've turned off all the notifications and I've set a daily limit on the apps, and I'm checking them at set times instead of whenever I'm bored. So far it's working better than I expected. The biggest thing I took away is that I don't have to be available all the time, and that nothing terrible happens when I'm not.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a blog post about what I learned from a month without social media.",
+ "inputs": null,
+ "genre": "blog",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 431
+}

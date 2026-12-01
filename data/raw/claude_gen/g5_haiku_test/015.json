@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:015",
+ "batch": "g5_haiku_test",
+ "task": "015",
+ "text": "# The Wrong Turn\n\nSo the plan was simple. Dad would drive, Mum would navigate with the paper map she refused to give up on, and the kids would stay in the back doing absolutely nothing except arguing about snacks. Four hours to the coast. Easy.\n\nIt went wrong about twenty minutes in, when Mum said \"left here\" and Dad said \"no, straight on, the sat nav says so\", and then nobody said anything for about two miles, which in our family is basically a declaration of war.\n\nWe ended up on a single-track road with hedges so high you couldn't see over them. Dad kept saying it would \"come out soon\" in the voice he uses when he's not sure at all. Lily started crying because she needed a wee, and Sam pointed out that we'd passed the same tractor twice, which was true and not helpful.\n\nEventually we found a gap in the hedge and a farmer's gate, and Dad pulled in so we could figure out where we were. The farmer, a very calm man with a dog that looked more tired than we were, pointed us back the way we'd come and told us the road had been closed for a bridge repair for a month. The sat nav, apparently, had not got the memo.\n\nBy then it was past lunch and the coast was looking a lot further away. We stopped at a service station that was basically a shed with a hot water urn, and we all ate the most disappointing sandwiches of our lives sitting on the bonnet of the car. Somehow that was the best part of the day. Nobody was looking at a screen, and Mum and Dad were laughing about the map.\n\nWe got to the beach at four and it was freezing and windy and Sam got sunburnt through the clouds, which I didn't think was possible. But we built a sandcastle that fell down almost immediately and Lily insisted on taking photos of it anyway. I think that's the photo we all keep on our phones now.\n\nHonestly, I wouldn't say it was a good road trip. But I'd say it was a good family one, and I wouldn't swap it for a smooth drive.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a short story about a family road trip that goes wrong. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "story",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 377
+}

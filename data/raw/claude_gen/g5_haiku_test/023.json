@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:023",
+ "batch": "g5_haiku_test",
+ "task": "023",
+ "text": "# Beginner's Guide to Houseplants (Or: How I Killed Three Cacti Before Learning Anything)\n\nOkay so I want to start by saying I am not a plant person. I have a degree of sorts in ... well, I'm a first-year, so let's say I'm in the middle of a degree. Anyway, my flat has a window that gets a weird amount of light and I got tired of it looking empty, so I started buying plants. Most of them did not survive the first month. This post is basically a list of things I wish someone had told me before I started.\n\n**1. Overwatering is the number one way people kill plants**\n\nI thought more water = happier plant. Wrong. The thing I've learned is that most houseplants would rather be a little dry than sitting in soggy soil. A good test is to push your finger about two centimetres into the soil. If it's still damp, leave it. If it's dry, water it properly, until it runs out of the bottom of the pot, and then empty the saucer so the roots aren't sitting in water.\n\n**2. Light matters more than you think**\n\nJust because a room feels bright doesn't mean a plant is getting enough light. Your window is probably brighter for the plant than the middle of the room. I moved my pothos to the windowsill and it started growing new leaves within a couple of weeks, which was honestly the most exciting thing that's happened to me all term.\n\n**3. Start with the easy ones**\n\nIf you're a complete beginner, I'd go for a snake plant, a pothos or a ZZ plant. They're basically unkillable, or at least that's what everyone online says, and I can confirm that the snake plant has survived me forgetting about it for almost two months.\n\n**4. Repotting is not as scary as it sounds**\n\nI was so nervous about repotting my first plant that I left it root bound for ages. When I finally did it, the roots were basically a tangled mess and the plant looked relieved. Use a pot with a drainage hole and fresh soil, and don't go up too many sizes at once.\n\nAnyway that's my list. If you have any plant advice that actually worked for you, drop it in the comments, I'm going to need it.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a blog post about a beginner's guide to houseplants. make it sound like a first-year university student wrote it",
+ "inputs": null,
+ "genre": "blog",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 392
+}

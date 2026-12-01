@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:013",
+ "batch": "g5_haiku_test",
+ "task": "013",
+ "text": "## What Is Dark Matter?\n\nDark matter is a type of matter that we can't see directly, but we know it's there because of the effects it has on things we can observe. It doesn't emit, absorb or reflect light in any way we've been able to detect, which is why it's called \"dark\".\n\n### How we know it exists\n\nThe first clues came in the 1930s, when the astronomer Fritz Zwicky noticed that galaxies in the Coma Cluster were moving much faster than the visible matter in them should allow. If the only mass were the stars and gas we can see, the galaxies would fly apart. Something invisible seemed to be providing extra gravity to hold them together.\n\nLater evidence came from the rotation of individual galaxies. Vera Rubin and others found that stars at the outer edges of spiral galaxies orbit at roughly the same speed as stars closer in. Based on the visible matter alone, those outer stars should be moving much more slowly. The most natural explanation is that galaxies are surrounded by a halo of unseen mass.\n\nAnother strong piece of evidence comes from gravitational lensing, where the gravity of a massive object bends light from more distant objects. When astronomers measure how much lensing happens in galaxy clusters, the amount of bending implies far more mass than the visible matter can account for.\n\n### What it might be made of\n\nScientists estimate that dark matter makes up about 27% of the universe's total energy content, compared with about 5% for ordinary matter. Nobody has yet identified what it actually is. Leading candidates include weakly interacting massive particles (WIMPs), axions and sterile neutrinos. Experiments deep underground and particle accelerators are searching for these particles, but so far none has been confirmed.\n\n### Why it matters\n\nDark matter plays a central role in how galaxies form and how the large-scale structure of the universe developed. Without it, the gravity of ordinary matter would not have been strong enough to pull together the galaxies we see today. Understanding dark matter is therefore one of the big open problems in physics and cosmology.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Explain what dark matter is.",
+ "inputs": null,
+ "genre": "explainer",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 356
+}

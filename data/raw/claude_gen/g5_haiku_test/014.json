@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g5_haiku_test:014",
+ "batch": "g5_haiku_test",
+ "task": "014",
+ "text": "**Evaluation**\n\nOverall the data seems to support my hypothesis, but I'm not totally sure how much I can trust it. The wave speeds did go down as the water got deeper, which is what I expected from the shallow water wave formula v = √(gd), but the relationship wasn't as clean as I'd hoped. At the lowest depths the speeds were pretty consistent, and then they started to spread out more as I went deeper, which might be because the waves weren't behaving like shallow-water waves anymore.\n\nOne thing that went wrong was the stopwatch timing. I was timing the wave crossing by eye and I think my reaction time was probably adding maybe 0.1 to 0.2 seconds to each reading. That's a big deal when some of the crossings only took about a second, so the percentage error on those readings is way higher than on the longer ones. I should have used a light gate or at least filmed it and checked the frames properly.\n\nThe depth measurements were also a bit rough. I used a metre ruler taped to the side of the tank and I was reading it from an angle sometimes, so there's probably a parallax error. I think that's maybe ±2 mm, which doesn't sound like much but it matters when the depths are only a few centimetres.\n\nIf I did it again I would take more repeats at each depth, maybe five instead of three, and I'd make sure the wave generator was set to the same frequency every time, because I'm pretty sure I changed it slightly between sessions. I'd also try going to a wider range of depths so I could see whether the trend holds up when the water gets much deeper, where the shallow-water approximation should stop working.\n\nSo the conclusion is that depth does affect speed in roughly the way the theory predicts, but my experiment isn't precise enough to say exactly how well it matches. The main weakness is the timing method, and that's the first thing I'd fix.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "IB Physics IA, RQ: How does water depth affect the speed of surface waves in a ripple tank?\nWrite the evaluation part. make it sound like a first-year university student wrote it",
+ "inputs": null,
+ "genre": "ib_ia",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 342
+}
