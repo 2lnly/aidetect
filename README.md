@@ -28,6 +28,8 @@ the default thresholds. Full tables, Wilson intervals and results without docume
 |---|---|---|---|
 | PERSUADE 2.0 essays, grades 6-12 | 0 of 1,000 | – | – |
 | ELLIPSE essays by English learners | 0 of 600 | – | – |
+| Write & Improve learner texts (CEFR A-C) and LOCNESS native essays | 2 of 950 (both CEFR C) | – | – |
+| Cambridge FCE exam answers (2000-2001) | 0 of 500 | – | – |
 | ASAP essays, grades 7-10 / Claude essays on the same prompts | 0 of 983 | 66.7% of 48 | – |
 | Kaggle competition test essays | 0 of 1,500 | 30.4% of 2,209 | 0.880 |
 | Few-shot student imitations by small open models (vs PERSUADE) | – | 22.0% of 186 | 0.986 |
@@ -48,7 +50,7 @@ the default thresholds. Full tables, Wilson intervals and results without docume
 - Compared on the same documents ([docs/COMPARISON.md](docs/COMPARISON.md)): Desklib v1.01 separates the Kaggle
   essays better (AUROC 0.974) but flags 8.5% of their human essays, 52.7% of Liang et al.'s TOEFL essays and 63.3% of
   Russell's human articles; the published GPTZero run flagged 51.6% of the TOEFL essays. Ours flags none of them as
-  'likely' (9.9% of the TOEFL essays 'possibly').
+  'likely' (9.9% of the TOEFL essays 'possibly'). On the learner sets Desklib flags 12.7% (W&I) and 4.8% (FCE).
 - Weakest: text written to imitate a student (few-shot imitations, base PaLM 2 / Gemini 1.0 Kaggle essays, complete
   IB documents written by Claude). The audit of the M5 model: [docs/AUDIT.md](docs/AUDIT.md).
 

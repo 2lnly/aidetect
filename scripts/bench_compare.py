@@ -318,7 +318,7 @@ def compare_essays(o_by_set, set_names, title_sets, human_key=None):
 
     o = Joined()
     flags = {d: {i: v > 0.5 for i, v in s.items()} for d, s in loc.items()}
-    pairs = [("human", k) for k in order[1:] if k in groups and "human" in groups]
+    pairs = [("human", k) for k in order if k.startswith("AI") and k in groups and "human" in groups]
     res = compare_groups(o, title_sets, groups, loc, flags, pairs)
     if title_sets == "kaggle":
         meta = dict(items)

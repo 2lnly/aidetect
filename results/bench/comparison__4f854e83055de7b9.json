@@ -3467,6 +3467,218 @@
    }
   }
  },
+ "wi": {
+  "status": {
+   "n": 950,
+   "scored_by_us": 950,
+   "not_yet_scored": 0,
+   "too_little_prose": 0,
+   "contaminated_ge3": 0
+  },
+  "complete": true,
+  "groups": {
+   "human": {
+    "n": 950,
+    "ours_likely": [
+     0.002105263157894737,
+     950
+    ],
+    "ours_possibly": [
+     0.015789473684210527,
+     950
+    ],
+    "essay_likely": [
+     0.002105263157894737,
+     950
+    ],
+    "essay_possibly": [
+     0.015789473684210527,
+     950
+    ],
+    "ours_likely_clean": [
+     0.002105263157894737,
+     950
+    ],
+    "Desklib v1.01 (run here)": [
+     0.12736842105263158,
+     950
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.06526315789473684,
+     950
+    ]
+   },
+   "human (A)": {
+    "n": 300,
+    "ours_likely": [
+     0.0,
+     300
+    ],
+    "ours_possibly": [
+     0.0,
+     300
+    ],
+    "essay_likely": [
+     0.0,
+     300
+    ],
+    "essay_possibly": [
+     0.0,
+     300
+    ],
+    "ours_likely_clean": [
+     0.0,
+     300
+    ],
+    "Desklib v1.01 (run here)": [
+     0.06,
+     300
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.06,
+     300
+    ]
+   },
+   "human (B)": {
+    "n": 300,
+    "ours_likely": [
+     0.0,
+     300
+    ],
+    "ours_possibly": [
+     0.0033333333333333335,
+     300
+    ],
+    "essay_likely": [
+     0.0,
+     300
+    ],
+    "essay_possibly": [
+     0.0033333333333333335,
+     300
+    ],
+    "ours_likely_clean": [
+     0.0,
+     300
+    ],
+    "Desklib v1.01 (run here)": [
+     0.13,
+     300
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.05333333333333334,
+     300
+    ]
+   },
+   "human (C)": {
+    "n": 300,
+    "ours_likely": [
+     0.006666666666666667,
+     300
+    ],
+    "ours_possibly": [
+     0.04666666666666667,
+     300
+    ],
+    "essay_likely": [
+     0.006666666666666667,
+     300
+    ],
+    "essay_possibly": [
+     0.04666666666666667,
+     300
+    ],
+    "ours_likely_clean": [
+     0.006666666666666667,
+     300
+    ],
+    "Desklib v1.01 (run here)": [
+     0.20666666666666667,
+     300
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.09,
+     300
+    ]
+   },
+   "human (N)": {
+    "n": 50,
+    "ours_likely": [
+     0.0,
+     50
+    ],
+    "ours_possibly": [
+     0.0,
+     50
+    ],
+    "essay_likely": [
+     0.0,
+     50
+    ],
+    "essay_possibly": [
+     0.0,
+     50
+    ],
+    "ours_likely_clean": [
+     0.0,
+     50
+    ],
+    "Desklib v1.01 (run here)": [
+     0.04,
+     50
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.02,
+     50
+    ]
+   }
+  },
+  "auroc": {}
+ },
+ "fce": {
+  "status": {
+   "n": 500,
+   "scored_by_us": 500,
+   "not_yet_scored": 0,
+   "too_little_prose": 0,
+   "contaminated_ge3": 0
+  },
+  "complete": true,
+  "groups": {
+   "human": {
+    "n": 500,
+    "ours_likely": [
+     0.0,
+     500
+    ],
+    "ours_possibly": [
+     0.006,
+     500
+    ],
+    "essay_likely": [
+     0.0,
+     500
+    ],
+    "essay_possibly": [
+     0.006,
+     500
+    ],
+    "ours_likely_clean": [
+     0.0,
+     500
+    ],
+    "Desklib v1.01 (run here)": [
+     0.048,
+     500
+    ],
+    "OpenAI RoBERTa (run here)": [
+     0.026,
+     500
+    ]
+   }
+  },
+  "auroc": {}
+ },
  "flagged_ellipse": {
   "rows": [
    {

@@ -161,6 +161,30 @@ Scored by us: 1000 of 1000 (0 with too little prose, 0 not yet scored); 51 share
 |---|---|---|---|---|---|---|---|---|
 | human | 1000 | 0.0% | 0.1% | 0.0% | 0.1% | 0.0% (n 949) | 3.1% | 3.0% |
 
+## Learners of English: Write & Improve (CEFR A, B, C) and LOCNESS native essays
+
+Decision 008: 300 Write & Improve texts per CEFR level (A beginner, B intermediate, C advanced; 2014-2019) and 50 LOCNESS essays by native English students, at least 150 words, one per writer; never trained on.
+
+Scored by us: 950 of 950 (0 with too little prose, 0 not yet scored); 0 share >= 3 8-word shingles with a training row (left out of the 'clean only' column).
+
+| texts | n | ours (likely) | ours (possibly) | ours, essay profile (likely) | ours, essay profile (possibly) | ours (likely), clean only | Desklib v1.01 (run here) | OpenAI RoBERTa (run here) |
+|---|---|---|---|---|---|---|---|---|
+| human | 950 | 0.2% | 1.6% | 0.2% | 1.6% | 0.2% (n 950) | 12.7% | 6.5% |
+| human (A) | 300 | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% (n 300) | 6.0% | 6.0% |
+| human (B) | 300 | 0.0% | 0.3% | 0.0% | 0.3% | 0.0% (n 300) | 13.0% | 5.3% |
+| human (C) | 300 | 0.7% | 4.7% | 0.7% | 4.7% | 0.7% (n 300) | 20.7% | 9.0% |
+| human (N) | 50 | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% (n 50) | 4.0% | 2.0% |
+
+## Learners of English: Cambridge FCE exam answers (2000-2001)
+
+Decision 008: 500 First Certificate in English exam answers, at least 150 words, one per candidate; never trained on.
+
+Scored by us: 500 of 500 (0 with too little prose, 0 not yet scored); 0 share >= 3 8-word shingles with a training row (left out of the 'clean only' column).
+
+| texts | n | ours (likely) | ours (possibly) | ours, essay profile (likely) | ours, essay profile (possibly) | ours (likely), clean only | Desklib v1.01 (run here) | OpenAI RoBERTa (run here) |
+|---|---|---|---|---|---|---|---|---|
+| human | 500 | 0.0% | 0.6% | 0.0% | 0.6% | 0.0% (n 500) | 4.8% | 2.6% |
+
 ## English learners, grades 8-12: ELLIPSE essays never trained on
 
 600 ELLIPSE essays.
