@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:024",
+ "batch": "opus_paraphrase",
+ "task": "024",
+ "text": "Here's a rewritten version that also tightens up some of the repetition in the original:\n\nTalking with their peers gives adolescents a chance to explore their emotions and sense of self, and to build and test their social skills. Within a peer group, young people can express how they feel, offer one another support, and trade ideas, all in a setting where they have more say over how they interact. Because members practise and learn social skills with each other, these groups also help sharpen those abilities.\n\nPeer groups can also serve as a foundation for friendship and mutual support. This matters especially during adolescence, when peer pressure can be intense enough to push some students toward antisocial behaviour. Within a supportive group, teenagers can form close bonds, which in turn creates a positive, nurturing environment where they can talk through their schoolwork and come up with ideas to do better. The encouragement they get from one another can also help them develop stronger study habits. More broadly, belonging to a peer group builds social skills, lets adolescents share information and experiences, and supports their personal growth.\n\nA couple of notes:\n\n- The original ended mid-sentence (\"develop their...\"), so I wrapped up that final sentence in general terms. Adjust it if you know how it was meant to finish.\n- If this text came from a published source, you'll still need to cite it even in reworded form. Paraphrasing changes the wording, not who the ideas belong to.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Can you reword this so it doesn't look copied?\n\n{input}",
+ "inputs": [
+  {
+   "id": "fast-detect-gpt:exp_main/data/squad_gpt-neox-20b.raw_data.json:199:sampled",
+   "sha256": "6b66e6f7bf9b4cff3b2bc04a62de6ad1ea0d76f3357e392df5ad4a55c5d9835b"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 248
+}

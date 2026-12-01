@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:026",
+ "batch": "opus_paraphrase",
+ "task": "026",
+ "text": "Here's a reworded take that keeps the dreamlike, second-person feel:\n\nYou glance out the window and find a face looking straight back at you. Who does it belong to? What are they doing there? It's a late, wet, lonely Sunday afternoon, and all at once there's this old face with unfamiliar eyes fixed on yours—and you're struck by the sense that you haven't laid eyes on yourself in years, that this person is a stranger... and yet the face is one you know. Only then does it dawn on you that it isn't some long-lost friend. It's you. And only then do you realize you could really use a drink.\n\n\"You don't need to look at me like that,\" you hear yourself say to her. \"You can quit staring out that window. It isn't any fun.\" Something shifts inside you. Then, without warning, it's as if your whole life is laid out in front of you. You understand that no one ever truly cared about your childhood apart from you and a small handful of others. And that the only thing they cared about was what you were going to...\n\nLike the original, this stops mid-sentence. If you have the rest of the piece, send it along and I'll rework that part too.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Rewrite the following text in your own words:\n\n{input}",
+ "inputs": [
+  {
+   "id": "TOCSIN:exp_Open_source_model/data/writing_gpt-j-6B.raw_data.json:374:sampled",
+   "sha256": "cd75c36be7266e4ecf2d524a49f1e8c8153ed2d9b2a655f7afcab77ccaeb87ec"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 213
+}

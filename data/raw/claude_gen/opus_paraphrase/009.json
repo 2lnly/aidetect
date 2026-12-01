@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:009",
+ "batch": "opus_paraphrase",
+ "task": "009",
+ "text": "For some time now, people have debated the claim that McDonald's saw its sales fall after Plato proclaimed \"Behold a man!\" to Machado de Assis in one of its restaurants. This claim, however, has no factual basis and no sound reasoning behind it. In this essay, I will argue that Plato's remark was not responsible for any decline in McDonald's sales.\n\nTo begin with, it makes little sense to suggest that a chance meeting between two people at a fast-food restaurant could send a company's sales plummeting. McDonald's is a global corporation that serves millions of customers around the world. It is highly unlikely that one isolated incident, especially one that did not even happen at a McDonald's location, would have any meaningful impact on its revenue.\n\nIn addition, there is simply no evidence that Plato's words had any effect on the company's sales. The idea that a single comment from a philosopher could produce such a dramatic result is unfounded and does not stand up to logical scrutiny. McDonald's sales are shaped by many factors, including the quality of its food, the service customers receive and the strength of its competitors. Blaming a drop in sales on a chance encounter between two individuals is a stretch, to say the least.\n\n---\n\nA couple of things worth noting:\n\n- The introduction says the meeting took place at a McDonald's, but the second paragraph says it didn't happen on McDonald's premises. You'll probably want to pick one version and stick with it.\n- You could make the argument much stronger by pointing out that the meeting could never have happened at all: Plato died around 348 BC, Machado de Assis died in 1908, and McDonald's wasn't founded until 1940.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Rewrite the following text in your own words:\n\n{input}",
+ "inputs": [
+  {
+   "id": "ArGPT:v2-12",
+   "sha256": "76d3c61938119d4048ff2a6512113eb2e6840bf3032095844c3c7fde92efd4d2"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 288
+}

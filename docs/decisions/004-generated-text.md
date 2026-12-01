@@ -89,3 +89,12 @@ subjects, document types, lengths and style mix. The declined replies were moved
 `data/raw/private_gen/rejected/fullia_haiku_v1/` and the batch regenerated. The general and school-essay batches keep
 their student-style requests: writers answered them as they normally would, including occasional partial refusals,
 which stay in the data as what the model really produced.
+
+## Complete IB documents by Opus: not generated (2026-12-01)
+
+While writing complete IB Extended Essays for `fullia_opus` (with the honest prompt above), the Opus writer's
+response was halted by a safety classifier, and the writer was told not to produce that content again. The rebuild
+respects that: the batch was stopped, nothing was retried or reworded, and any partial staging files were moved to
+`data/raw/private_gen/rejected/fullia_opus_halted/` unused. The `fullia` evaluation set therefore has no Opus
+documents (the first build had 6 of 39). Its other batches (Haiku 10, Sonnet 10, Fable 9) are reported as they are,
+and comparisons with the first build's `fullia` numbers say so.

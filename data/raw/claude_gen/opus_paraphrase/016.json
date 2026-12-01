@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:016",
+ "batch": "opus_paraphrase",
+ "task": "016",
+ "text": "In a post on Twitter, Jabhat Fateh al-Sham claimed the attack had been carried out from the north of Latakia, a province where rebel fighters frequently target government positions.\n\nAccording to SANA, the state news agency aligned with President Bashar al-Assad's government, a number of shells and rockets landed in residential neighborhoods of Damascus and on the city's outskirts.\n\nThis marked the second rebel bombardment of the capital this month. On July 13 and 14, air strikes and fighting in Damascus left fourteen Syrian soldiers and rebels dead.\n\nRebel forces launched their push on Damascus and Homs at the start of the month, following Assad's swearing-in for a third presidential term at a military parade on April 29. Since then, opposition fighters have advanced into several parts of the country while meeting little resistance from government troops.\n\nAt military bases on the edge of Damascus, rebels have killed and abducted army personnel. Meanwhile, the Tiger Forces, an elite government unit, have recaptured key positions in Homs province over the past few days.\n\nFollowing the rebel seizure of Hamouria, a government official told Reuters that the army was holding urgent negotiations with armed groups there in an effort to re-establish order. Hamouria lies near the airport of Quneitra province, in the central part of the country.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Can you reword this so it doesn't look copied?\n\n{input}",
+ "inputs": [
+  {
+   "id": "SeqXGPT:document-level detection dataset/gptj_lines.jsonl:58",
+   "sha256": "1da706402fe7fc2c014925d2eadbbecad369db95039d2ede5e87fc2daa229d36"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 215
+}

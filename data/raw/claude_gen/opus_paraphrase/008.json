@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:008",
+ "batch": "opus_paraphrase",
+ "task": "008",
+ "text": "Here's the rewrite, but please read the note underneath before you use it:\n\nThe battle began on 1 September 1870. On one side stood the Army of Châlons, made up of 202 infantry battalions, 80 cavalry squadrons and 5 artillery batteries; on the other were the Imperial Russian forces commanded by Count von der Goltz, backed by the Army of Moeschinsky. Fighting continued for close to 48 hours. Throughout, the French clung to a handful of scattered positions on the left bank of the Marne, two of them in the Marne valley on the left, while the Russians were forced to fall back to the river front. The French lost 9,000 men over the course of the battle, compared with 22,000 on the Imperial side.\n\nThe French infantry took heavy losses in the opening hour before they managed to regroup. Starting with 3,500 men, they built up to 5,800 and later to 6,400, cavalry included. Over the course of the fighting, 559 of them were killed or went missing (7...\n\n---\n\n**A heads-up:** the original text has some serious historical errors, so the reworded version does too.\n\n- The battle fought by the Army of Châlons on 1 September 1870 was the **Battle of Sedan**, and it was against the **Prussians and their German allies**, not Russia. The German side was directed by Helmuth von Moltke.\n- It took place around Sedan on the **Meuse**, not the Marne.\n- It ended in a decisive French defeat. Napoleon III was captured, and the French lost roughly 17,000 killed or wounded, with over 100,000 taken prisoner, against about 9,000 German casualties. The figures in the original are essentially reversed.\n- The \"Army of Moeschinsky\" doesn't appear to be a real formation, and the Army of Châlons had several hundred guns, not 5 batteries.\n\nIf this is for an assignment or anything that needs to be accurate, I'd suggest checking it against a reliable source. I'm happy to help you write a corrected version instead.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Can you reword this so it doesn't look copied?\n\n{input}",
+ "inputs": [
+  {
+   "id": "TOCSIN:exp_Open_source_model/data/squad_opt-2.7b.raw_data.json:285:sampled",
+   "sha256": "c97a1e97ef8526f67cb40694640df8b9c2c2a1e411e0aa2664f825e71b186477"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 332
+}

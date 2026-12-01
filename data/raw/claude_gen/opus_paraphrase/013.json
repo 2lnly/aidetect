@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:013",
+ "batch": "opus_paraphrase",
+ "task": "013",
+ "text": "Circular electromagnetic pulsars are intriguing astronomical sources that emit bursts of electromagnetic radiation at extremely regular intervals. In this work, we study their properties, behavior and broader significance by combining observations, theory and computer modeling. Drawing on data from both ground-based and space-based telescopes, we carry out a detailed analysis of the pulse shapes, spectra and polarization of a sample of these objects. We find that they display a broad variety of emission characteristics, such as pulse profiles with two peaks, intricate spectral structure and strongly polarized radiation. Next, we build theoretical models of how this emission is produced, incorporating intense magnetic fields, relativistic motion and plasma effects. These models reproduce many of the observed features and help clarify the physical mechanisms behind the radiation. Lastly, we consider the wider astrophysical role of circular electromagnetic pulsars, including their influence on the formation and evolution of compact binaries, their usefulness as probes of the interstellar medium, and their potential to emit gravitational waves. Overall, our work offers a broad picture of how these pulsars behave and why they matter, and it points to promising avenues for future discovery.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Rewrite the following text in your own words:\n\n{input}",
+ "inputs": [
+  {
+   "id": "CheckGPT:GPABenchmark/PHX_TASK1/gpt.json:hep-ph/0111036",
+   "sha256": "fa9cc97c1f2b546556b8cf20054ededf8cb5b682615c55c9019e71de0359bc3c"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 187
+}

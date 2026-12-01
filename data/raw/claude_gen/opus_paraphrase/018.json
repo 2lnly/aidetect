@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:018",
+ "batch": "opus_paraphrase",
+ "task": "018",
+ "text": "Here's a version with fresh wording and restructured sentences:\n\nThe idea of a \"normal\" human body has been embedded in our thinking for a long time—in social expectations, in medical standards, and even in everyday conversation. Yet advances in science, especially in epigenetics, have revealed just how complicated human biology really is. Epigenetics looks at how genes are switched on, switched off, and regulated without any change to the underlying DNA sequence, and it has brought to light a wide range of influences on our bodies, our health, and even the way we behave. What stands out in this discussion is the tension between a growing appreciation of human diversity and long-standing social assumptions. Out of that tension has come what's often called the \"body police\": a cultural force that enforces ideas of normalcy, frequently grounded in beauty ideals, mistaken beliefs about health, and narrow notions of which bodies are acceptable.\n\nFundamentally, epigenetics shows that gene expression can be shaped by an intricate mix of environmental conditions, lifestyle habits, and even social circumstances. Identical twins, for example, have the same DNA, yet they can end up living very different lives because of differences in what they eat, how much stress they're under, and which environmental toxins they encounter. This points to an important insight: the variation among human bodies can't be reduced to a simple split between normal and abnormal. Rather, bodies fall along a broad spectrum of possibilities.\n\nOne thing to keep in mind: if this passage comes from someone else's work, rewording it doesn't remove the need to credit them. A citation to the original source will keep you on safe ground.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Can you reword this so it doesn't look copied?\n\n{input}",
+ "inputs": [
+  {
+   "id": "stylometric-ai-detection:Genetics/Genetics - 11.txt",
+   "sha256": "34e7856487dde14d95107eb3755e0d005015b22ceb844621fabd60545fc4688f"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 274
+}

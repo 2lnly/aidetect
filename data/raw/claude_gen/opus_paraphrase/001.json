@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:001",
+ "batch": "opus_paraphrase",
+ "task": "001",
+ "text": "Investigators combing through CCTV recordings have uncovered previously unseen images of Charlene Downes, the 14-year-old who was last spotted in Blackpool town centre. The footage offers a rare glimmer of hope in a search for the missing teenager that has now stretched over a decade.\n\nCharlene disappeared on 1 November 2003 without leaving any trace, and her family has spent the years since in anguish, searching for answers. The newly found recordings show her walking through Blackpool's busy streets on the day she went missing. They have breathed fresh life into the inquiry, and police are appealing to anyone with information that might help solve the case.\n\nThe discovery marks an important step forward in the hunt for Charlene and has given her loved ones new reason to hope. Officers say they are still following every possible line of inquiry and remain committed to finding out what happened to her. Anyone who may have seen Charlene, or who holds any information at all, however minor it might seem, is being asked to get in touch and help with the investigation.\n\n*Note: your original text cut off mid-sentence at the end, so I've rounded off the final line.*",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Paraphrase this so it reads differently but keeps the meaning:\n\n{input}",
+ "inputs": [
+  {
+   "id": "AdaDetectGPT:exp_gpt3to4/data/xsum_gpt-3.5-turbo.raw_data.json:sampled:57",
+   "sha256": "ed28c8efb6732d9035c7faf75011a1898e577cce20961e38a906dd7a8f5ba3cd"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 197
+}

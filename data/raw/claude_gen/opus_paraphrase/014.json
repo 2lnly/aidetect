@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:014",
+ "batch": "opus_paraphrase",
+ "task": "014",
+ "text": "Here's a reworded version:\n\nA 32-year-old man came in with a two- to three-month history of slowly worsening swelling affecting the proximal parts of both limbs. He reported no pain and had no neurological deficit. According to his family, similar swelling had been noticed before. Physical examination revealed no systemic or neurological findings, and both the general examination and laboratory tests were unremarkable. Plain X-rays of both wrists showed no bony abnormality. MRI of both wrists, including diffusion-weighted (DWI) and T1-weighted sequences, demonstrated a heterogeneous lesion in the proximal carpal bones on each side, with slight cortical erosion at the ends of both wrists but no destruction of the phalanges. No soft tissue mass was seen at either wrist. After six days of corticosteroid therapy, the swelling had subsided, and plain films showed it had resolved completely, with no osteolytic changes. The DWI and T1-weighted MRI images, however, showed no meaningful change in the right wrist lesions following steroid treatment. Plain radiographs of both wrists demonstrated marked osteolytic changes bilaterally, again with no soft tissue mass at either wrist.\n\nA quick heads-up: the original contradicts itself in a couple of places, and I've kept those as written so the meaning doesn't change. For example, it first says the follow-up X-rays showed no osteolytic change, then later says they showed significant osteolytic change. It also describes swelling of the \"proximal extremities,\" while the imaging focuses on the wrists, which are distal. If this is for a case report, it would be worth checking the source and making the timeline clearer (for instance, whether the final X-rays were taken at a later follow-up).",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Can you reword this so it doesn't look copied?\n\n{input}",
+ "inputs": [
+  {
+   "id": "SeqXGPT:document-level detection dataset/gptneo_lines.jsonl:156",
+   "sha256": "a55c59a20b02f4f8409eeebc98b30b0d52bfd393b30d17d76a397ee53c2cdefa"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 271
+}

@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:010",
+ "batch": "opus_paraphrase",
+ "task": "010",
+ "text": "I've reworded it below. The original jumps around quite a bit, so I kept the same order of events and the same lines of dialogue rather than trying to fill in the gaps.\n\n---\n\nYou've gained the power to see how someone is going to die just by looking at them. All your life you've stayed away from photos of yourself, but today, for once, you forgot how ashamed you were of your body.\n\n\"Beauty isn't really the point,\" I said. \"It's not only that they look beautiful. They feel it, too. Whenever I look at my stomach, it clenches up. My stomach is awful. This really hurts.\"\n\n\"I'm the one who made you ugly, and I'm not sorry about it. I have everything!\"\n\n\"You know how hard this is. This is my third cycle. I've had two abortions today, and I don't think I'll recover from it.\"\n\n\"That never crossed my mind. I really do want to come back once I'm ready.\"\n\nThey speak for a little longer, then fall silent again.\n\n\"You're very brave. If you ever decide against giving birth, please come to me. I know there...\"\n\n---\n\nThe text ends mid-sentence, so I left it trailing off the same way. If you'd like, I can help turn it into a more connected scene that actually follows through on the opening premise about seeing how people die.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Can you reword this so it doesn't look copied?\n\n{input}",
+ "inputs": [
+  {
+   "id": "fast-detect-gpt:exp_main/data/writing_gpt-neo-2.7B.raw_data.json:273:sampled",
+   "sha256": "e695ae27f8ef8da436ce83b0cf42ad47d2943162047e3604215237c7b378980d"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 230
+}

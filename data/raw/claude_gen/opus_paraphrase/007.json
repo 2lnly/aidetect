@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:007",
+ "batch": "opus_paraphrase",
+ "task": "007",
+ "text": "In this continuation of our work on the white dwarf luminosity function, we look at how measurement errors and biases affect the results. We show that mistakes in the observed spectral types of white dwarfs can introduce a significant bias into the derived luminosity function. The problem is most severe at the faint end, where the measured flux depends more strongly on the star's effective temperature. To reduce the impact of spectral-type errors, we test two approaches. The first applies a correction factor derived from the gap between each star's observed spectral type and its true type, which we infer from its absolute magnitude. The second uses the ratio of fluxes measured in two separate bands, which removes the dependence on spectral type. Both approaches yield a more accurate estimate of the underlying luminosity function. We then examine additional sources of bias, including extinction, air mass and seeing, and demonstrate that these can create a spurious peak in the luminosity function at a white dwarf magnitude of −0.4. Finally, to keep such biases to a minimum, we suggest that future photometric surveys of white dwarfs use a narrow-band filter centered on the H-alpha line.\n\nIf you're including this in your own paper or report, remember that you'll still need to cite the original source, even with the wording changed.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Can you reword this so it doesn't look copied?\n\n{input}",
+ "inputs": [
+  {
+   "id": "M4:arxiv_cohere.jsonl:752:machine:0",
+   "sha256": "de6270bac7bfddb1d5e720f332d2723d5850377645c8ab2f1561cd6e76136fdf"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 219
+}

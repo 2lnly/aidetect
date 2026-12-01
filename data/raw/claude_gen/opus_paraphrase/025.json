@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:025",
+ "batch": "opus_paraphrase",
+ "task": "025",
+ "text": "The pound climbed 1.86% against the US dollar to $1.3240 and gained 1.73% against the euro, its best showing in more than a year. The rally has been put down to several factors, among them lingering post-Brexit optimism and economic figures that came in stronger than expected.\n\nAccording to analysts, much of the upbeat mood around sterling stems from newly published UK employment data, which showed the labour market holding up surprisingly well in the face of the pandemic. The currency's climb is also seen as a sign of Brexit's early positive effects, with traders betting on a bright outlook for Britain now that it has left the EU.\n\nThe Bank of England's choice to keep interest rates unchanged has also helped lift the pound. Its statement that negative rates aren't needed for now has put investors' minds at ease and strengthened confidence in sterling.\n\nAgainst a backdrop of worldwide economic uncertainty, the pound's strength stands out as a rare bright spot. Even so, analysts caution that plenty of challenges still lie ahead.\n\n---\n\nI read \"$1.32.40\" as a typo for $1.3240, and since the last sentence was incomplete, I gave it a simple ending.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Rewrite the following text in your own words:\n\n{input}",
+ "inputs": [
+  {
+   "id": "fast-detect-gpt:exp_gpt3to4/data/xsum_gpt-4.raw_data.json:108:sampled",
+   "sha256": "3e26cbccebc0f682ae14dbf2eb2e5da91243fa4df0fdd3b8247429cbd3db0727"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 195
+}

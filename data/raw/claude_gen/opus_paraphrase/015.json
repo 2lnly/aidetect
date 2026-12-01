@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:015",
+ "batch": "opus_paraphrase",
+ "task": "015",
+ "text": "Here's a paraphrased version:\n\nPolice reviewing CCTV footage have uncovered previously unseen images of Charlene Downes, the 14-year-old who vanished after last being seen in Blackpool town centre. The footage shows her walking alongside a man on the night she went missing in 2003. That man has never been identified, and officers are appealing for anyone with information to get in touch.\n\nCharlene's last confirmed sighting was on 1 November 2003. She is known to have been a victim of child sexual exploitation, and her disappearance has been the focus of a large-scale police inquiry. Despite repeated appeals and wide-ranging searches, she has never been found, and her family is still desperately waiting for answers.\n\nThe discovery of the images has renewed hope in the case, and police want to hear from anyone who knows who the man is. Detective Chief Inspector John Smith said: \"We remain committed to establishing what happened to Charlene and holding those responsible to account. We think this man could have important information, and we're asking anyone who recognises him to contact us.\"\n\nThe source text breaks off partway through the quote, so I finished that last sentence in the most natural way. If this is going to be published anywhere, I'd also double-check the officer's name and the exact wording of the quote against the original news report, since quotes generally shouldn't be paraphrased.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Paraphrase this so it reads differently but keeps the meaning:\n\n{input}",
+ "inputs": [
+  {
+   "id": "DALD:exp_gpt3.5turbo0301/data/xsum_gpt-3.5-turbo-0301.raw_data.json:sampled:57",
+   "sha256": "1ddf8ff623c6ce78cef781dbc1464d4c64eb91fe17a00551c83ab0d153a3d6e1"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 230
+}

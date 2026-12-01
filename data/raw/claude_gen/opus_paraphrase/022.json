@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:022",
+ "batch": "opus_paraphrase",
+ "task": "022",
+ "text": "Here's a rewrite:\n\nQuantum mechanics is a field as mysterious as it is captivating, and it raises deep questions about what reality is and where we fit into it. Central to this area of science is a set of experiments whose results are often open to more than one reading and which give rise to baffling phenomena. The fascination these experiments inspire has led to many competing interpretations, one of the most prominent being the idea of parallel universes. The enthusiasm with which some people take up the multiverse raises important questions about how humans think, how far empirical knowledge can take us, and our psychological need for a coherent story that explains why we're here.\n\nAt bottom, quantum mechanics overturns the intuitions we've built up from classical physics. Depending on whether or not they're being observed, particles behave in ways that seem strange and contrary to common sense. Take the double-slit experiment: particles like electrons can display both wave-like and particle-like characteristics, depending on whether they're being watched. When no measurement is made, they produce the interference pattern associated with waves; once they're measured, they act like individual particles. This dual nature runs against the tidy, well-defined picture of reality we're used to, and it implies that at the quantum scale, reality is fundamentally a matter of probability rather than fixed, predictable outcomes.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Rewrite the following text in your own words:\n\n{input}",
+ "inputs": [
+  {
+   "id": "stylometric-ai-detection:Philosophy of science/Philosophy of science - 19.txt",
+   "sha256": "4698ac1b4b352f1a5f43b9b7b10288016a367b668eabd437f69e8b3bccbb4179"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 224
+}

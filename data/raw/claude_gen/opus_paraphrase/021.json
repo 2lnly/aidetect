@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:021",
+ "batch": "opus_paraphrase",
+ "task": "021",
+ "text": "Having thought carefully about the Electoral College, I've come to believe the United States should start electing its President by national popular vote. For more than two hundred years, the existing system has failed to live up to the ideals of democracy and fair representation. A key strength of a popular vote is that it gives every citizen's ballot the same weight. The Electoral College, by contrast, puts outsized importance on a handful of swing states, leaving large numbers of voters elsewhere feeling ignored. The fact that candidates have won the presidency while losing the popular vote makes it clear that something in the system is broken. Switching to a popular vote would ensure that the President genuinely reflects the will of the people as a whole, not just a small slice of them. It would be an important move toward a stronger democracy, one in which every citizen has a say no matter where they live.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Rewrite the following text in your own words:\n\n{input}",
+ "inputs": [
+  {
+   "id": "LLM-DetectAIve:script/samples.json:74",
+   "sha256": "8de66632d10ef114a889acd1e79d923d28729fcfb9e32eb9afd2570182e48a62"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 157
+}

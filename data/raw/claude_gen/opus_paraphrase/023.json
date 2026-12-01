@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:023",
+ "batch": "opus_paraphrase",
+ "task": "023",
+ "text": "Here's my version:\n\nImagine being an ordinary person in a world packed with superheroes—and, as luck would have it, the guy next door is a supervillain. Some nights it's his maniacal laughter booming through the walls; other nights it's the eerie glow of his evil experiments flooding your bedroom at three in the morning. His never-ending fights with the local heroes regularly turn your quiet backyard into a battlefield, wrecking the Sunday barbecues you look forward to all week.\n\nOddly enough, you've ended up as something like his confidant. His unhinged schemes to take over the world have become small talk over the fence. He grumbles about his latest plan going sideways, and you nod along while trimming your roses. In its own weird way, his evil-doing has slotted right into your everyday life—a warped sort of normal in a world where nothing is ordinary.\n\nFor all the hassle, there's an upside. Late nights have never been this entertaining... even if your home insurance premiums have never been this high.\n\nThe original stopped mid-sentence, so I finished the last line with a punchline that fits the tone. Feel free to swap in your own ending.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Rewrite the following text in your own words:\n\n{input}",
+ "inputs": [
+  {
+   "id": "ReMoDetect:exp/data/writing_gpt-4.raw_data.json:71:sampled",
+   "sha256": "b575c6c3939136df3efa83aa35ac43ec699e41251f8d7d6b4fcbe7b30cda03dc"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 195
+}

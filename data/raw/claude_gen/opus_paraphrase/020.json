@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:020",
+ "batch": "opus_paraphrase",
+ "task": "020",
+ "text": "Sure, here it is in different words:\n\nThe claim that the US government has been stockpiling huge amounts of ammunition isn't really accurate. Government bodies such as the armed forces and law enforcement routinely buy ammunition as part of their normal operations, and many of them are required to keep a set level of supplies on hand, ammunition included, so they can do their jobs properly.\n\nIt's also common for these agencies to sign contracts with suppliers to guarantee a reliable flow of ammunition. That way, they have what they need to carry out their responsibilities and keep the public safe.\n\nBear in mind, too, that government purchasing is governed by strict rules and regulations, and ammunition is no exception. Those rules exist to make sure the buying process is fair, open, and cost-effective.\n\nHopefully that clears things up. Feel free to ask if anything else comes to mind.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Rewrite the following text in your own words:\n\n{input}",
+ "inputs": [
+  {
+   "id": "chatgpt-comparison-detection-HC3-Plus:en/test_hc3_QA.jsonl:10749",
+   "sha256": "3b57505285f46700230dce632066b639d614fa60b1e310237ec4cbd8fc0260df"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 149
+}

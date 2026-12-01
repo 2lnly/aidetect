@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:006",
+ "batch": "opus_paraphrase",
+ "task": "006",
+ "text": "These days, holding a degree has become a standard requirement for entering the workforce or moving up within a company. Many people assume that a degree is a guarantee of career success. I don't share this view, for a number of reasons.\n\nFirst, plenty of people have built successful careers without ever earning a degree. Steve Jobs, who co-founded Apple, is a well-known example: he dropped out of college and went on to build his own company. His intelligence and creativity carried him to enormous success, both in life and in business. His story makes it clear that a degree is far from the only path to achievement.\n\nSecond, people often overlook the fact that higher education isn't the right fit for everyone. A degree may serve as evidence of how much someone knows, but it reveals nothing about their creativity, their willingness to take risks or how committed they are. Yet these are exactly the qualities that matter most for lasting success in a career.\n\n---\n\nSmall factual fix: Jobs actually left Reed College at 19 (he was 21 when he co-founded Apple with Steve Wozniak), so I dropped the age and changed \"founder\" to \"co-founded\" to keep it accurate.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Paraphrase this so it reads differently but keeps the meaning:\n\n{input}",
+ "inputs": [
+  {
+   "id": "ArguGPT:weccl_2651",
+   "sha256": "db99ab3a0668a00e4fbb461333987773c6345de4601c1e91e61855518eb7ffd2"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 201
+}

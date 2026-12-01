@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:005",
+ "batch": "opus_paraphrase",
+ "task": "005",
+ "text": "Here you go:\n\nLearning to write strong news stories is the first step toward a career in journalism, and one of the most effective ways to build that skill is to read plenty of excellent reporting. Studying good examples will show you the many angles journalists take when approaching a story, and it will also highlight common errors so you can avoid making them yourself.\n\nAs you read, practice spotting which parts of an article go together, such as the dek and the lead, and which sections carry the more detailed information that makes up the body. You can draw your examples from papers like the Washington Post, the Wall Street Journal or the Los Angeles Times. The specific publication doesn't really matter, since the goal isn't to mimic any single outlet's style; instead, ...\n\n**Topics to cover next:**\n\n- Finding inspiration for fresh story ideas\n- What makes a story idea worth pursuing\n- Getting ready for an interview\n- How much space an article needs\n- How many sources you can use\n- How long an article has to be\n\nThe original sentence trails off after \"instead,\" so I've left it open. If you tell me where you wanted that thought to go, I can finish it for you.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Can you reword this so it doesn't look copied?\n\n{input}",
+ "inputs": [
+  {
+   "id": "M4:wikihow_bloomz.jsonl:1535:machine:0",
+   "sha256": "9042affcdbdc0215d7ff8161eb449ff4f4e7a55c1125557761b9c5d36e074d01"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 211
+}

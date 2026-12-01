@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:002",
+ "batch": "opus_paraphrase",
+ "task": "002",
+ "text": "Sure! Here's a rewrite that keeps all the steps but changes the wording and flow:\n\nBefore you start, gather the basic tools you'll need and pick up some good-quality wood to burn on. Softer woods tend to work best. Treat your burning pen gently, and sand the surface of the wood smooth before beginning. Keep your touch light rather than pressing down hard, and don't rush the process. Working in the same direction as the grain will make the burner much easier to control. It's also worth having a few scrap pieces on hand so you can practice and try out different techniques.\n\nWhen it comes to your design, you have a few options: sketch it freehand straight onto the wood, trace it on using graphite paper, or apply it with a transfer tip.\n\nSet the wood up somewhere comfortable where your pen can reach every part of it without strain. A good place to begin is along the bottom or outer edge of your outline. Depending on the type of wood, you may need to go over the same lines three or four times, and that's perfectly fine. Complete all of your outlines before moving on.\n\nOnce the outlines are done, play around with shading and texture, and then add color if you'd like. Clean your tips every so often so they stay as hot as possible, and think about running an exhaust fan to clear the smoke while you work. Finally, when the piece is finished, seal it with a wood finish.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Can you reword this so it doesn't look copied?\n\n{input}",
+ "inputs": [
+  {
+   "id": "M4:wikihow_dolly2.jsonl:2629:machine:0",
+   "sha256": "57d54adeb659f9dd9361e11cf0143dfd6b4703e5267b5499de590ff91afb6cea"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 254
+}

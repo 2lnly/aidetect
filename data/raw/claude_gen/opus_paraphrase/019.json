@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:019",
+ "batch": "opus_paraphrase",
+ "task": "019",
+ "text": "Here's the passage in new wording:\n\nPart of the credit for United's success during the Ferguson era belongs to Phelan, whose tactical intelligence and attention to detail made him a valuable asset. Ferguson relied on him to run training sessions, scout upcoming opponents, and pass on key instructions during matches. The two built a close working partnership, and Phelan became a central figure in the Old Trafford coaching set-up. His impact on matches is hard to overstate, as the side regularly delivered results at the very highest level.\n\n**First-Team Coach at Norwich City**\n\nHaving left Manchester United in 2013, Phelan joined Norwich City as first-team coach in November 2014. His spell at Carrow Road was fairly short, but he brought with him the tactical know-how, experience, and winning mindset he had developed at United. His brief was to sharpen the team's tactical organisation and lift individual performances, working alongside Neil Adams, who was in charge of the club at the time. In the end, his wealth of top-flight experience played a part in helping Norwich win promotion to the Premier League in the 2014/15 season.\n\n**Assistant to Steve Bruce at Hull City**\n\nThe original ends at this heading, so there's nothing to rewrite for that section yet. Send it over if you'd like it reworded as well. I also changed \"cannot be understated\" to \"hard to overstate,\" since that's clearly what the original meant to say.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Rewrite the following text in your own words:\n\n{input}",
+ "inputs": [
+  {
+   "id": "Binoculars:open_orca:flan.1111500:response",
+   "sha256": "7f06ddf581d5313fe86fc62426543d0df3446afd772dc233d8279619bd8c2580"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 236
+}

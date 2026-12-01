@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:003",
+ "batch": "opus_paraphrase",
+ "task": "003",
+ "text": "**Ridley Corp expects first-half profit to hold steady, but sees cheaper grain lifting full-year earnings**\n\nRidley Corp Ltd, which processes animal feed and grain, said on Tuesday that it expects first-half profit to come in roughly unchanged. The company pointed to weaker demand from beef cattle farmers hit by flooding, along with tighter margins. Even so, it anticipates stronger earnings over the full year, as a large wheat and barley harvest drives grain costs down.\n\nFor the six months to December in the 2020 financial year, Ridley forecast statutory net profit before tax of about $75 million, broadly in line with the previous period. That outcome comes despite lower beef cattle numbers and reduced feed demand after extensive floods in parts of Queensland and New South Wales. The company also said rising supplement costs and soft consumer spending had weighed on its margins.\n\nChief executive Tim Hart acknowledged that tough weather and market conditions would make the first-half result weaker. However, he said the recent drop in grain prices, together with a rebound in several key commodity categories, gave the company reason to be hopeful about a better second half.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Rewrite the following text in your own words:\n\n{input}",
+ "inputs": [
+  {
+   "id": "ghostbuster-data:reuter/claude/BernardHickey/13",
+   "sha256": "0edbd57ff7dbcc4f926979ee1a93e44480d9922724e459578a32d2328dad67c4"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 190
+}

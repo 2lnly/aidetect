@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:004",
+ "batch": "opus_paraphrase",
+ "task": "004",
+ "text": "Here's a reworded version. I removed the quote that appeared twice (it looks like a pull-quote that got pasted in with the article) and left the last sentence unfinished, since the original cuts off there.\n\n---\n\nHibs suffered a crushing 10-1 aggregate defeat to Bayern Munich, and City went down 3-1 against Swedish side Eskilstuna United.\n\nSpeaking afterwards, Scottish player Chris Dicker said the club owed thanks to David and his assistant director of football, David Begg, for bringing the squad out there. \"Coming out on top in conditions that tough was phenomenal,\" Dicker said. \"That's the best football we've produced in a long time. It was a proud moment, on a night that was all about pride.\"\n\nDicker drew particular praise for his display and feels Rangers should take encouragement from the result. \"That's the nature of football,\" he said. \"Things can turn in a moment, so we had to go in believing, and we came out on top.\"\n\nAt the weekend, Wearside saw a heavy defeat when...\n\n---\n\nOne thing to flag: the original is a bit inconsistent. It reports two heavy losses but then has the player talking about \"coming out on top,\" and it switches between Hibs, City and Rangers without explaining the connection. You may want to check the source before using this anywhere.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Can you reword this so it doesn't look copied?\n\n{input}",
+ "inputs": [
+  {
+   "id": "TOCSIN:exp_Open_source_model/data/xsum_gpt2-xl.raw_data.json:30:sampled",
+   "sha256": "3979fba923b05fc24b05d0671c14882a4db75515a20be04d046f69b7b2ed8e3f"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 219
+}

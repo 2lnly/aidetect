@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:000",
+ "batch": "opus_paraphrase",
+ "task": "000",
+ "text": "Here's a reworded version:\n\n---\n\nFrom behind the narrow gap in the closet door, the creature watched. For hundreds of years it had lived on fear, growing stronger on the dread it planted in every child it visited. Tonight it had finally coaxed one into the dark, and almost at once it sensed that something was badly off.\n\nThe little girl standing there wasn't afraid. Her face was bright with an open, guileless smile. She didn't shake, her voice didn't waver, and there was nothing in her eyes but warmth. The monster had never come across a child like her.\n\nShe held out her hand, and in it was a stuffed toy.\n\n\"It must be scary being in there all by yourself,\" she said. \"This is Mr. Snuggles. He'll keep you safe.\"\n\nStunned, the monster could do nothing but stare as she turned and walked away, leaving the toy behind. That one small kindness stayed with it long after she'd gone, and it began to wonder what it really was, why it existed at all, and where true strength actually came from.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Can you reword this so it doesn't look copied?\n\n{input}",
+ "inputs": [
+  {
+   "id": "DALD:exp_gpt4-0613/data/writing_gpt-4-0613.raw_data.json:sampled:136",
+   "sha256": "c16fd4641df8e41ef0126bbc6a69a804e6a39eca7f77b1740f2d4f3d0b4817aa"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 182
+}

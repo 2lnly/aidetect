@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:017",
+ "batch": "opus_paraphrase",
+ "task": "017",
+ "text": "Judging by when each appeared, Léon Poliakov's \"Twenty-Three Centuries of Antisemitism\" clearly came out well before Israeli demographer Shaul Stampfer's 2003 study. Separated by nearly forty years, Poliakov's book established important groundwork for making sense of the historical and social dimensions of this long-rooted form of prejudice.\n\nAlthough the two works deal with quite different subject matter, the fact that Poliakov's came first made possible a deeper grasp of the cultural and historical forces behind the systematic discrimination Jews have faced. Stampfer's research, for its part, shed new light on Jewish demographic history. By examining how population changes were bound up with wider historical and cultural circumstances, it built on and complemented what Poliakov had done. Taken together, the two represent significant contributions to the continuing study of antisemitism and Jewish demography, and the knowledge they provide still shapes present-day debates and academic research.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Rewrite the following text in your own words:\n\n{input}",
+ "inputs": [
+  {
+   "id": "Binoculars:open_orca:flan.505480:response",
+   "sha256": "6aa98c45d17ba3274fb8ed215b0b638dbe99d5df50349c0e88722b0c14d09aa5"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 144
+}

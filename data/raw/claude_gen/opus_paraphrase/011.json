@@ -1,0 +1,20 @@
+{
+ "id": "claude_gen:opus_paraphrase:011",
+ "batch": "opus_paraphrase",
+ "task": "011",
+ "text": "This paper puts forward a refined version of direct gauge mediation that resolves several shortcomings of earlier approaches. In supersymmetric theories, direct gauge mediation describes the mechanism by which supersymmetry breaking in a hidden sector is communicated to the visible sector. The new model adds fields that couple to the messengers and alter their mass matrix, which in turn produces a more varied spectrum of superpartners. It also predicts a hierarchy among the gaugino masses, a feature missing from previous models. The paper analyzes the model in detail, computing both the messenger mass spectrum and the gaugino masses that follow from it, and examines what the model implies for low-energy phenomenology and for collider experiments. It concludes that the model is a promising direction for direct gauge mediation and gives a fuller picture of how supersymmetry breaking arises and is passed on to the visible sector.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Rewrite the following text in your own words:\n\n{input}",
+ "inputs": [
+  {
+   "id": "CheckGPT:GPABenchmark/PHX_TASK1/gpt.json:hep-ph/9804450",
+   "sha256": "84f844230c200e36d5e3d066665d9ee37c62231c8c930ab51afabf273f0eb02a"
+  }
+ ],
+ "genre": "paraphrase",
+ "style": "paraphrase",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 146
+}
