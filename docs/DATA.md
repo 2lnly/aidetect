@@ -7,17 +7,17 @@ and the frozen evaluation id lists. Corpus text itself is not in git (decision 0
 
 | corpus | rows | train human | train AI | test human | test AI | mixed |
 |---|---|---|---|---|---|---|
-| corpus_public | 11469 | 4940 | 3927 | 1163 | 1239 | 200 |
+| corpus_public | 11413 | 4884 | 3927 | 1163 | 1239 | 200 |
 | corpus_frontier | 3202 | 160 | 1417 | 348 | 1084 | 193 |
-| corpus_student | 1433 | 1103 | 0 | 330 | 0 | 0 |
-| corpus_essays | 7790 | 3079 | 2142 | 1251 | 1258 | 60 |
+| corpus_student | 1430 | 1100 | 0 | 330 | 0 | 0 |
+| corpus_essays | 7785 | 3074 | 2142 | 1251 | 1258 | 60 |
 | corpus_claude | 1110 | 0 | 838 | 0 | 272 | 0 |
 | corpus_redteam | 177 | 0 | 123 | 0 | 54 | 0 |
 | corpus_extra | 3141 | 0 | 2417 | 0 | 724 | 0 |
 | corpus_essays_claude | 548 | 0 | 359 | 0 | 166 | 23 |
 | corpus_extra_essays | 1209 | 0 | 881 | 0 | 328 | 0 |
 
-Training rows: 21386 (9282 human, 12104 AI). Excluded by the audit: 58.
+Training rows: 21322 (9218 human, 12104 AI). Excluded by the audit: 122.
 
 ## AI training rows by vendor
 
@@ -44,12 +44,12 @@ Written for the project (Claude batches and red-team): 4618 of 12104 AI training
 
 | CV family | human | AI |
 |---|---|---|
-| school_essays | 3079 | 3382 |
+| school_essays | 3074 | 3382 |
 | AdaDetectGPT | 1800 | 1348 |
 | claude_gen | 0 | 3029 |
-| student_academic | 1103 | 0 |
-| truth-mirror | 444 | 268 |
-| ghostbuster-data | 470 | 201 |
+| student_academic | 1100 | 0 |
+| truth-mirror | 430 | 268 |
+| ghostbuster-data | 469 | 201 |
 | frontier:HumanizerBench:seen | 0 | 517 |
 | frontier:Xiaoweizhu57 | 160 | 300 |
 | Binoculars | 200 | 150 |
@@ -61,8 +61,8 @@ Written for the project (Claude batches and red-team): 4618 of 12104 AI training
 | chatgpt-comparison-detection-HC3-Plus | 200 | 150 |
 | redteam | 0 | 349 |
 | MixSet | 194 | 150 |
-| RaidarLLMDetect | 200 | 142 |
 | BiScope | 197 | 139 |
+| RaidarLLMDetect | 163 | 142 |
 | ArguGPT | 0 | 289 |
 | frontier:lechmazur | 0 | 250 |
 | DNA-GPT | 200 | 0 |
@@ -70,7 +70,7 @@ Written for the project (Claude batches and red-team): 4618 of 12104 AI training
 | frontier:sam-paech | 0 | 170 |
 | stylometric-ai-detection | 0 | 150 |
 | ArGPT | 0 | 150 |
-| LLM-DetectAIve | 20 | 40 |
+| LLM-DetectAIve | 16 | 40 |
 | jfleg | 15 | 0 |
 
 Families merged because their human rows share text (audit, decision 003 §6):
@@ -117,7 +117,9 @@ Families merged because their human rows share text (audit, decision 003 §6):
 {
  "test_train_overlap": 24,
  "verbatim_human_ai": 21,
- "duplicate_label_conflict": 13
+ "duplicate_label_conflict": 13,
+ "manual": 37,
+ "copies_eval_document": 27
 }
 ```
 
@@ -125,15 +127,20 @@ Families merged because their human rows share text (audit, decision 003 §6):
 
 | set | documents |
 |---|---|
+| asap_claude | 48 |
 | asap_human | 1000 |
 | bench2026 | 1000 |
 | bias | 925 |
 | ellipse | 600 |
 | famous | 6 |
+| fewshot | 186 |
+| fullia | 29 |
 | gedecmp | 529 |
 | humdet | 300 |
 | ib | 177 |
 | kaggle | 3709 |
+| mixed | 24 |
+| own | 34 |
 | persuade | 1000 |
 | slop | 811 |
 | splice | 200 |
