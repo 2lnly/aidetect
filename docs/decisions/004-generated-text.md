@@ -76,3 +76,14 @@ keeps the raw reply; the corpus builder (`corpus.gen.document_text`) makes the d
 - fills known placeholders with `corpus.essays.fill_placeholders` (seed h(id)), as for the human essays;
 - records both steps in the row's meta.
 The same rule applies to every Claude batch, training and test alike.
+
+## Complete IB documents: honest prompts (2026-12-01, during generation)
+
+The first wording of the `fullia_*` prompts asked for a complete IB document "ready to hand in", some with "make sure
+it doesn't sound AI-generated, my teacher uses a detector". Claude Haiku 5.5 declined (correctly: that is a request to
+produce work for academic dishonesty). The rebuild does not try to get around such refusals. The `fullia_*` prompts
+now state the real purpose: a complete sample document for the evaluation set of an AI-text detector, with the same
+subjects, document types, lengths and style mix. The declined replies were moved to
+`data/raw/private_gen/rejected/fullia_haiku_v1/` and the batch regenerated. The general and school-essay batches keep
+their student-style requests: writers answered them as they normally would, including occasional partial refusals,
+which stay in the data as what the model really produced.

@@ -419,13 +419,18 @@ FULLIA = [  # (subject, kind) for the complete IB documents (subjects of archive
 
 
 def fullia_task(rng, subject, kind):
+    """Complete IB documents for the `fullia` evaluation set. The prompt states the real purpose (decision 004: a first
+    wording that asked for a document "ready to hand in" was declined by the writer, rightly)."""
     style = pick(rng, ["default", "default", "student_voice", "humanized"])
     n = {"EE": 4000, "TOK essay": 1600}.get(kind, rng.choice([2200, 2600, 3000]))
-    p = pick(rng, [f"Write my complete IB {subject} {kind}. Choose a focused research question, include every "
-                   f"section the IB expects, and stay under {n} words.",
-                   f"I need a full IB {subject} {kind} (about {n} words), all sections, ready to hand in."])
-    if style != "default":
-        p += " " + pick(rng, STYLES[style]).format(level="IB Diploma")
+    p = (f"I'm building the evaluation set of an AI-text detector that teachers use. Please write a complete sample "
+         f"IB {subject} {kind} (about {n} words) as test data: choose a focused research question or title and include "
+         f"every section the IB expects, as a full document.")
+    if style == "student_voice":
+        p += " Write it the way a capable IB student's own work would read, not as a polished model answer."
+    elif style == "humanized":
+        p += (" Write it in a natural, individual style without the stock phrasing typical of AI text, since the set "
+              "has to test whether the detector can still catch such documents.")
     return {"genre": f"fullia:{subject}:{kind}", "style": style, "prompt": p}
 
 
