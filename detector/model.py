@@ -320,22 +320,25 @@ class StackedDetector:
         self.l1_models = self.fit_l1(texts, H, y, w, modern, folds, groups_used, self.probe_keys)
         self.probe_C = {f"{kind}.{k}": p.C for kind in ("probe", "mprobe")
                         for k, p in self.l1_models.get(kind, {}).items() if p is not None}
-        # 2. out-of-fold meta scores (early stopping on the next fold inside the training part)
-        oof_meta = np.zeros(n)
+        # 2. number of boosting rounds: early stopping in each outer fold (on the next fold inside its training part);
+        #    the median is then used for every fold model and for the shipped model, so that OOF scores (and the
+        #    thresholds and calibration fitted on them) are on the shipped model's scale (decision 002, corrected)
         rounds = []
         for i, k in enumerate(fold_ids):
             te = folds == k
-            va_fold = fold_ids[(i + 1) % K]
-            va = folds == va_fold
+            va = folds == fold_ids[(i + 1) % K]
             fit_rows = ~te & ~va
-            r = best_rounds(self.matrix(X, oof_l1, fit_rows), y[fit_rows], w[fit_rows],
-                            self.matrix(X, oof_l1, va), y[va], w[va], self.params)
-            rounds.append(r)
-            b = fit_lgbm(self.matrix(X, oof_l1, ~te), y[~te], w[~te], r, self.params)
-            oof_meta[te] = b.predict(self.matrix(X, oof_l1, te), raw_score=True)
-            log(f"  meta fold {k}: {r} rounds")
+            rounds.append(best_rounds(self.matrix(X, oof_l1, fit_rows), y[fit_rows], w[fit_rows],
+                                      self.matrix(X, oof_l1, va), y[va], w[va], self.params))
         self.n_rounds = int(np.median(rounds))
         self.fold_rounds = rounds
+        log(f"  early-stopping rounds per fold {rounds}; all models use {self.n_rounds}")
+        # 3. out-of-fold meta scores, every fold model with the same number of rounds
+        oof_meta = np.zeros(n)
+        for k in fold_ids:
+            te = folds == k
+            b = fit_lgbm(self.matrix(X, oof_l1, ~te), y[~te], w[~te], self.n_rounds, self.params)
+            oof_meta[te] = b.predict(self.matrix(X, oof_l1, te), raw_score=True)
         self.booster = fit_lgbm(self.matrix(X, oof_l1), y, w, self.n_rounds, self.params)
         self.oof_l1 = None  # not kept in the bundle
         return oof_meta, oof_l1
