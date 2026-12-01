@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:033",
+ "batch": "g1_haiku",
+ "task": "033",
+ "text": "When our history teacher put us into groups of four for the Industrial Revolution project, I assumed the hardest part would be the research. It wasn't. The hardest part was learning to work with three people who had completely different ideas about what a good project looked like.\n\nOur group was split almost straight down the middle. Priya wanted a detailed timeline with dates for every invention. Marcus wanted to focus on one city, Manchester, and tell the story through its mills and the people who worked in them. I was more interested in the arguments historians have had about whether the period was a sudden break or a slow change. For the first two weeks we mostly talked past each other, and the draft we handed in on time was a patchwork of all three approaches that didn't really hold together.\n\nWhat changed things was a conversation after class. Marcus admitted he'd only picked Manchester because he had visited a museum there, and Priya said she was worried that a timeline would look like we had just copied facts from a textbook. Once we said those things out loud, we could see that our ideas weren't actually in conflict. A timeline could show the pace of change, Manchester could be the case study that tested it, and the historiography could frame the whole thing.\n\nI took on the job of writing the introduction and the argument, which meant going back to the sources we had been skimming and reading them properly. The biggest thing I learned was how much a single question can organise a piece of work. Our question became \"Was the Industrial Revolution fast for the people living through it?\", and that made every section easier to decide on.\n\nLooking back, the project taught me more about teamwork than about history, though I did learn a lot about both. I now check early whether people agree on the goal before we split up the tasks. I also understand that disagreement in a group is not always a problem; sometimes it is the only way to find out what the project is really about.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a reflective essay about what I learned from a group project in my history course.",
+ "inputs": null,
+ "genre": "reflection",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 356
+}

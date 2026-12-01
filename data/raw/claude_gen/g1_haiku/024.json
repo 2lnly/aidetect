@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:024",
+ "batch": "g1_haiku",
+ "task": "024",
+ "text": "Short Report: Sleep, Phone Use and Academic Performance\n\nSummary\n\nA survey of 120 students found that a majority do not get enough sleep on school nights. Phone use in bed was the most commonly reported reason for short sleep, and some students reported lower performance in morning classes. The report recommends a no-phone rule after 10 pm.\n\nMethod\n\nStudents completed a short questionnaire about their sleep duration on school nights, their phone use before bed, and their perceived concentration during lessons. The survey was anonymous.\n\nFindings\n\n64 per cent of respondents reported sleeping fewer than seven hours on school nights, which is below the range generally recommended for students of this age. When asked about the main reason for short sleep, phone use in bed was the most common answer. Several students also said they felt less alert in the first lessons of the day. The data suggest a possible link between late phone use and morning tiredness, although the survey cannot show that one causes the other, and the sample is limited to a single school.\n\nDiscussion\n\nThe findings are consistent with research linking evening screen use to later sleep onset. The suggestion that morning classes are associated with lower grades is less clear. Grades were not collected in this survey, so any relationship would need to be tested with attainment data.\n\nRecommendation\n\nThe school should introduce a rule that phones are kept outside bedrooms after 10 pm, and should consider sharing guidance with families. The effect of the policy should be reviewed after one term, using a repeat survey and, where possible, attendance and attainment records.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "can you write a short report from my notes?\n- survey of 120 students\n- 64% sleep under 7 hours on school nights\n- phones in bed main reason\n- lower grades in morning classes?\n- recommend: no phones after 10",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 268
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:007",
+ "batch": "g1_haiku",
+ "task": "007",
+ "text": "Compound interest is basically interest on interest. So normally when you put money in a bank, they pay you a little bit extra every year, and that's the interest. With simple interest you only get that percentage on the money you originally put in. With compound interest, the bank adds the interest to your balance, and then next year you get interest on the whole new amount, including the interest you already got.\n\nHere's an example to make it clearer. Say you put £100 in an account that pays 10% a year.\n\nAfter year 1 you get 10% of £100, which is £10. So you have £110.\n\nAfter year 2 you get 10% of £110, which is £11. Now you have £121. With simple interest you'd only have got £10 again, so the extra £1 is the compound part.\n\nAfter year 3 you get 10% of £121, which is £12.10. So you have £133.10.\n\nThe reason it grows faster over time is that the amount you get each year keeps getting bigger, because the base keeps getting bigger. It's a bit like a snowball rolling down a hill, it picks up more snow as it goes.\n\nThere's a formula for it, which is:\n\nA = P(1 + r/n)^(nt)\n\nwhere A is the amount at the end, P is the starting amount, r is the interest rate (as a decimal), n is how many times a year it's compounded, and t is the number of years. If it's compounded once a year, n is 1, so it's just A = P(1 + r)^t. Our example would be 100 × 1.1^3 = 133.10, which matches what we got by hand.\n\nThe thing to remember is that the more often it compounds, the more you get, and the longer you leave it, the bigger the difference gets. Early years don't look like much, but after 30 years the gap is huge. That's why people always say to start saving young.\n\nIt also works the other way with debt. If you owe money on a credit card and don't pay it off, the interest compounds on what you owe too, so the amount can climb really fast.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Explain how compound interest works. Can you write it the way a normal 9th-grade student would? Not perfect.",
+ "inputs": null,
+ "genre": "explainer",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 363
+}

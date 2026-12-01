@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:036",
+ "batch": "g1_haiku",
+ "task": "036",
+ "text": "MEMORANDUM\n\nTo: Leadership Team\nFrom: Head of People Operations\nDate: [Insert date]\nSubject: Options for remote working for staff\n\nThis memo sets out the remote working options we could offer staff from next quarter, along with the trade-offs I would expect us to face. I have not yet spoken to department heads about the detail, so treat what follows as a starting point for discussion, not a finished proposal.\n\nWe currently have a loose arrangement: most roles are office-based, and people ask their managers for flexibility case by case. This has worked for some teams and left others frustrated. The exit survey from last year flagged inconsistency as a reason people left, and the two candidates who turned us down in the spring both asked about hybrid working during interviews.\n\nThree broad options are worth considering. The first is to keep the current approach but write it down, so that everyone can see what they are entitled to request and what the criteria are. This costs little and reduces unfairness, but it does not change much for anyone. The second is a fixed hybrid model, for example three days in the office and two at home for all roles that can support it. This is simple to explain and makes team collaboration predictable, but it may be too rigid for people with long commutes or caring responsibilities. The third is a role-by-role model, where each team decides its own pattern within a company-wide framework. This is the most flexible, and probably the most realistic, but it requires managers to make consistent decisions and gives us more to monitor.\n\nMy recommendation is the third option, with a clear minimum of two shared in-office days so that new starters and cross-team work are not disrupted. I would also set aside a modest budget for home office equipment and review the arrangement after six months with data from the people survey.\n\nI would be glad to present these options at the next leadership meeting, and I can prepare a short comparison table if that would help.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a policy memo on remote work options for staff for a company's leadership team. Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "memo",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 343
+}

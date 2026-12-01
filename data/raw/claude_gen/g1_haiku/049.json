@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:049",
+ "batch": "g1_haiku",
+ "task": "049",
+ "text": "Advertising and Children\n\nAdvertising is everywhere children look, from the cereal box at breakfast to the videos they watch before bed. Because children are still developing the ability to judge what they see, many psychologists argue that advertising has a much stronger effect on them than on adults. This essay will look at how advertising influences children's attitudes and behaviour, and whether regulation can protect them.\n\nThe first thing to understand is that young children do not usually recognise adverts as persuasion. Piaget's theory of cognitive development suggests that children under about seven tend to see the world in concrete terms, so they may take an advert at face value. Research by Ward and colleagues in the 1970s found that many young children could not explain the difference between an advert and a programme, and that they trusted the claims made by characters on screen. Even older children, who understand that adverts are trying to sell something, can still be influenced by the emotional appeals they contain.\n\nAdvertising also affects children's preferences and their requests to parents. Studies on food marketing have repeatedly found that children who see adverts for sugary products ask for them more often and prefer them in taste tests. This matters because childhood eating habits can carry into adulthood, and rising rates of childhood obesity have prompted concern from public health bodies. Advertising also shapes ideas about gender, body image and what counts as a good life, which can be harder for children to challenge.\n\nSome argue that advertising is not harmful in itself, and that parents should take responsibility for what their children watch. This view has some merit, since parents do have influence over media use. However, it underestimates how much advertising is designed to bypass conscious judgement, and how difficult it is for any parent to filter the constant exposure that children face through apps, games and social media.\n\nIn conclusion, advertising does influence children, particularly younger ones who struggle to recognise persuasive intent. Regulation, such as restrictions on junk food adverts during children's programmes, offers one way to reduce that influence. Psychology suggests that such measures are most effective when they are combined with media literacy education that helps children understand what they are seeing.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Essay question: Discuss the influence of advertising on children. Write it for a psychology module, 750 words, academic tone. Write it like a high school student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "univ_essay",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 373
+}

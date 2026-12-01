@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:009",
+ "batch": "g1_haiku",
+ "task": "009",
+ "text": "hey, im in sixth form so not an expert but my cousin just went through this so here's what i'd look for:\n\nhonestly the biggest thing is commute. like check how long it actually takes to get to your college/work on a normal weekday, not just on google maps at 10am on a sunday. if it's over 40 mins each way you'll end up hating it pretty fast.\n\nthen money stuff. add up rent + bills + council tax (if it's not included) + wifi + transport and see if it's actually under what you earn/have. a lot of people forget the bills and get caught out in the first month. also ask if bills are included or if they're split between flatmates, because that changes everything.\n\ncheck the flat in person at night if you can. daylight makes everywhere look fine. try the locks, see how the heating works, look at water pressure, and check if there's any damp or mould around the windows (that one's a big deal, it can make you ill). ask how old the boiler is too.\n\nlandlord/letting agent: look them up. read some reviews. ask how repairs get done and how long they usually take. if they're vague about the deposit protection scheme, that's a red flag. your deposit should be in a government-backed scheme and they have to tell you which one.\n\nread the contract properly before you sign, especially the notice period and anything about breaking it early. and take photos of everything when you move in, even the scratches on the skirting boards, because that's what saves your deposit later.\n\nlastly, think about the people. if you're sharing, meet them. you don't have to be best mates but you do need to be able to ask someone to sort out the bins without it turning into a fight.\n\nhope that helps! good luck with the search",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Someone on a forum asked: \"What should I look for in a first apartment?\" Write a helpful reply. make it sound like a sixth-form student wrote it",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 315
+}

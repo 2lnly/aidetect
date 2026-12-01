@@ -1,6 +1,6 @@
 """Turn a writer agent's staging files into one JSON document per task (decision 004 "Storage").
 
-  .venv/bin/python -I scripts/gen_collect.py BATCH [BATCH ...]
+  .venv/bin/python -I scripts/gen_collect.py BATCH [BATCH ...]       (private batches, e.g. polish_*: --private)
 
 For each task with data/raw/claude_gen/<batch>/staging/<task>.txt: writes <task>.json with the text, the exact model
 id the writer reported (staging/_model_*.txt), the alias, prompt, genre, style, batch and date, then removes the
@@ -17,11 +17,12 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GEN = os.path.join(ROOT, "data", "raw", "claude_gen")
 REJ = os.path.join(ROOT, "data", "raw", "private_gen", "rejected")
+PRIV = os.path.join(ROOT, "data", "raw", "private_gen")
 FAMILY = {"opus": "claude-opus", "sonnet": "claude-sonnet", "haiku": "claude-haiku", "fable": "claude-fable"}
 
 
-def collect(batch):
-    d = os.path.join(GEN, batch)
+def collect(batch, private=False):
+    d = os.path.join(PRIV if private else GEN, batch)
     st = os.path.join(d, "staging")
     tasks = [json.loads(l) for l in open(os.path.join(d, "_tasks.jsonl"), encoding="utf-8")]
     models = {}
@@ -44,7 +45,8 @@ def collect(batch):
         text = open(src, encoding="utf-8").read().strip()
         doc = {"id": f"claude_gen:{batch}:{t['task']}", "batch": batch, "task": t["task"], "text": text,
                "model": model, "alias": t["alias"], "prompt": t.get("prompt"), "inputs": t.get("inputs"),
-               "genre": t.get("genre"), "style": t.get("style"), "date": datetime.date.today().isoformat(),
+               "genre": t.get("genre"), "style": t.get("style"), "role": t.get("role"),
+               "date": datetime.date.today().isoformat(),
                "n_words": len(text.split())}
         bad = None
         if not model.startswith(FAMILY[t["alias"]]):
@@ -70,5 +72,7 @@ def collect(batch):
 
 
 if __name__ == "__main__":
-    for b in sys.argv[1:]:
-        collect(b)
+    args = sys.argv[1:]
+    priv = "--private" in args
+    for b in [a for a in args if a != "--private"]:
+        collect(b, private=priv)

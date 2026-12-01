@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:015",
+ "batch": "g1_haiku",
+ "task": "015",
+ "text": "1. Introduction\n\nWord recognition is among the most rapid processes in skilled reading. An adult reader typically identifies a familiar word within a fraction of a second, and much of this speed is thought to depend on the mental activation of related concepts before a word is consciously perceived. Priming, the facilitation of responses to a target word by a preceding stimulus, is one of the main experimental tools for studying this activation (Meyer and Schvaneveldt, 1971). The present essay asks: Does priming affect the speed of word recognition?\n\nThe question matters for two reasons. First, it bears on theories of how the mental lexicon is organised. If a prime speeds recognition of a related target, this supports models in which words are linked in a network and activation spreads between them. Second, priming is widely used in psychological research, including in clinical and developmental studies, so understanding its reliability and limits is useful beyond the laboratory.\n\nThe investigation uses a lexical decision task, in which participants decide as quickly as possible whether a letter string is a real English word. Reaction time is the dependent variable. Each trial presents a prime, either a semantically related word (for example, \"doctor\" before \"nurse\") or an unrelated word, followed by a target. Comparing reaction times across these conditions allows an estimate of the priming effect. The essay will draw on published findings to assess whether the effect is robust and how it varies with the timing of the prime and the relationship between prime and target.\n\nThe scope of the essay is deliberately limited to adult, native English speakers reading single words presented on a screen. Findings from other populations or other languages may differ, and the discussion will indicate where such differences are likely to matter.\n\nThe essay proceeds in four parts. Section 2 outlines the theoretical background on spreading activation and the distinction between automatic and strategic processing. Section 3 describes the evidence from priming experiments, including the role of stimulus onset asynchrony. Section 4 evaluates the methodological concerns raised in the literature, such as the use of forward associations and the role of participant expectancy. Section 5 concludes by weighing the evidence and noting directions for further research.\n\nReferences\n\nMeyer, D. E. and Schvaneveldt, R. W. (1971) 'Facilitation in recognizing pairs of words: evidence of a dependence between retrieval operations', Journal of Experimental Psychology, 90(2), pp. 227-234.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write the introduction to my Extended Essay in Psychology. RQ: Does priming affect the speed of word recognition?",
+ "inputs": null,
+ "genre": "ib_ee",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 398
+}

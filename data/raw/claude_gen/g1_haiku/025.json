@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:025",
+ "batch": "g1_haiku",
+ "task": "025",
+ "text": "CAS Reflection: Training for a Half Marathon\n\nI signed up for my first half marathon at the start of the year mostly because a friend dared me to. I had never run more than about five kilometres, and I was honestly not sure I could finish 21 kilometres. Over the following months, training taught me far more about discipline, patience and myself than I expected.\n\nThe first few weeks were the hardest. I followed a twelve-week plan that started with short runs three times a week and gradually added distance. In the early sessions I struggled with shin pain and had to take two rest days when it got worse. I learned that rest is part of training and not a sign of weakness. I also started a simple log of my runs, noting distance, time, how I felt and what the weather was like. Looking back at it now, I can see how my pace improved and how my confidence grew alongside it.\n\nThe long runs were the real test. On weekends I would head out early and run further than I thought I could manage, and there were days when I wanted to stop after ten kilometres. What helped was setting small targets, such as reaching the next lamppost or the end of a particular street, rather than thinking about the full distance. I also found a running group at my local park. Running with other people made the difficult sessions more bearable, and it gave me a reason to keep going when my motivation dropped.\n\nTraining also made me think about balance. I had to adjust my sleep, eat differently and fit runs around schoolwork and my part-time job. Some weeks I did not manage the plan perfectly, and I had to accept that. Being flexible without giving up was an important lesson.\n\nOn race day I finished in just under two hours and fifteen minutes. It was not a fast time, but crossing the line was one of the proudest moments I have had. This CAS experience connects to the physical activity and personal growth strands of the programme, and it has changed how I approach challenges that seem too big at first. I now plan to run a longer race next year and to keep logging my progress.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a CAS reflection about training for a half marathon.",
+ "inputs": null,
+ "genre": "cas",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 383
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:037",
+ "batch": "g1_haiku",
+ "task": "037",
+ "text": "I have always been drawn to the question of why some communities recover from hardship while others remain stuck in it. The answer is rarely just money. It usually depends on who has a say in how decisions are made, and on whether the people most affected are asked for their view before the policy is written. This is the question I want to study in depth through a Master's in Public Policy.\n\nMy path to this point has been an unusual one. After finishing my undergraduate degree in Geography, I spent two years as a caseworker for a housing charity in Leeds. Most of my clients were tenants facing eviction or waiting for repairs that had been promised for months. I learned quickly that the rules governing social housing were complicated, but the more serious problem was that the people writing them rarely visited the estates they affected. I started keeping a notebook of patterns I saw: the same repairs delayed, the same letters misunderstood, the same families moved twice in a year. I eventually brought some of those observations to a local councillor, and although the response was slow, a small pilot on repair scheduling was introduced the following year.\n\nThat experience convinced me that policy is not an abstract exercise. It is a set of choices with real consequences, and the quality of those choices depends on evidence that is both rigorous and grounded in lived experience. I want to learn the tools that make that evidence reliable, including cost-benefit analysis, econometric methods and program evaluation, while keeping in mind the people behind the numbers.\n\nI am particularly interested in local government and housing policy, and I would like to explore how participatory budgeting and tenant engagement affect outcomes. My dissertation would examine whether the repair pilot in Leeds produced measurable changes in satisfaction and response times, and what that might tell us about scaling similar approaches elsewhere.\n\nI am ready for the quantitative demands of the programme, and I have started preparing by taking an online course in statistics. I hope to bring the perspective of someone who has worked on the front line of policy and wants to understand it more fully. I would be grateful for the opportunity to join your programme and to contribute to its discussions.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a personal statement for a master's in public policy.",
+ "inputs": null,
+ "genre": "personal_statement",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 384
+}

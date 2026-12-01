@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:050",
+ "batch": "g1_haiku",
+ "task": "050",
+ "text": "Dear Hiring Team,\n\nI'm writing to apply for the junior software developer role. I'm finishing a computer science degree this summer and I'm really keen to start building things that real people use, not just assignments that get marked and forgotten.\n\nMy final year project was a web app that helps students in my year split shared bills, which sounds small but got a lot of use. I built the back end in Node and Express, used PostgreSQL for the database, and wrote the front end in React. The hardest bit was figuring out how to handle rounding errors when splitting uneven amounts, which taught me to write tests before I wrote the code, something I wish I'd done from the start. I also set up a simple CI pipeline with GitHub Actions so that nothing got merged if the tests failed. I'm happy to show anyone the repo.\n\nOutside of uni I've done a summer internship at a small agency where I worked on client websites. I mostly fixed bugs and updated old code, but I also helped redesign a contact form that had been losing about a third of submissions. Fixing that gave me a real sense of how much small details affect what users actually experience.\n\nI'm the sort of person who likes to ask questions early and often, and I'd rather admit I don't know something than spend three hours stuck on it quietly. I'm also keen to learn from more experienced developers, and I'd like to get better at reviewing other people's code and writing clearer documentation.\n\nThanks for reading this. I'd really like to talk about how I could contribute to your team, and I'm happy to send over my portfolio or anything else that would help.\n\nBest wishes,\n[Your Name]",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a cover letter for a junior software developer position. Write it like a college student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 297
+}

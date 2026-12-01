@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:045",
+ "batch": "g1_haiku",
+ "task": "045",
+ "text": "HEATWAVE BREAKS RECORDS AGAIN, LOCAL TEMPS HIT 38\n\nOur town has been absolutely boiling this week. On Tuesday the thermometer outside the library hit 38 degrees, which is the hottest it has ever been here, according to the council. The old record was 36, set back in 2019, so people are saying this one is a big deal.\n\nMy mum said it felt like walking into an oven every time she left the house. The bus was packed with people fanning themselves with leaflets, and a lot of the shops on the high street had their doors wide open trying to get some air in. Kids were queuing at the ice cream van by 10am, which I think says it all.\n\nThe school had to send everyone home early on Wednesday because the classrooms got too hot to learn in. Some of the teachers said the windows only open a little bit, so there's basically no airflow. A few of my mates were really happy about it, obviously, but we also had a test we had to do at home, so it wasn't all good.\n\nThe council has opened some cooling centres at the leisure centre and the library, and they're asking older people and anyone with health problems to check on their neighbours. The NHS says people should drink lots of water and avoid going out in the middle of the day.\n\nForecasters say the heat will drop a bit at the weekend but might come back next week. Until then, stay out of the sun if you can, and maybe don't walk your dog on the tarmac. Trust me, the pavement is way too hot for paws.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a news article about a heatwave breaking temperature records in the region. Write it like a high school student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "news",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 279
+}

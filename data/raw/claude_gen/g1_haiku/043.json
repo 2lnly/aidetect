@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:043",
+ "batch": "g1_haiku",
+ "task": "043",
+ "text": "Honestly I didn't expect much from our economics group project. We had to model the effect of a minimum wage rise on a local business, and my first thought was that it would be a spreadsheet exercise with some graphs bolted on at the end. It ended up teaching me more than most of the lessons this term, though mostly in ways I didn't plan for.\n\nMy group was me, Tomasz, Aisha and Dev. Tomasz wanted to build a complicated model with lots of variables. Aisha wanted to keep it simple and focus on the story of one café owner she'd spoken to. Dev just wanted it finished. For the first week we argued about the scope, and I'll be honest, I was on Tomasz's side because I thought a detailed model looked more impressive.\n\nThe turning point was when we tried to explain our assumptions to Mr Okafor in a check-in. He asked us one question, something like \"what happens to the café's hours if wages rise but prices can't?\", and none of us had a good answer. Tomasz's model had twelve variables and it still couldn't answer that question. Aisha's café owner had actually cut two shifts, which was the answer we needed.\n\nAfter that we rebuilt the model around a few key assumptions, and the work got much better. I took charge of the elasticity section, which meant reading about monopsony power and learning why a minimum wage can sometimes increase employment in labour markets where employers have the upper hand. I didn't fully understand it at first, and I still find some of it counterintuitive, but working through it made the textbook diagrams make sense.\n\nWhat I took from the project is that a simple model you can explain beats a complicated one you can't. I also learned that I'm better at arguing for a position than I thought, and that groups work best when people are willing to say they don't understand something. Dev, for the record, was right about finishing on time.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a reflective essay about what I learned from a group project in my economics course. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "reflection",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 338
+}

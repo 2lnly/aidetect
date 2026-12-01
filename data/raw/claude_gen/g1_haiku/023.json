@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:023",
+ "batch": "g1_haiku",
+ "task": "023",
+ "text": "When our marketing lecturer announced that we would be working in groups of four to develop a campaign for a local bakery, I felt a familiar sinking feeling. I had done group projects before and usually ended up doing most of the work while others drifted in and out. This time, however, the project taught me something different: that a group's success depends less on any one person's talent than on how well its members understand each other's strengths and limits.\n\nOur team included Priya, who was excellent at research and had a habit of finding every relevant statistic; Tom, who was quiet but came up with the most original ideas; Marcus, who was confident in presentations; and me. In the first meeting we spent most of the time arguing about the target audience. I wanted to focus on young professionals, while Priya thought families would be more profitable. Neither of us was willing to give way. It took a frustrating week before we realised we were arguing about different things. I was thinking about who would buy the product, and she was thinking about who would be most responsive to the campaign. Once we separated those questions, the disagreement became a useful one.\n\nThe most valuable part of the project was learning to manage conflict without letting it damage the work. We set up a short weekly check-in where each person named one thing they were happy with and one thing they wanted to change. This was simple, but it stopped small frustrations from building up. When Tom's concept for the social media posts was not working, we did not simply drop it. Instead, Priya and I helped him test it with a small sample of students, and the feedback showed him how to adjust the tone. His final design was far better than the version he first proposed.\n\nReflecting on the project, I can see that my own approach was often too controlling. I assumed that if I made the plan, the group would follow it, and I was irritated when people made changes I had not approved. I have since come to understand that a good team needs room for people to shape their own contributions, and that my role was sometimes to step back rather than to take over.\n\nThe campaign received a good grade, but the lesson I value more is about collaboration itself. Marketing depends on understanding people who are different from you, and this group project gave me practice doing exactly that, within a small team that I had to learn to work with.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a reflective essay about what I learned from a group project in my marketing course.",
+ "inputs": null,
+ "genre": "reflection",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 431
+}

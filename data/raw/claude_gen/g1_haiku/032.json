@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:032",
+ "batch": "g1_haiku",
+ "task": "032",
+ "text": "Yeah, it's really normal, and I'd say most people feel some version of it in first semester, even the ones who look completely settled. You've gone from seeing the same faces every day at school to walking into lectures where you don't know anyone, and that's a big shift. Your brain is basically looking for familiar people and not finding them.\n\nSome things that helped me, and might help you:\n\nThe first few weeks are when everyone is still making friends, so people are more open than they'll be later. Saying yes to random invitations, even ones that feel awkward, is worth it. Go to the society fair. Sit with whoever's next to you in the lecture and ask what they thought of the reading. It sounds too simple but it really works.\n\nAlso, try to find one regular thing that isn't just a lecture. A sport, a volunteer shift, a choir, a part-time job, anything where you see the same people every week. Loneliness tends to ease once there's a rhythm to your week that includes other humans.\n\nAnd if it's still heavy after a month or so, talk to someone. Most universities have a student wellbeing team, and a lot of them are pretty good. You don't have to be in crisis to use them. Your personal tutor or a flatmate can be a good first step too.\n\nIt usually gets better. Give it some time, be a bit braver than feels comfortable, and be kind to yourself while you do it. You're not doing it wrong.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Someone on a forum asked: \"Is it normal to feel lonely in the first semester?\" Write a helpful reply. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 259
+}

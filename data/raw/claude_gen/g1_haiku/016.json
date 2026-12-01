@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:016",
+ "batch": "g1_haiku",
+ "task": "016",
+ "text": "Summary: Minimum Wage Increase and Employment\n\nIn 2024 the national minimum wage rose by 10 per cent, a substantial increase that affected many low-paid workers. The effects on jobs and earnings have been debated, and the evidence so far is mixed.\n\nSome small firms responded by cutting working hours, which meant that not all workers benefited equally from the higher hourly rate. Employment among teenagers fell slightly, though the change was modest. At the same time, wages rose for low earners, so the policy achieved its main aim of raising pay for the lowest-paid group.\n\nThe reason for these different outcomes is contested. In a competitive labour market, a wage floor above the market rate would be expected to reduce employment, since employers would hire fewer workers at the higher cost. However, if employers have monopsony power, meaning they can set wages below what workers would earn in a more competitive market, a minimum wage can raise both pay and employment. Which model better describes the labour market is a central question in the debate, and the evidence from 2024 does not settle it.\n\nOverall, the increase seems to have raised incomes for many low earners while producing some reductions in hours and youth employment. Whether the net effect is positive depends on which of these competing models is closer to reality.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "can you write a summary for my economics class from my notes?\n- minimum wage up 10% in 2024\n- some small firms cut hours\n- teen employment slightly down\n- but wages up for low earners\n- debate: monopsony vs competitive markets",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 222
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:041",
+ "batch": "g1_haiku",
+ "task": "041",
+ "text": "Microplastics in tap water: what the new study found\n\nTiny fragments of plastic are turning up in drinking water across the country, according to a study published this week by a team of environmental chemists. The researchers sampled tap water from 40 locations, including homes, schools and public buildings, and reported plastic particles in nearly every sample they tested.\n\nMost of the particles were smaller than a human hair. The team used a technique that identifies polymers by the way they absorb infrared light, and found the most common types were polyethylene and polypropylene, the same plastics used in bottle caps, food packaging and synthetic clothing. Some samples also contained fibres that the scientists think came from washing machines or from the air.\n\nThe study does not say whether the levels pose a risk to health. Researchers agree that more work is needed, particularly on whether these particles can pass through the gut wall or carry harmful chemicals into the body. The World Health Organization has said that current evidence does not show a clear health risk from microplastics in drinking water, but it has also acknowledged large gaps in the data.\n\nWater companies say their treatment processes remove most particles before water reaches homes. The study's authors agree that filtration works for larger fragments but suggest that the smallest particles can get through. They recommend that regulators begin routine monitoring, which is not currently required.\n\nFor now, there is no reason for people to stop drinking tap water. Experts say the best approach is to keep an eye on new findings and to avoid heating food in plastic containers, which can release more particles. Several universities have started testing their own water supplies, and the authors hope the data will push regulators to set standards.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a news article about a study finding microplastics in tap water. Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "news",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 296
+}

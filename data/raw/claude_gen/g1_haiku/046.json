@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:046",
+ "batch": "g1_haiku",
+ "task": "046",
+ "text": "CAS Reflection: Beach Clean-Up Project\n\nFor my CAS project this year I organised a beach clean-up at a stretch of coastline about a twenty-minute drive from school. I had done small litter-picks before, but this was the first time I was responsible for the whole thing, from contacting the council to getting people to turn up.\n\nThe planning took longer than I expected. I contacted the local council to get bin bags and litter pickers, and I had to fill in a risk assessment form before they would lend us equipment. I also made a simple poster and shared it with the tutor groups. On the day, twenty-two people came, which was more than I had hoped for. We collected around fourteen bags of rubbish in about two hours, including a lot of plastic bottles, bottle caps and cigarette ends.\n\nOne of the most useful parts was working with people I didn't know well. Some of the students from other year groups were quieter than I expected, so I paired them with people who were more confident to make sure everyone felt included. I learned that a short briefing at the start, explaining what to do and what not to pick up, made the day run much more smoothly.\n\nIn terms of the CAS strands, this project mainly developed my service and collaboration. I showed initiative by approaching the council myself and I worked with my team to make sure the day ran well. It also helped me think about environmental responsibility in a practical way, since I could see for myself how much of the rubbish came from people who had visited the beach that day.\n\nIf I did it again, I would start planning earlier, and I would ask the council about follow-up collection so the bags did not sit on the path for a week. I would also like to try to measure the litter more carefully, perhaps by counting items by type, so that we could show whether the problem was getting better or worse.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a CAS reflection about a beach clean-up project.",
+ "inputs": null,
+ "genre": "cas",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 339
+}

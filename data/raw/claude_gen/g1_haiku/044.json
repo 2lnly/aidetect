@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:044",
+ "batch": "g1_haiku",
+ "task": "044",
+ "text": "Okay, so compound interest is basically interest that starts earning interest on itself. Sounds a bit weird, I know, so let me walk through it.\n\nSay you put £100 into a savings account that pays 10% a year. After the first year you get £10 of interest, so you have £110. In year two, the 10% is worked out on £110, not on the original £100. That gives you £11 of interest, so you end up with £121. In year three you get 10% of £121, which is £12.10, and you're at £133.10.\n\nThe bit that surprises people is that the interest grows each year, even though the rate stays the same. Your money is earning on the money you've already earned. The first year you only made £10, but by year three the same rate gives you more than £12.\n\nThis is why the length of time matters so much. Over 30 years, that same £100 at 10% would grow to a little over £1,700 without you adding anything. Simple interest, where you'd only earn 10% of the original £100 each year, would give you £400 total. The difference is the compounding.\n\nIt works against you too. If you borrow money on a credit card and don't pay it off, the interest gets added to what you owe and then charges interest of its own. That's why the debt can snowball so quickly.\n\nSo the short version is: time and regular returns are what make compounding powerful, whether you're saving or borrowing.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Explain how compound interest works. Casual tone please.",
+ "inputs": null,
+ "genre": "explainer",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 253
+}

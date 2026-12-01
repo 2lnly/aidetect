@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:018",
+ "batch": "g1_haiku",
+ "task": "018",
+ "text": "So apparently the stuff coming out of your kitchen tap might have more plastic in it than we thought. A new study has found tiny bits of microplastic in tap water in a bunch of different places, and the researchers say it's more common than most people would guess.\n\nThe team tested samples from homes, schools and a few public buildings across several cities. They found fragments of plastic in pretty much every sample they took, though the numbers varied a lot from place to place. Most of the particles were really small, less than five millimetres, and a lot were fibres that probably came from clothing, carpets and synthetic textiles breaking down in the wash or drifting through the air.\n\nNow, before you start panicking and buying a load of bottled water, a couple of things. First, the study didn't prove that these particles are harmful at the levels they found. Scientists are still working out whether microplastics actually do much damage to the body once you swallow them, and the amounts in tap water look pretty small compared with what people might get from food. Second, bottled water isn't a magic fix. Some research has found that bottled water often has even more microplastics in it, because the bottles themselves shed particles.\n\nThe researchers were pretty clear that the bigger problem is upstream. Plastic waste ends up in rivers and reservoirs, and treatment plants can filter out a lot of it but not everything. They want more monitoring and better filters, and they also want people to think about the stuff they wash down the drain, like synthetic fleece and glitter.\n\nHonestly, it's a bit gross, but it's also a reminder that plastic is basically everywhere now. Whether this turns into a big policy thing will depend on what the next round of research finds, so it's one to keep an eye on.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a news article about a study finding microplastics in tap water. Casual tone please.",
+ "inputs": null,
+ "genre": "news",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 315
+}

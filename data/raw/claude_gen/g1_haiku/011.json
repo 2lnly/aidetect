@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:011",
+ "batch": "g1_haiku",
+ "task": "011",
+ "text": "So when our school podcast idea came up I honestly thought it would be a bit of a joke. Me and two of my mates had been moaning about the canteen queue for ages and someone said \"why don't we just record ourselves moaning about it\" and that was that.\n\nWe called it \"Lunch Break Lowdown\" which sounds way more professional than it is. The first episode was 40 minutes long and about 25 of those minutes were us laughing at something nobody else would find funny. I was pretty embarrassed listening back to it. My voice sounded weird and I kept saying \"like\" every second word.\n\nWhat I actually learned was how much goes into it that you don't see. Editing took ages, especially cutting out the bit where the fire alarm went off. We had to book the library room because the music room was always taken, and then we had to get permission from the head of sixth form to use the school's mics. Nobody warned me about the admin. I also learned to ask people properly for interviews, which was scary. Our first interview was with the head of catering and she was so nervous she kept reading from a sheet of paper, so we had to pretend it was fine and cut it down heavily.\n\nThe bit I'm most pleased with is the episode where we talked to year sevens about how they found the transition. Some of them were really open and it turned into quite a serious chat about friendships. I didn't expect that and it made me realise a podcast can actually say something, not just be background noise.\n\nThere were definitely rough patches. We missed two weeks because someone had their exams, and I was worried the whole thing would just die. But we came back, and now we've got around thirty people listening each week, which is not huge but is more than my nan.\n\nI think the main thing I'd change is planning. We just turned up and talked, which was fun but meant every episode took twice as long to sort out. Next term we're going to write a rough outline first. Overall I'm glad we started it, and I've got a lot more confidence speaking in front of people, even if I still say \"like\" too much.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a CAS reflection about starting a school podcast. Casual tone please.",
+ "inputs": null,
+ "genre": "cas",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 390
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:051",
+ "batch": "g1_haiku",
+ "task": "051",
+ "text": "Dear Camp Director,\n\nI would like to apply for the summer camp counsellor position at your centre. I have worked with children for the past three years, first as a swimming instructor and more recently as a volunteer leader at my local youth club, and I am looking forward to bringing that experience to a residential camp.\n\nAt the swimming school I taught groups of six to ten children aged between five and twelve. The most important part of the job was not the strokes themselves but keeping every child feeling safe and confident in the water, including the ones who were scared at the start of the term. I learned to give calm, specific feedback and to notice when a child was getting tired or upset before they said so.\n\nAt the youth club I help run weekly activities for teenagers, including games nights, art sessions and a small outdoor programme. I am used to planning sessions with limited resources, and I have learned how to adapt when things do not go to plan, which I expect will be useful when the weather turns or a group is struggling to get along.\n\nI hold a current first aid certificate and my safeguarding training is up to date. I am a patient and organised person, and I enjoy being part of a team that works hard to make a week memorable for everyone.\n\nThank you for considering my application. I would be very happy to come in for an interview or to talk through how I might fit into your team.\n\nYours faithfully,\n[Your Name]",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a cover letter for a summer camp counsellor position.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 265
+}

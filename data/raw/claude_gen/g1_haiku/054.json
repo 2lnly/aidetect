@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:054",
+ "batch": "g1_haiku",
+ "task": "054",
+ "text": "MEMORANDUM\n\nTo: School Board\nFrom: [Name], Student Council Environmental Committee\nDate: [Insert date]\nSubject: Proposal to reduce single-use plastics in the school cafeteria\n\nPurpose\n\nThis memo proposes a phased reduction in single-use plastics in the school cafeteria, beginning next term. It is intended to help the Board decide whether to approve a pilot scheme and what resources would be needed.\n\nBackground\n\nEach school day the cafeteria serves roughly 900 meals. Based on a count the committee carried out over five days in March, the cafeteria generates an estimated 1,200 single-use items per day, including plastic cutlery, drink lids, straws and clear food containers. Most of these items are used for a few minutes and then thrown away, and many end up in general waste rather than recycling.\n\nOptions\n\nThe committee has considered three options. The first is to replace plastic cutlery and straws with reusable or compostable alternatives. This would be relatively inexpensive, and suppliers are available locally. The second is to move from disposable food containers to reusable trays that are washed by the kitchen staff. This would have a larger impact but would require additional dishwashing capacity and staff time. The third is to offer a discount for students who bring their own cup or container, which costs little but depends on students taking it up.\n\nRecommendation\n\nThe committee recommends starting with the first option across all lunch services, combined with the second option as a trial in one year group. This would allow the school to test the reusable trays before committing to a full rollout. We estimate the first phase would cost around £2,500 for the initial stock, with ongoing costs similar to current disposables.\n\nNext steps\n\nIf the Board agrees, the committee will work with catering staff to confirm supplier options, plan the trial, and report back after six weeks with feedback from students and staff. We would be grateful for the Board's decision at its next meeting.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a policy memo on reducing single-use plastics in the cafeteria for the school board.",
+ "inputs": null,
+ "genre": "memo",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 323
+}

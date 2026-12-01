@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:027",
+ "batch": "g1_haiku",
+ "task": "027",
+ "text": "To: The School Board\nFrom: [Your name], Year 9\nSubject: Cutting down single-use plastic in the cafeteria\n\nHi everyone,\n\nI'm writing this because I eat lunch in the cafeteria pretty much every day and I've noticed how much plastic gets thrown away. Every day there are loads of plastic forks, the little plastic cups for drinks, straws, and the clear plastic lids on the salad containers. Most of it goes in the bin after one use, and a lot of the bins are overflowing by the end of lunch. I think the school can do better, and I have some ideas about how.\n\nThe first thing is the forks and spoons. We could switch to reusable metal cutlery that gets washed in the dishwasher, which the kitchen staff already have. It would cost some money at the start but it would save it in the long run, because we wouldn't be buying so many plastic ones every week. If that's too expensive for everything at once, maybe we could start with the most-used items and go from there.\n\nThe second thing is drinks. The plastic cups and straws could be replaced by paper straws or no straws at all, and the school could put in water refill stations so people can bring their own bottles. A lot of students already carry water bottles, so I think this would be popular. Some other schools near us have already done this and said it worked fine.\n\nThe third thing is the packaging. The salad containers and sandwich wraps could be swapped for cardboard or compostable options where possible. I know this might cost more, so I suggest we ask the suppliers for prices first.\n\nI know that some people will say one school can't make much difference, and I get that. But if every school did a few small things, it would add up, and it would also show students that the school takes the environment seriously. Plus a lot of us care about this and would be happy to help, maybe by running a litter check during lunch or helping to test the new cutlery.\n\nCould the board look at these ideas at the next meeting? I'm happy to come along and explain them in person. Thank you for reading this.\n\nBest wishes,\n[Your name]",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a policy memo on reducing single-use plastics in the cafeteria for the school board. Write it like a 9th-grade student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "memo",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 384
+}

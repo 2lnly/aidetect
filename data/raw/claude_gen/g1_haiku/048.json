@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:048",
+ "batch": "g1_haiku",
+ "task": "048",
+ "text": "Reflection on the Beach Clean-Up Project: A Sociological Perspective\n\nOur beach clean-up was organised as part of a community service unit, but I found that the most interesting questions it raised were sociological rather than environmental. Who uses the beach, who is expected to clean it, and who benefits from it are all questions that Durkheim, Bourdieu and others would recognise as social in nature.\n\nOn the morning of the clean-up, I noticed that the volunteers were mostly students and retired residents, while the families picnicking on the sand were rarely involved. Several of the people who had left the most litter were not around when we arrived, and the people who picked up after them were, in many cases, the ones who already had the most time and social capital to spare. This connected to Bourdieu's idea of cultural capital, in that participation in voluntary activity often reflects the resources and dispositions people bring with them.\n\nThe day also made me think about collective responsibility. Durkheim argued that social solidarity is built through shared activity and common norms. The clean-up did produce a feeling of belonging among the volunteers, and several people stayed to talk after the bags were collected. At the same time, I was struck by how the activity depended on a small number of organisers, which raises questions about whether community projects can be sustained without a few highly motivated individuals carrying most of the load.\n\nReflecting on my own role, I realised I had assumed that the problem was simply a lack of awareness. Talking with the council officer afterwards showed me that the issue is partly structural, since bin provision, enforcement and funding all shape how much litter appears in the first place. This changed how I understand environmental action, moving it from a question of individual behaviour to one of social organisation.\n\nFor my sociology portfolio, the key insight is that a seemingly simple activity can reveal broader patterns of inequality and cooperation. I would like to explore these themes further in future projects, perhaps by comparing how different communities approach shared spaces.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a reflection for my sociology portfolio about a beach clean-up project.",
+ "inputs": null,
+ "genre": "reflection",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 350
+}

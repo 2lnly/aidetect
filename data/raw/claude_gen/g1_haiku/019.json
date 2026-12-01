@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:019",
+ "batch": "g1_haiku",
+ "task": "019",
+ "text": "So I bought the Zentra A12 back in March for about £129 and I've had it for a few months now, so here's my honest take.\n\nFirst the good stuff. For the price it's really decent. The screen is bright enough to use outside, the colours look fine for Netflix and Instagram, and the battery easily gets me through a full day even when I'm scrolling a lot on the bus. The camera is ok in daylight, not amazing but better than I expected, and the fingerprint sensor is quick. It also has a headphone jack, which I know is a dead thing for most phones now, so that's a big plus for me.\n\nThe not so good stuff. The night photos are rubbish, everything comes out blurry and grainy. It also got a bit warm when I was using maps and music at the same time, nothing dangerous but noticeable. The software has a couple of annoying preinstalled apps that you can't fully delete, and the update support is not going to be great, so I wouldn't expect it to get a new Android version for years. I also dropped it on a pavement once and the corner cracked, so get a case the day you buy it.\n\nOverall I'd say it's a good phone if you want something that just works without costing a lot. If you take loads of photos at night or play heavy games, you'll want to spend more. For me, who mostly messages, watches videos and takes the odd picture of my dog, it's been pretty solid. I'd probably give it a 7 out of 10, and I'd buy it again if my current one died tomorrow.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a review of a budget smartphone I bought a few months ago. Casual tone please.",
+ "inputs": null,
+ "genre": "product_review",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 283
+}

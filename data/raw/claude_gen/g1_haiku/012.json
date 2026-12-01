@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:012",
+ "batch": "g1_haiku",
+ "task": "012",
+ "text": "CAS Reflection: Starting a School Podcast\n\nWhen my friend Amir suggested we start a podcast for the school, I said yes mostly because it sounded like a way to skip double maths on Thursdays. I didn't really think about what it would involve. Looking back, the project taught me a lot more than I expected, both about making audio and about working with other people when things go wrong.\n\nOur first step was a planning session that lasted about ten minutes before we got distracted by an argument about what to call the show. We settled on \"The Corridor\" after a few weeks of deciding. The first episodes were rough. Our recordings were full of background noise from the cafeteria, and we had no idea how to use the editing software until a teacher showed us a few basics. I spent one whole weekend cutting out pauses and fixing volume levels, and I realised that a lot of what makes a podcast listenable is invisible work.\n\nThe biggest challenge was getting people to take part. Asking students for interviews felt uncomfortable at first, and two of our first guests cancelled at the last minute. I had to learn to follow up politely without being annoying, and to explain clearly what the episode was about so people knew what they were agreeing to. Eventually we recorded a conversation with the school librarian about reading habits, and it was one of the most natural discussions we had, because she was relaxed and knew exactly what she wanted to say. That showed me the importance of preparing guests properly.\n\nWorking in a team was also a learning experience. Amir is a planner and I tend to jump in and improvise, so we clashed at times. We set up a shared document to track episodes, interview lists and deadlines, and that helped us divide the work more fairly. I also learned to give and receive feedback. When Amir told me my intro was too long, I was annoyed at first, but he was right.\n\nThe project connects to several of my CAS strands. It developed my creativity through writing scripts and choosing sound, it built my communication through interviews, and it involved service because some episodes raised awareness of school issues such as mental health support and the new recycling scheme. Looking forward, I would like to plan more carefully and record in a quieter room. Overall, the podcast gave me a real sense of what it means to produce something from start to finish, and I am proud that we kept going when it would have been easy to stop.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a CAS reflection about starting a school podcast. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "cas",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 437
+}

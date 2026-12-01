@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:047",
+ "batch": "g1_haiku",
+ "task": "047",
+ "text": "Looking back on it now, the half marathon training was the first thing I'd done for months that I didn't quit halfway through, which is kind of wild to say out loud. I signed up pretty impulsively. My cousin Jess was running it, and I thought, sure, how hard can it be? Turns out, pretty hard, but in a good way.\n\nThe first few weeks were rough. I'd run for about ten minutes and feel like I was going to die. My legs ached in places I didn't know had muscles, and I kept wanting to skip the Wednesday session. What got me through was a little notebook where I wrote down every run, even the bad ones. Looking back at the first entry and then the ones from month three is honestly kind of wild. I went from a shaky 3k to running 15k without stopping.\n\nThere were a few moments that made me think I could actually do it. One was a long Sunday run along the canal, when I just got into a rhythm and stopped checking my watch. Another was the night before the race, when I laid out my kit and felt weirdly calm about it.\n\nThe race itself was tough around kilometre 16, where I wanted to walk, but a stranger in a bright orange vest just said \"you're doing great, keep going\" and I did. I finished in just under two hours and 10 minutes, which I'm pretty proud of for a first attempt.\n\nWhat I took away is that I'm more stubborn than I thought, and that small steps really do add up. I also learned to listen to my body more, since I had some shin pain in week eight that I ignored for too long. For my portfolio I think the main thing is that I stuck with something hard and figured out how to keep going when I didn't feel like it.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a reflection for my education portfolio about training for a half marathon. Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "reflection",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 323
+}

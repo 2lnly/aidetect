@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:052",
+ "batch": "g1_haiku",
+ "task": "052",
+ "text": "Hello,\n\nPlease accept this letter as my application for the junior data analyst vacancy advertised on your careers page. I graduated last year with a degree in Mathematics and have since been working in a finance support role, where I spend most of my time turning messy spreadsheets into reports people can actually use.\n\nThe part of my job I enjoy most is building small automated checks. Last year I wrote a Python script that compares monthly invoice totals against the ledger and flags mismatches before they reach the finance team. It cut the manual reconciliation time roughly in half and caught a recurring error in one supplier's data that had gone unnoticed for months. That experience is what made me want to move into analytics full time.\n\nI work comfortably in SQL and Excel, and I am currently learning Tableau in my own time, building a dashboard from public transport data as a practice project. I am especially interested in roles where I can work closely with the people who use the numbers, rather than handing over results and moving on.\n\nI would be pleased to talk further about the role and to show you some examples of my work. Thank you for your time and consideration.\n\nKind regards,\n[Your Name]",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a cover letter for a junior data analyst position.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 212
+}

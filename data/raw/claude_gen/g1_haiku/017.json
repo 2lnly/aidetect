@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:017",
+ "batch": "g1_haiku",
+ "task": "017",
+ "text": "The Treaty of Versailles, signed in 1919, formally ended the state of war between Germany and the Allied powers, but it left a legacy that shaped the following two decades. Its most controversial element was the war guilt clause, Article 231, which assigned Germany responsibility for causing the war. This clause was linked to the reparations demand, which was eventually set at £6.6 billion in 1921. Many Germans regarded the treaty as a \"diktat\", a dictated peace imposed without negotiation, and this sense of humiliation became a powerful political resource. The economic consequences were severe. Reparations, combined with a weak economy and financial mismanagement, contributed to hyperinflation in 1923, when prices rose so quickly that savings were effectively wiped out. Hitler later used the treaty in his speeches, presenting it as proof that Germany had been betrayed and that national honour had to be restored.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "can you write a paragraph for my history essay from my notes?\n- Treaty of Versailles 1919\n- war guilt clause, reparations £6.6bn\n- Germans felt humiliated (\"diktat\")\n- economy weak, hyperinflation 1923\n- Hitler used it in speeches",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 145
+}

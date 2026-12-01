@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:026",
+ "batch": "g1_haiku",
+ "task": "026",
+ "text": "MEMORANDUM\n\nTo: Leadership Team\nFrom: Human Resources\nSubject: Options for Remote Work for Staff\n\nPurpose\n\nThis memo sets out three options for remote working and asks the leadership team to choose one to pilot for the next six months. Right now there is no company-wide policy, and arrangements vary between departments, which has caused confusion and some unfairness.\n\nBackground\n\nOver the past two years, most of our staff have worked from home at least part of the week, and feedback has been generally positive. People report saving commuting time and feeling more focused on certain tasks. At the same time, some managers have raised concerns about collaboration, onboarding new starters, and keeping track of work. A few team members, particularly those who live in shared accommodation or have limited space at home, have told us they find remote work difficult.\n\nOptions\n\nOption A: Hybrid working with fixed office days. Staff would be in the office on set days, usually Tuesday to Thursday, and work from home on the other days. This is easy to plan and supports collaboration, but it may not suit everyone's circumstances and could reduce flexibility.\n\nOption B: Flexible hybrid working. Teams agree their own pattern within a minimum number of office days each month. This gives more choice and fits varied roles, but it requires clear team agreements and may lead to uneven experiences across departments.\n\nOption C: Fully flexible remote working, with a small number of required in-person days for induction and key meetings. This offers the most freedom and may help with recruitment, but it carries greater risks around culture, supervision and the cost of maintaining office space.\n\nRecommendation\n\nI recommend Option B for a six-month pilot. It gives teams room to find arrangements that work for their roles while setting a minimum that protects in-person collaboration. We would track attendance, staff survey results, and project delivery, and bring the findings back to you at the end of the pilot. We would also need to review how we support staff who work from home, including equipment and any reasonable adjustments.\n\nNext steps\n\nIf you agree, HR can draft the pilot guidelines and communicate them to managers within two weeks. I am happy to discuss any of these options at your next meeting.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a policy memo on remote work options for staff for a company's leadership team. Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "memo",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 378
+}

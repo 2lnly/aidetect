@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:035",
+ "batch": "g1_haiku",
+ "task": "035",
+ "text": "Okay so for CAS I did a beach clean-up at our local bay, which is the one with the rocks you can climb if you don't mind getting sandy. A few of us from the year group went along on a Saturday morning, and we ended up with about 14 bin bags, which honestly was more than I expected for a patch of beach that looked fine from a distance.\n\nThe worst bit was the cigarette ends. There were so many of them, buried in the pebbles, and nobody thought to bring gloves except one kid who had a pair of washing-up gloves from home. We all ended up picking them up with our fingers, which was gross, but it was kind of satisfying when you could see the difference along the shoreline.\n\nI was in charge of sorting. We separated the plastic bottles, the bits of fishing line (which we had to cut out of some rocks), and the general rubbish. The fishing line was the thing that stuck with me. There were these long tangled loops caught on the seaweed, and I kept thinking about birds or seals getting stuck in it.\n\nI didn't really think about the bigger picture of ocean plastic until I'd spent a morning picking it up. It made me want to look into what the council actually does about beach litter, and whether the bins they put out are enough. I emailed them afterwards, and they replied saying they'd add two more bins on the path, so that's something.\n\nWould I do it again? Yeah, definitely. Next time I'd bring proper gloves and get more people. I'd also like to try a regular monthly thing, because one morning feels like it barely makes a dent.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a CAS reflection about a beach clean-up project. keep it chill and informal",
+ "inputs": null,
+ "genre": "cas",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 292
+}

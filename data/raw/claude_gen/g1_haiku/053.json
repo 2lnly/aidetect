@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:053",
+ "batch": "g1_haiku",
+ "task": "053",
+ "text": "Dear Hiring Manager,\n\nI am writing to express my interest in the Retail Sales Associate position at your store on the high street. I have spent the last two years working in customer-facing roles, and I would welcome the chance to bring that experience to your team.\n\nFor the past eighteen months I have worked as a sales assistant in a clothing shop, where I regularly handled busy weekend periods and was trusted to open the till at the start of the day. Helping customers find the right fit and style has taught me to listen carefully and to make people feel welcome, even when they arrive in a hurry or are unsure what they want. I also took on responsibility for stock replenishment, which made me comfortable with keeping displays neat and tracking what was selling.\n\nI am reliable, flexible with shifts, and comfortable working both independently and as part of a team. I hold a food hygiene certificate and I have experience using point-of-sale systems and taking card and cash payments accurately.\n\nI enjoy the energy of a busy shop floor and I take pride in leaving customers happy with their purchase. I would be glad to discuss how my experience could benefit your store and I am available for an interview at your convenience.\n\nThank you for considering my application.\n\nYours sincerely,\n[Your Name]",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a cover letter for a retail sales associate position.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 227
+}

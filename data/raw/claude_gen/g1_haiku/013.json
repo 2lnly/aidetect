@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:013",
+ "batch": "g1_haiku",
+ "task": "013",
+ "text": "Riverside Academy to Introduce Phone Ban From September\n\nPupils at Riverside Academy will be required to hand in their mobile phones at the start of each school day from next September, the school has confirmed, in one of the strictest policies adopted by a local secondary this year.\n\nUnder the new rules, phones must be switched off and placed in a labelled pouch in the form room during morning registration. Students will collect them at the end of the day. Teachers will be able to confiscate any device seen or heard during lessons, and repeat offences could lead to detention or a meeting with parents.\n\nHeadteacher Helen Marsh said the decision followed a term-long consultation with parents, staff and students. \"We had been seeing a steady rise in distraction in class, and a number of students telling us they were struggling to sleep because of late-night messaging,\" she said. \"Our aim is to give young people a break from their phones during the school day so they can focus on learning and on each other.\"\n\nThe policy has divided opinion among families. Some parents welcomed the move, saying they had been worried about cyberbullying and the amount of time their children spent online. Others questioned whether a blanket ban was the right approach, arguing that pupils need phones for emergencies and to contact parents after school activities.\n\nYear 10 pupil Jordan Patel, 15, said he was unsure how he felt. \"I get why they're doing it, because some people are on their phones all lesson,\" he said. \"But if something happens on the bus or I need to ring my mum, I'm going to have to ask a teacher, and that's not always easy.\"\n\nThe school will provide a landline in the main office for emergencies, and pupils who need to contact home urgently will be able to do so through reception.\n\nResearch on phone restrictions in schools remains mixed. Some studies have linked bans to improved concentration and fewer behavioural incidents, while others have found little change in academic results. The Department for Education has said that schools are free to set their own policies on mobile phones.\n\nRiverside is one of several schools in the area to introduce restrictions this year. The governing body will review the policy after its first year of operation, and the headteacher has said the school will consider adjustments if the system is causing problems for pupils or families.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a news article about a school introducing a phone ban.",
+ "inputs": null,
+ "genre": "news",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 406
+}

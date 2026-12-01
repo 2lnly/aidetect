@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:034",
+ "batch": "g1_haiku",
+ "task": "034",
+ "text": "So for my CAS project I ended up helping run a fundraiser for the local hospital's children's ward. Honestly I signed up because my friend Ella was doing it and I didn't want to be the only one not doing anything, but it turned out to be way more involved than I expected.\n\nWe did a sponsored bake sale, a raffle, and a quiz night at the community centre. I was in charge of the raffle, which mostly meant chasing people for prize donations and then realising I had to sell 300 tickets in three weeks. I did a lot of awkward doorstep asking, and at one point I basically begged my nan's bridge group for a hamper. It worked, though. We raised just over £1,400, which the ward said would go towards new toys and a sensory room.\n\nThe bit I didn't see coming was how much I'd learn about planning. We had a spreadsheet that got out of hand, and at one stage we nearly double-booked the hall. Ella is way better at organising than me, so I basically let her run the schedule and focused on the stuff I was good at, like the social media posts and talking to people. That was a good lesson for me, actually, knowing when to step back.\n\nAlso, the quiz night was chaos in the best way. The table from the sixth form won, but they cheated on the picture round, so we're not talking about that.\n\nLooking back, I'm glad I did it. I'd like to do something similar next year, maybe with a bit more notice. Ella says we should do a summer one too, so I might be stuck with it.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a CAS reflection about running a fundraiser for a local hospital. keep it chill and informal",
+ "inputs": null,
+ "genre": "cas",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 284
+}

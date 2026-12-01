@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:038",
+ "batch": "g1_haiku",
+ "task": "038",
+ "text": "So I've always wondered why some things stick in your head and others just slip right out, and this Extended Essay is basically my chance to test one of those ideas properly. I'm looking at the serial position effect, which is the well-known pattern where people remember the first and last items in a list better than the ones in the middle. You've probably seen it yourself if you've ever tried to memorise a shopping list.\n\nMost of the research on this has been done with words shown on a screen, where people read each word silently. What I want to know is whether the same pattern shows up when the words are read aloud, which is closer to how a lot of learning actually happens in classrooms. The research question I've settled on is: Does the serial position effect hold for word lists read aloud?\n\nI think it probably does, but I'm not certain, and that's partly why it's interesting. Reading aloud takes more time per word and might change how attention is spread across the list, so the primacy and recency pattern could weaken, get stronger, or shift somewhere else entirely. The way I'm going to test it is by having participants hear and then recall lists of twelve common nouns, with the recall test done immediately afterwards and again after a short distraction task. I'll compare the recall rates for items at different positions across both conditions.\n\nI'm doing this for the IB Psychology course, and I want the essay to be clear and rigorous, but I also want it to be something I'd actually enjoy reading. So I'll be careful about jargon and explain the reasoning as I go. If the results come out differently from what the silent-reading studies found, that's not a failure. It would just mean the effect depends on how the information is presented, which is a useful thing to know.\n\nThat's the basic idea. In the rest of the essay I'll set out the background, the method, and what I found, and then say what it might mean for how people revise out loud.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write the introduction to my Extended Essay in Psychology. RQ: Does the serial position effect hold for word lists read aloud? Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "ib_ee",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 353
+}

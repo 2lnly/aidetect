@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:006",
+ "batch": "g1_haiku",
+ "task": "006",
+ "text": "Dear Hiring Team,\n\nI'm applying for the summer camp counsellor position at Pine Hollow Camp. I'm a first year at uni studying education, and I've been looking for a summer job where I can work with kids, so this seems like a really good fit.\n\nI've done a lot of babysitting for my neighbours over the last three years, mostly for kids between 5 and 10. I've learned that the main thing is keeping them busy but also making sure they feel safe, and that a lot of the job is just being patient when someone is upset about something that seems small to you. I also did two weeks of volunteer work at my old primary school last year helping run the lunchtime football club, which was honestly the most fun I've had in ages. I think I'm pretty good at getting shy kids to join in, because I was a shy kid myself.\n\nI did my first aid certificate last spring, and I'm happy to get the renewal done before the camp starts if you need it. I know camp can be messy and there's a lot of planning and organising, so I'd be keen to learn from the other counsellors. I'm not the most organised person in the world but I'm reliable and I turn up on time, which I think counts for a lot.\n\nI'd love to talk about the role more and I'm free most weekdays after 3pm. Thanks for reading this and for considering my application.\n\nBest wishes,\n[Your name]",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a cover letter for a summer camp counsellor position. Write it like a first-year university student would actually write it, in my own voice, not too polished.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 256
+}

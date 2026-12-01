@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:022",
+ "batch": "g1_haiku",
+ "task": "022",
+ "text": "Personal Statement: Master of Public Policy\n\nTwo summers ago I spent six weeks working as a field assistant for a housing charity in my home city. My job was mostly unglamorous: knocking on doors, recording repair complaints from tenants, and entering the data into spreadsheets that nobody seemed to read. One tenant, a retired teacher living with damp in her front room, asked me whether anyone in the council would actually come and look at it. I did not have a good answer. That conversation made me realise that most public policy is not made in ministries or parliaments alone but also in the gap between what a rule says and what happens to a person who depends on it. I want to study public policy so that I can work on closing that gap.\n\nMy undergraduate degree was in economics, which gave me a strong grounding in quantitative methods and in the logic of market failure. I took courses in econometrics and microeconomic theory, and my dissertation estimated the effect of a local bus subsidy on employment rates for young people. The project taught me how much a policy's effect depends on the assumptions behind the data, and how easily a clean result can hide messy realities. I was also struck by how little of the economics I had learned addressed questions of fairness, legitimacy or how decisions get made in practice. A master's in public policy offers the chance to combine analytical rigour with these wider questions.\n\nSince graduating I have worked as a research assistant at a think tank, where I have written briefings on school funding and local transport. These briefings taught me to write for readers who have limited time and strong opinions, and to present evidence without overselling it. I also learned that the people who make decisions often need a clear account of trade-offs more than a complete model.\n\nI am particularly interested in local government and in the evaluation of place-based programmes, where the evidence is often thin but the stakes for communities are high. I would like to study how programmes are designed and implemented, and why some succeed in one area and fail in another. The course's modules on policy analysis and on public management are directly relevant to these questions, and I would be keen to work with faculty whose research focuses on urban governance.\n\nAfter the degree, I hope to work in a local authority or a research body where I can help design and evaluate policies that affect everyday life. The tenant I met that summer is the reason I want to do this work. I would like to be able to give her a better answer than the one I gave her then.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a personal statement for a master's in public policy.",
+ "inputs": null,
+ "genre": "personal_statement",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 457
+}

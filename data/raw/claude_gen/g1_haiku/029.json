@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:029",
+ "batch": "g1_haiku",
+ "task": "029",
+ "text": "My interest in law started somewhere unglamorous: a parking dispute my dad had with the council over a dropped kerb. He spent three evenings on the phone, got nowhere, and then one afternoon a volunteer at the citizens' advice bureau read his letter, pointed at a single line, and said, \"They can't do that.\" I remember thinking that a sentence could be that powerful. I wanted to be the person who knew which sentence.\n\nSince then I have tried to understand how that works. In my A-level Politics course I wrote about judicial review, and I kept returning to the question of who gets to decide what the rules mean. Reading Lord Diplock's judgment in the GCHQ case was the first time a legal text made me want to argue with it. I spent a weekend annotating it in pencil and still have the copy with the margins full of question marks.\n\nOutside the classroom I have worked at a high street pharmacy for two years, mostly on the dispensing counter. It taught me that people rarely struggle with rules themselves. They struggle with not understanding which rule applies to them, and with the feeling that nobody will explain it in plain words. I have had customers cry because they didn't know whether they could collect a prescription for their father. Explaining the answer clearly, and checking they had understood it, is a skill I now use every shift and one I want to build on properly.\n\nI also volunteer with a youth mock trial team that meets on Thursdays. I was the reluctant one at first, the person who wrote the witness statements and avoided speaking. By the regional competition I was cross-examining. What I learned there is that good advocacy is mostly listening: hearing what a witness has actually said, not what you hoped they would say, and building the next question out of that.\n\nA law degree appeals to me because it combines the two things I keep coming back to, careful reading and explaining things to people who need them. I am particularly interested in the law of public authorities and housing, since that is where the parking dispute began and where I think ordinary people most often meet the law without realising it. I would like to take modules in human rights and legal method, and eventually to work in a clinic or advice setting, as close as I can get to that volunteer who read my dad's letter.\n\nI know a law degree is demanding, and I am ready for that. I have spent my working life learning to be patient with difficult paperwork and to stay calm when someone is frightened. I would be grateful for the chance to learn the rest properly.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a personal statement for a law degree. Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "personal_statement",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 460
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:021",
+ "batch": "g1_haiku",
+ "task": "021",
+ "text": "The sky looks blue because of how sunlight interacts with the air. White light from the sun contains every colour, and when it reaches the atmosphere it bumps into gas molecules, mostly nitrogen and oxygen. Those molecules are much smaller than the wavelengths of visible light, and small particles scatter short wavelengths far more strongly than long ones. This is called Rayleigh scattering.\n\nBlue light has a shorter wavelength than red, so it gets scattered about ten times more. As sunlight passes through the air, blue gets bounced in every direction, and that scattered blue light reaches your eyes from all over the sky. Red and orange light mostly keep travelling in a straight line, which is why the sun itself looks yellowish-white and not blue.\n\nYou can see the same effect at sunset. When the sun is low, its light has to pass through much more atmosphere before it reaches you. By the time it gets to your eyes, most of the blue has been scattered away, and what is left is the reds and oranges. That is why sunsets look so warm.\n\nViolet light is scattered even more than blue, so you might wonder why the sky is not violet. Part of the answer is that the sun emits less violet than blue, and part is that our eyes are more sensitive to blue. The result is that the blue we see is the dominant colour of the scattered light.\n\nSo the blue sky is not a reflection of the ocean or a colour the air itself has, but a result of tiny molecules scattering sunlight in every direction, with the short blue wavelengths scattered the most.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Explain why the sky is blue. Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "explainer",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 279
+}

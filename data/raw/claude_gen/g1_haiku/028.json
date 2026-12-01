@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:028",
+ "batch": "g1_haiku",
+ "task": "028",
+ "text": "# How to Make a Study Timetable You'll Actually Stick To\n\nMost timetables fail by Wednesday. You sit down on Sunday night, fill a spreadsheet with colour-coded blocks from 6am to 11pm, feel great about it, and then life happens. A friend texts. You're tired. The block says \"Biology: 2 hours\" and you just can't face it. So you skip it, and the whole thing quietly falls apart.\n\nThe fix isn't a better-looking plan. It's a plan built around how you actually spend your days. Here's what has worked for me and for a lot of people I've talked to about this.\n\n**Start with what's already fixed.** Before you schedule a single study session, write down everything that won't move: lectures, work shifts, football practice, the bus you have to catch. Then look at the gaps. You'll probably find fewer free hours than you thought, and that's fine. Knowing the real number is more useful than a fantasy one.\n\n**Study in shorter blocks than you think.** Two hours of revision sounds productive, but most of us drift after about forty-five minutes. I'd rather see you do three focused 40-minute blocks with real breaks in between than one long slog where your phone is on the desk the whole time. Put the phone in another room. Seriously.\n\n**Give each subject a fixed slot, not a vague \"revise Chemistry.\"** \"Revise Chemistry\" is a mood, not a task. Try \"Rates of reaction, past paper questions 4 to 7.\" When you finish, tick it off. The ticking matters more than you'd expect.\n\n**Leave one day mostly empty.** Pick a day, usually the weekend, and keep maybe one or two light sessions in it. This is the buffer. When you miss a Tuesday session (and you will), you can move it there without feeling like the whole week has collapsed.\n\n**Review on a schedule.** Anything you learned this week should come back in roughly three days, then a week later, then a month later. You don't need an app for this. A simple column in your timetable saying \"review: Mon 14th\" does the job.\n\n**Check it every Sunday, and change it without guilt.** A timetable is a draft. If something isn't working after two weeks, rearrange it. The point is to get a bit more of the right work done, not to obey a document you made in a good mood.\n\nIf you want a starting point, try this: three subjects a day, two blocks each, one rest block in the evening, and a light Saturday. Adjust from there. It won't be perfect, but it'll be yours, and that's the part that keeps you going.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a blog post about how to make a study timetable that actually works. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "blog",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 440
+}

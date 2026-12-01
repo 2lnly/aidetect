@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:004",
+ "batch": "g1_haiku",
+ "task": "004",
+ "text": "Good evening, everyone, and thank you for being here.\n\nTonight is about the people in this room who are graduating, and I want to start by saying how much I admire the work it took to get here. Some of you arrived four years ago unsure whether you would last the first term. Some of you changed your course halfway through and wondered if you had made a terrible mistake. Some of you spent long nights in the library, and some of you worked shifts on top of your studies to pay the bills. Nobody gets a degree on their own, and each of you has carried more than anyone else in this hall will ever see.\n\nI would also like to thank the people who have not walked across this stage tonight but who got you here. Parents who drove you to interviews. Friends who turned up with food when you had forgotten to eat. Lecturers who wrote the reference you were not sure you deserved. Brothers, sisters and partners who listened to you rehearse presentations for the fifth time. Please take a moment to find them in the crowd and let them know what they mean to you.\n\nI have been asked to offer some advice, and I will try to keep it short, because you did not come here to sit through a long speech. The first thing I would say is that you should keep asking questions. The habit of asking why something works, or whether there might be a better way, is the most useful thing you learned here, and it will serve you far better than any particular fact you memorised for an exam. Employers, colleagues and friends will value people who can say, calmly, \"I don't know yet, but I can find out.\"\n\nThe second thing is that you will be wrong sometimes. You will make a decision that turns out badly, or you will send the email you should have checked twice. That is not the end of anything. The people I have seen grow most are not the ones who never failed; they are the ones who looked at the mistake, admitted it, and got on with fixing it.\n\nFinally, look after the people you met here. Some of them will drift out of your life, which is normal, but a few will become the people you call when something important happens. Keep in touch with them. Send the message. Make the phone call.\n\nSo, to the class of this year: congratulations. You have earned this evening, and you have earned whatever comes next. Go and enjoy it.\n\nThank you.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a speech for a graduation ceremony. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "speech",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 439
+}

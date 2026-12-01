@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:031",
+ "batch": "g1_haiku",
+ "task": "031",
+ "text": "Dear Hiring Manager,\n\nI am applying for the Junior Data Analyst position. I am a recent graduate in Statistics, and I want to start my career in a team where analysis actually informs decisions.\n\nDuring my degree I focused on applied modelling. My final-year project used regression and time-series methods to forecast weekly demand for a local food bank, and I presented the results to the charity's volunteer committee, who used them to plan stock orders for the winter. I built the cleaning and analysis pipeline in Python with pandas and statsmodels, and I documented each step so the committee could rerun it themselves.\n\nI am comfortable working with SQL for extracting and joining data, and I have used Excel for quick checks and summary tables. I have also built simple dashboards in Power BI for a module assignment. Most of my practical experience comes from coursework, but I have learned that clean data and clear communication matter as much as the model itself, and I try to apply that in everything I do.\n\nI have worked part-time as a sales assistant for two years, which taught me to listen carefully to what people need and to explain numbers in plain language. Those skills transfer directly to analysis work, where the hard part is often understanding the question before answering it.\n\nI would welcome the chance to bring my analytical skills and my enthusiasm for learning to your team. Thank you for considering my application. I would be glad to discuss how I could contribute, and I can provide my project materials and code samples on request.\n\nYours sincerely,\n\n[Your Name]",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Write a cover letter for a junior data analyst position.",
+ "inputs": null,
+ "genre": "cover_letter",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 271
+}

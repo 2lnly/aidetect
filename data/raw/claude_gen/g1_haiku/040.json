@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g1_haiku:040",
+ "batch": "g1_haiku",
+ "task": "040",
+ "text": "Hey, I remember going through this exact thing a couple of years ago, so here's what I wish someone had told me.\n\nLocation matters more than the flat itself. Before you fall in love with a place, walk the route to the nearest station, a supermarket and wherever you'd actually go on a Tuesday night. Check it at the time you'd really be travelling, not at 11am on a Sunday. Also, look up the bins collection day, because nothing says \"welcome to adulthood\" like a surprise fine for putting the recycling out on the wrong day.\n\nThen check the bills. Ask the landlord or the agent what's included, like council tax, water, internet and whether the heating is gas or electric. Electric heating in a small flat can be brutal in winter. Ask what the previous tenants paid, if they'll tell you. It's a totally reasonable question.\n\nLook at the damp. Seriously. Check the corners of ceilings, behind furniture if you can, and under the sink. Ask how quickly repairs get done. A lot of first-time renters ignore this and then spend the year on the phone to a landlord who never picks up.\n\nFinally, read the contract properly, especially the notice period and the bit about deposits. If you don't understand something, ask. A good landlord won't mind, and a bad one will show you what you're dealing with before you sign.\n\nGood luck, and try not to sign anything at the first viewing, even if you really like it. There's usually another flat.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "Someone on a forum asked: \"What should I look for in a first apartment?\" Write a helpful reply.",
+ "inputs": null,
+ "genre": "forum_answer",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 255
+}
