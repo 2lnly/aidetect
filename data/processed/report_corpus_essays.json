@@ -1,0 +1,103 @@
+{
+ "rows": 7790,
+ "by_split_source_label": [
+  [
+   "mixed",
+   "Assessing-LLM-Text-Detection-in-Educational-Contexts",
+   -1,
+   60
+  ],
+  [
+   "test",
+   "Assessing-LLM-Text-Detection-in-Educational-Contexts",
+   0,
+   104
+  ],
+  [
+   "test",
+   "Assessing-LLM-Text-Detection-in-Educational-Contexts",
+   1,
+   466
+  ],
+  [
+   "test",
+   "ELLIPSE-Corpus",
+   0,
+   501
+  ],
+  [
+   "test",
+   "LLM-AI-Generated-Text-Detection",
+   0,
+   387
+  ],
+  [
+   "test",
+   "LLM-AI-Generated-Text-Detection",
+   1,
+   206
+  ],
+  [
+   "test",
+   "OUTFOX",
+   0,
+   259
+  ],
+  [
+   "test",
+   "OUTFOX",
+   1,
+   586
+  ],
+  [
+   "train",
+   "Assessing-LLM-Text-Detection-in-Educational-Contexts",
+   0,
+   126
+  ],
+  [
+   "train",
+   "Assessing-LLM-Text-Detection-in-Educational-Contexts",
+   1,
+   734
+  ],
+  [
+   "train",
+   "ELLIPSE-Corpus",
+   0,
+   1499
+  ],
+  [
+   "train",
+   "LLM-AI-Generated-Text-Detection",
+   0,
+   1113
+  ],
+  [
+   "train",
+   "LLM-AI-Generated-Text-Detection",
+   1,
+   594
+  ],
+  [
+   "train",
+   "OUTFOX",
+   0,
+   341
+  ],
+  [
+   "train",
+   "OUTFOX",
+   1,
+   814
+  ]
+ ],
+ "skipped": {
+  "shares text with an earlier corpus": 497,
+  "shares text with an essay already taken": 5466,
+  "duplicate": 50,
+  "too short": 16
+ },
+ "splice_essays": 200,
+ "earlier_rows_indexed": 16153
+}
