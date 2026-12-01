@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r1_mixed_register:004",
+ "batch": "redteam_r1_mixed_register",
+ "task": "004",
+ "text": "Fast Fashion and Me\n\nI did a big clothing haul last month and felt like a genius for about a day. Then I opened my closet and realized half of the stuff was already falling apart, and I had worn maybe three of the pieces. That got me thinking about fast fashion, which is basically the reason my closet looks like that in the first place.\n\nFast fashion is the model where stores release huge amounts of cheap clothing, often following runway trends within a few weeks, so that shoppers can buy a going-out top for less than a sandwich. Honestly, that is the appeal. Who doesn't want a cute outfit for almost nothing? For people with limited budgets, cheap clothes are a real help, and I do not think anyone should feel guilty for needing them.\n\nThe problem is what it does to everything else. The clothes are made from low-quality fabric, so they wear out fast, and then they get thrown away. A lot of the discarded stuff ends up in landfills, and some of it gets shipped to countries that cannot really handle it. The factories making these garments often pay workers very little and push them to work in unsafe conditions. I remember reading about a factory collapse and thinking, wait, that label in my jacket came from there. It was a bad feeling.\n\nThere is also an environmental cost that people don't see. Making synthetic fabrics uses fossil fuels, and dyeing and finishing clothes can pollute rivers, especially in places with weak regulations. Then there is the shipping. Clothes travel across the world, sometimes multiple times, before they reach a store near you. Not great, obviously.\n\nI am not going to pretend I have fixed my own habits. I still buy stuff I don't need, and I still get the little rush from a new order. But I have started doing a few things that feel like progress. I buy secondhand when I can, I wear things until they actually die, and I am trying to only buy what I would wear at least thirty times. It sounds like a gimmick, but it has made me look at my purchases differently.\n\nOverall, fast fashion is a system that makes us feel good in the moment and costs a lot later, mostly for people and places we never see. I don't think the answer is for everyone to suddenly quit shopping. It is more about slowing down and asking whether we really need the thing. Anyway, that is where my head is at right now.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word reflective essay about the impact of fast fashion\n\nHow: Mix registers unevenly: casual asides, slang and informal phrasing dropped into otherwise formal or academic writing, as real students do.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "mixed_register",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 429
+}

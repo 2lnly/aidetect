@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r1_outline_expand:002",
+ "batch": "redteam_r1_outline_expand",
+ "task": "002",
+ "text": "For most of high school I was sure that poetry was pointless. I thought it was just people being vague on purpose so that teachers could ask what it \"really meant.\" I used to say this out loud in English class, usually when I wanted a laugh.\n\nWhat changed my mind wasn't a teacher or a book. It was my grandfather's funeral. My aunt read a short poem there, something simple about leaving a light on in a house. I don't remember the poet's name. I remember sitting in the second row and feeling my throat close up, because those few lines said what I couldn't. I had been trying all week to find the right words for how I felt, and nothing came. Then someone read twelve lines and there they were.\n\nThat night I looked the poem up and read it about ten times. I was a bit annoyed at myself, honestly. I had spent years deciding something was stupid without ever really trying it.\n\nAfter that I started reading more. Not a lot, and I still skip a lot of the confusing ones. Some poems still feel like a puzzle with the answer hidden. But I've stopped assuming that confusing means bad.\n\nThe other thing I learned is smaller. I'm quick to make up my mind, and I don't like admitting it when I'm wrong. Changing my opinion about poetry was embarrassing at first, because I had made fun of it so loudly. But it turned out nobody cared. My English teacher just smiled when I asked to borrow a book.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word reflective essay about a time I changed my mind about something\n\nHow: Sketch a rough student outline in your head, then expand it unevenly: some points developed at length, others left thin or abrupt, with the uneven structure of a real draft.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "outline_expand",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 264
+}

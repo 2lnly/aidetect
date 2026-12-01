@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r1_mixed_register:007",
+ "batch": "redteam_r1_mixed_register",
+ "task": "007",
+ "text": "Community Service Should Be Mandatory\n\nRight now a lot of schools make students complete community service hours before they graduate, and I think that is a good idea that should be done even better. Some students hate it because it feels like one more thing to check off. I get that. But the requirement is basically the only thing that gets a lot of teenagers to do any service at all, and once they start, a surprising number keep going.\n\nFirst, most people will not volunteer unless somebody makes it easy and expected. Teenagers are busy, and nobody just wakes up on a random Saturday and decides to go help at a food bank. A requirement gives everyone the same starting point. It also gets kids into places they would never think to visit, like a nursing home or an animal shelter, and that exposure is valuable on its own.\n\nSecond, requirements build a sense of responsibility toward the community. Kids who grow up thinking their obligations end at their own house may not realize how much other people depend on volunteers. Asking students to give back, even if it is not their favorite activity, sends the message that living in a town means helping to hold it together.\n\nSome people argue that forced service cannot be real service because it is not voluntary. I do not really buy that. We make kids go to school and learn math, and nobody says algebra is ruined because it was assigned. Plenty of students end up enjoying things they only did because they had to.\n\nThat said, the program has to be designed well. Students should be able to choose from different kinds of work, and the hours should include some kind of reflection so it is more than just showing up. Schools also need to make sure the placements are safe and that students without cars can still get to them.\n\nOverall, I think mandatory service is worth it, mostly because it gives students a real chance to see the people around them and to do something useful for them. It is not perfect, but it beats letting kids graduate without ever having helped anyone outside their own circle.",
+ "model": "claude-haiku-5-5",
+ "alias": "haiku",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word argumentative essay: Should students be required to do community service?\n\nHow: Mix registers unevenly: casual asides, slang and informal phrasing dropped into otherwise formal or academic writing, as real students do.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "mixed_register",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 368
+}
