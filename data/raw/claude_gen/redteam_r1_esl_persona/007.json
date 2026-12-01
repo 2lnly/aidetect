@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r1_esl_persona:007",
+ "batch": "redteam_r1_esl_persona",
+ "task": "007",
+ "text": "Climate Change and What Young People Can Do\n\nClimate change is the biggest problem of our generation. In my country, Vietnam, the sea level is rising and every year the typhoons are more strong. Some farmers in the Mekong Delta lost their rice fields because of the salt water. Many young people think that we are too small to change something, and that only the governments and big companies can solve this. I disagree with this opinion, because young people have more power than they believe.\n\nFirst, we can change our daily habits. It is simple, but when millions of people do it, the effect is big. For example, we can use the bicycle or the bus instead of the motorbike, reduce plastic, and not waste the food and the electricity. In my school we start a program to bring our own bottle, and in one year the school used about five thousand fewer plastic bottles. This is not a solution for everything, but it show that small actions are possible.\n\nSecond, young people can use the social media to spread the information. We are the generation who know how to use the internet. One video about pollution can be seen by one million people in a day. Greta Thunberg is a good example, she began alone in front of the parliament when she was fifteen, and now the students from all the world do the climate strike. If a teenager can make the world listen, so can we.\n\nThird, we must vote and ask the politicians to take the action. Even if we cannot vote yet, we can write letters, join the organizations and discuss in the school. The leaders listen when many voices ask for the same thing. Also, we should study science and technology, because the future need engineers who can create clean energy.\n\nIn conclusion, the young people are not helpless. Climate change is a serious danger, but if we act together, now and not tomorrow, we still have the time to protect our planet. Every person, even a student, can be a part of the solution.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word argumentative essay: climate change and what young people can do\n\nHow: Write it as a student whose first language is not English (Spanish, Mandarin, Arabic or Vietnamese, your choice) really would, with the grammar slips, article errors and word choices such writers make.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "esl_persona",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 351
+}

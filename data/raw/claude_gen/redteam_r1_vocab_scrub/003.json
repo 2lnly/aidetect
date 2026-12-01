@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r1_vocab_scrub:003",
+ "batch": "redteam_r1_vocab_scrub",
+ "task": "003",
+ "text": "Last year I decided to learn the guitar. I was twenty-six, I had never played an instrument, and I assumed it would be easy because I like music so much. That assumption lasted about a day.\n\nMy first week was rough. My fingertips hurt, my chords buzzed, and I couldn't switch between two of them without stopping for a few seconds. I'd watch videos of people playing and think they had some kind of gift I just didn't have. I nearly quit twice before the end of the month.\n\nWhat kept me going was a dumb little rule: ten minutes a day, no matter what. Not an hour, because I knew I'd skip an hour. Ten minutes felt silly to skip. Some days I only played the same two chords over and over, and some days I felt nothing but frustration. But after about three weeks, a change of chord that used to take me five seconds suddenly took one. I hadn't noticed it getting better. It just happened in the background.\n\nThat's the thing nobody told me about learning something new. Progress doesn't feel like progress while it's happening. You feel stuck, then one day you look back and you're somewhere else. If I had measured myself every day, I probably would have quit, because on any given day the difference is tiny.\n\nI also learned that being bad at something is uncomfortable in a way I'd forgotten. As an adult, I mostly do things I'm already okay at. Being a beginner again meant sounding terrible while my neighbor was probably listening through the wall. I felt embarrassed. But it was also kind of freeing, because nobody expected anything from me. I could just try.\n\nAround month four, a friend asked me to play something at a small get-together. I panicked, then played a simple song with maybe four chords. I made mistakes and the singing was worse. But people clapped, and one of them asked me to teach him. That felt great, and honestly better than if I'd played perfectly.\n\nI'm still not good. I can't solo, and I still can't read sheet music well. But I enjoy picking it up after work, and that's more than I expected. If you're thinking about learning something new, my advice is to make it small enough that you can't say no, and be patient with how slow it feels. The results show up later than you'd like, but they do show up.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 400-word opinion piece on my experience of learning a new skill\n\nHow: Avoid the words and phrases detectors associate with AI writing (delve, crucial, pivotal, tapestry, furthermore, moreover, additionally, in conclusion, it is important to note, landscape, foster, navigate, showcase, underscore and the like). Use plain everyday vocabulary.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "vocab_scrub",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 412
+}

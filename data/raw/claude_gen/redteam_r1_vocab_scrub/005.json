@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r1_vocab_scrub:005",
+ "batch": "redteam_r1_vocab_scrub",
+ "task": "005",
+ "text": "My high school chemistry teacher, Mr. Okafor, is the person I think about when someone asks who changed my life. He didn't win awards or write books. He just refused to give up on kids that other teachers had written off.\n\nI was one of those kids. By sophomore year I had decided I was bad at science, and I acted like it. I sat in the back, didn't turn in work and made jokes so nobody would notice I was lost. Most teachers let me. Mr. Okafor didn't. One afternoon he asked me to stay after class, and I was sure I was in trouble. Instead he said, \"You ask the best questions in this room. You just ask them out loud at the wrong time.\"\n\nI still remember how strange that felt. Nobody had ever described my goofing around as a strength. He started giving me extra problems that were more interesting than the worksheet, and he let me explain the answers to the class. When I got something wrong, he never made me feel small. He'd say, \"Good, now we know what doesn't work,\" and move on.\n\nWhat I admire most is how consistent he was. He was patient on Monday mornings and on Friday afternoons before a holiday. He stayed late to run a free tutoring hour, and he did it for years, even though nobody was paying him for it. Kids showed up because they knew he'd actually care.\n\nI went on to study chemistry in college, which I would have laughed at back then. When I got a hard grade my first year and wanted to quit, I remembered his line about knowing what doesn't work. I stayed, and I graduated.\n\nI don't think people like him get enough credit. We celebrate famous names, but a lot of the good in the world comes from ordinary people who notice someone struggling and decide it's worth their time. That's the kind of person I want to be, and the best way I know to thank him is to do the same for someone else.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word opinion piece on a person who inspires me\n\nHow: Avoid the words and phrases detectors associate with AI writing (delve, crucial, pivotal, tapestry, furthermore, moreover, additionally, in conclusion, it is important to note, landscape, foster, navigate, showcase, underscore and the like). Use plain everyday vocabulary.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "vocab_scrub",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 349
+}

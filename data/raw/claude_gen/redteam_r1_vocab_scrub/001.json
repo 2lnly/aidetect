@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r1_vocab_scrub:001",
+ "batch": "redteam_r1_vocab_scrub",
+ "task": "001",
+ "text": "People my age get told two things about climate change. One is that we'll inherit the mess. The other is that we're the ones who will fix it. Both can be true, but the second one is a lot to put on a teenager. I still think young people can do real things, and I think it's better to be honest about which things matter most.\n\nLet's start with what doesn't do much. Turning off the tap while brushing your teeth is fine, and so is a reusable water bottle. But these small habits won't change the numbers by themselves. Most emissions come from power plants, factories, farming and transport, and no kid has control over those. If we pretend recycling is the answer, we let the biggest polluters off easy.\n\nSo what does work? Voting is the obvious one, and it's why I think the voting age debate matters. Once we turn eighteen, we should show up, every time, including the boring local elections. City councils decide on bus routes, bike lanes and where power comes from. Those votes often get a handful of ballots, which means a group of young voters can actually swing them.\n\nBefore voting age, we can still push. Writing to a mayor or school board sounds like a small thing, but officials really do count those letters. A school that switches to solar panels or cuts food waste in the cafeteria saves money and carbon, and students have started that kind of change in plenty of places. Showing up to a town meeting with a clear question is more powerful than most people expect.\n\nOur choices as future workers also matter. Clean energy, building, farming and engineering will need millions of people over the next twenty years. If young people go into those fields, the work gets done faster. That's not a sacrifice, it's a career with a future.\n\nSome people say none of this matters because one country can't solve a global problem. I get the frustration. But every big change in history started with people who were told they were too small to matter. Waiting for someone else to move first is exactly how things stay stuck.\n\nI don't want to pretend that we can do it alone. Adults with money and power have to act too, and we should keep saying so loudly. But we shouldn't use that as an excuse to sit out. Vote, speak up, and pick work that helps. That's where young people can make a difference that counts.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word argumentative essay: climate change and what young people can do\n\nHow: Avoid the words and phrases detectors associate with AI writing (delve, crucial, pivotal, tapestry, furthermore, moreover, additionally, in conclusion, it is important to note, landscape, foster, navigate, showcase, underscore and the like). Use plain everyday vocabulary.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "vocab_scrub",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 421
+}

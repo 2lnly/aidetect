@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r1_vocab_scrub:002",
+ "batch": "redteam_r1_vocab_scrub",
+ "task": "002",
+ "text": "The person who inspires me most is my grandmother, and she would roll her eyes if she read that. She doesn't think she's done anything special. She just got up every day and did what needed doing.\n\nShe moved to a new country in her thirties with two kids and almost no money. She didn't speak the language. She cleaned offices at night and went to English classes in the morning, and she did that for years. When I was little I thought it was normal for a grown-up to be that tired all the time. It took me a long while to see how hard it was.\n\nWhat gets me isn't only that she worked hard. Lots of people work hard. It's that she never became bitter about it. She still laughs loudly at bad jokes. She still saves the best piece of fruit for whoever visits. When my cousin failed a class, she didn't give a speech. She made soup and said, \"Next time.\" That was it, and somehow it was exactly right.\n\nI think a lot of people picture inspiring figures as famous, with big speeches and huge achievements. I don't really connect with that. I can't picture myself becoming a world leader. But I can picture myself being the kind of person who shows up, stays kind when things are tough, and doesn't make everything about me. That feels doable, and she's the proof.\n\nShe also taught me that asking for help isn't weakness. When she first arrived, a neighbor helped her fill out forms and showed her how the bus worked. She talks about that woman even now, forty years later. She says you pay kindness back by passing it on, so she's always helping somebody, whether it's translating a letter for a new family or carrying someone's groceries.\n\nI'm not saying she's perfect. She's stubborn, and she'll argue about the right way to fold towels. But maybe that's why she inspires me. She's a real person who got through hard things without turning hard herself.\n\nWhen I feel like giving up on something, I think of her in those early-morning classes, mouthing words she didn't know yet. If she could do that, I can finish my homework. It's a small comparison, but it works every time.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word opinion piece on a person who inspires me\n\nHow: Avoid the words and phrases detectors associate with AI writing (delve, crucial, pivotal, tapestry, furthermore, moreover, additionally, in conclusion, it is important to note, landscape, foster, navigate, showcase, underscore and the like). Use plain everyday vocabulary.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "vocab_scrub",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 382
+}

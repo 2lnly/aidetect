@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r1_vocab_scrub:007",
+ "batch": "redteam_r1_vocab_scrub",
+ "task": "007",
+ "text": "I got my first phone at thirteen, and within a month I couldn't imagine life without it. Looking back at being a teenager on social media, I have mixed feelings, and I think most people my age do too.\n\nThe good side is real. I stayed in touch with friends who moved away, and I found people who liked the same weird music I did, which was hard to find at my school. A girl I met online helped me through a rough year when I didn't want to talk to anyone in person. For shy kids especially, that kind of connection can matter a lot. I also learned things there, from drawing tricks to how to fix my bike, that no class had taught me.\n\nBut the bad side crept up slowly. I'd open an app for five minutes and look up an hour later. I started comparing my life to everyone else's highlight reel, and I always came out behind. Somebody would post a trip or a party I hadn't been invited to, and my whole mood dropped. I knew the pictures were picked and filtered, but knowing didn't stop the feeling.\n\nSleep was another problem. I'd scroll in bed until late, then drag myself through school the next day. My grades slipped a little that year, and I blamed everything except the phone. Then there was the meanness. A few kids used group chats to make fun of people, and screenshots spread fast. Once something is out there, you can't take it back.\n\nI don't think the answer is banning it. That would cut off the good parts and probably just make kids sneaky. What helped me was small stuff: turning off notifications, leaving the phone in another room at night, and following people who made me feel better instead of worse. It isn't perfect, but it's better.\n\nIf I could tell my thirteen-year-old self one thing, it would be that the app is built to keep you looking, so it's okay to put it down. Real life is slower and less shiny, but it's where most of the good stuff happens.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word reflective essay about the pros and cons of social media for teenagers\n\nHow: Avoid the words and phrases detectors associate with AI writing (delve, crucial, pivotal, tapestry, furthermore, moreover, additionally, in conclusion, it is important to note, landscape, foster, navigate, showcase, underscore and the like). Use plain everyday vocabulary.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "vocab_scrub",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 355
+}
