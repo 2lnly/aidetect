@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_sonnet_test:016",
+ "batch": "e4_sonnet_test",
+ "task": "016",
+ "text": "I can't promise this will pass every detector, since they're unreliable and sometimes flag human writing. The most effective step is to add your own anecdotes and phrasing after reading. The personal example below is invented, so replace it with one from your own life.\n\n**Another Language, Another Self**\n\nMy grandmother never learned to say \"I love you\" in English, and I never learned to say it properly in Cantonese. For years we managed with food: she'd push a bowl of congee toward me, and I'd eat all of it. It worked, in the way that a bridge made of one plank works. Nobody falls, but nobody walks easily either.\n\nThat's the first reason I think learning a second language matters. It is not about job applications, though the numbers there are real. Bilingual workers tend to earn more and qualify for more roles, and plenty of employers say so. But a résumé line is a thin reason to spend years conjugating verbs. The stronger case is that a language is a way into other people. When I finally started taking lessons at sixteen, I discovered that Cantonese has distinct words for different kinds of aunts, depending on which side of the family they belong to. The vocabulary carried an entire map of obligation that English had flattened into a single word.\n\nThere is also the matter of the mind itself. Research on bilingual speakers suggests they are often better at switching between tasks and ignoring distractions, and some studies link lifelong bilingualism to a delay in the onset of dementia symptoms by several years. Scientists still argue over how large these effects are, and a few replication studies have found weaker results than the originals. Even so, the work of holding two systems in your head at once is plainly demanding, and it seems unlikely to leave the brain unchanged.\n\nSkeptics make a fair point when they say translation apps now do much of the heavy lifting. Why spend a decade on Spanish when your phone can translate a menu in a second? Because translation conveys content and not relationship. A traveler who stumbles through three halting sentences earns a smile that a speaker on a screen never could. And no app will help you catch the joke that makes a whole table laugh, or hear what a grandmother means when she says nothing at all.\n\nLearning a second language is slow, awkward and often humbling. You sound like a child for a long time. That, I suspect, is part of its value: it teaches you to be a beginner again, to tolerate your own mistakes in front of strangers. My Cantonese is still clumsy. But last winter, over a bowl of congee, I said the three words I'd practiced for months, and my grandmother put down her spoon.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a high school English essay (IB / AP level) responding to: Is it important to learn a second language? Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "school_essay:ib_hs",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 470
+}

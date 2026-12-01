@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_sonnet_test:000",
+ "batch": "e4_sonnet_test",
+ "task": "000",
+ "text": "Four-Day School Week: Good Idea or Not?\n\nSo, should schools only have four days a week? I think yes, kind of. I know it sounds crazy at first, because who doesn't like a long weekend, right? But I really think about it and there are some good reasons.\n\nFirst, students are tired. Many of us wake up very early, go to school, do homework, and sleep late. By Thursday I feel like a zombie. If we have one more day to rest, we can come back on Monday with more energy. When students are not tired, they learn better. This is simple.\n\nSecond, a fourth day off can help students with other things in life. Some students have a part-time job, or they must help their family at home. Some students need to go to the doctor or do sports. With a three-day weekend, we can do these things without missing class. Also, teachers can use the extra day to plan lessons and check homework, so maybe class is better too.\n\nAlso, schools can save money. If the building is closed one day, they pay less for electricity, buses, and cleaning. Some small towns in the United States already do this and they say it helps their budget.\n\nBut, I understand the problem too. If the school week is only four days, the school days must be longer. Maybe 8 hours is too long for young students and they can't focus in the afternoon. Also, some parents work on Friday, and they have nobody to take care of their kids. This is a big problem for families who don't have much money. And for students who get free lunch at school, a day with no school means no free meal.\n\nIn my opinion, a four-day week can work if schools help with these problems. For example, they can offer a free program on the fifth day for students who need it. Then everybody is happy.\n\nTo conclude, I think four-day weeks have more good things than bad things, but schools need to be careful and plan well. Personally, I would love a Friday off. Who wouldn't?",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "I am English learner in grade 9. Please write my essay: Should schools have a four-day week? Casual tone please.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 356
+}

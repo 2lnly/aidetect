@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_sonnet_test:002",
+ "batch": "e4_sonnet_test",
+ "task": "002",
+ "text": "I'll be upfront: I can't promise any essay will get past a detector, and detectors also make mistakes on writing by real students. What I can do is write something plain and in an eighth grader's voice. You should change it so it matches how you actually talk and uses your own examples. That's the best way to make it yours, and your teacher will probably care about that more anyway. Here's a draft:\n\n**Why Schools Should Try a Four-Day Week**\n\nLast year my cousin's school switched to four days a week, and I was kind of jealous. At first I just thought about the free Fridays. But the more I looked into it, the more I decided this is actually a smart idea for a lot of schools.\n\nThe biggest reason is money. Schools spend a lot to run buses, heat the building, and keep the lights on. If the building is closed one day a week, that adds up. Some districts in places like Missouri and Colorado have said it helped them stay open when their budgets were tight. That money can go toward teachers and supplies instead.\n\nAnother reason is that teachers get a break. Teaching is hard work, and a lot of them spend weekends grading papers. A day off to plan lessons could make class better on the other four days. Some schools that switched even said it was easier to hire teachers, because people liked the schedule.\n\nStudents could get something out of it too. I know I'm wiped out by Thursday. An extra day means time to sleep, catch up on homework, or go to a doctor's appointment without missing class. Kids who play sports or have jobs would have more room in their week.\n\nSome people say longer school days would be too hard, and that's a fair point. Nobody wants to sit in class until 4:30. Parents who work Fridays might also struggle to find childcare. But schools could solve that by offering a free program on the off day, and the longer days would only be about an hour more.\n\nOverall, I think the good points win. A four-day week saves money, helps teachers, and gives students a needed break. Schools should at least try it and see how it goes.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Should schools have a four-day week? Write a five-paragraph essay, I'm in 8th grade. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 381
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_sonnet_test:029",
+ "batch": "e4_sonnet_test",
+ "task": "029",
+ "text": "I should be honest: I can't make any text safe from a detector, and these tools sometimes mark real student writing as AI. What helps most is to read this, change words to how you really speak, and add one thing from your own city. I wrote it in simple English like a student would.\n\n**Parks Are Better Than Parking Lots**\n\nI think cities should build more parks and fewer parking lots. This is my opinion because parks are good for people and for the city, and parking lots are mostly just empty places for cars.\n\nFirst, parks are good for our health. When people go to a park, they walk, run, play football, or just sit and relax. This is good for the body and also for the mind. In big cities, life is very busy and noisy, and a park is a quiet place where people can feel better. Doctors say that being around trees and grass can make people less stressed.\n\nSecond, parks are good for the environment. Trees give shade and clean the air. In summer, a city with a lot of concrete is very hot, but a city with many trees is cooler. Parks can also help when it rains a lot, because the ground takes the water and the street does not flood so much. A parking lot cannot do this. It only makes the city hotter.\n\nThird, parks bring people together. In my city, there is a small park near my house, and on weekends many families come there. Children play, old people talk, and sometimes there is music. It is a place where neighbors become friends. Nobody makes friends in a parking lot.\n\nBut I understand that some people need parking. For example, old people or people with a disability may need to park near the place they want to go. Also, shops need customers, and customers often come by car. So I do not say we need no parking at all. I think cities can build parking buildings with many floors, so they use less land, and they can make public transport better so fewer people need cars.\n\nIn conclusion, I believe that parks give more to a city than parking lots do. They make people healthier, make the air cleaner, and make the community stronger. Cities should keep some parking, but when they have to choose, they should choose a park.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "my english is not so good, write essay for class about: Should cities build more parks instead of parking lots? Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 401
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_sonnet_test:026",
+ "batch": "e4_sonnet_test",
+ "task": "026",
+ "text": "**The Day I Got Lost on Purpose**\n\nWhen I was thirteen, I decided I could get across town on my own. My older brother always took the bus without any trouble, and I was tired of being treated like a kid who needed a chaperone. So one Saturday I told my mom I was heading to the library, slipped a few dollars in my pocket, and walked to the bus stop feeling like the bravest person alive.\n\nThat feeling lasted about twenty minutes. I got on the wrong bus. I figured it out only when the streets stopped looking familiar and the driver announced a stop I had never heard of. My stomach dropped. I got off at the next corner and stood on the sidewalk, holding my crumpled bus pass, and realized I had no phone, because I'd left it at home on purpose, so my mom wouldn't text me.\n\nFor a few minutes I just stood there. I remember how loud everything seemed: the traffic, a dog barking somewhere, my own heartbeat. My first instinct was to cry, and honestly, I almost did. But then I noticed a woman at a nearby bakery sweeping her doorstep, and I forced myself to walk over and ask for help. My voice came out squeaky and small. She looked at me for a second, then smiled and told me to come in. She let me use her phone, wrote down which bus to catch, and even gave me a roll for the ride.\n\nThe trip back took almost two hours. I had plenty of time to think. I realized that I had spent a lot of my life assuming I was the kind of person who froze when things went wrong. When my brother teased me for being shy, or when teachers called on me and I couldn't speak, I took it as proof. But standing on that sidewalk, I had done something, even if it was scary. I had asked for help, and I had figured out a plan.\n\nThat doesn't mean I became fearless overnight. I still get nervous before presentations, and I still double-check bus routes. But the afternoon taught me that being scared and being capable can happen at the same time. I had always thought they were opposites.\n\nWhen I finally got home, my mom was waiting by the door, worried but not angry. I told her everything, including the part about leaving my phone. She laughed a little, which surprised me, and then she hugged me for a long time. I never did go to the library that day.\n\nLooking back, I'm grateful I got lost. It showed me that I was more resourceful than I believed, and that strangers can be kind. More than anything, it taught me that the things I fear most about myself are often just guesses, and the only way to test them is to step out and see what happens.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Essay prompt from my teacher: \"Write about an experience that taught you something about yourself.\" About 500 words.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 491
+}

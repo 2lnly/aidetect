@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_sonnet_test:005",
+ "batch": "e4_sonnet_test",
+ "task": "005",
+ "text": "Here is a simple essay for your class.\n\n**Should Schools Have a Four-Day Week?**\n\nSome schools in the world now have school only four days in a week. They close on Friday or Monday. Some people like this idea, and some people do not like it. In my opinion, schools should not change to a four-day week for every school, but it can be good in some places.\n\nFirst, I will talk about the good points. A four-day week gives students more time to rest. Many students are tired because they wake up early and do a lot of homework. With three days of weekend, they can sleep more and be more healthy. Also, students can use the extra day to study, work, or spend time with family. Teachers also have more time to prepare lessons. In addition, the school can save money because the school building and the buses do not work on one day.\n\nSecond, there are some bad points. The school day will be longer when the week is shorter, because students still need to learn the same things. Long days can make students very tired, especially small children. Also, many parents work on Friday, so they must find someone to take care of their children. This costs money and it is difficult for poor families. Another problem is food. Some students eat breakfast and lunch at school, and on the day with no school they may not have enough food.\n\nIn my opinion, the four-day week is not good for all students. If the school can give help to families, for example food and a safe place for children, then the four-day week can work. If not, the five-day week is better.\n\nIn conclusion, a four-day school week has advantages and disadvantages. Schools should think carefully about their students and families before they decide. The most important thing is that students can learn well and be safe.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "my english is not so good, write essay for class about: Should schools have a four-day week?",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 321
+}

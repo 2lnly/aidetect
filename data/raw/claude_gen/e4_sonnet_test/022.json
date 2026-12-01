@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_sonnet_test:022",
+ "batch": "e4_sonnet_test",
+ "task": "022",
+ "text": "**Effort Should Count (But Not Too Much)**\n\nOkay, so imagine two kids in the same math class. Kid A never studies and still pulls off a B+ because numbers just click for them. Kid B spends every night grinding through practice problems, goes to tutoring, rewrites their notes, and ends up with a C. Is it fair that A gets the better grade? That's basically the question here, and my answer is: kind of, but also no. Let me explain.\n\nI think effort deserves some credit, and here's why. If your grade is only about the final result, there's no reason for the Kid Bs of the world to keep going. Why try if you're getting a C either way? I've literally watched friends give up on classes because they felt like nothing they did mattered. That's bad for them, and honestly it's bad for the school too, since you want people to keep trying hard stuff instead of only sticking with what's easy.\n\nAlso, effort is the thing you actually control. Nobody picks how fast their brain picks up chemistry. But you can pick whether to show up, ask questions, and redo a test you bombed. Giving credit for that teaches something useful for real life, because at an actual job, people who keep working at it usually go further than people who coast on talent.\n\nBut here's the problem: how do you even measure effort? A teacher can't see what happens at your kitchen table at 11 p.m. Some kids look super busy in class but are just copying someone else's notes. Others stay quiet but really get it. If effort is part of the grade, it might turn into a popularity contest where the teacher's favorites get bonus points. Nobody wants that.\n\nPlus, a grade is supposed to tell colleges and employers what you know. If an A means \"tried really hard,\" it stops meaning \"good at calculus,\" and that confuses everybody.\n\nSo my pick is a middle path. Make most of the grade about what you learned, but give a small slice, like ten percent, for things you can actually check. Turning in drafts, fixing mistakes after a test, going to office hours. That way hard work gets noticed, and the grade still means something.\n\nBasically, school should reward the learning, but also tell kids their grind matters. Doing both isn't that complicated.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Should students be graded on effort as well as achievement? Write an argumentative essay, I'm in 12th grade. keep it chill and informal",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 397
+}

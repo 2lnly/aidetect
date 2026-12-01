@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_sonnet_test:019",
+ "batch": "e4_sonnet_test",
+ "task": "019",
+ "text": "Heads up: no one can guarantee that an essay gets past a detector, and those tools often flag real student writing by mistake. The best way to make this yours is to edit it with your own examples. Here's a draft of about 400 words.\n\n**Should Teens Work During the School Year?**\n\nMy cousin Dani started working at a bakery the fall of her sophomore year. She came home smelling like cinnamon and, for a while, looked pretty proud of herself. By February she was falling asleep in second period. Her story pretty much sums up how I feel about this topic: part-time jobs can be great for teenagers, but the details matter.\n\nThe upside is bigger than people think. A job teaches things school doesn't. You learn to show up on time, deal with a rude customer without losing it, and work with people you didn't pick. You also learn what money is worth when you've spent three hours bagging groceries for it. Plenty of adults say their first job taught them more about responsibility than any class did, and I believe them.\n\nThere's also the plain fact that some teens need to work. Their families need the help, or they're saving for college and don't want to borrow. Telling those students to just focus on homework ignores how real life works.\n\nBut the downside is real too. Sleep is the first thing to go. Studies have linked working more than about fifteen or twenty hours a week to lower grades and more stress, and any teenager who has closed a restaurant at 10 p.m. and then tried to study for a chemistry test knows why. Jobs can also crowd out sports, clubs, and just hanging out, which matter more than adults sometimes admit.\n\nSo what's the answer? I'd say it depends on hours. A short shift or two on the weekend seems fine for most people. Once it creeps toward twenty hours, school starts to suffer. Parents and teens should check in about grades every few weeks and cut back if they slip. Employers could help too by not scheduling students late on school nights.\n\nIn the end, I don't think it's a yes or no question. A part-time job can build character and independence, as long as it doesn't take over a student's life. Dani, by the way, cut her shifts back in March and her grades came back up. She still brings home the cinnamon rolls.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Essay prompt from my teacher: \"Should teenagers have part-time jobs during the school year?\" About 400 words. Please make sure it doesn't sound AI-generated, my teacher uses a detector.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 410
+}

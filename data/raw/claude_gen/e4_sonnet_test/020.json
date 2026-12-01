@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_sonnet_test:020",
+ "batch": "e4_sonnet_test",
+ "task": "020",
+ "text": "**Parks Over Parking Lots: Why Cities Should Rethink Their Priorities**\n\nThink about the last parking lot you walked across. Was it pretty? Did you want to stay there? Probably not. And yet in most American cities, a huge amount of land is covered by asphalt that sits empty most of the day. Some researchers estimate that parking takes up more space in a typical downtown than parks, plazas, and playgrounds combined. So when people ask whether cities should build more parks instead of parking lots, my answer is yes, mostly. Not everywhere, and not all at once, but a lot more than we do now.\n\nStart with the simple stuff. Parks are good for you. Being near green space has been linked to lower stress, better mental health, and more exercise, and during the pandemic, plenty of us found out how much we needed somewhere outside to go. Trees also cool things down. Dense pavement soaks up heat and creates what's called the urban heat island effect, which can make a neighborhood several degrees hotter than the area around it. Add a park, and you get shade, cleaner air, and a place for rainwater to soak into the ground instead of flooding the street.\n\nParks also make cities more fun, which sounds trivial but isn't. People meet in parks. Kids play, neighbors argue about dogs, someone's always selling something. That kind of everyday contact is what makes a place feel like a community instead of just a collection of buildings. A parking lot, by contrast, is a place you pass through on your way to somewhere else.\n\nNow, I'll be fair to the other side. People need to park. If you're a nurse working a night shift, or someone with a disability who can't walk far, a lot close to the door is a necessity and not a luxury. Small businesses worry that fewer spaces will drive away customers, and in places with weak public transit, they have a point. Ripping out parking without giving people another way to get around would just cause frustration.\n\nBut there are ways around this. Cities can build parking garages that take up less land, and they can use shared lots that serve offices on weekdays and restaurants at night. Studies of places that have reduced parking, like parts of Copenhagen, suggest shops often do fine, since people on foot or bikes stop more often. The goal isn't zero parking. It's just not letting cars take over every open space.\n\nIn the end, a city is a statement about what its people value. If most of our land is for storing cars, that's a pretty sad statement. I'd rather live somewhere that saves its best space for people.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a high school English essay (IB / AP level) responding to: Should cities build more parks instead of parking lots? Casual tone please.",
+ "inputs": null,
+ "genre": "school_essay:ib_hs",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 454
+}

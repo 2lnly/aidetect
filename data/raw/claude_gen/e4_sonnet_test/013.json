@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_sonnet_test:013",
+ "batch": "e4_sonnet_test",
+ "task": "013",
+ "text": "I can't guarantee any essay passes a detector, and this is a personal essay, so it will be most convincing if you swap in details from your own life. I invented the experience below, so treat it as a model and replace it with something that really happened to you.\n\n**The Night I Quit the Debate Team (And Almost Didn't)**\n\nIn October of my junior year I sat in my mom's parked car outside the school, engine off, rehearsing a speech. Not a debate speech. A resignation speech. I had decided to quit the team that morning, and I wanted my reasons ready before anyone asked.\n\nI had joined the year before because a teacher said I was \"good with words,\" which I took as a promise. It turned out that being good with words in your bedroom and being good with words at a podium, with a timer running and a stranger frowning, are different skills. I lost my first six rounds. Once I lost an entire minute of my own speech just staring at my notes while the judge tapped her pen.\n\nSo quitting felt logical. I told myself it was practical, that I had calculus and a job at the grocery store. What I really meant was that I was embarrassed, and I'd rather be a person who left than a person who kept losing.\n\nThen my coach, Mr. Alvarez, did something irritating. He didn't argue. He just asked me to stay for one practice and watch a recording of my worst round. I almost refused. But I watched it, all eleven painful minutes, and noticed something strange. I wasn't bad at arguing. I was bad at trusting my own pauses. Every time I had a thought, I rushed to fill the silence, like a kid afraid of the dark.\n\nThat was the discovery, and it wasn't flattering. I had spent years assuming that talking faster made me sound smarter. Really, I was afraid that if I stopped, people would see I had nothing there.\n\nI stayed. Not instantly, and not heroically. I practiced breathing before my first sentence, which sounds ridiculous until you try it. By spring I had won a round, a small one, against a team from across the county. My hands shook the whole time, and I remember that clearly because the shaking didn't stop me.\n\nWhat I took from all this is smaller than a lesson and probably more useful. I learned that my instinct, when something hurts, is to look for the exit and call it a decision. Now when I feel that urge I ask a plainer question: do I want to leave, or do I want the embarrassment to end? Those are rarely the same thing.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write about an experience that taught you something about yourself. Write a five-paragraph essay, I'm in 12th grade. Write it so it passes as human-written. Vary the sentences, no cliches.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 457
+}

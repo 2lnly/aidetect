@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_sonnet_test:001",
+ "batch": "e4_sonnet_test",
+ "task": "001",
+ "text": "**Are Video Games Good or Bad for Young People?**\n\nVideo games are a big part of life for kids and teenagers today. Some people think games are a waste of time, and others say they can be helpful. I think video games can be good for young people, but only if they are played in a smart way.\n\nOne good thing about video games is that they can help your brain. Many games ask you to solve puzzles, make plans, and think fast. In a game like Minecraft, you have to gather materials and design buildings. This takes creativity and problem solving. Some studies have even shown that players of action games get better at paying attention to details.\n\nVideo games can also help people make friends. Lots of games let you play with other people online or on the couch with family. When you work together on a team, you learn to talk to others and share ideas. A shy kid might find it easier to make friends over a game than in a crowded lunchroom.\n\nHowever, there are some bad sides too. If someone plays too much, they might not get enough sleep or exercise. They might also forget to do their homework. Sitting in front of a screen for many hours can hurt your eyes and your back. Some games also have violence that is not right for younger kids, and some try to get players to spend a lot of money on extras.\n\nThat is why balance is important. Parents and kids can make rules, like only playing for one hour after homework is done. Playing outside, reading, and spending time with family are important too. Games should be one fun thing among many, not the only thing.\n\nIn conclusion, video games are not completely good or bad. They can teach skills and bring people together, but too much gaming causes problems. If young people play in moderation and choose age-appropriate games, they can enjoy all the benefits without the harm.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write an essay for my grade 6 English class. Prompt: Are video games good or bad for young people?",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 335
+}

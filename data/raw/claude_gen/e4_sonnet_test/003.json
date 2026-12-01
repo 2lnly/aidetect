@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_sonnet_test:003",
+ "batch": "e4_sonnet_test",
+ "task": "003",
+ "text": "**Should Students Be Graded on Effort as Well as Achievement?**\n\nPicture two students in the same class. One of them breezes through every test without opening a book. The other stays after school, redoes every assignment, and still ends up with a C+. Who deserves the better grade? Honestly, this question has been bugging me for a while, and I think the answer is more complicated than yes or no. My take is that effort should count, but only a little, and never in place of actual learning.\n\nLet's start with why effort matters. Nobody gets better at anything without trying. If a grade only measures the final result, then a kid who works super hard and improves a lot gets zero credit for it. That can feel really discouraging. I've had friends who just gave up on math because no matter how much they studied, the numbers on the report card never changed. When effort counts for something, students have a reason to keep going instead of thinking, \"Why bother?\"\n\nOn the other hand, effort is really hard to measure. How would a teacher even know how hard someone tried? Maybe a student looks busy but is just doodling, or maybe a quiet kid is working their head off and the teacher doesn't notice. Grading effort could easily turn into grading who the teacher likes best, and that's not fair to anyone. It also might encourage people to just act like they're trying, like raising their hand a lot, instead of really learning.\n\nThere's also the point that grades are supposed to tell people what you know. If a college or employer sees an A, they assume you mastered the material. If that A partly came from trying hard, it doesn't mean the same thing anymore.\n\nSo here's what I think works best. Keep the main grade based on achievement, since that's what shows what you've learned. But let effort count in small, clear ways, like for turning in drafts, fixing mistakes on a test, or showing up to extra help. That way hard work gets noticed without making the grade meaningless.\n\nIn the end, school should reward learning but also encourage people to keep trying. A little credit for effort does both.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write an essay for my grade 10 English class. Prompt: Should students be graded on effort as well as achievement? Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 374
+}

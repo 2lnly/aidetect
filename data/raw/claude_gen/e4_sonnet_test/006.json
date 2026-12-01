@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_sonnet_test:006",
+ "batch": "e4_sonnet_test",
+ "task": "006",
+ "text": "**Effort and Achievement: What Should Grades Measure?**\n\nShould students be graded on effort as well as achievement? I believe they should, but effort should play a smaller role than achievement. Grades have two jobs: they tell students and families how well the material has been learned, and they motivate students to keep working. Achievement alone does the first job well, but it can fail at the second.\n\nConsider a student who struggles with algebra. She studies every night, asks questions in class, and corrects her mistakes, yet her test scores stay low. If only her results count, her report card tells her that her hard work was worth nothing. Many students in that position stop trying altogether. Recognizing effort gives them a reason to keep going, and persistence is often what leads to improvement later.\n\nStill, there are real problems with grading effort. Effort is hard to measure fairly, since teachers can only see part of what a student does. A student who finishes work quickly may look like they are not trying, while someone who seems busy may not be learning anything. Grades also need to mean something to colleges and employers, who assume that a high mark reflects knowledge.\n\nThe best solution is a balance. Teachers can base most of a grade on test results and projects, while giving a smaller portion for clear, observable effort such as completing drafts, revising work, and participating. This approach rewards persistence without hiding what students actually know.\n\nIn conclusion, effort deserves some credit because it encourages growth, but achievement must remain the main measure. Together, they give a more complete and fair picture of a student.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Essay prompt from my teacher: \"Should students be graded on effort as well as achievement?\" About 250 words.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 275
+}

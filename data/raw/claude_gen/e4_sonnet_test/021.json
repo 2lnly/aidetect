@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_sonnet_test:021",
+ "batch": "e4_sonnet_test",
+ "task": "021",
+ "text": "Should Schools Have Four-Day Week?\n\nIn my country school is five days, but I hear in America some schools have only four days. I think about this question and I have my opinion. I think four-day week is good idea for some reasons, but there are also problems.\n\nFirst reason is students are very tired. I wake up at six o'clock every morning and go to school, and after school I do homework until late. When Friday come, I cannot focus in class. If school have only four days, I can rest more and my brain can work better on Monday. Also, I can use the free day to study English, because for me English is difficult and I need more time to practice.\n\nSecond reason is about money. School need to pay for electricity, bus and many things. If the school is close one day, they can save some money. My teacher said that small schools do not have much money, so this can help them to keep the teachers and buy books.\n\nBut there are problems too. When the week is four days, every school day must be longer. Maybe students must stay until five o'clock. This is very long and I think students will sleep in class. Another problem is the parents. Many parents work on Friday, so who take care the children? Some families is poor and they cannot pay for somebody. Also, some students eat lunch at school because they don't have enough food at home. If there is no school, they can be hungry.\n\nIn my opinion, four-day week can be okay if the school give help for the students who need it, like free food and a place to stay. If the school does not do this, it is not fair for poor students.\n\nIn conclusion, I think four-day school week has good things and bad things. It give students more rest and save money, but it is difficult for some families. I hope schools will think about all students before they make the decision.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "my english is not so good, write essay for class about: Should schools have a four-day week? make it sound like a 11th-grade English-learner student wrote it",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 342
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_sonnet_test:010",
+ "batch": "e4_sonnet_test",
+ "task": "010",
+ "text": "**Should All Students Learn to Code?**\n\nToday, computers are everywhere. We use phones, apps, and websites every day, and almost every job uses technology in some way. Because of this, many people ask if all students should learn to code. I think the answer is yes, because coding teaches useful skills, helps with future jobs, and helps us understand the world.\n\nFirst, coding teaches students how to think. When you write a program, you must break a big problem into small steps. If the program does not work, you must find the mistake and fix it. This is called problem solving, and it is useful in every subject and in daily life. For example, a student who learns coding can plan a project better or solve a hard math problem more easily.\n\nSecond, coding can help students get good jobs in the future. Many companies need people who understand technology. Even jobs that are not in computer science, like medicine, art, or business, now use software and data. If a student knows how to code, they have more choices when they grow up. Also, jobs in technology usually pay well, so learning to code can help a family.\n\nThird, coding helps us understand the world. Everything around us, like social media, games, and online shopping, is made with code. When students learn how these things work, they can use technology in a smarter and safer way. They are not only users, but they can also be creators. A student can make their own game or website, and this is very exciting and creative.\n\nHowever, some people say that not every student likes coding, and schools do not have enough teachers or computers. This is true. Some students want to study music or sports, and they should be free to do this. But I think schools can teach the basics of coding to everybody, like how they teach basic math and science. After that, students can choose if they want to learn more.\n\nIn conclusion, I believe all students should learn to code. It builds thinking skills, opens job opportunities, and helps us understand technology. If schools give support and good teachers, every student can benefit from it.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "I am English learner in grade 10. Please write my essay: Should all students learn to code?",
+ "inputs": null,
+ "genre": "school_essay:ell",
+ "style": "default",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 367
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_sonnet_test:007",
+ "batch": "e4_sonnet_test",
+ "task": "007",
+ "text": "**Friday Off? Let's Talk About the Four-Day School Week**\n\nAsk any teenager if they'd like a three-day weekend every week and you'll get a very fast yes. But the four-day school week is about more than sleeping in on Fridays, and the more I've thought about it, the more mixed I feel. So let's dig in.\n\nThe case for it is stronger than you'd expect. For one thing, a lot of schools, especially rural ones, are strapped for cash. Running buses, heating buildings, and paying support staff isn't cheap, and cutting one day a week trims the bill. Some districts have said the schedule helped them hire teachers too, since a shorter week is a real perk when you can't compete on salary. And for students, there's the simple fact that most of us are exhausted. A day to catch up on sleep, finish assignments, or hold down a job could do more for our well-being than another hour in a stuffy classroom.\n\nBut here's where it gets complicated. Four days means longer days, usually an extra hour or so, and anyone who's tried to focus on chemistry at 4 p.m. knows how that goes. The research on test scores is also pretty murky, with some studies showing small drops in math and reading. Then there's the question of who gets left behind. If you rely on school lunches, or your parents can't take Fridays off, that \"free\" day can turn into a stressful one. A day off is a lot less fun when you don't have anywhere safe to be or enough to eat.\n\nSo where do I land? I think the four-day week can work, but it's not a magic fix. It makes the most sense for communities that are really struggling financially, and only if the school offers things like free meals and supervised activities on the fifth day. A school that just cuts a day and calls it a win is kind of missing the point.\n\nAt the end of the day, the real question isn't whether we want Fridays off. It's whether the change helps students learn and doesn't hurt the ones who need school the most. If the answer is yes, sign me up. If not, I'll keep waking up on Fridays.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Write a high school English essay (IB / AP level) responding to: Should schools have a four-day week? Keep it casual and conversational.",
+ "inputs": null,
+ "genre": "school_essay:ib_hs",
+ "style": "casual",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 378
+}

@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:e4_sonnet_test:012",
+ "batch": "e4_sonnet_test",
+ "task": "012",
+ "text": "Quick note: no tool can guarantee an essay will read as human, so the best move is to put your own details and voice into this once you've read it. Here's a draft:\n\n**Give Us the Extra Day**\n\nMy Fridays are the worst. By then I've been up before six five days in a row, my backpack feels like it's full of bricks, and honestly my brain checked out sometime on Thursday. So when I heard that some schools only go four days a week, I wanted to know if it actually works. After reading about it, I think schools should give it a real shot.\n\nLet's start with money, because that's what actually pushes most districts to try it. Keeping a school open costs a ton. There's gas for the buses, electricity, the custodians, the cafeteria. Drop a day and some of those costs drop too. In small towns where budgets are already stretched thin, that can mean keeping art class or a music teacher instead of cutting them.\n\nTeachers matter here too. A lot of schools can't find enough of them, and a four-day schedule is something a district can offer that doesn't cost extra. Teachers also get a day to plan and grade, so they're not doing it all on Sunday night. A less burned-out teacher is usually a better one.\n\nThen there's us. Students would get time to sleep, do homework, or see a dentist without missing class. Some of my friends work after school and barely have time to breathe. One more day would help them a lot.\n\nI'm not going to pretend there are no downsides. Longer days are tiring, and some parents would have trouble finding someone to watch their kids. Kids who count on school lunch could go hungry. But those are problems schools can plan around, with free meals and supervised programs on the day off.\n\nI think the four-day week is worth trying, especially where money is tight. If it works, great. If it doesn't, they can switch back. Either way, it's better than just hoping everybody keeps surviving on five.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "Should schools have a four-day week? Write a persuasive essay, I'm in 8th grade. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "school_essay:grade6_12",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 351
+}
