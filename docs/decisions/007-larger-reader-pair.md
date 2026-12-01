@@ -58,3 +58,36 @@ not used to decide: held-out view (from the training report) AUROC 0.9922 and 87
 B r3's 0.9862 and 79.7% at 0.84%; the report-only sets are scored with B L1 afterwards. A later decision may
 revisit the larger pair with its own criteria written beforehand; changing the outcome of this one after seeing those
 results would defeat its purpose.
+
+## Report-only results of B L1 (reported after the outcome; not used to decide)
+
+Whole documents at each model's own default thresholds (`results/eval/<set>__659543080305b78e.json`):
+
+| set | human likely / possibly: B r3 -> B L1 | AI likely: B r3 -> B L1 | AUROC: B r3 -> B L1 |
+|---|---|---|---|
+| asap_claude |  | 66.7% -> 85.4% |  |
+| asap_human | 0.0% / 0.0% -> 0.0% / 0.0% |  |  |
+| bench2026 | 0.0% / 1.6% -> 0.0% / 0.4% | 88.0% -> 93.8% | 0.9978 -> 0.9995 |
+| bias | 0.3% / 3.1% -> 0.3% / 1.3% | 74.4% -> 84.1% | 0.9878 -> 0.9943 |
+| ellipse | 0.0% / 0.2% -> 0.0% / 0.2% |  |  |
+| famous | 0.0% / 0.0% -> 0.0% / 0.0% |  |  |
+| fce | 0.0% / 0.6% -> 0.0% / 0.4% |  |  |
+| fewshot |  | 22.0% -> 25.3% |  |
+| fullia |  | 3.4% -> 20.7% |  |
+| gedecmp | 0.0% / 0.0% -> 0.0% / 0.0% | 81.7% -> 87.3% | 0.9998 -> 0.9999 |
+| humdet | 0.0% / 10.0% -> 1.3% / 4.7% | 94.7% -> 96.0% | 0.9990 -> 0.9988 |
+| ib | 0.0% / 0.0% -> 0.0% / 0.0% |  |  |
+| kaggle | 0.0% / 0.0% -> 0.0% / 0.0% | 30.4% -> 33.0% | 0.8797 -> 0.8729 |
+| mixed |  | mixed 4.2% -> 12.5% |  |
+| own |  | 55.9% -> 70.6% |  |
+| persuade | 0.0% / 0.1% -> 0.0% / 0.0% |  |  |
+| slop | 0.4% / 4.8% -> 0.4% / 2.0% | 99.7% -> 99.7% | 0.9999 -> 1.0000 |
+| splice |  | mixed 0.0% -> 0.0% |  |
+| textbook | 0.0% / 3.8% -> 0.0% / 0.0% |  |  |
+| wi | 0.2% / 1.6% -> 0.4% / 1.6% |  |  |
+
+B L1 detects more AI text on most sets and flags fewer humans as 'possibly', but flags 2 of Russell's 150 human
+articles as 'likely' (B r3: none) and separates the Kaggle essays slightly worse. Scoring a 1,064-word document (warm,
+this GPU): B r3 0.09 s and 10.5 GB of VRAM, B L1 0.26 s and 50.3 GB (the "0.5 s" above was a cold first call).
+These results are now known: a later decision about this reader pair can no longer be blind to them, and has to say
+so.

@@ -1,0 +1,553 @@
+{
+ "set": "asap_claude",
+ "fingerprint": "659543080305b78e",
+ "n": 48,
+ "complete": true,
+ "all": {
+  "ai": {
+   "n_scored": 48,
+   "n_abstained": 0,
+   "default_very_likely": {
+    "k": 10,
+    "rate": 0.20833333333333334,
+    "wilson95": [
+     0.11730147795889813,
+     0.3425917352135348
+    ]
+   },
+   "default_likely": {
+    "k": 41,
+    "rate": 0.8541666666666666,
+    "wilson95": [
+     0.7283255295714138,
+     0.9275184258620602
+    ]
+   },
+   "default_possibly": {
+    "k": 48,
+    "rate": 1.0,
+    "wilson95": [
+     0.9258973488472576,
+     0.9999999999999999
+    ]
+   },
+   "school_essay_very_likely": {
+    "k": 17,
+    "rate": 0.3541666666666667,
+    "wilson95": [
+     0.23433457112685735,
+     0.4956120354593591
+    ]
+   },
+   "school_essay_likely": {
+    "k": 47,
+    "rate": 0.9791666666666666,
+    "wilson95": [
+     0.8910053086246883,
+     0.9963129840206002
+    ]
+   },
+   "school_essay_possibly": {
+    "k": 48,
+    "rate": 1.0,
+    "wilson95": [
+     0.9258973488472576,
+     0.9999999999999999
+    ]
+   }
+  }
+ },
+ "contamination": {
+  "docs_ge3": 0,
+  "docs_ge10": 0,
+  "docs_share_ge30pct": 0
+ },
+ "clean": {
+  "ai": {
+   "n_scored": 48,
+   "n_abstained": 0,
+   "default_very_likely": {
+    "k": 10,
+    "rate": 0.20833333333333334,
+    "wilson95": [
+     0.11730147795889813,
+     0.3425917352135348
+    ]
+   },
+   "default_likely": {
+    "k": 41,
+    "rate": 0.8541666666666666,
+    "wilson95": [
+     0.7283255295714138,
+     0.9275184258620602
+    ]
+   },
+   "default_possibly": {
+    "k": 48,
+    "rate": 1.0,
+    "wilson95": [
+     0.9258973488472576,
+     0.9999999999999999
+    ]
+   },
+   "school_essay_very_likely": {
+    "k": 17,
+    "rate": 0.3541666666666667,
+    "wilson95": [
+     0.23433457112685735,
+     0.4956120354593591
+    ]
+   },
+   "school_essay_likely": {
+    "k": 47,
+    "rate": 0.9791666666666666,
+    "wilson95": [
+     0.8910053086246883,
+     0.9963129840206002
+    ]
+   },
+   "school_essay_possibly": {
+    "k": 48,
+    "rate": 1.0,
+    "wilson95": [
+     0.9258973488472576,
+     0.9999999999999999
+    ]
+   }
+  }
+ },
+ "by_group": {
+  "batch=asap_fable": {
+   "ai": {
+    "n_scored": 12,
+    "n_abstained": 0,
+    "default_very_likely": {
+     "k": 1,
+     "rate": 0.08333333333333333,
+     "wilson95": [
+      0.014864709450773478,
+      0.35388592179859524
+     ]
+    },
+    "default_likely": {
+     "k": 10,
+     "rate": 0.8333333333333334,
+     "wilson95": [
+      0.5519636426153274,
+      0.9530358523851776
+     ]
+    },
+    "default_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    },
+    "school_essay_very_likely": {
+     "k": 4,
+     "rate": 0.3333333333333333,
+     "wilson95": [
+      0.13811783989736134,
+      0.609382412602386
+     ]
+    },
+    "school_essay_likely": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    },
+    "school_essay_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    }
+   }
+  },
+  "batch=asap_haiku": {
+   "ai": {
+    "n_scored": 12,
+    "n_abstained": 0,
+    "default_very_likely": {
+     "k": 5,
+     "rate": 0.4166666666666667,
+     "wilson95": [
+      0.19325746190524656,
+      0.6804926643446272
+     ]
+    },
+    "default_likely": {
+     "k": 11,
+     "rate": 0.9166666666666666,
+     "wilson95": [
+      0.6461140782014047,
+      0.9851352905492264
+     ]
+    },
+    "default_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    },
+    "school_essay_very_likely": {
+     "k": 5,
+     "rate": 0.4166666666666667,
+     "wilson95": [
+      0.19325746190524656,
+      0.6804926643446272
+     ]
+    },
+    "school_essay_likely": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    },
+    "school_essay_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    }
+   }
+  },
+  "batch=asap_opus": {
+   "ai": {
+    "n_scored": 12,
+    "n_abstained": 0,
+    "default_very_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.2425007574992425
+     ]
+    },
+    "default_likely": {
+     "k": 9,
+     "rate": 0.75,
+     "wilson95": [
+      0.46768966087934005,
+      0.9110599603710386
+     ]
+    },
+    "default_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    },
+    "school_essay_very_likely": {
+     "k": 3,
+     "rate": 0.25,
+     "wilson95": [
+      0.08894003962896138,
+      0.53231033912066
+     ]
+    },
+    "school_essay_likely": {
+     "k": 11,
+     "rate": 0.9166666666666666,
+     "wilson95": [
+      0.6461140782014047,
+      0.9851352905492264
+     ]
+    },
+    "school_essay_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    }
+   }
+  },
+  "batch=asap_sonnet": {
+   "ai": {
+    "n_scored": 12,
+    "n_abstained": 0,
+    "default_very_likely": {
+     "k": 4,
+     "rate": 0.3333333333333333,
+     "wilson95": [
+      0.13811783989736134,
+      0.609382412602386
+     ]
+    },
+    "default_likely": {
+     "k": 11,
+     "rate": 0.9166666666666666,
+     "wilson95": [
+      0.6461140782014047,
+      0.9851352905492264
+     ]
+    },
+    "default_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    },
+    "school_essay_very_likely": {
+     "k": 5,
+     "rate": 0.4166666666666667,
+     "wilson95": [
+      0.19325746190524656,
+      0.6804926643446272
+     ]
+    },
+    "school_essay_likely": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    },
+    "school_essay_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    }
+   }
+  },
+  "generator=claude-fable-5-2": {
+   "ai": {
+    "n_scored": 12,
+    "n_abstained": 0,
+    "default_very_likely": {
+     "k": 1,
+     "rate": 0.08333333333333333,
+     "wilson95": [
+      0.014864709450773478,
+      0.35388592179859524
+     ]
+    },
+    "default_likely": {
+     "k": 10,
+     "rate": 0.8333333333333334,
+     "wilson95": [
+      0.5519636426153274,
+      0.9530358523851776
+     ]
+    },
+    "default_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    },
+    "school_essay_very_likely": {
+     "k": 4,
+     "rate": 0.3333333333333333,
+     "wilson95": [
+      0.13811783989736134,
+      0.609382412602386
+     ]
+    },
+    "school_essay_likely": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    },
+    "school_essay_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    }
+   }
+  },
+  "generator=claude-haiku-5-5": {
+   "ai": {
+    "n_scored": 12,
+    "n_abstained": 0,
+    "default_very_likely": {
+     "k": 5,
+     "rate": 0.4166666666666667,
+     "wilson95": [
+      0.19325746190524656,
+      0.6804926643446272
+     ]
+    },
+    "default_likely": {
+     "k": 11,
+     "rate": 0.9166666666666666,
+     "wilson95": [
+      0.6461140782014047,
+      0.9851352905492264
+     ]
+    },
+    "default_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    },
+    "school_essay_very_likely": {
+     "k": 5,
+     "rate": 0.4166666666666667,
+     "wilson95": [
+      0.19325746190524656,
+      0.6804926643446272
+     ]
+    },
+    "school_essay_likely": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    },
+    "school_essay_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    }
+   }
+  },
+  "generator=claude-opus-5-5": {
+   "ai": {
+    "n_scored": 12,
+    "n_abstained": 0,
+    "default_very_likely": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.2425007574992425
+     ]
+    },
+    "default_likely": {
+     "k": 9,
+     "rate": 0.75,
+     "wilson95": [
+      0.46768966087934005,
+      0.9110599603710386
+     ]
+    },
+    "default_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    },
+    "school_essay_very_likely": {
+     "k": 3,
+     "rate": 0.25,
+     "wilson95": [
+      0.08894003962896138,
+      0.53231033912066
+     ]
+    },
+    "school_essay_likely": {
+     "k": 11,
+     "rate": 0.9166666666666666,
+     "wilson95": [
+      0.6461140782014047,
+      0.9851352905492264
+     ]
+    },
+    "school_essay_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    }
+   }
+  },
+  "generator=claude-sonnet-5-5": {
+   "ai": {
+    "n_scored": 12,
+    "n_abstained": 0,
+    "default_very_likely": {
+     "k": 4,
+     "rate": 0.3333333333333333,
+     "wilson95": [
+      0.13811783989736134,
+      0.609382412602386
+     ]
+    },
+    "default_likely": {
+     "k": 11,
+     "rate": 0.9166666666666666,
+     "wilson95": [
+      0.6461140782014047,
+      0.9851352905492264
+     ]
+    },
+    "default_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    },
+    "school_essay_very_likely": {
+     "k": 5,
+     "rate": 0.4166666666666667,
+     "wilson95": [
+      0.19325746190524656,
+      0.6804926643446272
+     ]
+    },
+    "school_essay_likely": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    },
+    "school_essay_possibly": {
+     "k": 12,
+     "rate": 1.0,
+     "wilson95": [
+      0.7574992425007574,
+      1.0
+     ]
+    }
+   }
+  }
+ }
+}
