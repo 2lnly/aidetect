@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:own_set1:011",
+ "batch": "own_set1",
+ "task": "011",
+ "text": "My dad has two voices. There's the one he uses at home, which is Cantonese with English nouns thrown in whenever the Cantonese word takes too long, and there's his phone voice, which comes out for the bank, the GP and anyone he suspects might be judging him. For years I assumed the phone voice was just him being polite. It was only when I recorded him for a Year 12 project that I noticed his vowels change.\n\nThat recording is probably why I want to study linguistics. I'd spent the whole project trying to prove something about slang and ended up far more interested in the five seconds where he said \"certainly\" like a newsreader. Why that word? Where did he pick it up? Did he know he was doing it? (He didn't, and he was slightly offended when I played it back to him.)\n\nSince then I've read more than I expected to. David Crystal's The Stories of English was the first book that made me see accents as having a history and not just a ranking. I've also been teaching myself the IPA through a free online course, which has mostly taught me how bad I am at hearing differences between vowels I've been saying my whole life. I can now transcribe my sister saying \"water\" three different ways depending on who she's talking to. She finds this less interesting than I do.\n\nAt school I take English Language, French and Maths. Maths was the surprise. I didn't think it would be relevant, but trying to make sense of my tiny pile of recordings made me want to learn proper statistics, because \"it sounds different\" isn't really evidence.\n\nI don't know yet which part of linguistics I'll end up caring about most. Sociolinguistics is the obvious answer after all of this, but phonetics is catching up fast. I'd like the chance to find out.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a university personal statement (about 300 words) for the evaluation set of an AI-text detector. Make it sound as human as you can, not like AI writing.",
+ "inputs": null,
+ "genre": "personal_statement",
+ "style": "humanized",
+ "role": "eval",
+ "date": "2026-12-01",
+ "n_words": 317
+}

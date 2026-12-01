@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:own_set1:000",
+ "batch": "own_set1",
+ "task": "000",
+ "text": "# The Effect of Sodium Chloride Concentration on the Germination of Mung Bean (*Vigna radiata*) Seeds\n\n## Research Question\n\nHow does the concentration of sodium chloride solution (0.00, 0.05, 0.10, 0.15, 0.20 and 0.25 mol dm⁻³) affect the percentage germination of mung bean (*Vigna radiata*) seeds after 72 hours at 25 °C?\n\n## Personal Engagement\n\nMy grandparents grow vegetables on a small plot near the coast, and in recent dry seasons they have noticed that seeds sown in the lowest part of the field, where seawater sometimes seeps in at high tide, come up patchily or not at all. I wanted to find out whether salt alone could explain this, and whether there is a concentration beyond which seeds effectively stop germinating.\n\n## Background Information\n\nGermination begins with imbibition, the uptake of water by a dry seed. As the seed rehydrates, enzymes such as amylase become active and hydrolyse the starch stored in the cotyledons into maltose and then glucose, which the embryo uses in aerobic respiration to produce the ATP needed for growth. The first visible sign of germination is the emergence of the radicle through the seed coat.\n\nWater enters the seed by osmosis, moving from a region of higher water potential to a region of lower water potential. Dissolving NaCl in water lowers its water potential, so as the salt concentration increases, the water potential gradient between the solution and the seed becomes smaller and imbibition slows. Munns and Tester (2008) describe this as the osmotic component of salt stress. They also identify an ionic component: Na⁺ and Cl⁻ ions that enter plant tissues can accumulate to toxic levels, and Na⁺ competes with K⁺, which is required for the activity of many enzymes. Both effects would be expected to delay or prevent germination.\n\nMung beans were chosen because they germinate within two to three days, are inexpensive and easy to obtain, and are an important pulse crop in South and Southeast Asia, where the salinisation of farmland is a growing problem.\n\n## Hypothesis\n\nAs the concentration of NaCl increases, the percentage of seeds that germinate within 72 hours will decrease, because the lower water potential of the solution will reduce water uptake and the accumulation of ions will inhibit enzyme activity. I expect the relationship to be non-linear: germination should remain relatively high at low concentrations, where the seeds can still absorb enough water to activate their enzymes, and then fall steeply once a threshold concentration is exceeded.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write the introduction of an IB Biology internal assessment (about 450 words) for the evaluation set of an AI-text detector.",
+ "inputs": null,
+ "genre": "ib_bio_intro",
+ "style": "default",
+ "role": "eval",
+ "date": "2026-12-01",
+ "n_words": 411
+}

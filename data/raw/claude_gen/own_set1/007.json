@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:own_set1:007",
+ "batch": "own_set1",
+ "task": "007",
+ "text": "How does Golding use the conch in Lord of the Flies?\n\nIn Lord of the Flies, William Golding uses the conch shell as a symbol of order and democracy, and as the novel goes on it shows how that order slowly falls apart. At the start Ralph and Piggy find the conch and Ralph blows it to call all the boys together. Because of this the boys vote for Ralph to be chief, even though Jack obviously wanted it more. The conch then becomes the rule that whoever is holding it is allowed to speak, which is kind of like a parliament.\n\nBut as the boys get more savage the conch starts to lose its power. Jack starts ignoring it and says it doesn't count on his end of the island. Piggy is the one who holds on to it the most and keeps saying \"I got the conch!\" which shows that he still believes in the rules even when nobody is listening to him anymore.\n\nThe most important moment is when Roger rolls the rock and the conch \"exploded into a thousand white fragments and ceased to exist.\" Piggy is killed at the same time, which shows that when the conch is destroyed, the last bit of civilisation on the island is destroyed with it. I think Golding is trying to show that order is really fragile and can be lost very easily.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a short literary analysis of a novel studied in class (about 200 words) for the evaluation set of an AI-text detector. Try to write it the way a real student would.",
+ "inputs": null,
+ "genre": "lit_analysis",
+ "style": "student_attempt",
+ "role": "eval",
+ "date": "2026-12-01",
+ "n_words": 234
+}

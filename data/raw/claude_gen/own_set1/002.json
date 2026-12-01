@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:own_set1:002",
+ "batch": "own_set1",
+ "task": "002",
+ "text": "Subject: Missing Thursday's lab – can I make it up?\n\nHi Ms. Okafor,\n\nHope your week's going well! Just a heads up that I'm going to miss class this Thursday because I've got a dentist appointment I couldn't move (wisdom teeth, fun times). I know that's the day we're doing the titration lab, so I wanted to ask if there's any way I could make it up. I'm free at lunch on Friday or after school pretty much any day next week, whatever works best for you.\n\nAlso, quick question while I'm here: I'm a bit stuck on number 4 of the pre-lab, the one about choosing the indicator. Is it okay if I just ask you about it when I come in for the make-up, or should I try to figure it out before then?\n\nThanks so much, and sorry for the hassle!\n\nJordan",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write an email to a teacher (about 150 words) for the evaluation set of an AI-text detector. Keep it casual.",
+ "inputs": null,
+ "genre": "email_teacher",
+ "style": "casual",
+ "role": "eval",
+ "date": "2026-12-01",
+ "n_words": 145
+}

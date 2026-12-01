@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:own_set1:009",
+ "batch": "own_set1",
+ "task": "009",
+ "text": "I'll be honest, I went into Tuesday's class pretty checked out. We'd just had a chem test and I was still annoyed about one of the questions, and when Mr. Haddad said we were starting probability I assumed it would be coins and dice again, which we've done every year since about year 7.\n\nHe didn't start with coins though. He asked how many people you'd need in a room before there's a 50/50 chance two of them share a birthday. People said 180, 100, someone said 365 and then changed it to 183 because \"half.\" I said 60, mostly because it sounded reasonable and nobody else had said it.\n\nThe answer is 23. Which I did not believe. I actually said \"no it isn't\" out loud, which was a bit embarrassing, but Mr. Haddad seemed weirdly pleased and said that was the correct reaction.\n\nThen we tested it. There are 26 of us, so we went round the room saying our birthdays, and nothing happened until about the 15th person and I was starting to feel smug. Then Lena said March 9th and Theo went \"wait, that's mine,\" and the whole class kind of lost it. It's a stupid thing to get excited about but it was honestly the best part of my week.\n\nThe maths took me longer. The trick is you don't work out the chance that two people match, you work out the chance that nobody matches and take that away from 1. The first person can have any birthday, the second has 364 out of 365 days that don't clash, the third has 363 out of 365, and you keep multiplying. By 23 people the chance of no match drops just under a half. I followed it fine when it was on the board, but when I tried it at home for 10 people I flipped one of the fractions upside down and got something that made no sense, and it took me ages to find where.\n\nWhat actually made it click was when Amara pointed out that 23 people isn't 23 chances, it's every possible pair, and with 23 people there are 253 pairs. That number made the whole thing feel a lot less like magic. My brain had been comparing 23 to 365 when it should've been comparing 253.\n\nI think the bigger thing I took away is that my gut is pretty bad at probability, and I genuinely didn't know that before. I would have bet money on 60. Mr. Haddad said this is basically why casinos exist, which, fair.\n\nIf I'm being critical of myself, I still don't spot the \"do the opposite and subtract from 1\" thing on my own. In the homework there was a question about getting at least one six in four rolls and I started trying to list every way you could get a six before I remembered I could just do 1 minus the chance of no sixes. So that's what I need to practise. I don't think I'll forget the birthday problem though, mostly because of Theo's face.",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a reflection on a maths class (about 500 words) for the evaluation set of an AI-text detector. Make it sound as human as you can, not like AI writing.",
+ "inputs": null,
+ "genre": "math_reflection",
+ "style": "humanized",
+ "role": "eval",
+ "date": "2026-12-01",
+ "n_words": 514
+}

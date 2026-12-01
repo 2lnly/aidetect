@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:own_set1:004",
+ "batch": "own_set1",
+ "task": "004",
+ "text": "Pilot light on water heater ONLY goes out when it's windy?? losing my mind\n\nok so this has been going on since like october and I'm finally giving up and asking here because every google result is the same 5 articles telling me to replace the thermocouple\n\nSetup: 40 gal gas water heater, AO Smith I think (sticker's half peeled off, the serial number decoder thing says 2014). It's in the garage, vented up through the roof with the usual metal flue pipe. Single story ranch house, we're near the top of a hill so we get a LOT of wind, mostly from the west.\n\nThe problem: on calm days it's totally fine. Weeks at a time, zero issues. But any time we get a proper windy day (25+ mph gusts) the pilot goes out, usually overnight, and I find out when my wife yells from the shower. Relight it, fine again until the next storm.\n\nWhat I've already tried:\n- replaced the thermocouple ($18 at Lowes, took me about 3x longer than the youtube video). Changed nothing.\n- cleaned the pilot assembly. flame looks nice and blue and it's sitting on the thermocouple the way it's supposed to as far as I can tell\n- checked the flue pipe in the garage for gaps, it's all connected, screws are in\n- garage door has a decent gap at the bottom but the heater's on the opposite wall, maybe 20 ft away\n\nMy dad's theory is the wind is causing a downdraft in the flue and literally blowing the pilot out. Which... kind of makes sense? But I have no idea how you'd confirm that or what you do about it. The cap on the roof is just whatever came with the house, I haven't been up there to look at it. Now that I think about it we did have a big branch come down on that side of the roof last winter so it's possible it got knocked around.\n\nQuestions:\n1. is the downdraft thing real or is my dad making stuff up lol\n2. if it's real, will a different vent cap fix it? I've seen \"high wind\" caps online but no clue if those actually work or if it's a gimmick\n3. is this a call-a-pro situation? I'm reasonably handy but I really don't want to mess with gas venting and end up with CO in the house. (we do have a CO detector in the hallway right by the garage door fwiw, never gone off)\n\nAny help appreciated. Mostly I just want my wife to stop getting cold showers, she's started saying \"maybe we should just get a tankless\" and I know that's a whole other can of worms\n\nEDIT: forgot to say it's natural gas, not propane\n\nEDIT 2: went up on the ladder after work. cap is definitely crooked, like visibly leaning. will post pics tonight when I'm off my phone",
+ "model": "claude-opus-5-5",
+ "alias": "opus",
+ "prompt": "Write a forum post (about 450 words) for the evaluation set of an AI-text detector. Make it sound as human as you can, not like AI writing.",
+ "inputs": null,
+ "genre": "forum_post",
+ "style": "humanized",
+ "role": "eval",
+ "date": "2026-12-01",
+ "n_words": 488
+}
