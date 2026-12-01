@@ -85,7 +85,7 @@ FRONTIER = [
 ]
 
 # evaluation-only loaders (whole documents, eval_docs) and the essay sources (build_essays.py)
-EVAL_ONLY = ("kaggle_test", "asap")
+EVAL_ONLY = ("kaggle_test", "asap", "wi_locness", "fce")  # never in PUBLIC/FRONTIER
 ESSAY_LOADERS = ("daigt", "outfox", "ellipse", "gede")
 ESSAY_SOURCES = ("ELLIPSE-Corpus", "LLM-AI-Generated-Text-Detection", "OUTFOX",
                  "Assessing-LLM-Text-Detection-in-Educational-Contexts")

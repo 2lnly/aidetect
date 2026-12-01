@@ -297,8 +297,48 @@ def build_splice():
     return write_set("splice", rows)
 
 
+def _one_per_writer(docs, key, min_words=150):
+    """Docs of at least min_words whitespace tokens in h(doc_id) order, keeping the first per writer key (None: no
+    writer id, every doc kept)."""
+    seen, out = set(), []
+    for d in sorted(docs, key=lambda d: (h(d["doc_id"]), d["doc_id"])):
+        if len(d["text"].split()) < min_words:
+            continue
+        w = key(d)
+        if w is not None:
+            if w in seen:
+                continue
+            seen.add(w)
+        out.append(d)
+    return out
+
+
+def build_wi(per_level=300):
+    """Decision 008: Write & Improve learners (levels A, B, C; up to 300 each) and LOCNESS native essays."""
+    docs = list(loaders.load("wi_locness"))
+    rows = []
+    for level in ("A", "B", "C", "N"):
+        cand = _one_per_writer([d for d in docs if d["meta"]["level"] == level], lambda d: d["meta"].get("userid"))
+        for d in cand[:per_level] if level != "N" else cand:
+            rows.append({"id": f"wi:{d['doc_id']}", "text": d["text"], "label": 0,
+                         "meta": {"level": level, "cefr": d["meta"].get("cefr"), "corpus": d["meta"]["corpus"],
+                                  "split": d["meta"]["split"]}})
+    print("wi", len(rows), dict(Counter(r["meta"]["level"] for r in rows)))
+    return write_set("wi", rows)
+
+
+def build_fce(n=500):
+    """Decision 008: FCE exam answers (2000-2001), one per candidate, 500."""
+    cand = _one_per_writer(list(loaders.load("fce")), lambda d: d["group"])
+    rows = [{"id": f"fce:{d['doc_id']}", "text": d["text"], "label": 0,
+             "meta": {"split": d["subset"], "question": d["meta"].get("question"), "age": d["meta"].get("age"),
+                      "l1": d["meta"].get("l1")}} for d in cand[:n]]
+    print("fce", len(rows), dict(Counter(r["meta"]["split"] for r in rows)))
+    return write_set("fce", rows)
+
+
 BUILDERS = {"persuade": build_persuade, "ellipse": build_ellipse, "kaggle": build_kaggle, "asap_human": build_asap_human,
             "slop": build_slop, "bias": build_bias, "humdet": build_humdet, "bench2026": build_bench2026,
             "gedecmp": build_gedecmp, "ib": build_ib, "fullia": build_fullia, "own": build_own,
             "asap_claude": build_asap_claude, "fewshot": build_fewshot, "mixed": build_mixed,
-            "splice": build_splice}
+            "splice": build_splice, "wi": build_wi, "fce": build_fce}
