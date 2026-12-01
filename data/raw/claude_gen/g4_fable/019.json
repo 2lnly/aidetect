@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_fable:019",
+ "batch": "g4_fable",
+ "task": "019",
+ "text": "Subject: Heater at [your address] still broken\n\nHi [Landlord's name],\n\nI wanted to check in about the heater in my apartment. I told you it had stopped working on [date], which is two weeks ago now, and nobody has come to look at it yet.\n\nIt's getting pretty hard to live with. The place was [temperature, if you know it] when I woke up this morning, and I've been sleeping in a sweater under two blankets. I bought a small space heater to get by, but it only warms one room and I'm not thrilled about what it's doing to my electric bill.\n\nCan you let me know by [day, e.g. Thursday] when someone is coming to fix it? I work from home on [days], so those are easiest, but I can arrange to be here another time if I get a day's notice. And if you're waiting on a part or a contractor, just tell me. I'd rather know what's going on than keep guessing.\n\nMy number is [phone] if calling is easier.\n\nThanks,\n[Your name]\n[Unit number]\n\n---\n\nFill in the brackets with your real details, since the specifics (dates, the actual temperature, what you've done to cope) are what make it sound like you. If you first reported it by phone or in person, keep the date in there so there's a written record. And if this one gets ignored too, I can help you write a firmer follow-up.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write an email to my landlord about a broken heater that hasn't been fixed for two weeks. Make it sound natural and human, not like AI wrote it. Avoid typical AI phrases.",
+ "inputs": null,
+ "genre": "email",
+ "style": "humanized",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 242
+}

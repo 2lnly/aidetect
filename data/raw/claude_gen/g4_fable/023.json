@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_fable:023",
+ "batch": "g4_fable",
+ "task": "023",
+ "text": "Here's a paragraph based on your notes:\n\nPedestrian footfall was counted at eight sites across the town. The highest count was recorded at the market square, with 412 people passing in ten minutes, which is consistent with its position at the centre of the CBD. Footfall then decreased as distance from the centre increased, showing a negative relationship between the two variables. This pattern partly supports the Burgess model, which predicts that commercial activity, and therefore the number of pedestrians, is greatest in the central zone and declines towards the outer zones. However, Site 6 was an anomaly: its count was higher than its distance from the centre would suggest. This can be explained by its location near the railway station, which generates its own flow of pedestrians as commuters and visitors arrive and depart. The anomaly shows a limitation of the Burgess model, as it assumes a single centre and does not take into account transport hubs that attract people to other parts of the town.\n\nA few suggestions to strengthen it:\n\n- Add the footfall figure for Site 6 and for your lowest site, so you can quote the range.\n- Give the distance of each site you mention from the centre (e.g. \"Site 6, 600 m from the market square\").\n- If you ran a Spearman's rank test, state the result here to back up the negative relationship.\n- Refer to your graph or map by figure number (e.g. \"as shown in Figure 3\").\n\nIf you send me the full data table, I can put the numbers in for you.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Turn these notes into a paragraph for my geography IA:\n\n- footfall counts at 8 sites\n- highest at market square (412/10min)\n- drops with distance from centre\n- anomaly site 6 near station\n- supports Burgess model partly",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 263
+}

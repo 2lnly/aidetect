@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_fable:026",
+ "batch": "g4_fable",
+ "task": "026",
+ "text": "The results of the pedestrian counts carried out at eight sites show a clear spatial pattern. Footfall peaked at the market square, where 412 pedestrians were recorded in a ten-minute period, and fell steadily at sites located further from the town centre. This distance decay is what the Burgess concentric zone model would lead us to expect, since the model places the central business district, with its concentration of shops and services, at the core of the settlement, surrounded by zones in which commercial activity becomes progressively weaker. The data do not fit the model completely, however. Site 6 recorded a higher footfall than neighbouring sites at a similar distance from the centre, and the most likely reason is its proximity to the railway station, where the movement of passengers creates a secondary peak in pedestrian activity. The findings therefore support the Burgess model only in part: the general decline in footfall away from the centre agrees with it, but the anomaly at Site 6 suggests that transport nodes also influence pedestrian flows, a factor the model does not account for.\n\nI've kept it to what's in your notes. To get more marks for analysis, you could add the actual count for Site 6 and the distances of the sites from the market square, and refer to the figure where the data are displayed.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Turn these notes into a paragraph for my geography IA:\n\n- footfall counts at 8 sites\n- highest at market square (412/10min)\n- drops with distance from centre\n- anomaly site 6 near station\n- supports Burgess model partly",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 224
+}

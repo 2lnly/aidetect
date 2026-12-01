@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_fable:039",
+ "batch": "g4_fable",
+ "task": "039",
+ "text": "The Treaty of Versailles, signed in June 1919, was a significant factor in the rise of Hitler because it created a lasting sense of grievance in Germany that he was later able to exploit. The most resented term was Article 231, the \"war guilt clause,\" which forced Germany to accept responsibility for causing the war. This clause also provided the legal basis for reparations, fixed in 1921 at £6.6 billion, a sum that many Germans regarded as impossible to pay and designed to keep their country permanently weak. Just as important as the terms themselves was the way they were imposed. German delegates were not allowed to take part in the negotiations and were simply presented with the finished treaty, which led Germans to call it a \"diktat,\" a dictated peace. For a population that had been told until the final weeks that the war was going well, this felt like a humiliation, and the anger was directed not only at the Allies but at the Weimar politicians who had signed it. The treaty therefore damaged the new democratic government from the very beginning, since it was associated with defeat and national shame. These feelings were deepened by economic hardship. The German economy was already weak after four years of war, and the burden of reparations added to the strain. When Germany fell behind on payments, French and Belgian troops occupied the Ruhr in January 1923, and the government's decision to print money to support striking workers there contributed to hyperinflation. By November 1923 the mark was virtually worthless, and middle-class families saw their life savings wiped out. Although the causes of hyperinflation were more complicated than reparations alone, many Germans blamed the treaty, which made the connection between Versailles and their personal suffering seem direct. Hitler understood the power of this resentment and made it central to his message. In his speeches he repeatedly attacked the treaty, described the politicians who signed it as the \"November criminals,\" and promised to tear it up and restore German pride. This gave him an appeal that reached well beyond committed Nazis, because hatred of Versailles was shared by Germans across almost all classes and political groups. However, it is important to note that the treaty alone did not bring Hitler to power, since the Nazis won only 2.6% of the vote in 1928, when the economy had recovered. Versailles supplied the grievance, but it took the Great Depression to make large numbers of Germans willing to listen to him.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Here are my notes. Write a paragraph for my history essay from them, about 400 words.\n\n- Treaty of Versailles 1919\n- war guilt clause, reparations £6.6bn\n- Germans felt humiliated (\"diktat\")\n- economy weak, hyperinflation 1923\n- Hitler used it in speeches",
+ "inputs": null,
+ "genre": "notes",
+ "style": "notes_to_prose",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 417
+}

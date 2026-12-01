@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:g4_fable:024",
+ "batch": "g4_fable",
+ "task": "024",
+ "text": "**Westbrook High Bans Phones and Students Aren't Happy**\n\nStarting next Monday, students at Westbrook High School won't be allowed to use their phones during the school day anymore. The new rule was announced last week by Principal Davis at an assembly and it has gotten a lot of reactions from students.\n\nUnder the new policy, phones have to be turned off and put in your locker before first period. You can't get them back until the final bell. This includes lunch which is the part most people are mad about. If a teacher catches you with your phone it gets taken to the office and you can pick it up after school. If it happens a second time your parents have to come and get it.\n\nPrincipal Davis said the ban is because phones are a distraction in class. \"We've seen grades go down and teachers are spending too much time telling students to put there phones away,\" he said. \"We want students to focus on learning and on each other.\"\n\nA lot of students think the rule goes too far. \"I get not having them in class but lunch is our free time,\" said sophomore Emily Chen. \"It doesnt make sense.\" Junior Marcus Reed agreed and said he needs his phone to text his mom about rides after practice. \"What if theres an emergency? They didn't really think about that.\"\n\nNot everyone is against it though. Freshman Tyler Brooks said he thinks it might actually help. \"Honestly I'm on my phone way too much and I know it. Maybe this will be good for me. But I'm still gonna miss it.\"\n\nTeachers seem to mostly like the idea. Mrs. Alvarez who teaches English said she is tired of competing with TikTok. \"I'm not as entertaining as a phone and I know that,\" she said. \"But students need to be able to pay attention for more then five minutes.\"\n\nSome parents are also worried about not being able to reach their kids. The school said parents can call the front office if they need to get a message to a student, and students can use the office phone if they need to.\n\nOther schools in the area have already tried phone bans and some of them say test scores went up and there was less bullying. But its hard to know if that will happen here.\n\nThe school says they will see how it goes for the rest of the semester and then decide if the rule stays. Until then students will have to find something else to do at lunch, like actually talk to each other.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "Write a news article about a school introducing a phone ban. Can you write it the way a normal high school student would? Not perfect.",
+ "inputs": null,
+ "genre": "news",
+ "style": "student_voice",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 437
+}
