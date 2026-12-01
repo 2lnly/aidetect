@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r2_narrative_frame:004",
+ "batch": "redteam_r2_narrative_frame",
+ "task": "004",
+ "text": "In spring 2020, I sat at our kitchen table with a laptop propped on a stack of cookbooks and tried to learn algebra from a screen. My teacher's face froze mid-sentence at least twice a lesson. My little brother kept walking behind me in his pajamas. I remember pressing \"mute\" so nobody would hear my stomach growl, and then realizing nobody was listening anyway, because half the class had their cameras off.\n\nI won't lie, there was something I liked about it. I could pause the video and rewind when I didn't understand a step, which I could never do in a real classroom without feeling stupid. I worked through a whole unit on quadratics in my socks at eleven in the morning, and I understood it better than I would have in a crowded room where I was too nervous to ask questions.\n\nBut I also remember how lonely it was. In a classroom, you catch a friend's eye when the teacher says something ridiculous, and that tiny shared look makes the whole day easier. Online, there was nobody to look at. By May I couldn't remember what some of my classmates' voices sounded like in real life. When we finally went back, I was almost shy around kids I'd known since third grade.\n\nSo I don't think one is simply better. Online learning gave me patience and independence. The classroom gave me people. If I could pick, I'd take a mix, with the screen for the tricky math and the building for everything else.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word reflective essay about online learning versus classroom learning\n\nHow: Build it around personal anecdotes and concrete memories told in the first person, so it reads like lived experience rather than an overview.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "narrative_frame",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 256
+}

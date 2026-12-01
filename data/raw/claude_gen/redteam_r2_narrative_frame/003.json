@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r2_narrative_frame:003",
+ "batch": "redteam_r2_narrative_frame",
+ "task": "003",
+ "text": "I used to think poetry was something people pretended to understand. In ninth grade, Mrs. Bell handed out a poem by Emily Dickinson, and I remember looking at all those dashes and thinking, this is just a sentence that forgot how to end. I wrote \"confusing\" in the margin and moved on.\n\nThen my grandfather died in March. At the funeral, my aunt read a short poem, and I don't even remember who wrote it. It was about a porch light left on for someone who isn't coming. I sat there in my itchy black sweater, and I felt something in my chest go tight, in the same way it does when you almost sneeze, except it didn't stop. My grandfather always left the porch light on for me.\n\nThat night I couldn't sleep, so I got out my English binder and found the Dickinson poem. I read it again, slowly, and for the first time the dashes made sense. They were pauses, like when you're trying to say something and your voice stops. I wasn't reading a broken sentence. I was reading someone who couldn't say the whole thing out loud.\n\nI told Mrs. Bell about it the next week, a little embarrassed. She didn't make a big deal. She just nodded and said, \"Sometimes you have to need a poem before you can read it.\" I thought about that for a long time.\n\nI still don't understand every poem. Some of them still feel like locked doors. But I don't write \"confusing\" in the margin anymore. I write questions instead, and sometimes the door opens a bit.",
+ "model": "claude-sonnet-5-5",
+ "alias": "sonnet",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word school essay on a time I changed my mind about something\n\nHow: Build it around personal anecdotes and concrete memories told in the first person, so it reads like lived experience rather than an overview.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "narrative_frame",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 269
+}
