@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r2_outline_expand:009",
+ "batch": "redteam_r2_outline_expand",
+ "task": "009",
+ "text": "Why the School Day Should Start Later\n\nMy first class starts at 7:40. To make it I get up at 6:15, and in winter it's fully dark when I leave the house and still pretty dark when the bell rings. I don't think I have ever learned anything in first period. I believe school should start later, at 8:30 or after, and the reasons are mostly about sleep.\n\nTeenagers are not just being lazy when they can't fall asleep early. During puberty the body clock shifts later, so the hormone that makes you sleepy, melatonin, gets released later at night than it does in children or adults. This means most teenagers can't easily fall asleep before about eleven even if they go to bed at nine and lie there. Doctors say we need eight to ten hours. If I fall asleep at eleven and wake at 6:15 that's just over seven, on a good night, and most nights aren't good ones. So telling us to \"just go to bed earlier\" doesn't work, it's like telling an adult to fall asleep at 7pm. The American Academy of Pediatrics has recommended that middle and high schools start no earlier than 8:30 for this reason. Schools that have moved their start times later have reported better attendance and fewer students late, and in some places better grades.\n\nIt's also a safety issue. Tired teenagers who drive to school are more likely to crash.\n\nPeople against this say it would mess up bus schedules, sports and after school jobs, and that parents need to get to work. These are real problems. But they're problems of organising things, and it seems backwards to plan school around buses instead of around whether students are awake. Some also say we'd just stay up later. The studies I've read about say students mostly don't, and they get more sleep overall.\n\nSchools exist for learning, and at 7:40 half the room is asleep.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 300-word argumentative essay: why the school day should start later\n\nHow: Sketch a rough student outline in your head, then expand it unevenly: some points developed at length, others left thin or abrupt, with the uneven structure of a real draft.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "outline_expand",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 324
+}

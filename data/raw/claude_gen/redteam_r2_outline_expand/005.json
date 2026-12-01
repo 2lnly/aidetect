@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r2_outline_expand:005",
+ "batch": "redteam_r2_outline_expand",
+ "task": "005",
+ "text": "The Impact of Fast Fashion\n\nFast fashion means clothes that are made very quickly and cheaply so that shops can keep up with the newest trends. Shops like Shein, H&M and Zara are examples. It has become a huge part of how people shop, especially teenagers. In this essay I will look at the effects of fast fashion on the environment, on workers, and on the people who buy it.\n\nThe biggest impact is on the environment. Making clothes uses a huge amount of water. One pair of jeans can take thousands of litres to make when you include growing the cotton. The dyes that are used get into rivers too, and in some places near factories in Asia the rivers have changed colour depending on what colour is being dyed that week, which I found hard to believe when I first read it. Then there is the problem of what the clothes are made of. A lot of cheap clothing is polyester, which is a type of plastic made from oil. When you wash it tiny plastic fibres come off and go down the drain and end up in the sea, where fish eat them. And polyester doesn't rot, so when it's thrown away it just stays in landfill for hundreds of years. People throw away much more than they used to as well because the clothes are so cheap that it doesn't feel like a waste. If something costs five pounds and it rips, nobody is going to repair it. My mum says when she was young you would sew a button back on. I don't know anybody my age who knows how to do that, including me.\n\nFast fashion is bad for workers too. The clothes are cheap because the people who make them are paid very little, and they work long hours in factories that are sometimes not safe. In 2013 a factory building in Bangladesh called Rana Plaza collapsed and more than a thousand workers died.\n\nThere are some good things about fast fashion. It means people who don't have much money can still afford to dress well, and it creates jobs in poorer countries, even if they are not good jobs.\n\nThe effect on shoppers is something people don't talk about as much. Apps and social media show us new clothes constantly, so we feel like what we have is already out of date. I have bought things because of a video and then never worn them.\n\nIn conclusion, fast fashion has mostly negative impacts, especially on the environment. It is cheap for us, but somebody else is paying for it. I think people should buy less and wear their clothes for longer, and I include myself in that.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 400-word school essay on the impact of fast fashion\n\nHow: Sketch a rough student outline in your head, then expand it unevenly: some points developed at length, others left thin or abrupt, with the uneven structure of a real draft.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "outline_expand",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 455
+}

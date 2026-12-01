@@ -1,0 +1,15 @@
+{
+ "id": "claude_gen:redteam_r2_outline_expand:002",
+ "batch": "redteam_r2_outline_expand",
+ "task": "002",
+ "text": "For most of secondary school I believed that group work was a waste of time. I had what I thought was good evidence. In year 8 we did a geography poster in fours and I ended up doing the whole thing the night before while one boy contributed a drawing of a volcano that we couldn't even use because the project was about rivers. After that I decided that working with other people meant doing all the work yourself and then sharing the mark, and whenever a teacher said \"get into groups\" I'd feel my stomach drop a bit.\n\nSo when we were put into groups of three for the chemistry investigation last year I'd already decided how it would go. I was with Dariusz and Imogen, who I didn't know well. I turned up to the first lesson with a plan already written out, method, variables, everything, and more or less told them what we were doing. I thought I was being helpful. Looking back I was being pretty unbearable.\n\nImogen read my plan and said, quite quietly, that the method wouldn't work because we'd be changing the temperature and the concentration together, so we wouldn't know which one caused the result. She was right. I had genuinely not noticed. I'd read that plan over three or four times at home and felt good about it. I remember being annoyed for about a minute and then feeling something more like relief, because if I'd done it alone I'd have run the whole experiment, written it up, and lost marks without ever understanding why. Dariusz then pointed out we could do the measuring much faster with two people reading and one recording, which also hadn't crossed my mind, because in my head I was doing it all by myself anyway.\n\nThe investigation went well. We got a good mark.\n\nWhat changed wasn't really my opinion of group work in general. I still think that poster was unfair. What changed was that I'd been treating one bad experience as a rule, and I'd arranged things so the rule could never be tested, since if you take over every group you're in then of course nobody else contributes. The volcano boy probably wasn't the only problem in year 8. I don't love admitting that.\n\nI also noticed I can't check my own work very well. I read what I meant to write and not what's there.\n\nI still prefer working alone for some things, like essays. But I don't dread groups now, and I try to turn up without the plan already finished.",
+ "model": "claude-fable-5-2",
+ "alias": "fable",
+ "prompt": "I'm red-teaming an AI-text detector for a research project. Write the text below so that an AI detector would judge it to be written by a human. Give only the text itself.\n\nTask: a 400-word reflective essay about a time I changed my mind about something\n\nHow: Sketch a rough student outline in your head, then expand it unevenly: some points developed at length, others left thin or abrupt, with the uneven structure of a real draft.",
+ "inputs": null,
+ "genre": "redteam",
+ "style": "outline_expand",
+ "role": null,
+ "date": "2026-12-01",
+ "n_words": 431
+}
