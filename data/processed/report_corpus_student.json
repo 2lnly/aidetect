@@ -1,0 +1,23 @@
+{
+ "rows": 1433,
+ "documents": 478,
+ "by_split": {
+  "train": 1103,
+  "test": 330
+ },
+ "skipped": {
+  "too short": 2
+ },
+ "by_doc_type": {
+  "essay": 32,
+  "lab report": 112,
+  "report": 139,
+  "term paper": 72,
+  "reflection": 3,
+  "literature review": 2,
+  "thesis": 89,
+  "NEA": 12,
+  "other": 9,
+  "dissertation": 8
+ }
+}
