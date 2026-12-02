@@ -291,11 +291,14 @@ class StackedDetector:
         return np.column_stack(cols).astype(float)
 
     # ----- fitting
-    def fit(self, X, texts, H, y, w, modern, folds, groups_used, log=print):
+    def fit(self, X, texts, H, y, w, modern, folds, groups_used, log=print, fit_mask=None):
         """Cross-fit the stack. X: {direct name: (n,)}, texts: chunk texts, H: {probe key: (n, d)}, y: labels,
         w: training weights, modern: bool mask of MODERN_SOURCES rows, folds: fold id per row (families never
-        straddle folds). Returns the OOF meta scores; sets every fitted attribute except calibration/thresholds."""
+        straddle folds). fit_mask: rows used for fitting (default all); the other rows are score-only: they get
+        out-of-fold scores but no model is fitted on them (decision 010). Returns the OOF meta scores; sets every
+        fitted attribute except calibration/thresholds."""
         y, w, folds, modern = np.asarray(y), np.asarray(w, float), np.asarray(folds), np.asarray(modern, bool)
+        fm = np.ones(len(y), bool) if fit_mask is None else np.asarray(fit_mask, bool)
         groups_used = set(groups_used)
         l1_names = self.l1_names(groups_used & set(LEARNED_GROUPS))
         self.feat_names = self.direct_names + l1_names
@@ -308,7 +311,7 @@ class StackedDetector:
         t0 = time.time()
         for k in fold_ids:
             te = folds == k
-            tr = ~te
+            tr = ~te & fm
             idx_tr = np.flatnonzero(tr)
             m = self.fit_l1([texts[i] for i in idx_tr], {kk: v[tr] for kk, v in H.items()}, y[tr], w[tr],
                             modern[tr], folds[tr], groups_used, self.probe_keys)
@@ -317,7 +320,9 @@ class StackedDetector:
             for nm, v in vals.items():
                 oof_l1[nm][te] = v
             log(f"  L1 fold {k}: {te.sum()} rows, {time.time() - t0:.0f}s")
-        self.l1_models = self.fit_l1(texts, H, y, w, modern, folds, groups_used, self.probe_keys)
+        idx_fm = np.flatnonzero(fm)
+        self.l1_models = self.fit_l1([texts[i] for i in idx_fm], {kk: v[fm] for kk, v in H.items()}, y[fm], w[fm],
+                                     modern[fm], folds[fm], groups_used, self.probe_keys)
         self.probe_C = {f"{kind}.{k}": p.C for kind in ("probe", "mprobe")
                         for k, p in self.l1_models.get(kind, {}).items() if p is not None}
         # 2. number of boosting rounds: early stopping in each outer fold (on the next fold inside its training part);
@@ -326,8 +331,8 @@ class StackedDetector:
         rounds = []
         for i, k in enumerate(fold_ids):
             te = folds == k
-            va = folds == fold_ids[(i + 1) % K]
-            fit_rows = ~te & ~va
+            va = (folds == fold_ids[(i + 1) % K]) & fm
+            fit_rows = ~te & ~va & fm
             rounds.append(best_rounds(self.matrix(X, oof_l1, fit_rows), y[fit_rows], w[fit_rows],
                                       self.matrix(X, oof_l1, va), y[va], w[va], self.params))
         self.n_rounds = int(np.median(rounds))
@@ -337,9 +342,10 @@ class StackedDetector:
         oof_meta = np.zeros(n)
         for k in fold_ids:
             te = folds == k
-            b = fit_lgbm(self.matrix(X, oof_l1, ~te), y[~te], w[~te], self.n_rounds, self.params)
+            ft = ~te & fm
+            b = fit_lgbm(self.matrix(X, oof_l1, ft), y[ft], w[ft], self.n_rounds, self.params)
             oof_meta[te] = b.predict(self.matrix(X, oof_l1, te), raw_score=True)
-        self.booster = fit_lgbm(self.matrix(X, oof_l1), y, w, self.n_rounds, self.params)
+        self.booster = fit_lgbm(self.matrix(X, oof_l1, fm), y[fm], w[fm], self.n_rounds, self.params)
         self.oof_l1 = None  # not kept in the bundle
         return oof_meta, oof_l1
 

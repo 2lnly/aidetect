@@ -89,6 +89,10 @@ def main():
     ap.add_argument("--run-tag", default="r1")
     ap.add_argument("--features", default="all", help="comma-separated groups or 'all'")
     ap.add_argument("--scorer-key", default=None, help="feature files of this scorer configuration (decision 007)")
+    ap.add_argument("--augment", default="", help="attacks of data/processed/corpus_aug.jsonl to add (decision 010)")
+    ap.add_argument("--aug-mode", choices=["score", "train"], default="score",
+                    help="score: augmented rows only get OOF scores; train: they are training rows")
+    ap.add_argument("--aug-weight", type=float, default=0.5, help="weight of an augmented row / its source row's")
     ap.add_argument("--smoke", action="store_true", help="code check on whatever corpora exist: folds are not saved, "
                     "outputs go to results/smoke/, no metric is printed")
     args = ap.parse_args()
@@ -116,6 +120,28 @@ def main():
     y = np.array([r["label"] for r in tr])
     src = np.array([r["source"] for r in tr])
     w = balanced_weights(y, fam)
+    n0 = len(tr)  # original training rows come first; augmented rows (decision 010) follow
+    fit_mask = np.ones(n0, bool)
+    aug_attacks = [a for a in args.augment.split(",") if a]
+    if aug_attacks:
+        pos = {r["id"]: i for i, r in enumerate(tr)}
+        aug = [r for r in read_jsonl(os.path.join(ROOT, "data", "processed", "corpus_aug.jsonl"))
+               if r["meta"]["attack"] in aug_attacks and r["meta"]["aug_of"] in pos]
+        miss = [r["id"] for r in aug if r["id"] not in feats or feats[r["id"]]["sha256"] != sha256(r["text"])]
+        if miss:
+            raise SystemExit(f"{len(miss)} augmented rows without (current) features, e.g. {miss[:3]}")
+        si = np.array([pos[r["meta"]["aug_of"]] for r in aug], dtype=int)
+        assert all(r["label"] == tr[i]["label"] for r, i in zip(aug, si))
+        tr = tr + aug
+        fam = fam + [fam[i] for i in si]
+        folds = np.concatenate([folds, folds[si]])
+        y = np.concatenate([y, y[si]])
+        src = np.concatenate([src, src[si]])
+        train_aug = args.aug_mode == "train"
+        w = np.concatenate([w, w[si] * (args.aug_weight if train_aug else 0.0)])
+        fit_mask = np.concatenate([fit_mask, np.full(len(aug), train_aug)])
+        log(f"augmentation ({args.aug_mode}): {len(aug)} rows "
+            f"{dict(Counter((r['meta']['attack'], r['label']) for r in aug))}")
     groups = ALL_FEATURES if args.features == "all" else set(args.features.split(","))
     names = sorted(n for n in feats[tr[0]["id"]]["feats"] if n.split(".")[0] in groups)
     keys = sorted(feats[tr[0]["id"]]["hid"])
@@ -130,10 +156,10 @@ def main():
         f"test {len(te)}, mixed {len(mx)}; {len(names)} direct features, {len(keys)} probe keys, "
         f"{len(set(fam))} CV families in {len(set(folds))} folds")
     det = StackedDetector(names, keys)
-    oof, _ = det.fit(X, texts, H, y, w, np.isin(src, MODERN_SOURCES), folds, groups, log=log)
+    oof, _ = det.fit(X, texts, H, y, w, np.isin(src, MODERN_SOURCES), folds, groups, log=log, fit_mask=fit_mask)
     # sentence window model on every training chunk's windows
     Xw, yw, ww = [], [], []
-    for r, yi, wi in zip(tr, y, w):
+    for r, yi, wi in zip(tr[:n0], y[:n0], w[:n0]):  # original rows only
         rec = feats[r["id"]]["slim"]
         wins, _ = windows(r["text"], rec)
         for _, _, ta, tb in wins:
@@ -141,9 +167,11 @@ def main():
             yw.append(yi)
             ww.append(wi / len(wins))
     det.fit_windows(np.array(Xw), np.array(yw), np.array(ww))
-    essays = (y == 0) & np.isin(src, list(ESSAY_SOURCES))
-    det.set_calibration(oof, y, y == 0, w,
-                        references={"student writing": (y == 0) & (src == "student_academic"), "school essays": essays},
+    fm = fit_mask  # calibration and thresholds on the fitted rows (augmented humans count as humans when trained)
+    essays = ((y == 0) & np.isin(src, list(ESSAY_SOURCES)))[fm]
+    det.set_calibration(oof[fm], y[fm], (y == 0)[fm], w[fm],
+                        references={"student writing": ((y == 0) & (src == "student_academic"))[fm],
+                                    "school essays": essays},
                         profiles={"school_essay": {"school essays": essays}})
     det.scorer_config = {k: cfg[k] for k in ("observer", "performer", "device", "dtype", "max_tokens", "n_samples",
                                               "layers_O", "layers_P", "assistant")}
@@ -170,22 +198,38 @@ def main():
            "threshold_source": {str(k): v for k, v in det.threshold_source.items()},
            "profile_thresholds": {p: {str(k): v for k, v in t.items()} for p, t in det.profile_thresholds.items()},
            "n_rounds": det.n_rounds, "fold_rounds": det.fold_rounds, "probe_C": det.probe_C,
-           "views": {"oof": metrics(oof, y, thr), "in_distribution": metrics(s_te[~held], y_te[~held], thr),
+           "views": {"oof": metrics(oof[:n0], y[:n0], thr),
+                     "in_distribution": metrics(s_te[~held], y_te[~held], thr),
                      "held_out": metrics(s_te[held], y_te[held], thr)},
-           "n_train": len(tr), "n_test": len(te), "n_mixed": len(mx), "excluded_by_audit": len(excl)}
+           "n_train": n0, "n_aug": len(tr) - n0, "n_test": len(te), "n_mixed": len(mx), "excluded_by_audit": len(excl)}
     by = defaultdict(list)
     for i, r in enumerate(te):
         by[(heldout_family(r), bool(held[i]))].append(i)
     rep["by_test_set"] = [{"test_set": f, "held_out": hd, **metrics(s_te[idx], y_te[idx], thr)}
                           for (f, hd), idx in sorted(by.items())]
     sub = defaultdict(list)
-    for i, r in enumerate(tr):
+    for i, r in enumerate(tr[:n0]):
         if r["label"] == 0:
             sub[(r["source"], r["subset"])].append(oof[i])
     rep["oof_human_subsets"] = sorted([{"source": a, "subset": b, "n": len(v),
                                         **{f"above_{n}": float((np.array(v) > thr[f]).mean())
                                            for f, n in zip(FPRS, ("very_likely", "likely", "possibly"))}}
                                        for (a, b), v in sub.items()], key=lambda d: -d["above_possibly"])
+    if aug_attacks:
+        rep["augmentation"] = {"attacks": aug_attacks, "mode": args.aug_mode, "weight": args.aug_weight}
+        oh = oof[:n0][y[:n0] == 0]
+        rep["oof_aug"] = {}
+        for a in aug_attacks:
+            idx = np.array([i for i in range(n0, len(tr)) if tr[i]["meta"]["attack"] == a], dtype=int)
+            ya, sa = y[idx], oof[idx]
+            d = {"n_ai": int((ya == 1).sum()), "n_human": int((ya == 0).sum())}
+            for f, nm in zip(FPRS, ("very_likely", "likely", "possibly")):
+                d[f"tpr_{nm}"] = float((sa[ya == 1] > thr[f]).mean()) if (ya == 1).any() else None
+                d[f"fpr_{nm}"] = float((sa[ya == 0] > thr[f]).mean()) if (ya == 0).any() else None
+            if (ya == 1).any():
+                d["auroc_vs_original_humans"] = float(roc_auc_score(
+                    np.r_[np.zeros(len(oh)), np.ones(int((ya == 1).sum()))], np.r_[oh, sa[ya == 1]]))
+            rep["oof_aug"][a] = d
     rep["mixed"] = {"n": len(mx), **{f"flagged_{n}": float((s_mx > thr[f]).mean()) if len(mx) else None
                                      for f, n in zip(FPRS, ("very_likely", "likely", "possibly"))}}
     tag = f"{args.model}_{args.run_tag}"
@@ -202,8 +246,9 @@ def main():
     with open(os.path.join(REPORTS, f"scores_{tag}.csv"), "w", newline="") as fh:
         wr = csv.writer(fh)
         wr.writerow(["id", "view", "label", "score", "cv_family", "heldout_family", "source", "subset"])
-        for r, s, f in zip(tr, oof, fam):
-            wr.writerow([r["id"], "oof", r["label"], f"{s:.5f}", f, heldout_family(r), r["source"], r["subset"]])
+        for i, (r, s, f) in enumerate(zip(tr, oof, fam)):
+            view = "oof" if i < n0 else f"oof_aug:{r['meta']['attack']}"
+            wr.writerow([r["id"], view, r["label"], f"{s:.5f}", f, heldout_family(r), r["source"], r["subset"]])
         for r, s, hd in zip(te, s_te, held):
             wr.writerow([r["id"], "held_out" if hd else "in_distribution", r["label"], f"{s:.5f}",
                          cv_family(r, merges), heldout_family(r), r["source"], r["subset"]])

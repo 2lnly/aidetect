@@ -335,3 +335,39 @@ if __name__ == "__main__":
         if name.startswith("test_"):
             fn()
             print("ok", name)
+
+
+def test_score_only_rows_change_nothing():
+    """Decision 010: rows outside fit_mask get out-of-fold scores but leave every fit and every other score as
+    without them."""
+    import numpy as np
+    from detector.features import direct_features
+    from detector.model import MODERN_SOURCES, StackedDetector, balanced_weights
+    from detector.testing import FakeScorer, synthetic_corpus
+    rows = synthetic_corpus(80, 3)
+    sc = FakeScorer()
+    texts = [r["text"] for r in rows]
+    recs = sc.score(texts)
+    feats = [direct_features(rec, t) for rec, t in zip(recs, texts)]
+    names = sorted(feats[0])
+    keys = sorted(recs[0]["hid"])
+    y = np.array([r["label"] for r in rows])
+    src = np.array([r["source"] for r in rows])
+    folds = np.array([r["fold"] for r in rows])
+    w = balanced_weights(y, [r["group"] for r in rows])
+    groups = {"zs", "sty", "aux", "lex", "probe", "mprobe"}
+
+    def run(extra):
+        n = len(rows) + extra
+        idx = list(range(len(rows))) + list(range(extra))  # extra rows copy the first rows (same fold)
+        X = {k: np.array([feats[i][k] for i in idx]) for k in names}
+        H = {k: np.stack([recs[i]["hid"][k] for i in idx]).astype(np.float32) for k in keys}
+        det = StackedDetector(names, keys, params={"num_threads": 1})
+        oof, _ = det.fit(X, [texts[i] for i in idx], H, y[idx], w[idx], np.isin(src[idx], MODERN_SOURCES),
+                         folds[idx], groups, log=lambda *a, **k: None, fit_mask=np.arange(n) < len(rows))
+        return det, oof
+    d0, o0 = run(0)
+    d1, o1 = run(30)
+    assert d0.n_rounds == d1.n_rounds and d0.fold_rounds == d1.fold_rounds
+    np.testing.assert_allclose(o0, o1[:len(rows)])
+    np.testing.assert_allclose(o1[len(rows):], o1[:30])  # a score-only copy scores like its source row
