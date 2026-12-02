@@ -17,7 +17,8 @@ they belong to finish (009 attack benchmark, 010 adversarial training, and the o
   regularities. Adversarially trained detectors catch about 90-98% of it at 1-5% false positives on texts of about
   300 words or more (Pangram's DAMAGE study, COLING GenAIDetect 2025, arXiv:2501.03437: 98.3% TPR at 5% FPR on
   humanized essays; GPTZero's 2026 technical report, arXiv:2602.13042: 96.0% at 1% FPR on humanized text; Pangram on
-  Russell et al.'s humanized o1-pro articles: 93.3% 'Highly Likely AI' in the published outputs, docs/COMPARISON.md).
+  Russell et al.'s humanized o1-pro articles: 90.0% 'Highly Likely AI', 93.3% counting 'Possibly AI', in the
+  published outputs; this detector, B r3: 83.3% 'likely', 100% 'possibly'; docs/COMPARISON.md).
 - **Where it gets hard.**
   - Short texts (under about 50-100 words): too little evidence; this detector abstains under 50 words and warns
     under 150.
