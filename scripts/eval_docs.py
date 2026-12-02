@@ -98,7 +98,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--set", required=True)
     ap.add_argument("--bundle", default=os.path.join(ROOT, "bundle"))
-    ap.add_argument("--group-keys", default="generator,subset,essay_set,prompt_name,batch,population,doc_type")
+    ap.add_argument("--group-keys", default="generator,subset,essay_set,prompt_name,batch,population,doc_type,attack,base_set,level")
     args = ap.parse_args()
     from detector.api import AIDetector
     t0 = time.time()

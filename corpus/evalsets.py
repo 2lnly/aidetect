@@ -337,8 +337,46 @@ def build_fce(n=500):
     return write_set("fce", rows)
 
 
+ATTACK_ORDER = ("homoglyph", "zerowidth", "typo3", "typo8", "synonym15", "synonym30", "articles", "shuffle",
+                "para_qwen4b", "para_qwen4b_x3", "para_llama3b", "humanize_mistral7b", "backtrans_phi4", "dipper")
+ATTACK_SCOPE = {"para_qwen4b_x3": (1,), "para_llama3b": (1,), "backtrans_phi4": (1,), "dipper": (1,)}  # AI only
+
+
+def build_attack():
+    """Decision 009: the unmodified base documents (attack "none") and every attacked version from
+    data/raw/attacks/<attack>.jsonl (scripts/gen_attacks.py); refuses to build while an attack is incomplete."""
+    base = json.load(open(os.path.join(PROCESSED, "attack_base_ids.json")))
+    texts, metas = {}, {}
+    for s in sorted({r["set"] for r in base}):
+        for i, t, m in load_set(s):
+            texts[i], metas[i] = t, m
+    rows = [{"id": f"attack:none:{r['id']}", "text": texts[r["id"]], "label": r["label"],
+             "meta": {"attack": "none", "base_id": r["id"], "base_set": r["set"],
+                      "generator": metas[r["id"]].get("generator")}} for r in base]
+    raw = os.path.join(os.path.dirname(PROCESSED), "raw", "attacks")
+    for a in ATTACK_ORDER:
+        recs = {}
+        for line in open(os.path.join(raw, f"{a}.jsonl"), encoding="utf-8"):
+            if line.strip():
+                r = json.loads(line)
+                recs[r["base_id"]] = r
+        want = [r for r in base if r["label"] in ATTACK_SCOPE.get(a, (0, 1))]
+        missing = [r["id"] for r in want if r["id"] not in recs]
+        if missing:
+            raise SystemExit(f"attack {a}: {len(missing)} base documents missing")
+        for r in want:
+            x = recs[r["id"]]
+            rows.append({"id": x["id"], "text": x["text"], "label": x["label"],
+                         "meta": {"attack": a, "base_id": r["id"], "base_set": r["set"],
+                                  "generator": metas[r["id"]].get("generator"), "failed_pieces": x["failed_pieces"],
+                                  "pieces": x["pieces"]}})
+    print("attack", len(rows), dict(Counter(r["meta"]["attack"] for r in rows)))
+    return write_set("attack", rows)
+
+
 BUILDERS = {"persuade": build_persuade, "ellipse": build_ellipse, "kaggle": build_kaggle, "asap_human": build_asap_human,
             "slop": build_slop, "bias": build_bias, "humdet": build_humdet, "bench2026": build_bench2026,
             "gedecmp": build_gedecmp, "ib": build_ib, "fullia": build_fullia, "own": build_own,
             "asap_claude": build_asap_claude, "fewshot": build_fewshot, "mixed": build_mixed,
-            "splice": build_splice, "wi": build_wi, "fce": build_fce}
+            "splice": build_splice, "wi": build_wi, "fce": build_fce,
+            "attack": build_attack}

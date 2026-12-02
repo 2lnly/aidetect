@@ -13,13 +13,15 @@ benchmark applies every attack to the same base documents, so each row of its ta
 
 ## Base documents (report-only sets; never trained on)
 
-- AI (label 1), 538 documents: 25 per generator of bench2026 (ten 2023-25 models, web texts; 250), 25 per generator
+- AI (label 1), 613 documents: 25 per generator label of bench2026 (13 labels of 2023-25 models, web texts; 325),
+  25 per generator
   of SlopBench's paired essays (six 2026 models; 150), Russell's unmodified GPT-4o / Claude / o1-pro articles (90), and
   the 48 Claude ASAP essays.
 - Human (label 0), 400 documents: 150 bench2026 web texts, 100 SlopBench human essays (TOEFL / US 8th grade /
   college), 90 Russell articles, 60 ASAP essays.
 - Within each stratum, documents in `h(id)` order that B r3 scored (at least 50 words of prose). The base id lists
-  are frozen in `data/processed/attack_base_ids.json`.
+  are frozen in `data/processed/attack_base_ids.json` (1,013 documents). (Corrected before any attack was generated:
+  this file first said "ten models; 250" and "538" AI documents; bench2026 has 13 generator labels.)
 
 ## Attacks (fixed now)
 
