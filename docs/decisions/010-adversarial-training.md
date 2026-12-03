@@ -60,7 +60,7 @@ B V1 and B V2 (separate processes) are identical. Against the score-only baselin
 | 5. worst human subset <= 4%; 'very likely' TPR >= 5% | 2.0%; 28.4% | 3.4% (student lab reports); 27.3% | yes |
 
 **Not adopted.** Training on the attacked rows made the meta-model use 223 boosting rounds instead of 104 and moved
-its scores: its thresholds (set by student writing) rose from 3.60 to 5.33 at the 1% tier, so at its own thresholds
+its scores: its 1% threshold rose from 3.60 (set by school essays) to 5.33 (set by student writing), so at its own thresholds
 it flags fewer AI rows, attacked or not (held-out view: 69.3% 'likely' at 0.21% FPR against 80.2% at 0.84%; held-out
 AUROC 0.9863 against 0.9862). Adversarial examples did not make the stack's inputs carry signal that the attacks
 remove, which is the limitation decision 011 was written for.
