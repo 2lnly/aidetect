@@ -93,6 +93,8 @@ def main():
     ap.add_argument("--aug-mode", choices=["score", "train"], default="score",
                     help="score: augmented rows only get OOF scores; train: they are training rows")
     ap.add_argument("--aug-weight", type=float, default=0.5, help="weight of an augmented row / its source row's")
+    ap.add_argument("--enc", default=None, help="results/feats/enc_<tag>.json: the fine-tuned encoder's logits as the "
+                    "stack input enc.logit (decision 011; OOF for training rows)")
     ap.add_argument("--smoke", action="store_true", help="code check on whatever corpora exist: folds are not saved, "
                     "outputs go to results/smoke/, no metric is printed")
     args = ap.parse_args()
@@ -144,10 +146,20 @@ def main():
             f"{dict(Counter((r['meta']['attack'], r['label']) for r in aug))}")
     groups = ALL_FEATURES if args.features == "all" else set(args.features.split(","))
     names = sorted(n for n in feats[tr[0]["id"]]["feats"] if n.split(".")[0] in groups)
+    enc = None
+    if args.enc:
+        enc = json.load(open(os.path.join(ROOT, "results", "feats", f"enc_{args.enc}.json")))
+        need = [r["id"] for r in tr + te + mx if r["id"] not in enc]
+        if need:
+            raise SystemExit(f"{len(need)} rows without an encoder logit in enc_{args.enc}.json, e.g. {need[:3]}")
+        names = names + ["enc.logit"]
     keys = sorted(feats[tr[0]["id"]]["hid"])
 
     def mats(rs):
-        X = {n: np.array([feats[r["id"]]["feats"].get(n, 0.0) for r in rs], dtype=float) for n in names}
+        X = {n: np.array([feats[r["id"]]["feats"].get(n, 0.0) for r in rs], dtype=float) for n in names
+             if n != "enc.logit"}
+        if enc is not None:
+            X["enc.logit"] = np.array([enc[r["id"]] for r in rs], dtype=float)
         H = {k: np.stack([feats[r["id"]]["hid"][k] for r in rs]).astype(np.float32) for k in keys}
         return X, H, [r["text"] for r in rs]
 
@@ -176,6 +188,8 @@ def main():
     det.scorer_config = {k: cfg[k] for k in ("observer", "performer", "device", "dtype", "max_tokens", "n_samples",
                                               "layers_O", "layers_P", "assistant")}
     det.name, det.trained = f"model {args.model} {args.run_tag}", time.strftime("%Y-%m-%d")
+    if args.enc:
+        det.encoder_path = os.path.join(ROOT, "results", "encoders", args.enc)  # copied into bundle/ when shipped
     if not args.smoke:
         log("thresholds", det.thresholds, det.threshold_source)
         log("school_essay profile", det.profile_thresholds, det.profile_source)

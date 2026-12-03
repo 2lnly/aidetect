@@ -43,6 +43,31 @@ class AIDetector:
                               "shift slightly")
         self.scorer = scorer
         self.max_tokens = cfg.get("max_tokens", MAX_TOKENS)
+        self.encoder = None
+        if "enc.logit" in getattr(model, "direct_names", []):  # decision 011: a fine-tuned encoder is a stack input
+            self.encoder = self._load_encoder(getattr(model, "encoder_path", None), bundle)
+
+    def _load_encoder(self, path, bundle):
+        import torch
+        from transformers import AutoModelForSequenceClassification, AutoTokenizer
+        if not path:
+            raise ValueError("the bundle uses enc.logit but names no encoder")
+        if not os.path.isabs(path):
+            path = os.path.join(bundle, path)
+        dev = self.scorer.device if hasattr(self.scorer, "device") else "cpu"
+        tok = AutoTokenizer.from_pretrained(path)
+        enc = AutoModelForSequenceClassification.from_pretrained(path, dtype=torch.bfloat16).to(dev).eval()
+        return tok, enc, dev
+
+    def _encoder_logits(self, texts):
+        import torch
+        tok, enc, dev = self.encoder
+        out = np.zeros(len(texts))
+        for b0 in range(0, len(texts), 64):
+            batch = tok(texts[b0:b0 + 64], truncation=True, max_length=320, padding=True, return_tensors="pt").to(dev)
+            with torch.inference_mode():
+                out[b0:b0 + 64] = enc(**batch).logits.squeeze(-1).float().cpu().numpy()
+        return out
 
     def model_info(self):
         m = self.model
@@ -55,6 +80,8 @@ class AIDetector:
         rows = [direct_features(r, t) for r, t in zip(recs, texts)]
         for n in self.model.direct_names:
             X[n] = np.array([row.get(n, 0.0) for row in rows], dtype=float)
+        if self.encoder is not None:
+            X["enc.logit"] = self._encoder_logits(list(texts))
         H = {k: np.stack([r["hid"][k] for r in recs]).astype(np.float32) for k in self.model.probe_keys}
         L1 = self.model.apply_l1(self.model.l1_models, texts, H,
                                  [n for n in self.model.feat_names if n not in X])
