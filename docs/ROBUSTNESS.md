@@ -109,7 +109,7 @@ rows (clean AI rows: 0.941):
   student writing: whatever makes AI text look more AI-like also makes polished human coursework look more AI-like,
   and the threshold that protects students absorbs the gain.
 
-Explored and dropped before a decision (training rows only; `scripts/explore_fingerprint_lib.py`): a
+Explored and dropped before a decision (training rows only; `scripts/explore_fingerprint.py`): a
 "synonym-swap fingerprint", counting words that are not the reader model's prediction but a WordNet synonym of one
 of its top-k predictions. It detects that a text was synonym-swapped (AUROC 0.91 for swapped against clean text, top
 20) but not who wrote it: swapped human text looks the same as swapped AI text (AUROC 0.48), and the
