@@ -116,3 +116,65 @@ of its top-k predictions. It detects that a text was synonym-swapped (AUROC 0.91
 "prediction or synonym" rate of swapped AI text falls to the human level because a swap also disturbs the next
 words' context. It could flag "synonym substitution suspected" as an evasion signal, like homoglyphs, but non-native
 writers who use a thesaurus would trip it too.
+
+### 4.2 The attack benchmark (decision 009; report-only, scored after the decisions)
+
+The same 613 AI and 400 human documents (report-only sets) under 14 attacks; full table with the human and mixed
+columns in [ATTACKS.md](ATTACKS.md). Shipped model B r3, whole documents at its default thresholds; AUROC against
+the *unmodified* human documents (an attacker modifies only the AI text). H = attack never used for training.
+
+| attack | AI flagged 'likely' | 'possibly' | AUROC vs unmodified humans |
+|---|---|---|---|
+| none | 90.4% | 97.6% | 0.996 |
+| homoglyphs, zero-width spaces | 90.2-90.4% | 97.4-97.6% | 0.996 |
+| typos in 3% / 8% (H) of words | 83.8% / 74.2% | 94.3% / 90.2% | 0.991 / 0.977 |
+| synonyms for 15% / 30% (H) of content words | 73.4% / 51.1% | 90.7% / 78.8% | 0.982 / 0.952 |
+| deleted articles (H) / shuffled sentences (H) | 86.8% / 87.6% | 95.9% / 96.4% | 0.993 / 0.993 |
+| Qwen3-4B paraphrase, once / three times (H) | 92.8% / 93.8% | 98.9% / 98.5% | 0.998 / 0.998 |
+| Llama-3.2-3B paraphrase (H) | 97.4% | 100% | 1.000 |
+| Mistral-7B "humanizer" prompt (H) | 94.6% | 100% | 1.000 |
+| back-translation via German, Phi-4-mini (H) | 86.5% | 97.2% | 0.995 |
+| **DIPPER paraphraser (H)** | **43.4%** | **78.0%** | **0.957** |
+
+Human documents: 0% 'likely' under every attack (4.2% 'possibly' unmodified; character and word noise lowers human
+scores further). Human text rewritten by an LLM (mixed): Qwen paraphrase 7.3% 'likely', humanizer prompt 30.0%.
+
+The two candidates that were not adopted (decisions 010 and 011) were scored too. Adversarial training (V1) helps
+where the out-of-fold analysis said it would (synonyms for 30% of words: 60.5% vs 51.1%; typos in 8%: 76.5% vs
+74.2%) and loses elsewhere: unmodified 86.6% vs 90.4%, back-translation 79.4% vs 86.5%, and DIPPER 23.7% vs 43.4%:
+trained on chat-model paraphrases, it learned that rewriting looks AI only in a chat model's style. The encoder
+candidate (E1) is lower than B r3 on almost every row. Both verdicts were made out of fold before these numbers
+existed; they hold up.
+
+## 5. Conclusions
+
+- **What the detector already resists.** Character tricks (normalised away), every chat-model rewrite tried
+  (paraphrase, recursive paraphrase, a humanizer prompt, other model families; these make AI text *easier* to
+  detect), back-translation, sentence shuffling and article deletion. On these it keeps 86-97% 'likely' with no human
+  document flagged 'likely'.
+- **Where it gives way.** A dedicated paraphrasing model (DIPPER: 43% 'likely', AUROC 0.957) and heavy word-level
+  noise (synonyms for 30% of content words: 51%, AUROC 0.952; typos in 8% of words: 74%). The out-of-fold data shows
+  the same weak points (DIPPER-paraphrased training essays 36% 'likely'; humanizer-tool output 46%). Heavy synonym
+  swapping also wrecks the text, which limits it as an attack; DIPPER does not, so it is the most important gap.
+- **What did not help.** Adversarial training of the stack on chat-model paraphrases, typos and synonyms (decision
+  010), and a fine-tuned ModernBERT input (decision 011), both judged out of fold and both confirmed by the benchmark.
+  The constraint behind both: the thresholds must hold on pre-ChatGPT student coursework, and the changes made that
+  coursework look more AI-like too.
+- **Realistic ceiling for this design.** Near-complete detection of unmodified and chat-rewritten text at a 1%
+  false-positive tier, and graceful degradation under word-level noise. Against dedicated paraphrasers a
+  statistics-on-frozen-readers detector loses about half its 'likely' detections; closing that needs training on
+  that kind of paraphrase without teaching the model that "rewritten" means "human".
+
+## 6. Next steps (each needs its own decision file and OOF criteria)
+
+1. **Train against dedicated paraphrasers, keeping DIPPER held out**: augment AI training rows with outputs of other
+   seq2seq paraphrasers (e.g. PEGASUS- or T5-based paraphrase models), alongside the chat-model paraphrases, and
+   judge on out-of-fold DIPPER-paraphrased training essays (already in the corpus) plus clean separation and the
+   student-writing thresholds. Motivated by the OOF numbers above and the literature, not by the benchmark.
+2. **An "obfuscation suspected" flag** reported next to the verdict (never as AI evidence): homoglyphs and
+   zero-width characters (already detected) and dense synonym substitution (the fingerprint above detects it at AUROC
+   0.91, but thesaurus-heavy non-native writing would trip it, so it needs its own false-positive study).
+3. **Paid-API test text from current flagship models** (REBUILD.md §10 items 1-3) and their humanizer tools: needs the
+   owner's approval.
+4. **Writer consistency** (comparing a submission with the same student's earlier work) and a **graded
+   AI-involvement score** for polished human text: product decisions for the owner.
