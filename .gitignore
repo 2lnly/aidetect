@@ -26,3 +26,5 @@ logs/
 # writer agents' drafts before collection (scripts/gen_collect.py)
 data/raw/claude_gen/*/staging/
 results/smoke/
+# links to fine-tuned encoders on /data (scripts/train_encoder.py)
+results/encoders/
