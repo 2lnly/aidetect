@@ -82,5 +82,37 @@ base-vs-instruct "implicit reward" scoring (largely the assistant-context gain a
 
 ## 4. Measurements
 
-To be filled in from decision 009 (B r3 under every attack), decision 010 (adversarial training) and later
-decisions.
+### 4.1 Out of fold (training data; what decisions may use)
+
+Attacked versions of every training row (decision 010: typos at 3% of words, WordNet synonyms for 15% of content
+words, a Qwen3-4B paraphrase of AI rows), scored out of fold. AUROC of attacked AI rows against the original human
+rows (clean AI rows: 0.941):
+
+| attack on AI rows | B r3 configuration (Z1) | + adversarial training (V1, decision 010) | + fine-tuned encoder (E1, decision 011) |
+|---|---|---|---|
+| Qwen3-4B paraphrase | 0.979 | 0.976 | 0.977 |
+| typos (3% of words) | 0.902 | 0.922 | 0.905 |
+| synonym swaps (15% of content words) | 0.865 | 0.904 | 0.869 |
+| (clean rows, all) | 0.941 | 0.939 | 0.940 |
+
+- **LLM paraphrasing is not the weak point.** A paraphrased AI text is *easier* to separate from human text than
+  the original: the paraphraser is itself a language model and smooths away the quirks of the generator.
+- **Word-level noise is.** Synonym swaps and typos push AI text away from what a language model expects, which is
+  what the zero-shot statistics read as "human".
+- **Adversarial training helps against it, at a price.** Training the stack on the attacked rows recovers part of
+  the loss (synonyms 0.865 -> 0.904, typos 0.902 -> 0.922) but costs clean separation (0.941 -> 0.939) and moves
+  the scores so that the thresholds, which must hold on pre-ChatGPT student coursework, rise sharply; at its own
+  thresholds the trained model flags fewer AI texts. Decision 010's pre-registered criteria were not met.
+- **A fine-tuned encoder adds nothing here.** ModernBERT-base fine-tuned on the clean and attacked rows reaches
+  0.916 alone and does not improve the stack (decision 011, not adopted).
+- **Pre-ChatGPT student coursework is the binding constraint.** In both candidates, the thresholds were set by
+  student writing: whatever makes AI text look more AI-like also makes polished human coursework look more AI-like,
+  and the threshold that protects students absorbs the gain.
+
+Explored and dropped before a decision (training rows only; `scripts/explore_fingerprint_lib.py`): a
+"synonym-swap fingerprint", counting words that are not the reader model's prediction but a WordNet synonym of one
+of its top-k predictions. It detects that a text was synonym-swapped (AUROC 0.91 for swapped against clean text, top
+20) but not who wrote it: swapped human text looks the same as swapped AI text (AUROC 0.48), and the
+"prediction or synonym" rate of swapped AI text falls to the human level because a swap also disturbs the next
+words' context. It could flag "synonym substitution suspected" as an evasion signal, like homoglyphs, but non-native
+writers who use a thesaurus would trip it too.
