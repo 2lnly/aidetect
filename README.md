@@ -16,7 +16,7 @@ was ever pushed. The plan is [REBUILD.md](REBUILD.md); what survived of the firs
 | M0-M4: environment, `detector/` package, data, generated text, training | done |
 | M5: evaluation, comparison with other detectors, parity verdict | done: [docs/RESULTS.md](docs/RESULTS.md), [docs/COMPARISON.md](docs/COMPARISON.md) |
 | M6: audit with independent verification | done: [docs/AUDIT.md](docs/AUDIT.md) |
-| M7+: improvements, one decision file each | in progress ([docs/decisions/](docs/decisions/)): 005 mislabelled rows and 006 training copies of evaluation documents (adopted: model B r3); 007 larger reader pair (not adopted); 008 learner-writing test sets (added) |
+| M7+: improvements, one decision file each | in progress ([docs/decisions/](docs/decisions/)): 005 mislabelled rows and 006 training copies of evaluation documents (adopted: model B r3); 007 larger reader pair (not adopted); 008 learner-writing test sets (added); 009 attack benchmark (added); 010 adversarial training and 011 fine-tuned encoder (not adopted) |
 
 ## Results at a glance
 
@@ -53,6 +53,11 @@ the default thresholds. Full tables, Wilson intervals and results without docume
   'likely' (9.9% of the TOEFL essays 'possibly'). On the learner sets Desklib flags 12.7% (W&I) and 4.8% (FCE).
 - Weakest: text written to imitate a student (few-shot imitations, base PaLM 2 / Gemini 1.0 Kaggle essays, complete
   IB documents written by Claude). The audit of the M5 model: [docs/AUDIT.md](docs/AUDIT.md).
+- **Evasion** ([docs/ROBUSTNESS.md](docs/ROBUSTNESS.md), [docs/ATTACKS.md](docs/ATTACKS.md)): on the same 613 AI
+  documents, 'likely' stays at 86-97% under homoglyphs and zero-width characters, chat-model paraphrasing (once or
+  three times, three model families), a humanizer prompt, back-translation, sentence shuffling and article deletion,
+  with no human document flagged 'likely'. It drops to 74% with typos in 8% of words, 51% with synonyms for 30% of
+  content words, and 43% with the DIPPER paraphraser (AUROC 0.957), the main remaining gap.
 
 ## Next steps
 
