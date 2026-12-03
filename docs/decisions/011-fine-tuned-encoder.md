@@ -37,3 +37,26 @@ barely moved). REBUILD.md §10 item 5 asks for this, adopted only if out-of-fold
 
 All must hold. The attack benchmark and the evaluation sets are scored afterwards and reported either way, not used
 to decide.
+
+## Outcome (recorded 2026-12-03, from the OOF view only; `scripts/decision_check_robust.py`)
+
+Decision 010 was not adopted, so the stack is B r3's configuration with the augmented rows score-only (B Z1); the
+candidate B E1 is the same stack with the encoder's out-of-fold logit as one more input. The encoder alone reaches an
+OOF AUROC of 0.916 on the original rows (paraphrased AI rows against original humans: 0.955).
+
+| criterion | B Z1 | B E1 | met |
+|---|---|---|---|
+| 1. clean OOF AUROC >= Z1 - 0.002 | 0.9413 | 0.9401 | yes |
+| 2. gain: clean OOF AUROC >= Z1 + 0.003, or para_qwen4b TPR >= Z1 + 5 points | 0.9413; 71.2% | 0.9401; 67.2% | **no** |
+| 3. typo3 / synonym15 AI 'likely' TPR >= Z1 - 1 point | 48.4% / 35.9% | 45.6% / 33.2% | **no** |
+| 4. 'likely' FPR: original humans <= 1.0%, typo3 / synonym15 humans <= 1.5% | 0.55%; 0.22% / 0.11% | 0.37%; 0.15% / 0.08% | yes |
+| 5. worst human subset <= 4%; 'very likely' TPR >= 5% | 2.0%; 28.4% | 1.9%; 21.2% | yes |
+
+**Not adopted.** The encoder adds no out-of-fold separation, and its 1% threshold (set by pre-ChatGPT student
+writing) rises from 3.60 to 4.00, so at its own thresholds it flags fewer AI rows.
+
+For understanding, not for deciding (OOF, threshold-free): AUROC of attacked AI rows against the original human rows,
+Z1 / V1 (decision 010) / E1: Qwen3-4B paraphrase 0.979 / 0.976 / 0.977; typo3 0.902 / 0.922 / 0.905; synonym15
+0.865 / 0.904 / 0.869. LLM paraphrasing makes AI rows easier, not harder, to separate (the paraphraser is itself a
+language model); word-level noise is the real weakness, and adversarial training recovers part of it at a cost in
+clean separation (OOF AUROC 0.9413 -> 0.9389).

@@ -1,0 +1,73 @@
+{
+ "decision": "011",
+ "candidate": "B_E1",
+ "baseline": "B_Z1",
+ "criteria": [
+  {
+   "criterion": "clean OOF AUROC >= baseline - 0.002",
+   "met": true,
+   "candidate": 0.9400825843341937,
+   "baseline": 0.9412672752468411
+  },
+  {
+   "criterion": "gain: clean OOF AUROC >= baseline + 0.003 or para_qwen4b TPR >= baseline + 5 points",
+   "met": false,
+   "candidate": [
+    0.9400825843341937,
+    0.6720412234042553
+   ],
+   "baseline": [
+    0.9412672752468411,
+    0.7123503989361702
+   ]
+  },
+  {
+   "criterion": "typo3 AI 'likely' TPR >= baseline - 1 point",
+   "met": false,
+   "candidate": 0.45577876337072787,
+   "baseline": 0.4838681624489086
+  },
+  {
+   "criterion": "synonym15 AI 'likely' TPR >= baseline - 1 point",
+   "met": false,
+   "candidate": 0.3323143022391143,
+   "baseline": 0.35883665206973475
+  },
+  {
+   "criterion": "original human 'likely' FPR <= 1.0%",
+   "met": true,
+   "candidate": 0.003688435669342591,
+   "baseline": 0.0055326535040138855
+  },
+  {
+   "criterion": "typo3 human 'likely' FPR <= 1.5%",
+   "met": true,
+   "candidate": 0.0014935661764705881,
+   "baseline": 0.002182904411764706
+  },
+  {
+   "criterion": "synonym15 human 'likely' FPR <= 1.5%",
+   "met": true,
+   "candidate": 0.000759631036353771,
+   "baseline": 0.0010851871947911015
+  },
+  {
+   "criterion": "worst human subset (n >= 50) above 'likely' <= 4%",
+   "met": true,
+   "candidate": [
+    "student_academic",
+    "lab report",
+    264,
+    0.01893939393939394
+   ],
+   "baseline": null
+  },
+  {
+   "criterion": "OOF 'very likely' TPR >= 5%",
+   "met": true,
+   "candidate": 0.21216126900198282,
+   "baseline": 0.28370786516853935
+  }
+ ],
+ "adopt": false
+}
