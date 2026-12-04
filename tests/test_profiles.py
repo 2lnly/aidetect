@@ -164,3 +164,31 @@ if __name__ == "__main__":
         if name.startswith("test_"):
             fn()
             print("ok", name)
+
+
+def test_server_access(monkeypatch):
+    """Remote use through Tailscale Serve: only the listed logins, never Funnel, size limit."""
+    from fastapi.testclient import TestClient
+
+    import detector.server as server
+    from detector.api import AIDetector
+    det, sc, _, _ = _stub()
+    server._det["det"] = AIDetector(model=det, scorer=sc)
+    try:
+        c = TestClient(server.app)
+        text = " ".join(synthetic_text(np.random.default_rng(5), 0) for _ in range(4))
+        assert c.post("/api/analyze", json={"text": text}).status_code == 200  # no user list: open as before
+        monkeypatch.setenv("AIDETECTOR_TAILSCALE_USERS", "me@example.com")
+        ok = {"Tailscale-User-Login": "Me@Example.com"}
+        assert c.post("/api/analyze", json={"text": text}, headers=ok).status_code == 200
+        assert c.get("/", headers=ok).status_code == 200
+        assert c.post("/api/analyze", json={"text": text},
+                      headers={"Tailscale-User-Login": "someone@else.org"}).status_code == 403
+        assert c.post("/api/analyze", json={"text": text}).status_code == 403  # no Tailscale identity
+        assert c.post("/api/analyze", json={"text": text},
+                      headers={**ok, "Tailscale-Funnel-Request": "?1"}).status_code == 403
+        monkeypatch.setenv("AIDETECTOR_MAX_CHARS", "100")
+        assert c.post("/api/analyze", json={"text": text}, headers=ok).status_code == 413
+        assert c.get("/docs", headers=ok).status_code == 404
+    finally:
+        server._det.clear()

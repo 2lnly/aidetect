@@ -1,0 +1,18 @@
+# systemd user service for the detector's web UI (docs/REMOTE.md)
+#   cp deploy/aidetect.service ~/.config/systemd/user/ && systemctl --user daemon-reload
+#   systemctl --user enable --now aidetect
+[Unit]
+Description=aidetect AI-text detector (web UI and API on 127.0.0.1:8642)
+After=network.target
+
+[Service]
+WorkingDirectory=%h/dstuff/aidetect
+Environment=AIDETECTOR_BUNDLE=%h/dstuff/aidetect/bundle
+# AIDETECTOR_TAILSCALE_USERS=<your Tailscale login> goes here (docs/REMOTE.md)
+EnvironmentFile=-%h/.config/aidetect/env
+ExecStart=%h/dstuff/aidetect/.venv/bin/python -I -m detector.server --host 127.0.0.1 --port 8642 --preload
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target

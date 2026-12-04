@@ -96,7 +96,7 @@ The trained model (`bundle/`) is not in git; it is rebuilt by the steps under "R
 .venv/bin/python -m detector.cli --explain --profile school_essay essay.txt
 .venv/bin/python -m detector.cli --json - < essay.txt
 
-# local web page on http://127.0.0.1:8000
+# local web page on http://127.0.0.1:8642 (as a service reachable from your devices: docs/REMOTE.md)
 .venv/bin/python -m detector.server --bundle bundle
 ```
 
